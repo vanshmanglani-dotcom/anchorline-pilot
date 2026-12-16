@@ -136,13 +136,23 @@
    "label": "SEC EDGAR 8-K filings",
    "kind": "regulator_filing",
    "initial_trust": 0.7,
-   "trust": 0.7,
-   "trades": 0,
+   "trust": 0.647,
+   "trades": 1,
    "wins": 0,
-   "losses": 0,
-   "pnl": 0,
+   "losses": 1,
+   "pnl": -71.04,
    "muted": false,
-   "history": []
+   "history": [
+    {
+     "t": "2026-12-16T20:43:54.473Z",
+     "trade_id": "tr_mxqcfw06zn4t",
+     "symbol": "ABM",
+     "pnl_pct": -2.799,
+     "before": 0.7,
+     "after": 0.647,
+     "role": "corroborating"
+    }
+   ]
   },
   "federal_reserve": {
    "label": "Federal Reserve press releases",
@@ -172,13 +182,23 @@
    "label": "finanzen.ch",
    "kind": "publisher",
    "initial_trust": 0.4,
-   "trust": 0.4,
-   "trades": 0,
+   "trust": 0.294,
+   "trades": 1,
    "wins": 0,
-   "losses": 0,
-   "pnl": 0,
+   "losses": 1,
+   "pnl": -142.08,
    "muted": false,
-   "history": []
+   "history": [
+    {
+     "t": "2026-12-16T20:43:54.473Z",
+     "trade_id": "tr_mxqcfw06zn4t",
+     "symbol": "ABM",
+     "pnl_pct": -2.799,
+     "before": 0.4,
+     "after": 0.294,
+     "role": "lead"
+    }
+   ]
   },
   "pub:stockhouse.com": {
    "label": "Stockhouse (reprinted wire releases)",
@@ -857,7 +877,7 @@
   {
    "id": "tr_mxqcfw06zn4t",
    "symbol": "ABM",
-   "status": "open",
+   "status": "closed",
    "news": {
     "id": "bz:145521919",
     "source": "pub:finanzen.ch",
@@ -899,11 +919,21 @@
    "entry_date": "2026-12-16",
    "cost": 5075.52,
    "qty_bought": 96,
-   "last_price": 51.76,
-   "unrealized": -106.56,
-   "unrealized_pct": -2.099,
-   "pct_of_portfolio": 4.97,
-   "sessions_held": 1
+   "last_price": 51.47,
+   "unrealized": -134.4,
+   "unrealized_pct": -2.648,
+   "pct_of_portfolio": 4.94,
+   "sessions_held": 1,
+   "exit_order_id": "1b6fda58-612a-44fb-adc8-3c9511ce3893",
+   "exit_submitted_at": "2026-12-16T20:43:52.397Z",
+   "exit_reason": "stop-loss",
+   "exit_detail": "Down -2.65% from the purchase price, beyond the 2.5% stop-loss. The news did not play out, so the loss was cut.",
+   "exit_price": 51.39,
+   "exit_time": "2026-12-16T20:43:53.200573433Z",
+   "pnl": -142.08,
+   "pnl_pct": -2.799,
+   "held_sessions": 1,
+   "learned": true
   },
   {
    "id": "tr_mxqcfw6468ti",
@@ -943,10 +973,10 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 325.99,
-   "unrealized": 22.05,
-   "unrealized_pct": 0.453,
-   "pct_of_portfolio": 4.89,
+   "last_price": 325.68,
+   "unrealized": 17.4,
+   "unrealized_pct": 0.357,
+   "pct_of_portfolio": 4.88,
    "sessions_held": 1
   },
   {
@@ -987,10 +1017,10 @@
    "entry_date": "2026-12-16",
    "cost": 4355.12,
    "qty_bought": 28,
-   "last_price": 155.37,
-   "unrealized": -4.76,
-   "unrealized_pct": -0.109,
-   "pct_of_portfolio": 4.35,
+   "last_price": 155,
+   "unrealized": -15.12,
+   "unrealized_pct": -0.347,
+   "pct_of_portfolio": 4.34,
    "sessions_held": 1
   },
   {
@@ -1038,10 +1068,10 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 445.08,
-   "unrealized": 74.25,
-   "unrealized_pct": 1.889,
-   "pct_of_portfolio": 4,
+   "last_price": 447.84,
+   "unrealized": 99.09,
+   "unrealized_pct": 2.52,
+   "pct_of_portfolio": 4.03,
    "sessions_held": 1
   },
   {
@@ -1089,10 +1119,10 @@
    "entry_date": "2026-12-16",
    "cost": 5623.2,
    "qty_bought": 213,
-   "last_price": 26.5,
-   "unrealized": 21.3,
-   "unrealized_pct": 0.379,
-   "pct_of_portfolio": 5.64,
+   "last_price": 26.53,
+   "unrealized": 27.69,
+   "unrealized_pct": 0.492,
+   "pct_of_portfolio": 5.65,
    "sessions_held": 1
   },
   {
@@ -1190,9 +1220,9 @@
    "entry_date": "2026-12-16",
    "cost": 4264.23,
    "qty_bought": 463,
-   "last_price": 9.205,
-   "unrealized": -2.32,
-   "unrealized_pct": -0.054,
+   "last_price": 9.2,
+   "unrealized": -4.63,
+   "unrealized_pct": -0.109,
    "pct_of_portfolio": 4.26,
    "sessions_held": 1
   },
@@ -1234,10 +1264,10 @@
    "entry_date": "2026-12-16",
    "cost": 4237.24,
    "qty_bought": 74,
-   "last_price": 58.1583,
-   "unrealized": 66.47,
-   "unrealized_pct": 1.569,
-   "pct_of_portfolio": 4.3,
+   "last_price": 58.245,
+   "unrealized": 72.89,
+   "unrealized_pct": 1.72,
+   "pct_of_portfolio": 4.31,
    "sessions_held": 1
   }
  ],
@@ -5432,7 +5462,9 @@
   "prnewswire:https://www.prnewswire.com/news-releases/investors-of-starfighters-space-inc-should-contact-robbins-llp-for-information-about-our-investigation-into-jfet-302969696.html": 1797452823059,
   "prnewswire:https://www.prnewswire.com/news-releases/investors-of-sweetgreen-inc-should-contact-robbins-llp-for-information-about-our-investigation-into-sg-302969658.html": 1797452823059,
   "bz:145937336": 1797453313549,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-137851": 1797453581396
+  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-137851": 1797453581396,
+  "prnewswire:https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-sk-hynix-inc-investors-to-inquire-about-securities-class-action-investigation---skhy-302969661.html": 1797453832316,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-079649": 1797453832316
  },
  "recent": {
   "CFFI": [
@@ -9552,23 +9584,39 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1692345/000110465926137851/0001104659-26-137851-index.htm",
     "t": "2026-12-16T20:39:10.000Z"
    }
+  ],
+  "SKHY": [
+   {
+    "source": "prnewswire",
+    "headline": "Rosen Law Firm Encourages SK hynix Inc. Investors to Inquire About Securities Class Action Investigation - SKHY",
+    "url": "https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-sk-hynix-inc-investors-to-inquire-about-securities-class-action-investigation---skhy-302969661.html",
+    "t": "2026-12-16T20:40:00.000Z"
+   }
+  ],
+  "WLY": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by JOHN WILEY & SONS, INC.: 1.01 Entry into a Material Definitive Agreement; 1.02 Termination of a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant",
+    "url": "https://www.sec.gov/Archives/edgar/data/107140/000162828026079649/0001628280-26-079649-index.htm",
+    "t": "2026-12-16T20:38:54.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1287,
-  "news_since": "2026-12-16T20:39:41.471Z"
+  "news_since": "2026-12-16T20:43:54.691Z"
  },
  "days": {
   "2026-12-16": {
-   "news_read": 564,
+   "news_read": 566,
    "screened": 434,
    "entered": 8,
-   "exited": 0,
+   "exited": 1,
    "skipped": {
     "no clear catalyst": 307,
     "negative news (long-only pilot)": 25,
     "conviction too low": 17,
-    "not a company event": 5,
+    "not a company event": 6,
     "move already happened": 1,
     "market disagrees": 5,
     "spread too wide": 3,
@@ -9583,7 +9631,7 @@
  },
  "costs": {
   "2026-12-16": {
-   "runs": 88,
+   "runs": 89,
    "llm_calls": 28,
    "input_tokens": 47927,
    "output_tokens": 41259,
@@ -9606,72 +9654,62 @@
   }
  ],
  "account": {
-  "equity": 100062.98,
-  "cash": 63266.85,
-  "positions_value": 36796.13,
+  "equity": 100047.79,
+  "cash": 68200.29,
+  "positions_value": 31847.5,
   "last_equity": 100000,
-  "updated_at": "2026-12-16T20:39:41.552Z"
+  "updated_at": "2026-12-16T20:43:54.900Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 325.99,
-   "value": 4889.85,
-   "pnl": 22.05,
-   "pnl_pct": 0.45,
-   "pct_of_portfolio": 4.89
-  },
-  {
-   "symbol": "ABM",
-   "qty": 96,
-   "avg_entry": 52.87,
-   "price": 51.76,
-   "value": 4968.96,
-   "pnl": -106.56,
-   "pnl_pct": -2.1,
-   "pct_of_portfolio": 4.97
+   "price": 325.68,
+   "value": 4885.2,
+   "pnl": 17.4,
+   "pnl_pct": 0.36,
+   "pct_of_portfolio": 4.88
   },
   {
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 445.08,
-   "value": 4005.72,
-   "pnl": 74.25,
-   "pnl_pct": 1.89,
-   "pct_of_portfolio": 4
+   "price": 447.84,
+   "value": 4030.56,
+   "pnl": 99.09,
+   "pnl_pct": 2.52,
+   "pct_of_portfolio": 4.03
   },
   {
    "symbol": "CRTO",
    "qty": 213,
    "avg_entry": 26.4,
-   "price": 26.5,
-   "value": 5644.5,
-   "pnl": 21.3,
-   "pnl_pct": 0.38,
-   "pct_of_portfolio": 5.64
+   "price": 26.53,
+   "value": 5650.89,
+   "pnl": 27.69,
+   "pnl_pct": 0.49,
+   "pct_of_portfolio": 5.65
   },
   {
    "symbol": "FLG",
    "qty": 463,
    "avg_entry": 9.21,
-   "price": 9.205,
-   "value": 4261.915,
-   "pnl": -2.315,
-   "pnl_pct": -0.05,
+   "price": 9.2,
+   "value": 4259.6,
+   "pnl": -4.63,
+   "pnl_pct": -0.11,
    "pct_of_portfolio": 4.26
   },
   {
    "symbol": "GILD",
    "qty": 28,
    "avg_entry": 155.54,
-   "price": 155.37,
-   "value": 4350.36,
-   "pnl": -4.76,
-   "pnl_pct": -0.11,
-   "pct_of_portfolio": 4.35
+   "price": 155,
+   "value": 4340,
+   "pnl": -15.12,
+   "pnl_pct": -0.35,
+   "pct_of_portfolio": 4.34
   },
   {
    "symbol": "QBTS",
@@ -9687,18 +9725,18 @@
    "symbol": "UBER",
    "qty": 74,
    "avg_entry": 57.26,
-   "price": 58.1583,
-   "value": 4303.7142,
-   "pnl": 66.4742,
-   "pnl_pct": 1.57,
-   "pct_of_portfolio": 4.3
+   "price": 58.245,
+   "value": 4310.13,
+   "pnl": 72.89,
+   "pnl_pct": 1.72,
+   "pct_of_portfolio": 4.31
   }
  ],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-17T09:30:00-05:00",
   "next_close": "2026-12-16T16:00:00-05:00",
-  "checked_at": "2026-12-16T20:39:41.552Z"
+  "checked_at": "2026-12-16T20:43:54.900Z"
  },
  "calendar": [
   "2026-12-02",
@@ -9731,34 +9769,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-16T20:39:41.152Z"
+   "count": 1,
+   "checked_at": "2026-12-16T20:43:49.130Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T20:39:41.159Z"
+   "checked_at": "2026-12-16T20:43:49.194Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T20:39:41.150Z"
+   "checked_at": "2026-12-16T20:43:49.218Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T20:39:41.230Z"
+   "checked_at": "2026-12-16T20:43:49.355Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-16T20:39:41.396Z"
+   "count": 2,
+   "checked_at": "2026-12-16T20:43:52.316Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 88,
-  "last_tick": "2026-12-16T20:39:39.280Z",
+  "ticks": 89,
+  "last_tick": "2026-12-16T20:43:48.046Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -9767,7 +9805,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-16T20:39:41.553Z",
+ "updated_at": "2026-12-16T20:43:54.902Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
