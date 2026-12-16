@@ -283,9 +283,9 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 324.53,
-   "unrealized": 0.15,
-   "unrealized_pct": 0.003,
+   "last_price": 324.665,
+   "unrealized": 2.18,
+   "unrealized_pct": 0.045,
    "pct_of_portfolio": 4.87,
    "sessions_held": 1
   },
@@ -327,10 +327,10 @@
    "entry_date": "2026-12-16",
    "cost": 4355.12,
    "qty_bought": 28,
-   "last_price": 155.5025,
-   "unrealized": -1.05,
-   "unrealized_pct": -0.024,
-   "pct_of_portfolio": 4.36,
+   "last_price": 155.495,
+   "unrealized": -1.26,
+   "unrealized_pct": -0.029,
+   "pct_of_portfolio": 4.35,
    "sessions_held": 1
   },
   {
@@ -378,10 +378,61 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 435.62,
-   "unrealized": -10.89,
-   "unrealized_pct": -0.277,
+   "last_price": 435.33,
+   "unrealized": -13.5,
+   "unrealized_pct": -0.343,
    "pct_of_portfolio": 3.92,
+   "sessions_held": 1
+  },
+  {
+   "id": "tr_mxqcr9izqine",
+   "symbol": "CRTO",
+   "status": "open",
+   "news": {
+    "id": "bz:145642848",
+    "source": "benzinga_staff",
+    "source_label": "Benzinga staff reporting (via Alpaca news API)",
+    "headline": "AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share",
+    "summary": "AppLovin Corporation has announced a binding offer to acquire Criteo S.A. for $27.50 per share in cash, valuing the company at approximately $1.5 billion.",
+    "url": "https://www.barchart.com/press-releases/9309089/applovin-submits-binding-offer-to-acquire-criteo-for-27-50-per-share-in-cash-to-accelerate-growth-of-consumer-advertising-business",
+    "published_at": "2026-12-16T16:32:30Z"
+   },
+   "corroboration": [
+    {
+     "source": "sec_edgar_8k",
+     "source_label": "SEC EDGAR 8-K filings",
+     "headline": "8-K filed by Criteo S.A.: 1.01 Entry into a Material Definitive Agreement; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
+     "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498526/0001193125-26-498526-index.htm"
+    }
+   ],
+   "event_type": "acquisition_offer",
+   "thesis": "AppLovin's binding all-cash buyout offer at $27.50 per share represents a clear, high-impact acquisition catalyst likely to cause the stock to trade up toward the offer price immediately.",
+   "judged_by": "Gemini",
+   "conviction": 0.93,
+   "trust_at_entry": 0.55,
+   "score": 1.057,
+   "checks": {
+    "day_change_pct": 5.31,
+    "spread_pct": 0.04,
+    "size_pct": 5.62,
+    "cap_pct": 10,
+    "cash_floor_pct": 10
+   },
+   "reason": "Bought 213 CRTO shares at $26.40 (about 5.62% of the portfolio). News event: \"AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share\" from Benzinga staff reporting (via Alpaca news API), published 16 Dec, 10:02 pm IST. Why: AppLovin's binding all-cash buyout offer at $27.50 per share represents a clear, high-impact acquisition catalyst likely to cause the stock to trade up toward the offer price immediately. Also seen in: SEC EDGAR 8-K filings. Checks passed: stock was +5.31% on the day, so the market was confirming the news without having run away; score 1.057 against a bar of 0.55 (event strength 0.93, source trust 0.55); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.",
+   "qty": 213,
+   "est_cost": 5622.14,
+   "entry_submitted_at": "2026-12-16T16:36:15.228Z",
+   "trims": [],
+   "entry_order_id": "9a8cbd3c-6678-4832-8740-906a94a6a542",
+   "entry_price": 26.4,
+   "entry_time": "2026-12-16T16:36:16.977645292Z",
+   "entry_date": "2026-12-16",
+   "cost": 5623.2,
+   "qty_bought": 213,
+   "last_price": 26.4,
+   "unrealized": 0,
+   "unrealized_pct": 0,
+   "pct_of_portfolio": 5.62,
    "sessions_held": 1
   }
  ],
@@ -1469,6 +1520,496 @@
    "action": "skip",
    "bucket": "no reliable price",
    "reason": "No recent price available for this stock."
+  },
+  {
+   "t": "2026-12-16T16:36:14.892Z",
+   "symbol": "SYSR",
+   "headline": "Arctic Securities Initiates Coverage of Systemair with Buy Recommendation",
+   "source": "benzinga_staff",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F1_7600b237-3aa1-4cf2-be1a-c1929cac6e06",
+   "published_at": "2026-12-16T16:33:08Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine initiation of coverage on European-listed stock with minimal short-term impact."
+  },
+  {
+   "t": "2026-12-16T16:36:14.892Z",
+   "symbol": "SYSR",
+   "headline": "Redeye Publishes Q2 Review of Systemair",
+   "source": "benzinga_staff",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F10_c6964856-ae1e-4f07-a03d-33931329e831",
+   "published_at": "2026-12-16T16:33:08Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine research update following prior earnings release."
+  },
+  {
+   "t": "2026-12-16T16:36:14.892Z",
+   "symbol": "JCI",
+   "headline": "Evercore ISI Upgrades Johnson Controls to Outperform",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/evercore-isi-upgrades-johnson-controls-international-to-outperform-from-in-line-price-target-is-16-ce7850dcd88df126",
+   "published_at": "2026-12-16T16:32:41Z",
+   "action": "skip",
+   "bucket": "conviction too low",
+   "score": 0.504,
+   "reason": "Score 0.504 is below the bar of 0.55 (event strength 0.48, source trust 0.55). Analyst upgrade to Outperform by Evercore ISI may provide minor buying interest, but analyst calls alone rarely drive sustained multi-day momentum without new fundamental catalysts."
+  },
+  {
+   "t": "2026-12-16T16:36:14.892Z",
+   "symbol": "INRN",
+   "headline": "Interroll Appoints Thomas Cebulla as Chief Operations Officer",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/switzerland-s-interroll-recruits-chief-operations-officer-ce7850dfd18cf123",
+   "published_at": "2026-12-16T16:32:40Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine COO appointment unlikely to move the stock significantly over the next session."
+  },
+  {
+   "t": "2026-12-16T16:36:14.892Z",
+   "symbol": "LUXE",
+   "headline": "Jefferies Upgrades LuxExperience to Buy from Hold",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/jefferies-upgrades-luxexperience-to-buy-from-hold-14-price-target-ce7850dfd08ff126",
+   "published_at": "2026-12-16T16:32:40Z",
+   "action": "skip",
+   "bucket": "conviction too low",
+   "score": 0.504,
+   "reason": "Score 0.504 is below the bar of 0.55 (event strength 0.48, source trust 0.55). Analyst upgrade by Jefferies to Buy may generate short-term interest but lacks material corporate catalyst."
+  },
+  {
+   "t": "2026-12-16T16:36:14.892Z",
+   "symbol": "HACK",
+   "headline": "Berenberg Lowers Price Target for Hacksaw",
+   "source": "benzinga_staff",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_9273469d-fa29-45a9-a04f-592cffe0bd66",
+   "published_at": "2026-12-16T16:32:37Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine price target trim by an analyst."
+  },
+  {
+   "t": "2026-12-16T16:36:14.893Z",
+   "symbol": "ABG",
+   "headline": "ABG Sundal Collier Upgrades HMS Networks to Buy",
+   "source": "benzinga_staff",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F1_e7c41720-b0de-47a6-a763-3daade2b4b51",
+   "published_at": "2026-12-16T16:32:35Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Analyst upgrade on non-US primary listing with small target change."
+  },
+  {
+   "t": "2026-12-16T16:36:14.893Z",
+   "symbol": "LAR",
+   "headline": "Jefferies & Co. Downgrades Lithium Americas Corp. to Neutral",
+   "source": "benzinga_staff",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/lithium-americas-corp-jefferies-co-senkt-seine-meinung-und-wechselt-zu-neutral-ce7850dfd08af422",
+   "published_at": "2026-12-16T16:32:29Z",
+   "action": "skip",
+   "bucket": "negative news (long-only pilot)",
+   "reason": "Analyst downgrade to Neutral without new fundamental data is a routine broker action."
+  },
+  {
+   "t": "2026-12-16T16:36:14.893Z",
+   "symbol": "AGMB",
+   "headline": "Guggenheim Initiates AgomAb Therapeutics at Buy With $35 Price Target",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/guggenheim-initiates-agomab-therapeutics-at-buy-with-35-price-target-ce7850dfd08ef125",
+   "published_at": "2026-12-16T16:32:24Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine coverage initiation by Guggenheim."
+  },
+  {
+   "t": "2026-12-16T16:36:14.893Z",
+   "symbol": "EVO",
+   "headline": "Evotec SE Publishes Regulatory Disclosure Under WpHG",
+   "source": "benzinga_staff",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_5b545441-cd27-4bc7-870e-71af09d8d583",
+   "published_at": "2026-12-16T16:32:23Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine mandatory German regulatory disclosure under WpHG."
+  },
+  {
+   "t": "2026-12-16T16:36:14.893Z",
+   "symbol": "HEM",
+   "headline": "Citadel Advisors Discloses New Short Position in Hemnet",
+   "source": "benzinga_staff",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Fnyheter%2Faltor-uppges-forvarva-wellma-2026-12-15",
+   "published_at": "2026-12-16T16:32:22Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Regulatory short position disclosure on Swedish stock."
+  },
+  {
+   "t": "2026-12-16T16:36:14.893Z",
+   "symbol": "ZURN",
+   "headline": "RBC Raises Price Target for Zurich Insurance Group",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/rbc-lifts-zurich-insurance-group-price-target-amid-beazley-integration-ce7850dcdb80f122",
+   "published_at": "2026-12-16T16:32:21Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Minor price target adjustment by RBC."
+  },
+  {
+   "t": "2026-12-16T16:36:14.893Z",
+   "symbol": "DNORD",
+   "headline": "NORDEN Announces Routine Share Buy-Back and Insider Transactions",
+   "source": "benzinga_staff",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F16_840da3d5-5ef3-4277-bd61-1b8818a481c2",
+   "published_at": "2026-12-16T16:32:18Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine ongoing share buyback update."
+  },
+  {
+   "t": "2026-12-16T16:36:14.893Z",
+   "symbol": "KID",
+   "headline": "Nordea Raises Price Target for Kid ASA",
+   "source": "benzinga_staff",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_c7a812d6-b7fa-4b40-9598-db0fa54776aa",
+   "published_at": "2026-12-16T16:32:18Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Small price target raise from 148 to 155 NOK."
+  },
+  {
+   "t": "2026-12-16T16:36:14.893Z",
+   "symbol": "ATT",
+   "headline": "Attendo to Advance to Nasdaq Stockholm's Large Cap Segment",
+   "source": "benzinga_staff",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F16_3c0952b6-82dc-482c-8b8f-7459e13f0b29",
+   "published_at": "2026-12-16T16:32:16Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Segment transition from Mid Cap to Large Cap on Nasdaq Stockholm is administrative."
+  },
+  {
+   "t": "2026-12-16T16:36:14.893Z",
+   "symbol": "TRK",
+   "headline": "Trakcja S.A. Signs Contract for Tram Network Modernization in Łódź",
+   "source": "benzinga_staff",
+   "url": "https://pap-mediaroom.pl/biznes-i-finanse/trakcja-sa-662026-informacja-o-zawarciu-istotnej-umowy-przez-trakcja-sa",
+   "published_at": "2026-12-16T16:32:10Z",
+   "action": "skip",
+   "bucket": "conviction too low",
+   "score": 0.462,
+   "reason": "Score 0.462 is below the bar of 0.55 (event strength 0.44, source trust 0.55). Routine municipal contract award for non-US infrastructure company."
+  },
+  {
+   "t": "2026-12-16T16:36:14.893Z",
+   "symbol": "IWS",
+   "headline": "Clarksons Platou Securities Raises Price Target for Integrated Wind Solutions",
+   "source": "benzinga_staff",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F13_cf410a9b-a560-40aa-a6d1-ada8d3b57fce",
+   "published_at": "2026-12-16T16:32:09Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Negligible price target change from 67 to 69 NOK."
+  },
+  {
+   "t": "2026-12-16T16:36:14.893Z",
+   "symbol": "UBS",
+   "headline": "AlphaValue/Baader Europe upgrades UBS Group AG to Buy",
+   "source": "benzinga_staff",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/ubs-group-ag-ist-fuer-alphavalue-baader-europe-nicht-mehr-eine-verkaufs-sondern-eine-kaufgelegenh-ce7850dcd889f220",
+   "published_at": "2026-12-16T16:32:09Z",
+   "action": "skip",
+   "bucket": "conviction too low",
+   "score": 0.504,
+   "reason": "Score 0.504 is below the bar of 0.55 (event strength 0.48, source trust 0.55). Double upgrade to Buy by AlphaValue/Baader Europe provides minor positive sentiment."
+  },
+  {
+   "t": "2026-12-16T16:36:14.893Z",
+   "symbol": "MIPS",
+   "headline": "Mips Business Developer Executes Share Sale",
+   "source": "benzinga_staff",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_0cc3f159-60b7-41da-adb8-b396b8cabed7",
+   "published_at": "2026-12-16T16:32:08Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Tiny insider sale of approximately 0.5 million SEK is immaterial."
+  },
+  {
+   "t": "2026-12-16T16:36:14.893Z",
+   "symbol": "NOTE",
+   "headline": "Numeric Investors Discloses Short Position in NOTE AB",
+   "source": "benzinga_staff",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_fc2e6f3c-9def-42d2-a24f-29eef410615f",
+   "published_at": "2026-12-16T16:32:07Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine regulatory disclosure of a 0.5% short position."
+  },
+  {
+   "t": "2026-12-16T16:36:14.893Z",
+   "symbol": "HBH",
+   "headline": "HORNBACH Holding AG & Co. KGaA: Publication of a Voting Rights Notification",
+   "source": "benzinga_staff",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-hornbach-holding-ag-&-co-kgaa-veroeffentlichung-gemass-%C2%A7-40-abs-1-wphg-mit-dem-ziel-der-europaweiten-verbreitung-1036843930",
+   "published_at": "2026-12-16T16:32:06Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine German voting rights disclosure."
+  },
+  {
+   "t": "2026-12-16T16:36:14.893Z",
+   "symbol": "LNZ",
+   "headline": "Lenzing AG: Managers' Transaction Notification",
+   "source": "benzinga_staff",
+   "url": "https://www.tradegatebsx.com/finanz-nachrichten-detail.php?id=20261216001136",
+   "published_at": "2026-12-16T16:32:06Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Insignificant insider transaction of 996 shares."
+  },
+  {
+   "t": "2026-12-16T16:36:14.893Z",
+   "symbol": "SFER",
+   "headline": "Banca Akros Lowers Salvatore Ferragamo Target Price",
+   "source": "benzinga_staff",
+   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-s-ferragamo-5-4-b-akros-taglia-stime-e-tp-202612161156021173",
+   "published_at": "2026-12-16T16:32:04Z",
+   "action": "skip",
+   "bucket": "negative news (long-only pilot)",
+   "reason": "Routine price target cut by Banca Akros."
+  },
+  {
+   "t": "2026-12-16T16:36:14.893Z",
+   "symbol": "LAND",
+   "headline": "Landis+Gyr Completes Major Revelo Platform Deployment",
+   "source": "benzinga_staff",
+   "url": "https://www.newswire.ca/news-releases/rhode-island-energy-completes-installation-of-landis-gyr-s-revelo-meters-for-electric-customers-to-unlock-efficiencies-in-electric-distribution-grid-803461864.html",
+   "published_at": "2026-12-16T16:32:04Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine corporate milestone announcement of platform deployment."
+  },
+  {
+   "t": "2026-12-16T16:36:14.893Z",
+   "symbol": "RKET",
+   "headline": "Rocket Internet SE Issues Voting Rights Notification Regarding Westwing Group SE",
+   "source": "benzinga_staff",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-westwing-group-se-veroeffentlichung-gemass-%C2%A7-43-abs-1-wphg-1036844437",
+   "published_at": "2026-12-16T16:32:04Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Administrative voting rights notification under WpHG."
+  },
+  {
+   "t": "2026-12-16T16:36:14.893Z",
+   "symbol": "SFER",
+   "headline": "Citi Revises Salvatore Ferragamo Estimates and Target Price",
+   "source": "benzinga_staff",
+   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-s-ferragamo-3-5-citi-abbassa-stime-e-tp-202612161012029651",
+   "published_at": "2026-12-16T16:32:04Z",
+   "action": "skip",
+   "bucket": "negative news (long-only pilot)",
+   "reason": "Routine price target cut by Citi."
+  },
+  {
+   "t": "2026-12-16T16:36:14.893Z",
+   "symbol": "NAPA",
+   "headline": "SEB Initiates Coverage on Napatech with Buy Rating",
+   "source": "benzinga_staff",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_22cf2548-c9b1-4e36-950c-3e119e1312f2",
+   "published_at": "2026-12-16T16:32:03Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Standard coverage initiation on non-US listed small cap."
+  },
+  {
+   "t": "2026-12-16T16:36:14.893Z",
+   "symbol": "RCS",
+   "headline": "RCS Sport Launches Regional Roadshow for Giro d'Italia",
+   "source": "benzinga_staff",
+   "url": "https://endurance.biz/2026/industry-news/rcs-sport-launches-giro-ditalia-regional-roadshow-in-venice-ahead-of-2027-edition/",
+   "published_at": "2026-12-16T16:32:03Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine promotional marketing roadshow announcement."
+  },
+  {
+   "t": "2026-12-16T16:36:14.893Z",
+   "symbol": "MLP",
+   "headline": "MLP SE Announces Share Buyback Program",
+   "source": "benzinga_staff",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-cms-mlp-se-veroeffentlichung-einer-kapitalmarktinformation-1036843966",
+   "published_at": "2026-12-16T16:32:00Z",
+   "action": "skip",
+   "bucket": "conviction too low",
+   "score": 0.525,
+   "reason": "Score 0.525 is below the bar of 0.55 (event strength 0.5, source trust 0.55). Small €2.8 million buyback program is relatively immaterial in size."
+  },
+  {
+   "t": "2026-12-16T16:36:14.893Z",
+   "symbol": "ATO",
+   "headline": "Atos Extends Data Center Services Contract with Weidmüller",
+   "source": "benzinga_staff",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422413/0/en/atos-and-weidm%C3%BCller-extend-data-center-services-contract-for-another-five-years.html",
+   "published_at": "2026-12-16T16:31:59Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine five-year contract extension with an existing customer is standard business and unlikely to move the stock."
+  },
+  {
+   "t": "2026-12-16T16:36:14.893Z",
+   "symbol": "LIGHT",
+   "headline": "Pull Logic and IDEA Announce ProjectNexus Beta for the Electrical Industry",
+   "source": "benzinga_staff",
+   "url": "https://www.einpresswire.com/article/962969556/pull-logic-and-idea-announce-projectnexus-beta-for-the-electrical-industry",
+   "published_at": "2026-12-16T16:31:59Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Participation in an industry beta pilot is routine operational testing with no near-term financial impact."
+  },
+  {
+   "t": "2026-12-16T16:36:14.894Z",
+   "symbol": "LT",
+   "headline": "Passing of Chairman Emeritus Anil Manibhai Naik",
+   "source": "benzinga_staff",
+   "url": "https://www.varindia.com/news/a-m-naik-india-loses-an-industrial-legend-but-his-legacy-lives-on",
+   "published_at": "2026-12-16T16:31:56Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "The passing of a retired Chairman Emeritus carries sentimental weight but has no immediate operational impact."
+  },
+  {
+   "t": "2026-12-16T16:36:14.894Z",
+   "symbol": "LT",
+   "headline": "NVIDIA Acquires Stake in L&T's LTN Compute",
+   "source": "benzinga_staff",
+   "url": "https://www.varindia.com/news/NVIDIA-Bets-on-India%E2%80%99s-AI-Infrastructure",
+   "published_at": "2026-12-16T16:31:56Z",
+   "action": "skip",
+   "bucket": "conviction too low",
+   "score": 0.399,
+   "reason": "Score 0.399 is below the bar of 0.55 (event strength 0.38, source trust 0.55). A $26 million investment by Nvidia into a subsidiary is financially immaterial to a conglomerate of L&T's scale."
+  },
+  {
+   "t": "2026-12-16T16:36:14.894Z",
+   "symbol": "QDT",
+   "headline": "Quadient Named a Leader in 2026 IDC MarketScape for AI-Enabled Accounts Payable Automation Software",
+   "source": "benzinga_staff",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422353/0/en/quadient-named-a-leader-in-2026-idc-marketscape-for-ai-enabled-accounts-payable-automation-software-for-the-midmarket.html",
+   "published_at": "2026-12-16T16:31:55Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Industry analyst recognition is a routine marketing release and does not drive near-term stock valuation."
+  },
+  {
+   "t": "2026-12-16T16:36:14.894Z",
+   "symbol": "TIV",
+   "headline": "Tivoli A/S Announces Financial Calendar for 2027",
+   "source": "benzinga_staff",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422361/0/en/financial-calender-2027.html",
+   "published_at": "2026-12-16T16:31:55Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Release of a financial reporting calendar is a non-material administrative notice."
+  },
+  {
+   "t": "2026-12-16T16:36:14.894Z",
+   "symbol": "BIOG",
+   "headline": "Biogena Good Vibes AG: Executive Share Purchase",
+   "source": "benzinga_staff",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70387742-pta-dd-biogena-good-vibes-ag-mitteilung-ueber-eigengeschaefte-von-fuehrungskraeften-gemaess-artikel-19-mar-015.htm",
+   "published_at": "2026-12-16T16:31:54Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Small routine insider purchase of 10,000 shares does not signal a major catalyst."
+  },
+  {
+   "t": "2026-12-16T16:36:14.894Z",
+   "symbol": "NVCR",
+   "headline": "Novocure Announces Leadership Transition for External Research",
+   "source": "benzinga_staff",
+   "url": "https://stocktwits.com/symbol/NVCR/news",
+   "published_at": "2026-12-16T16:31:51Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "An internal role transition for an existing executive below the C-suite level is not a market-moving event."
+  },
+  {
+   "t": "2026-12-16T16:36:14.894Z",
+   "symbol": "STM",
+   "headline": "Stabilus SE Announces Annual General Meeting for February 2027",
+   "source": "benzinga_staff",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-hv-stabilus-se-bekanntmachung-der-einberufung-zur-hauptversammlung-am-03-02-2027-in-koblenz-mit-dem-ziel-der-europaweiten-verbreitung-gemass-%C2%A7121-aktg-1036844051",
+   "published_at": "2026-12-16T16:31:50Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A standard annual general meeting convocation notice is routine and non-actionable."
+  },
+  {
+   "t": "2026-12-16T16:36:14.894Z",
+   "symbol": "STAN",
+   "headline": "Standard Chartered Participates in Financing for Oman Power Projects",
+   "source": "benzinga_staff",
+   "url": "https://www.einnews.com/pr_news/962071182/bahwan-infrastructure-services-and-partners-reach-financial-close-on-oman-s-2-600-mw-misfah-and-duqm-power-projects",
+   "published_at": "2026-12-16T16:31:46Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Participating in a routine syndicated loan for regional infrastructure projects is ordinary course of business for a major bank."
+  },
+  {
+   "t": "2026-12-16T16:36:14.894Z",
+   "symbol": "SAN",
+   "headline": "Shareholders Approve Share Issuance for Santander Brasil Buyout",
+   "source": "benzinga_staff",
+   "url": "https://www.moomoo.com/news/post/1007794222/sector-update-financial-stocks-flat-pre-bell-wednesday",
+   "published_at": "2026-12-16T16:31:43Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Shareholder approval for a previously announced stock-funded subsidiary buyout is an expected procedural step with dilution already priced in."
+  },
+  {
+   "t": "2026-12-16T16:36:14.894Z",
+   "symbol": "HSBC",
+   "headline": "HSBC Holdings plc Reports Recent Share Repurchase Activity",
+   "source": "benzinga_staff",
+   "url": "https://www.moomoo.com/news/post/1007762374/hsbc-holdings-00005-hk-repurchases-800000-shares-in-london",
+   "published_at": "2026-12-16T16:31:40Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine daily execution disclosure of an ongoing share repurchase program is not a new catalyst."
+  },
+  {
+   "t": "2026-12-16T16:36:14.894Z",
+   "symbol": "IPS",
+   "headline": "Ipsos Releases 2026 China Brand Global Trust Index",
+   "source": "benzinga_staff",
+   "url": "https://www.moomoo.com/hans/news/post/1007761970",
+   "published_at": "2026-12-16T16:31:38Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Publication of a market research survey is ordinary commercial activity with no direct impact on the stock."
+  },
+  {
+   "t": "2026-12-16T16:36:14.894Z",
+   "symbol": "SHEL",
+   "headline": "Bank of America and Shell Launch Fuel Rewards Partnership",
+   "source": "benzinga_staff",
+   "url": "https://www.prnewswire.com/news-releases/bank-of-america-and-shell-deliver-more-savings-at-the-pump-302969289.html",
+   "published_at": "2026-12-16T16:31:35Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A consumer fuel discount marketing partnership provides negligible financial impact to an oil major."
+  },
+  {
+   "t": "2026-12-16T16:36:15.328Z",
+   "symbol": "CRTO",
+   "headline": "AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share",
+   "source": "benzinga_staff",
+   "url": "https://www.barchart.com/press-releases/9309089/applovin-submits-binding-offer-to-acquire-criteo-for-27-50-per-share-in-cash-to-accelerate-growth-of-consumer-advertising-business",
+   "score": 1.057,
+   "action": "enter",
+   "trade_id": "tr_mxqcr9izqine",
+   "reason": "AppLovin's binding all-cash buyout offer at $27.50 per share represents a clear, high-impact acquisition catalyst likely to cause the stock to trade up toward the offer price immediately."
   }
  ],
  "seen": {
@@ -1705,7 +2246,65 @@
   "sec:urn:tag:sec.gov,2008:accession-number=0000950103-26-019315": 1797438313065,
   "sec:urn:tag:sec.gov,2008:accession-number=0000812011-26-000183": 1797438313065,
   "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-056906": 1797438313065,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-056899": 1797438313065
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-056899": 1797438313065,
+  "bz:145643949": 1797438946017,
+  "bz:145643948": 1797438946017,
+  "bz:145643947": 1797438946017,
+  "bz:145643946": 1797438946017,
+  "bz:145643945": 1797438946017,
+  "bz:145642856": 1797438946017,
+  "bz:145642855": 1797438946017,
+  "bz:145642854": 1797438946017,
+  "bz:145642853": 1797438946017,
+  "bz:145642852": 1797438946017,
+  "bz:145642851": 1797438946017,
+  "bz:145642850": 1797438946017,
+  "bz:145642849": 1797438946017,
+  "bz:145642848": 1797438946017,
+  "bz:145642847": 1797438946017,
+  "bz:145642846": 1797438946017,
+  "bz:145642845": 1797438946017,
+  "bz:145642844": 1797438946017,
+  "bz:145642843": 1797438946017,
+  "bz:145642842": 1797438946017,
+  "bz:145642841": 1797438946017,
+  "bz:145642840": 1797438946017,
+  "bz:145642839": 1797438946017,
+  "bz:145642838": 1797438946017,
+  "bz:145642837": 1797438946017,
+  "bz:145642836": 1797438946017,
+  "bz:145642835": 1797438946017,
+  "bz:145642834": 1797438946017,
+  "bz:145642833": 1797438946017,
+  "bz:145642832": 1797438946017,
+  "bz:145642831": 1797438946017,
+  "bz:145642830": 1797438946017,
+  "bz:145642829": 1797438946017,
+  "bz:145642828": 1797438946017,
+  "bz:145642827": 1797438946017,
+  "bz:145642826": 1797438946017,
+  "bz:145642825": 1797438946017,
+  "bz:145642824": 1797438946017,
+  "bz:145642823": 1797438946017,
+  "bz:145642822": 1797438946017,
+  "bz:145642821": 1797438946017,
+  "bz:145642820": 1797438946017,
+  "bz:145641768": 1797438946017,
+  "bz:145641767": 1797438946017,
+  "bz:145641766": 1797438946017,
+  "bz:145641765": 1797438946017,
+  "bz:145641764": 1797438946017,
+  "bz:145641763": 1797438946017,
+  "bz:145641762": 1797438946017,
+  "bz:145641761": 1797438946017,
+  "bz:145641760": 1797438946017,
+  "bz:145641759": 1797438946017,
+  "bz:145641758": 1797438946017,
+  "bz:145641757": 1797438946017,
+  "bz:145641756": 1797438946017,
+  "bz:145641755": 1797438946017,
+  "bz:145641754": 1797438946017,
+  "bz:145641753": 1797438946017
  },
  "recent": {
   "CFFI": [
@@ -2074,6 +2673,12 @@
     "headline": "Santander Climate Fund Co-Leads €25 Million Series A for QphoX",
     "url": "https://www.einpresswire.com/article/962835919/qphox-announces-25-million-series-a-to-connect-and-scale-quantum-computers",
     "t": "2026-12-16T15:31:39Z"
+   },
+   {
+    "source": "benzinga_staff",
+    "headline": "Shareholders Approve Share Issuance for Santander Brasil Buyout",
+    "url": "https://www.moomoo.com/news/post/1007794222/sector-update-financial-stocks-flat-pre-bell-wednesday",
+    "t": "2026-12-16T16:31:43Z"
    }
   ],
   "NYAX": [
@@ -3072,6 +3677,12 @@
     "headline": "8-K filed by Criteo S.A.: 1.01 Entry into a Material Definitive Agreement; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
     "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498526/0001193125-26-498526-index.htm",
     "t": "2026-12-16T13:05:21.000Z"
+   },
+   {
+    "source": "benzinga_staff",
+    "headline": "AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share",
+    "url": "https://www.barchart.com/press-releases/9309089/applovin-submits-binding-offer-to-acquire-criteo-for-27-50-per-share-in-cash-to-accelerate-growth-of-consumer-advertising-business",
+    "t": "2026-12-16T16:32:30Z"
    }
   ],
   "PDSB": [
@@ -3489,23 +4100,361 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1962011/000149315226056899/0001493152-26-056899-index.htm",
     "t": "2026-12-15T22:25:16.000Z"
    }
+  ],
+  "SYSR": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Arctic Securities Initiates Coverage of Systemair with Buy Recommendation",
+    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F1_7600b237-3aa1-4cf2-be1a-c1929cac6e06",
+    "t": "2026-12-16T16:33:08Z"
+   },
+   {
+    "source": "benzinga_staff",
+    "headline": "Redeye Publishes Q2 Review of Systemair",
+    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F10_c6964856-ae1e-4f07-a03d-33931329e831",
+    "t": "2026-12-16T16:33:08Z"
+   }
+  ],
+  "JCI": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Evercore ISI Upgrades Johnson Controls to Outperform",
+    "url": "https://www.marketscreener.com/news/evercore-isi-upgrades-johnson-controls-international-to-outperform-from-in-line-price-target-is-16-ce7850dcd88df126",
+    "t": "2026-12-16T16:32:41Z"
+   }
+  ],
+  "INRN": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Interroll Appoints Thomas Cebulla as Chief Operations Officer",
+    "url": "https://www.marketscreener.com/news/switzerland-s-interroll-recruits-chief-operations-officer-ce7850dfd18cf123",
+    "t": "2026-12-16T16:32:40Z"
+   }
+  ],
+  "LUXE": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Jefferies Upgrades LuxExperience to Buy from Hold",
+    "url": "https://www.marketscreener.com/news/jefferies-upgrades-luxexperience-to-buy-from-hold-14-price-target-ce7850dfd08ff126",
+    "t": "2026-12-16T16:32:40Z"
+   }
+  ],
+  "HACK": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Berenberg Lowers Price Target for Hacksaw",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_9273469d-fa29-45a9-a04f-592cffe0bd66",
+    "t": "2026-12-16T16:32:37Z"
+   }
+  ],
+  "ABG": [
+   {
+    "source": "benzinga_staff",
+    "headline": "ABG Sundal Collier Upgrades HMS Networks to Buy",
+    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F1_e7c41720-b0de-47a6-a763-3daade2b4b51",
+    "t": "2026-12-16T16:32:35Z"
+   }
+  ],
+  "LAR": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Jefferies & Co. Downgrades Lithium Americas Corp. to Neutral",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/lithium-americas-corp-jefferies-co-senkt-seine-meinung-und-wechselt-zu-neutral-ce7850dfd08af422",
+    "t": "2026-12-16T16:32:29Z"
+   }
+  ],
+  "AGMB": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Guggenheim Initiates AgomAb Therapeutics at Buy With $35 Price Target",
+    "url": "https://www.marketscreener.com/news/guggenheim-initiates-agomab-therapeutics-at-buy-with-35-price-target-ce7850dfd08ef125",
+    "t": "2026-12-16T16:32:24Z"
+   }
+  ],
+  "EVO": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Evotec SE Publishes Regulatory Disclosure Under WpHG",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_5b545441-cd27-4bc7-870e-71af09d8d583",
+    "t": "2026-12-16T16:32:23Z"
+   }
+  ],
+  "HEM": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Citadel Advisors Discloses New Short Position in Hemnet",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Fnyheter%2Faltor-uppges-forvarva-wellma-2026-12-15",
+    "t": "2026-12-16T16:32:22Z"
+   }
+  ],
+  "ABSO": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Absolent Air Care Group Nomination Committee Proposes Björn Rosengren as New Chair",
+    "url": "https://www.marketscreener.com/news/sweden-s-absolent-air-care-proposes-new-chair-ce7850dfde80f12d",
+    "t": "2026-12-16T16:32:22Z"
+   }
+  ],
+  "ZURN": [
+   {
+    "source": "benzinga_staff",
+    "headline": "RBC Raises Price Target for Zurich Insurance Group",
+    "url": "https://www.marketscreener.com/news/rbc-lifts-zurich-insurance-group-price-target-amid-beazley-integration-ce7850dcdb80f122",
+    "t": "2026-12-16T16:32:21Z"
+   }
+  ],
+  "DNORD": [
+   {
+    "source": "benzinga_staff",
+    "headline": "NORDEN Announces Routine Share Buy-Back and Insider Transactions",
+    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F16_840da3d5-5ef3-4277-bd61-1b8818a481c2",
+    "t": "2026-12-16T16:32:18Z"
+   }
+  ],
+  "KID": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Nordea Raises Price Target for Kid ASA",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_c7a812d6-b7fa-4b40-9598-db0fa54776aa",
+    "t": "2026-12-16T16:32:18Z"
+   }
+  ],
+  "ATT": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Attendo to Advance to Nasdaq Stockholm's Large Cap Segment",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F16_3c0952b6-82dc-482c-8b8f-7459e13f0b29",
+    "t": "2026-12-16T16:32:16Z"
+   }
+  ],
+  "TRK": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Trakcja S.A. Signs Contract for Tram Network Modernization in Łódź",
+    "url": "https://pap-mediaroom.pl/biznes-i-finanse/trakcja-sa-662026-informacja-o-zawarciu-istotnej-umowy-przez-trakcja-sa",
+    "t": "2026-12-16T16:32:10Z"
+   }
+  ],
+  "IWS": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Clarksons Platou Securities Raises Price Target for Integrated Wind Solutions",
+    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F13_cf410a9b-a560-40aa-a6d1-ada8d3b57fce",
+    "t": "2026-12-16T16:32:09Z"
+   }
+  ],
+  "UBS": [
+   {
+    "source": "benzinga_staff",
+    "headline": "AlphaValue/Baader Europe upgrades UBS Group AG to Buy",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/ubs-group-ag-ist-fuer-alphavalue-baader-europe-nicht-mehr-eine-verkaufs-sondern-eine-kaufgelegenh-ce7850dcd889f220",
+    "t": "2026-12-16T16:32:09Z"
+   }
+  ],
+  "MIPS": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Mips Business Developer Executes Share Sale",
+    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_0cc3f159-60b7-41da-adb8-b396b8cabed7",
+    "t": "2026-12-16T16:32:08Z"
+   }
+  ],
+  "NOTE": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Numeric Investors Discloses Short Position in NOTE AB",
+    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_fc2e6f3c-9def-42d2-a24f-29eef410615f",
+    "t": "2026-12-16T16:32:07Z"
+   }
+  ],
+  "HBH": [
+   {
+    "source": "benzinga_staff",
+    "headline": "HORNBACH Holding AG & Co. KGaA: Publication of a Voting Rights Notification",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-hornbach-holding-ag-&-co-kgaa-veroeffentlichung-gemass-%C2%A7-40-abs-1-wphg-mit-dem-ziel-der-europaweiten-verbreitung-1036843930",
+    "t": "2026-12-16T16:32:06Z"
+   }
+  ],
+  "LNZ": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Lenzing AG: Managers' Transaction Notification",
+    "url": "https://www.tradegatebsx.com/finanz-nachrichten-detail.php?id=20261216001136",
+    "t": "2026-12-16T16:32:06Z"
+   }
+  ],
+  "SFER": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Banca Akros Lowers Salvatore Ferragamo Target Price",
+    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-s-ferragamo-5-4-b-akros-taglia-stime-e-tp-202612161156021173",
+    "t": "2026-12-16T16:32:04Z"
+   },
+   {
+    "source": "benzinga_staff",
+    "headline": "Citi Revises Salvatore Ferragamo Estimates and Target Price",
+    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-s-ferragamo-3-5-citi-abbassa-stime-e-tp-202612161012029651",
+    "t": "2026-12-16T16:32:04Z"
+   }
+  ],
+  "LAND": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Landis+Gyr Completes Major Revelo Platform Deployment",
+    "url": "https://www.newswire.ca/news-releases/rhode-island-energy-completes-installation-of-landis-gyr-s-revelo-meters-for-electric-customers-to-unlock-efficiencies-in-electric-distribution-grid-803461864.html",
+    "t": "2026-12-16T16:32:04Z"
+   }
+  ],
+  "RKET": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Rocket Internet SE Issues Voting Rights Notification Regarding Westwing Group SE",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-westwing-group-se-veroeffentlichung-gemass-%C2%A7-43-abs-1-wphg-1036844437",
+    "t": "2026-12-16T16:32:04Z"
+   }
+  ],
+  "NAPA": [
+   {
+    "source": "benzinga_staff",
+    "headline": "SEB Initiates Coverage on Napatech with Buy Rating",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_22cf2548-c9b1-4e36-950c-3e119e1312f2",
+    "t": "2026-12-16T16:32:03Z"
+   }
+  ],
+  "RCS": [
+   {
+    "source": "benzinga_staff",
+    "headline": "RCS Sport Launches Regional Roadshow for Giro d'Italia",
+    "url": "https://endurance.biz/2026/industry-news/rcs-sport-launches-giro-ditalia-regional-roadshow-in-venice-ahead-of-2027-edition/",
+    "t": "2026-12-16T16:32:03Z"
+   }
+  ],
+  "MLP": [
+   {
+    "source": "benzinga_staff",
+    "headline": "MLP SE Announces Share Buyback Program",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-cms-mlp-se-veroeffentlichung-einer-kapitalmarktinformation-1036843966",
+    "t": "2026-12-16T16:32:00Z"
+   }
+  ],
+  "ATO": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Atos Extends Data Center Services Contract with Weidmüller",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422413/0/en/atos-and-weidm%C3%BCller-extend-data-center-services-contract-for-another-five-years.html",
+    "t": "2026-12-16T16:31:59Z"
+   }
+  ],
+  "LIGHT": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Pull Logic and IDEA Announce ProjectNexus Beta for the Electrical Industry",
+    "url": "https://www.einpresswire.com/article/962969556/pull-logic-and-idea-announce-projectnexus-beta-for-the-electrical-industry",
+    "t": "2026-12-16T16:31:59Z"
+   }
+  ],
+  "LT": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Passing of Chairman Emeritus Anil Manibhai Naik",
+    "url": "https://www.varindia.com/news/a-m-naik-india-loses-an-industrial-legend-but-his-legacy-lives-on",
+    "t": "2026-12-16T16:31:56Z"
+   },
+   {
+    "source": "benzinga_staff",
+    "headline": "NVIDIA Acquires Stake in L&T's LTN Compute",
+    "url": "https://www.varindia.com/news/NVIDIA-Bets-on-India%E2%80%99s-AI-Infrastructure",
+    "t": "2026-12-16T16:31:56Z"
+   }
+  ],
+  "QDT": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Quadient Named a Leader in 2026 IDC MarketScape for AI-Enabled Accounts Payable Automation Software",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422353/0/en/quadient-named-a-leader-in-2026-idc-marketscape-for-ai-enabled-accounts-payable-automation-software-for-the-midmarket.html",
+    "t": "2026-12-16T16:31:55Z"
+   }
+  ],
+  "TIV": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Tivoli A/S Announces Financial Calendar for 2027",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422361/0/en/financial-calender-2027.html",
+    "t": "2026-12-16T16:31:55Z"
+   }
+  ],
+  "BIOG": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Biogena Good Vibes AG: Executive Share Purchase",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70387742-pta-dd-biogena-good-vibes-ag-mitteilung-ueber-eigengeschaefte-von-fuehrungskraeften-gemaess-artikel-19-mar-015.htm",
+    "t": "2026-12-16T16:31:54Z"
+   }
+  ],
+  "NVCR": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Novocure Announces Leadership Transition for External Research",
+    "url": "https://stocktwits.com/symbol/NVCR/news",
+    "t": "2026-12-16T16:31:51Z"
+   }
+  ],
+  "STM": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Stabilus SE Announces Annual General Meeting for February 2027",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-hv-stabilus-se-bekanntmachung-der-einberufung-zur-hauptversammlung-am-03-02-2027-in-koblenz-mit-dem-ziel-der-europaweiten-verbreitung-gemass-%C2%A7121-aktg-1036844051",
+    "t": "2026-12-16T16:31:50Z"
+   }
+  ],
+  "STAN": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Standard Chartered Participates in Financing for Oman Power Projects",
+    "url": "https://www.einnews.com/pr_news/962071182/bahwan-infrastructure-services-and-partners-reach-financial-close-on-oman-s-2-600-mw-misfah-and-duqm-power-projects",
+    "t": "2026-12-16T16:31:46Z"
+   }
+  ],
+  "HSBC": [
+   {
+    "source": "benzinga_staff",
+    "headline": "HSBC Holdings plc Reports Recent Share Repurchase Activity",
+    "url": "https://www.moomoo.com/news/post/1007762374/hsbc-holdings-00005-hk-repurchases-800000-shares-in-london",
+    "t": "2026-12-16T16:31:40Z"
+   }
+  ],
+  "IPS": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Ipsos Releases 2026 China Brand Global Trust Index",
+    "url": "https://www.moomoo.com/hans/news/post/1007761970",
+    "t": "2026-12-16T16:31:38Z"
+   }
+  ],
+  "SHEL": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Bank of America and Shell Launch Fuel Rewards Partnership",
+    "url": "https://www.prnewswire.com/news-releases/bank-of-america-and-shell-deliver-more-savings-at-the-pump-302969289.html",
+    "t": "2026-12-16T16:31:35Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1287,
-  "news_since": "2026-12-16T16:31:35.687Z"
+  "news_since": "2026-12-16T16:36:17.895Z"
  },
  "days": {
   "2026-12-16": {
-   "news_read": 234,
-   "screened": 146,
-   "entered": 4,
+   "news_read": 292,
+   "screened": 190,
+   "entered": 5,
    "exited": 0,
    "skipped": {
-    "no clear catalyst": 117,
-    "negative news (long-only pilot)": 11,
-    "conviction too low": 6,
-    "not a company event": 1,
+    "no clear catalyst": 151,
+    "negative news (long-only pilot)": 14,
+    "conviction too low": 12,
+    "not a company event": 2,
     "move already happened": 1,
     "market disagrees": 4,
     "spread too wide": 2,
@@ -3516,11 +4465,11 @@
  },
  "costs": {
   "2026-12-16": {
-   "runs": 20,
-   "llm_calls": 4,
-   "input_tokens": 12658,
-   "output_tokens": 20130,
-   "llm_usd": 0.084982,
+   "runs": 21,
+   "llm_calls": 6,
+   "input_tokens": 17310,
+   "output_tokens": 24876,
+   "llm_usd": 0.106268,
    "infra_usd": 0
   }
  },
@@ -3567,21 +4516,21 @@
   }
  ],
  "account": {
-  "equity": 99975.73,
-  "cash": 81770.09,
-  "positions_value": 18205.64,
+  "equity": 99974.94,
+  "cash": 76146.89,
+  "positions_value": 23828.05,
   "last_equity": 100000,
-  "updated_at": "2026-12-16T16:31:35.842Z"
+  "updated_at": "2026-12-16T16:36:18.078Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 324.53,
-   "value": 4867.95,
-   "pnl": 0.15,
-   "pnl_pct": 0,
+   "price": 324.665,
+   "value": 4869.975,
+   "pnl": 2.175,
+   "pnl_pct": 0.05,
    "pct_of_portfolio": 4.87
   },
   {
@@ -3598,28 +4547,38 @@
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 435.62,
-   "value": 3920.58,
-   "pnl": -10.89,
-   "pnl_pct": -0.28,
+   "price": 435.33,
+   "value": 3917.97,
+   "pnl": -13.5,
+   "pnl_pct": -0.34,
    "pct_of_portfolio": 3.92
+  },
+  {
+   "symbol": "CRTO",
+   "qty": 213,
+   "avg_entry": 26.4,
+   "price": 26.4,
+   "value": 5623.2,
+   "pnl": 0,
+   "pnl_pct": 0,
+   "pct_of_portfolio": 5.62
   },
   {
    "symbol": "GILD",
    "qty": 28,
    "avg_entry": 155.54,
-   "price": 155.5025,
-   "value": 4354.07,
-   "pnl": -1.05,
-   "pnl_pct": -0.02,
-   "pct_of_portfolio": 4.36
+   "price": 155.495,
+   "value": 4353.86,
+   "pnl": -1.26,
+   "pnl_pct": -0.03,
+   "pct_of_portfolio": 4.35
   }
  ],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-17T09:30:00-05:00",
   "next_close": "2026-12-16T16:00:00-05:00",
-  "checked_at": "2026-12-16T16:31:35.842Z"
+  "checked_at": "2026-12-16T16:36:18.078Z"
  },
  "calendar": [
   "2026-12-02",
@@ -3653,33 +4612,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T16:31:32.898Z"
+   "checked_at": "2026-12-16T16:35:44.550Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T16:31:32.910Z"
+   "checked_at": "2026-12-16T16:35:44.592Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T16:31:32.950Z"
+   "checked_at": "2026-12-16T16:35:44.777Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-16T16:31:32.908Z"
+   "count": 58,
+   "checked_at": "2026-12-16T16:35:44.697Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T16:31:35.631Z"
+   "checked_at": "2026-12-16T16:35:46.016Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 20,
-  "last_tick": "2026-12-16T16:31:31.267Z",
+  "ticks": 21,
+  "last_tick": "2026-12-16T16:35:37.744Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -3688,7 +4647,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-16T16:31:35.844Z",
+ "updated_at": "2026-12-16T16:36:18.079Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
