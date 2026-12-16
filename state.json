@@ -973,9 +973,9 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 327.12,
-   "unrealized": 39,
-   "unrealized_pct": 0.801,
+   "last_price": 327.13,
+   "unrealized": 39.15,
+   "unrealized_pct": 0.804,
    "pct_of_portfolio": 4.9,
    "sessions_held": 1
   },
@@ -1068,10 +1068,10 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 448.23,
-   "unrealized": 102.6,
-   "unrealized_pct": 2.61,
-   "pct_of_portfolio": 4.03,
+   "last_price": 449,
+   "unrealized": 109.53,
+   "unrealized_pct": 2.786,
+   "pct_of_portfolio": 4.04,
    "sessions_held": 1
   },
   {
@@ -1176,10 +1176,10 @@
    "entry_date": "2026-12-16",
    "cost": 4378.57,
    "qty_bought": 497,
-   "last_price": 8.79,
-   "unrealized": -9.94,
-   "unrealized_pct": -0.227,
-   "pct_of_portfolio": 4.37,
+   "last_price": 8.83,
+   "unrealized": 9.94,
+   "unrealized_pct": 0.227,
+   "pct_of_portfolio": 4.38,
    "sessions_held": 1
   },
   {
@@ -1223,7 +1223,7 @@
    "last_price": 9.2,
    "unrealized": -4.63,
    "unrealized_pct": -0.109,
-   "pct_of_portfolio": 4.26,
+   "pct_of_portfolio": 4.25,
    "sessions_held": 1
   },
   {
@@ -1264,9 +1264,9 @@
    "entry_date": "2026-12-16",
    "cost": 4237.24,
    "qty_bought": 74,
-   "last_price": 58.486,
-   "unrealized": 90.72,
-   "unrealized_pct": 2.141,
+   "last_price": 58.5,
+   "unrealized": 91.76,
+   "unrealized_pct": 2.166,
    "pct_of_portfolio": 4.32,
    "sessions_held": 1
   }
@@ -9669,7 +9669,7 @@
  },
  "costs": {
   "2026-12-16": {
-   "runs": 116,
+   "runs": 117,
    "llm_calls": 29,
    "input_tokens": 48403,
    "output_tokens": 41328,
@@ -9692,20 +9692,20 @@
   }
  ],
  "account": {
-  "equity": 100081.63,
+  "equity": 100109.63,
   "cash": 68200.29,
-  "positions_value": 31881.34,
+  "positions_value": 31909.34,
   "last_equity": 100000,
-  "updated_at": "2026-12-16T23:08:37.142Z"
+  "updated_at": "2026-12-16T23:15:39.911Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 327.12,
-   "value": 4906.8,
-   "pnl": 39,
+   "price": 327.13,
+   "value": 4906.95,
+   "pnl": 39.15,
    "pnl_pct": 0.8,
    "pct_of_portfolio": 4.9
   },
@@ -9713,11 +9713,11 @@
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 448.23,
-   "value": 4034.07,
-   "pnl": 102.6,
-   "pnl_pct": 2.61,
-   "pct_of_portfolio": 4.03
+   "price": 449,
+   "value": 4041,
+   "pnl": 109.53,
+   "pnl_pct": 2.79,
+   "pct_of_portfolio": 4.04
   },
   {
    "symbol": "CRTO",
@@ -9737,7 +9737,7 @@
    "value": 4259.6,
    "pnl": -4.63,
    "pnl_pct": -0.11,
-   "pct_of_portfolio": 4.26
+   "pct_of_portfolio": 4.25
   },
   {
    "symbol": "GILD",
@@ -9753,20 +9753,20 @@
    "symbol": "QBTS",
    "qty": 497,
    "avg_entry": 8.81,
-   "price": 8.79,
-   "value": 4368.63,
-   "pnl": -9.94,
-   "pnl_pct": -0.23,
-   "pct_of_portfolio": 4.37
+   "price": 8.83,
+   "value": 4388.51,
+   "pnl": 9.94,
+   "pnl_pct": 0.23,
+   "pct_of_portfolio": 4.38
   },
   {
    "symbol": "UBER",
    "qty": 74,
    "avg_entry": 57.26,
-   "price": 58.486,
-   "value": 4327.964,
-   "pnl": 90.724,
-   "pnl_pct": 2.14,
+   "price": 58.5,
+   "value": 4329,
+   "pnl": 91.76,
+   "pnl_pct": 2.17,
    "pct_of_portfolio": 4.32
   }
  ],
@@ -9774,7 +9774,7 @@
   "is_open": false,
   "next_open": "2026-12-17T09:30:00-05:00",
   "next_close": "2026-12-17T16:00:00-05:00",
-  "checked_at": "2026-12-16T23:08:37.142Z"
+  "checked_at": "2026-12-16T23:15:39.911Z"
  },
  "calendar": [
   "2026-12-02",
@@ -9833,8 +9833,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 116,
-  "last_tick": "2026-12-16T23:08:36.315Z",
+  "ticks": 117,
+  "last_tick": "2026-12-16T23:15:39.064Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -9843,7 +9843,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-16T23:08:37.143Z",
+ "updated_at": "2026-12-16T23:15:39.913Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
