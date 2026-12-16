@@ -9,7 +9,7 @@ Paper trading only. The broker endpoint is hard-coded to Alpaca's paper API and 
 
 ## What it does on its own
 
-A scheduled GitHub Actions workflow runs the engine every 15 minutes around US market hours (three checks per run while the market is open) and every two hours otherwise. Each check does the following, in this order:
+A GitHub Actions workflow keeps the engine running around the clock: each run works for about 25 minutes, checking every four minutes while the US market is open and every seven otherwise, and then starts the next run itself. An hourly schedule restarts the chain if it ever stops. Each check does the following, in this order:
 
 1. **Reads the mailbox.** A change to the pilot's conditions is applied before any trading in that check.
 2. **Reconciles with the broker.** Fills, positions and cash come from the paper account, which is the source of truth.
@@ -23,7 +23,7 @@ A scheduled GitHub Actions workflow runs the engine every 15 minutes around US m
 
 | Rule | Where it is enforced |
 |---|---|
-| Runs with nobody awake | GitHub Actions schedule in `.github/workflows/engine.yml`; no manual step |
+| Runs with nobody awake | Self-continuing GitHub Actions workflow in `.github/workflows/engine.yml`, with an hourly schedule as a safety net; no manual step |
 | Every position opened on a specific news event | `engine/trading.js` builds a trade only from one news item; roundups, commentary and law-firm notices are filtered out |
 | A written, checkable reason with the news link | Stored on the trade when the order is placed (`reason`, `news.url`, supporting links) and shown on the dashboard and in the email |
 | Sold within three trading days | Planned exit at the close of trading day 2; hard exit on day 3; anything older is sold at once |
@@ -89,5 +89,5 @@ To rehearse offline, with no keys and no network: `npm run simulate`. It writes 
 - The pilot is long-only. Negative news is used to sell a holding, not to short.
 - The cash floor (10%) is stricter than the brief's "never run out of cash".
 - Prices come from Alpaca's free IEX feed.
-- Scheduled GitHub Actions runs can start a few minutes late, so stop-loss and take-profit levels are checked every few minutes rather than tick by tick.
+- Stop-loss and take-profit levels are checked every few minutes rather than tick by tick.
 - The dashboard is open to anyone with the link so the committee can review it. A production version would put each view behind a login.
