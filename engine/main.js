@@ -161,7 +161,7 @@ export async function tick(overrides = {}) {
 
   await maybeSendReport({ state, cfg, mailer, clock });
   saveState(state);
-  if (process.env.TICK_STATUS_FILE) fs.writeFileSync(process.env.TICK_STATUS_FILE, clock?.is_open ? 'open' : 'closed');
+  if (process.env.TICK_STATUS_FILE) fs.writeFileSync(process.env.TICK_STATUS_FILE, clock?.is_open ? 'open' : state.final_report_sent ? 'done' : 'closed');
   log(`tick done: market ${clock ? (clock.is_open ? 'open' : 'closed') : 'unknown'}, equity ${state.account.equity ?? 'n/a'}, open ${state.trades.filter((t) => t.status === 'open').length}, closed ${state.trades.filter((t) => t.status === 'closed').length}`);
   return state;
 }
