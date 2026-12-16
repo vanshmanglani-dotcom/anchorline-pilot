@@ -899,10 +899,10 @@
    "entry_date": "2026-12-16",
    "cost": 5075.52,
    "qty_bought": 96,
-   "last_price": 52.62,
-   "unrealized": -24,
-   "unrealized_pct": -0.473,
-   "pct_of_portfolio": 5.04,
+   "last_price": 52.11,
+   "unrealized": -72.96,
+   "unrealized_pct": -1.437,
+   "pct_of_portfolio": 5,
    "sessions_held": 1
   },
   {
@@ -943,9 +943,9 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 327.295,
-   "unrealized": 41.63,
-   "unrealized_pct": 0.855,
+   "last_price": 326.94,
+   "unrealized": 36.3,
+   "unrealized_pct": 0.746,
    "pct_of_portfolio": 4.9,
    "sessions_held": 1
   },
@@ -987,9 +987,9 @@
    "entry_date": "2026-12-16",
    "cost": 4355.12,
    "qty_bought": 28,
-   "last_price": 155.28,
-   "unrealized": -7.28,
-   "unrealized_pct": -0.167,
+   "last_price": 155.21,
+   "unrealized": -9.24,
+   "unrealized_pct": -0.212,
    "pct_of_portfolio": 4.34,
    "sessions_held": 1
   },
@@ -1038,9 +1038,9 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 443.62,
-   "unrealized": 61.11,
-   "unrealized_pct": 1.554,
+   "last_price": 444.175,
+   "unrealized": 66.11,
+   "unrealized_pct": 1.681,
    "pct_of_portfolio": 3.99,
    "sessions_held": 1
   },
@@ -1089,10 +1089,10 @@
    "entry_date": "2026-12-16",
    "cost": 5623.2,
    "qty_bought": 213,
-   "last_price": 26.485,
-   "unrealized": 18.11,
-   "unrealized_pct": 0.322,
-   "pct_of_portfolio": 5.63,
+   "last_price": 26.49,
+   "unrealized": 19.17,
+   "unrealized_pct": 0.341,
+   "pct_of_portfolio": 5.64,
    "sessions_held": 1
   },
   {
@@ -1146,10 +1146,10 @@
    "entry_date": "2026-12-16",
    "cost": 4378.57,
    "qty_bought": 497,
-   "last_price": 8.84,
-   "unrealized": 14.91,
-   "unrealized_pct": 0.341,
-   "pct_of_portfolio": 4.39,
+   "last_price": 8.8601,
+   "unrealized": 24.9,
+   "unrealized_pct": 0.569,
+   "pct_of_portfolio": 4.4,
    "sessions_held": 1
   },
   {
@@ -1193,7 +1193,7 @@
    "last_price": 9.225,
    "unrealized": 6.94,
    "unrealized_pct": 0.163,
-   "pct_of_portfolio": 4.26,
+   "pct_of_portfolio": 4.27,
    "sessions_held": 1
   },
   {
@@ -1234,10 +1234,10 @@
    "entry_date": "2026-12-16",
    "cost": 4237.24,
    "qty_bought": 74,
-   "last_price": 57.805,
-   "unrealized": 40.33,
-   "unrealized_pct": 0.952,
-   "pct_of_portfolio": 4.27,
+   "last_price": 57.875,
+   "unrealized": 45.51,
+   "unrealized_pct": 1.074,
+   "pct_of_portfolio": 4.28,
    "sessions_held": 1
   }
  ],
@@ -4844,6 +4844,28 @@
    "action": "skip",
    "bucket": "no clear catalyst",
    "reason": "Routine law firm investigation announcement which typically does not represent a material stock-moving event."
+  },
+  {
+   "t": "2026-12-16T20:27:05.066Z",
+   "symbol": "FJET",
+   "headline": "Investors of Starfighters Space, Inc. Should Contact Robbins LLP for Information About Our Investigation into $JFET",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/investors-of-starfighters-space-inc-should-contact-robbins-llp-for-information-about-our-investigation-into-jfet-302969696.html",
+   "published_at": "2026-12-16T20:26:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine shareholder rights law firm investigation notice, not an actionable market-moving event."
+  },
+  {
+   "t": "2026-12-16T20:27:05.066Z",
+   "symbol": "SG",
+   "headline": "Investors of Sweetgreen, Inc. Should Contact Robbins LLP for Information About Our Investigation into $SG",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/investors-of-sweetgreen-inc-should-contact-robbins-llp-for-information-about-our-investigation-into-sg-302969658.html",
+   "published_at": "2026-12-16T20:23:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine shareholder litigation solicitation, which typically has negligible short-term price impact."
   }
  ],
  "seen": {
@@ -5406,7 +5428,9 @@
   "prnewswire:https://www.prnewswire.com/news-releases/slp-shareholder-investigation--robbins-llp-reminds-investors-it-is-investigating-possible-violations-of-securities-laws-and-breaches-of-fiduciary-duties-by-simulations-plus-inc-and-its-board-members-302969623.html": 1797452075452,
   "prnewswire:https://www.prnewswire.com/news-releases/glnd-shareholder-alert-robbins-llp-is-investigating-allegations-that-the-officers-and-directors-of-greenland-energy-company-violated-securities-laws-and-breached-fiduciary-duties-to-shareholders-302969616.html": 1797452075452,
   "prnewswire:https://www.prnewswire.com/news-releases/vhub-shareholder-investigation---robbins-llp-reminds-investors-it-is-investigating-the-venhub-global-inc-for-violations-of-securities-laws-302969643.html": 1797452331037,
-  "prnewswire:https://www.prnewswire.com/news-releases/astc-investigation-robbins-llp-reminds-shareholders-it-is-investigating-the-officers-and-directors-of-astrotech-corporation-for-violations-of-securities-laws-and-breaches-of-fiduciary-duties-302969631.html": 1797452575376
+  "prnewswire:https://www.prnewswire.com/news-releases/astc-investigation-robbins-llp-reminds-shareholders-it-is-investigating-the-officers-and-directors-of-astrotech-corporation-for-violations-of-securities-laws-and-breaches-of-fiduciary-duties-302969631.html": 1797452575376,
+  "prnewswire:https://www.prnewswire.com/news-releases/investors-of-starfighters-space-inc-should-contact-robbins-llp-for-information-about-our-investigation-into-jfet-302969696.html": 1797452823059,
+  "prnewswire:https://www.prnewswire.com/news-releases/investors-of-sweetgreen-inc-should-contact-robbins-llp-for-information-about-our-investigation-into-sg-302969658.html": 1797452823059
  },
  "recent": {
   "CFFI": [
@@ -9494,20 +9518,36 @@
     "url": "https://www.prnewswire.com/news-releases/astc-investigation-robbins-llp-reminds-shareholders-it-is-investigating-the-officers-and-directors-of-astrotech-corporation-for-violations-of-securities-laws-and-breaches-of-fiduciary-duties-302969631.html",
     "t": "2026-12-16T20:21:00.000Z"
    }
+  ],
+  "FJET": [
+   {
+    "source": "prnewswire",
+    "headline": "Investors of Starfighters Space, Inc. Should Contact Robbins LLP for Information About Our Investigation into $JFET",
+    "url": "https://www.prnewswire.com/news-releases/investors-of-starfighters-space-inc-should-contact-robbins-llp-for-information-about-our-investigation-into-jfet-302969696.html",
+    "t": "2026-12-16T20:26:00.000Z"
+   }
+  ],
+  "SG": [
+   {
+    "source": "prnewswire",
+    "headline": "Investors of Sweetgreen, Inc. Should Contact Robbins LLP for Information About Our Investigation into $SG",
+    "url": "https://www.prnewswire.com/news-releases/investors-of-sweetgreen-inc-should-contact-robbins-llp-for-information-about-our-investigation-into-sg-302969658.html",
+    "t": "2026-12-16T20:23:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1287,
-  "news_since": "2026-12-16T20:22:57.342Z"
+  "news_since": "2026-12-16T20:27:05.194Z"
  },
  "days": {
   "2026-12-16": {
-   "news_read": 560,
-   "screened": 431,
+   "news_read": 562,
+   "screened": 433,
    "entered": 8,
    "exited": 0,
    "skipped": {
-    "no clear catalyst": 305,
+    "no clear catalyst": 307,
     "negative news (long-only pilot)": 25,
     "conviction too low": 17,
     "not a company event": 5,
@@ -9525,11 +9565,11 @@
  },
  "costs": {
   "2026-12-16": {
-   "runs": 83,
-   "llm_calls": 26,
-   "input_tokens": 46928,
-   "output_tokens": 41047,
-   "llm_usd": 0.189124,
+   "runs": 84,
+   "llm_calls": 27,
+   "input_tokens": 47508,
+   "output_tokens": 41180,
+   "llm_usd": 0.190058,
    "infra_usd": 0
   }
  },
@@ -9548,52 +9588,52 @@
   }
  ],
  "account": {
-  "equity": 100151.75,
+  "equity": 100116.73,
   "cash": 63266.85,
-  "positions_value": 36884.9,
+  "positions_value": 36849.88,
   "last_equity": 100000,
-  "updated_at": "2026-12-16T20:22:57.407Z"
+  "updated_at": "2026-12-16T20:27:05.289Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 327.295,
-   "value": 4909.425,
-   "pnl": 41.625,
-   "pnl_pct": 0.86,
+   "price": 326.94,
+   "value": 4904.1,
+   "pnl": 36.3,
+   "pnl_pct": 0.75,
    "pct_of_portfolio": 4.9
   },
   {
    "symbol": "ABM",
    "qty": 96,
    "avg_entry": 52.87,
-   "price": 52.62,
-   "value": 5051.52,
-   "pnl": -24,
-   "pnl_pct": -0.47,
-   "pct_of_portfolio": 5.04
+   "price": 52.11,
+   "value": 5002.56,
+   "pnl": -72.96,
+   "pnl_pct": -1.44,
+   "pct_of_portfolio": 5
   },
   {
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 443.62,
-   "value": 3992.58,
-   "pnl": 61.11,
-   "pnl_pct": 1.55,
+   "price": 444.175,
+   "value": 3997.575,
+   "pnl": 66.105,
+   "pnl_pct": 1.68,
    "pct_of_portfolio": 3.99
   },
   {
    "symbol": "CRTO",
    "qty": 213,
    "avg_entry": 26.4,
-   "price": 26.485,
-   "value": 5641.305,
-   "pnl": 18.105,
-   "pnl_pct": 0.32,
-   "pct_of_portfolio": 5.63
+   "price": 26.49,
+   "value": 5642.37,
+   "pnl": 19.17,
+   "pnl_pct": 0.34,
+   "pct_of_portfolio": 5.64
   },
   {
    "symbol": "FLG",
@@ -9603,44 +9643,44 @@
    "value": 4271.175,
    "pnl": 6.945,
    "pnl_pct": 0.16,
-   "pct_of_portfolio": 4.26
+   "pct_of_portfolio": 4.27
   },
   {
    "symbol": "GILD",
    "qty": 28,
    "avg_entry": 155.54,
-   "price": 155.28,
-   "value": 4347.84,
-   "pnl": -7.28,
-   "pnl_pct": -0.17,
+   "price": 155.21,
+   "value": 4345.88,
+   "pnl": -9.24,
+   "pnl_pct": -0.21,
    "pct_of_portfolio": 4.34
   },
   {
    "symbol": "QBTS",
    "qty": 497,
    "avg_entry": 8.81,
-   "price": 8.84,
-   "value": 4393.48,
-   "pnl": 14.91,
-   "pnl_pct": 0.34,
-   "pct_of_portfolio": 4.39
+   "price": 8.8601,
+   "value": 4403.4697,
+   "pnl": 24.8997,
+   "pnl_pct": 0.57,
+   "pct_of_portfolio": 4.4
   },
   {
    "symbol": "UBER",
    "qty": 74,
    "avg_entry": 57.26,
-   "price": 57.805,
-   "value": 4277.57,
-   "pnl": 40.33,
-   "pnl_pct": 0.95,
-   "pct_of_portfolio": 4.27
+   "price": 57.875,
+   "value": 4282.75,
+   "pnl": 45.51,
+   "pnl_pct": 1.07,
+   "pct_of_portfolio": 4.28
   }
  ],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-17T09:30:00-05:00",
   "next_close": "2026-12-16T16:00:00-05:00",
-  "checked_at": "2026-12-16T20:22:57.407Z"
+  "checked_at": "2026-12-16T20:27:05.289Z"
  },
  "calendar": [
   "2026-12-02",
@@ -9673,34 +9713,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 2,
-   "checked_at": "2026-12-16T20:22:55.212Z"
+   "count": 3,
+   "checked_at": "2026-12-16T20:27:00.828Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T20:22:55.276Z"
+   "checked_at": "2026-12-16T20:27:00.889Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T20:22:55.350Z"
+   "checked_at": "2026-12-16T20:27:00.896Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T20:22:55.248Z"
+   "checked_at": "2026-12-16T20:27:00.872Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T20:22:55.376Z"
+   "checked_at": "2026-12-16T20:27:03.059Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 83,
-  "last_tick": "2026-12-16T20:22:53.741Z",
+  "ticks": 84,
+  "last_tick": "2026-12-16T20:26:59.407Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -9709,7 +9749,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-16T20:22:57.408Z",
+ "updated_at": "2026-12-16T20:27:05.290Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
