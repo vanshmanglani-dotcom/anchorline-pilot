@@ -198,12 +198,12 @@
  "seen": {},
  "recent": {},
  "cursors": {
-  "mail_last_uid": 1285
+  "mail_last_uid": 1286
  },
  "days": {},
  "costs": {
   "2026-12-16": {
-   "runs": 12,
+   "runs": 13,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -217,6 +217,15 @@
    "received_at": "2026-12-16T15:28:45.000Z",
    "message_id": "<mdqDgRKBRS6ZacDfR70ULg@geopod-ismtpd-5>",
    "from": "n***@otter.ai",
+   "subject": null,
+   "verdict": "ignored",
+   "summary": "Sender is not authorised to change the pilot, so the message was not read or acted on."
+  },
+  {
+   "t": "2026-12-16T15:54:58.812Z",
+   "received_at": "2026-12-16T15:52:41.000Z",
+   "message_id": "<010901a27f8e4bca-83b0695e-8daf-42b7-a054-a23fb99b3883-000000@ap-south-1.amazonses.com>",
+   "from": "n***@mesaschool.co.in",
    "subject": null,
    "verdict": "ignored",
    "summary": "Sender is not authorised to change the pilot, so the message was not read or acted on."
@@ -235,12 +244,12 @@
   "warnings": [
    "Alpaca paper keys are not set (ALPACA_KEY_ID / ALPACA_SECRET_KEY)."
   ],
-  "ticks": 12,
-  "last_tick": "2026-12-16T15:47:54.563Z",
+  "ticks": 13,
+  "last_tick": "2026-12-16T15:54:57.301Z",
   "broker": "not configured",
   "broker_ok": false,
   "llm": "keyword rulebook (no AI key set)",
   "mail": "ok"
  },
- "updated_at": "2026-12-16T15:47:55.673Z"
+ "updated_at": "2026-12-16T15:54:58.812Z"
 }
