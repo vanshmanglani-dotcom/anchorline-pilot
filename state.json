@@ -973,10 +973,10 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 325.795,
-   "unrealized": 19.13,
-   "unrealized_pct": 0.393,
-   "pct_of_portfolio": 4.88,
+   "last_price": 327.47,
+   "unrealized": 44.25,
+   "unrealized_pct": 0.909,
+   "pct_of_portfolio": 4.91,
    "sessions_held": 1
   },
   {
@@ -1017,10 +1017,10 @@
    "entry_date": "2026-12-16",
    "cost": 4355.12,
    "qty_bought": 28,
-   "last_price": 155.16,
-   "unrealized": -10.64,
-   "unrealized_pct": -0.244,
-   "pct_of_portfolio": 4.34,
+   "last_price": 155.405,
+   "unrealized": -3.78,
+   "unrealized_pct": -0.087,
+   "pct_of_portfolio": 4.35,
    "sessions_held": 1
   },
   {
@@ -1068,9 +1068,9 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 449.58,
-   "unrealized": 114.75,
-   "unrealized_pct": 2.919,
+   "last_price": 448.785,
+   "unrealized": 107.6,
+   "unrealized_pct": 2.737,
    "pct_of_portfolio": 4.04,
    "sessions_held": 1
   },
@@ -1176,10 +1176,10 @@
    "entry_date": "2026-12-16",
    "cost": 4378.57,
    "qty_bought": 497,
-   "last_price": 8.755,
-   "unrealized": -27.33,
-   "unrealized_pct": -0.624,
-   "pct_of_portfolio": 4.35,
+   "last_price": 8.735,
+   "unrealized": -37.28,
+   "unrealized_pct": -0.851,
+   "pct_of_portfolio": 4.34,
    "sessions_held": 1
   },
   {
@@ -1220,10 +1220,10 @@
    "entry_date": "2026-12-16",
    "cost": 4264.23,
    "qty_bought": 463,
-   "last_price": 9.225,
-   "unrealized": 6.94,
-   "unrealized_pct": 0.163,
-   "pct_of_portfolio": 4.27,
+   "last_price": 9.175,
+   "unrealized": -16.21,
+   "unrealized_pct": -0.38,
+   "pct_of_portfolio": 4.25,
    "sessions_held": 1
   },
   {
@@ -1264,10 +1264,10 @@
    "entry_date": "2026-12-16",
    "cost": 4237.24,
    "qty_bought": 74,
-   "last_price": 58.295,
-   "unrealized": 76.59,
-   "unrealized_pct": 1.808,
-   "pct_of_portfolio": 4.31,
+   "last_price": 58.4,
+   "unrealized": 84.36,
+   "unrealized_pct": 1.991,
+   "pct_of_portfolio": 4.32,
    "sessions_held": 1
   }
  ],
@@ -4896,6 +4896,17 @@
    "action": "skip",
    "bucket": "no clear catalyst",
    "reason": "Routine shareholder litigation solicitation, which typically has negligible short-term price impact."
+  },
+  {
+   "t": "2026-12-16T20:56:06.634Z",
+   "symbol": "SRXH",
+   "headline": "SRXH Investors Have Opportunity to Lead SRX Global Inc. f/k/a SRx Health Solutions, Inc. Securities Lawsuit",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/srxh-investors-have-opportunity-to-lead-srx-global-inc-fka-srx-health-solutions-inc-securities-lawsuit-302969666.html",
+   "published_at": "2026-12-16T20:51:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Law firm shareholder lawsuit solicitations are routine and non-material for short-term price movement."
   }
  ],
  "seen": {
@@ -5464,7 +5475,10 @@
   "bz:145937336": 1797453313549,
   "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-137851": 1797453581396,
   "prnewswire:https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-sk-hynix-inc-investors-to-inquire-about-securities-class-action-investigation---skhy-302969661.html": 1797453832316,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-079649": 1797453832316
+  "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-079649": 1797453832316,
+  "prnewswire:https://www.prnewswire.com/news-releases/tenx-deadline-tenx-investors-have-opportunity-to-lead-tenax-therapeutics-inc-securities-fraud-lawsuit-302969674.html": 1797454565197,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001683168-26-009584": 1797454565197,
+  "prnewswire:https://www.prnewswire.com/news-releases/srxh-investors-have-opportunity-to-lead-srx-global-inc-fka-srx-health-solutions-inc-securities-lawsuit-302969666.html": 1797454565197
  },
  "recent": {
   "CFFI": [
@@ -9600,23 +9614,47 @@
     "url": "https://www.sec.gov/Archives/edgar/data/107140/000162828026079649/0001628280-26-079649-index.htm",
     "t": "2026-12-16T20:38:54.000Z"
    }
+  ],
+  "TENX": [
+   {
+    "source": "prnewswire",
+    "headline": "TENX Deadline: TENX Investors Have Opportunity to Lead Tenax Therapeutics, Inc. Securities Fraud Lawsuit",
+    "url": "https://www.prnewswire.com/news-releases/tenx-deadline-tenx-investors-have-opportunity-to-lead-tenax-therapeutics-inc-securities-fraud-lawsuit-302969674.html",
+    "t": "2026-12-16T20:54:00.000Z"
+   }
+  ],
+  "GLOH": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Glow Holdings, Inc.: 1.01 Entry into a Material Definitive Agreement; 2.01 Completion of Acquisition or Disposition of Assets; 3.02 Unregistered Sales of Equity Securities",
+    "url": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826009584/0001683168-26-009584-index.htm",
+    "t": "2026-12-16T20:51:44.000Z"
+   }
+  ],
+  "SRXH": [
+   {
+    "source": "prnewswire",
+    "headline": "SRXH Investors Have Opportunity to Lead SRX Global Inc. f/k/a SRx Health Solutions, Inc. Securities Lawsuit",
+    "url": "https://www.prnewswire.com/news-releases/srxh-investors-have-opportunity-to-lead-srx-global-inc-fka-srx-health-solutions-inc-securities-lawsuit-302969666.html",
+    "t": "2026-12-16T20:51:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1288,
-  "news_since": "2026-12-16T20:52:01.535Z"
+  "news_since": "2026-12-16T20:56:06.707Z"
  },
  "days": {
   "2026-12-16": {
-   "news_read": 566,
-   "screened": 434,
+   "news_read": 569,
+   "screened": 435,
    "entered": 8,
    "exited": 1,
    "skipped": {
-    "no clear catalyst": 307,
+    "no clear catalyst": 308,
     "negative news (long-only pilot)": 25,
     "conviction too low": 17,
-    "not a company event": 6,
+    "not a company event": 7,
     "move already happened": 1,
     "market disagrees": 5,
     "spread too wide": 3,
@@ -9631,11 +9669,11 @@
  },
  "costs": {
   "2026-12-16": {
-   "runs": 91,
-   "llm_calls": 28,
-   "input_tokens": 47927,
-   "output_tokens": 41259,
-   "llm_usd": 0.190669,
+   "runs": 92,
+   "llm_calls": 29,
+   "input_tokens": 48403,
+   "output_tokens": 41328,
+   "llm_usd": 0.191285,
    "infra_usd": 0
   }
  },
@@ -9654,31 +9692,31 @@
   }
  ],
  "account": {
-  "equity": 100062.92,
+  "equity": 100062.43,
   "cash": 68200.29,
-  "positions_value": 31862.63,
+  "positions_value": 31862.14,
   "last_equity": 100000,
-  "updated_at": "2026-12-16T20:52:01.726Z"
+  "updated_at": "2026-12-16T20:56:06.813Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 325.795,
-   "value": 4886.925,
-   "pnl": 19.125,
-   "pnl_pct": 0.39,
-   "pct_of_portfolio": 4.88
+   "price": 327.47,
+   "value": 4912.05,
+   "pnl": 44.25,
+   "pnl_pct": 0.91,
+   "pct_of_portfolio": 4.91
   },
   {
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 449.58,
-   "value": 4046.22,
-   "pnl": 114.75,
-   "pnl_pct": 2.92,
+   "price": 448.785,
+   "value": 4039.065,
+   "pnl": 107.595,
+   "pnl_pct": 2.74,
    "pct_of_portfolio": 4.04
   },
   {
@@ -9695,48 +9733,48 @@
    "symbol": "FLG",
    "qty": 463,
    "avg_entry": 9.21,
-   "price": 9.225,
-   "value": 4271.175,
-   "pnl": 6.945,
-   "pnl_pct": 0.16,
-   "pct_of_portfolio": 4.27
+   "price": 9.175,
+   "value": 4248.025,
+   "pnl": -16.205,
+   "pnl_pct": -0.38,
+   "pct_of_portfolio": 4.25
   },
   {
    "symbol": "GILD",
    "qty": 28,
    "avg_entry": 155.54,
-   "price": 155.16,
-   "value": 4344.48,
-   "pnl": -10.64,
-   "pnl_pct": -0.24,
-   "pct_of_portfolio": 4.34
+   "price": 155.405,
+   "value": 4351.34,
+   "pnl": -3.78,
+   "pnl_pct": -0.09,
+   "pct_of_portfolio": 4.35
   },
   {
    "symbol": "QBTS",
    "qty": 497,
    "avg_entry": 8.81,
-   "price": 8.755,
-   "value": 4351.235,
-   "pnl": -27.335,
-   "pnl_pct": -0.62,
-   "pct_of_portfolio": 4.35
+   "price": 8.735,
+   "value": 4341.295,
+   "pnl": -37.275,
+   "pnl_pct": -0.85,
+   "pct_of_portfolio": 4.34
   },
   {
    "symbol": "UBER",
    "qty": 74,
    "avg_entry": 57.26,
-   "price": 58.295,
-   "value": 4313.83,
-   "pnl": 76.59,
-   "pnl_pct": 1.81,
-   "pct_of_portfolio": 4.31
+   "price": 58.4,
+   "value": 4321.6,
+   "pnl": 84.36,
+   "pnl_pct": 1.99,
+   "pct_of_portfolio": 4.32
   }
  ],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-17T09:30:00-05:00",
   "next_close": "2026-12-16T16:00:00-05:00",
-  "checked_at": "2026-12-16T20:52:01.726Z"
+  "checked_at": "2026-12-16T20:56:06.813Z"
  },
  "calendar": [
   "2026-12-02",
@@ -9769,34 +9807,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-16T20:52:01.201Z"
+   "count": 2,
+   "checked_at": "2026-12-16T20:56:04.567Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T20:52:01.215Z"
+   "checked_at": "2026-12-16T20:56:04.606Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T20:52:01.280Z"
+   "checked_at": "2026-12-16T20:56:04.651Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T20:52:01.386Z"
+   "checked_at": "2026-12-16T20:56:04.746Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-16T20:52:01.426Z"
+   "count": 1,
+   "checked_at": "2026-12-16T20:56:05.197Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 91,
-  "last_tick": "2026-12-16T20:52:00.038Z",
+  "ticks": 92,
+  "last_tick": "2026-12-16T20:56:03.216Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -9805,7 +9843,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-16T20:52:01.727Z",
+ "updated_at": "2026-12-16T20:56:06.814Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
