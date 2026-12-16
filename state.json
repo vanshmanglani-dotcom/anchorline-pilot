@@ -755,9 +755,9 @@
    "entry_date": "2026-12-16",
    "cost": 5075.52,
    "qty_bought": 96,
-   "last_price": 52.9,
-   "unrealized": 2.88,
-   "unrealized_pct": 0.057,
+   "last_price": 52.99,
+   "unrealized": 11.52,
+   "unrealized_pct": 0.227,
    "pct_of_portfolio": 5.08,
    "sessions_held": 1
   },
@@ -799,9 +799,9 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 326.49,
-   "unrealized": 29.55,
-   "unrealized_pct": 0.607,
+   "last_price": 326.41,
+   "unrealized": 28.35,
+   "unrealized_pct": 0.582,
    "pct_of_portfolio": 4.89,
    "sessions_held": 1
   },
@@ -843,10 +843,10 @@
    "entry_date": "2026-12-16",
    "cost": 4355.12,
    "qty_bought": 28,
-   "last_price": 155.62,
-   "unrealized": 2.24,
-   "unrealized_pct": 0.051,
-   "pct_of_portfolio": 4.35,
+   "last_price": 155.845,
+   "unrealized": 8.54,
+   "unrealized_pct": 0.196,
+   "pct_of_portfolio": 4.36,
    "sessions_held": 1
   },
   {
@@ -894,9 +894,9 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 437.955,
-   "unrealized": 10.13,
-   "unrealized_pct": 0.258,
+   "last_price": 437.86,
+   "unrealized": 9.27,
+   "unrealized_pct": 0.236,
    "pct_of_portfolio": 3.94,
    "sessions_held": 1
   },
@@ -3701,7 +3701,8 @@
   "bz:145744338": 1797444291769,
   "bz:145744337": 1797444291769,
   "bz:145744336": 1797444291769,
-  "bz:145744335": 1797444291769
+  "bz:145744335": 1797444291769,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-056995": 1797444543338
  },
  "recent": {
   "CFFI": [
@@ -6597,15 +6598,23 @@
     "url": "https://www.marketscreener.com/news/giorgio-armani-sells-15-stake-to-l-oreal-essilorluxottica-heirs-ce7850dcda80f32d",
     "t": "2026-12-16T18:01:33Z"
    }
+  ],
+  "INTG": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by INTERGROUP CORP: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/69422/000149315226056995/0001493152-26-056995-index.htm",
+    "t": "2026-12-16T18:08:33.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1287,
-  "news_since": "2026-12-16T18:05:00.155Z"
+  "news_since": "2026-12-16T18:09:03.370Z"
  },
  "days": {
   "2026-12-16": {
-   "news_read": 402,
+   "news_read": 403,
    "screened": 285,
    "entered": 5,
    "exited": 0,
@@ -6627,7 +6636,7 @@
  },
  "costs": {
   "2026-12-16": {
-   "runs": 45,
+   "runs": 46,
    "llm_calls": 13,
    "input_tokens": 28724,
    "output_tokens": 30939,
@@ -6650,41 +6659,41 @@
   }
  ],
  "account": {
-  "equity": 100059.71,
+  "equity": 100072.59,
   "cash": 76146.89,
-  "positions_value": 23912.82,
+  "positions_value": 23925.7,
   "last_equity": 100000,
-  "updated_at": "2026-12-16T18:05:00.246Z"
+  "updated_at": "2026-12-16T18:09:03.464Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 326.49,
-   "value": 4897.35,
-   "pnl": 29.55,
-   "pnl_pct": 0.61,
+   "price": 326.41,
+   "value": 4896.15,
+   "pnl": 28.35,
+   "pnl_pct": 0.58,
    "pct_of_portfolio": 4.89
   },
   {
    "symbol": "ABM",
    "qty": 96,
    "avg_entry": 52.87,
-   "price": 52.9,
-   "value": 5078.4,
-   "pnl": 2.88,
-   "pnl_pct": 0.06,
+   "price": 52.99,
+   "value": 5087.04,
+   "pnl": 11.52,
+   "pnl_pct": 0.23,
    "pct_of_portfolio": 5.08
   },
   {
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 437.955,
-   "value": 3941.595,
-   "pnl": 10.125,
-   "pnl_pct": 0.26,
+   "price": 437.86,
+   "value": 3940.74,
+   "pnl": 9.27,
+   "pnl_pct": 0.24,
    "pct_of_portfolio": 3.94
   },
   {
@@ -6701,18 +6710,18 @@
    "symbol": "GILD",
    "qty": 28,
    "avg_entry": 155.54,
-   "price": 155.62,
-   "value": 4357.36,
-   "pnl": 2.24,
-   "pnl_pct": 0.05,
-   "pct_of_portfolio": 4.35
+   "price": 155.845,
+   "value": 4363.66,
+   "pnl": 8.54,
+   "pnl_pct": 0.2,
+   "pct_of_portfolio": 4.36
   }
  ],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-17T09:30:00-05:00",
   "next_close": "2026-12-16T16:00:00-05:00",
-  "checked_at": "2026-12-16T18:05:00.246Z"
+  "checked_at": "2026-12-16T18:09:03.464Z"
  },
  "calendar": [
   "2026-12-02",
@@ -6746,33 +6755,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T18:04:51.240Z"
+   "checked_at": "2026-12-16T18:09:03.085Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T18:04:51.245Z"
+   "checked_at": "2026-12-16T18:09:03.129Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T18:04:51.254Z"
+   "checked_at": "2026-12-16T18:09:03.116Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 19,
-   "checked_at": "2026-12-16T18:04:51.222Z"
+   "count": 11,
+   "checked_at": "2026-12-16T18:09:03.094Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-16T18:04:51.768Z"
+   "count": 1,
+   "checked_at": "2026-12-16T18:09:03.338Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 45,
-  "last_tick": "2026-12-16T18:04:50.133Z",
+  "ticks": 46,
+  "last_tick": "2026-12-16T18:09:01.915Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -6781,7 +6790,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-16T18:05:00.248Z",
+ "updated_at": "2026-12-16T18:09:03.466Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
