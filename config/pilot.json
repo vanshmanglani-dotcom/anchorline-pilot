@@ -43,20 +43,10 @@
     "min_prev_iex_dollar_volume": 300000
   },
   "sources": {
-    "benzinga_newsdesk": {
-      "label": "Benzinga Newsdesk (via Alpaca news API)",
-      "kind": "newswire",
-      "initial_trust": 0.6
-    },
-    "benzinga_staff": {
-      "label": "Benzinga staff reporting (via Alpaca news API)",
+    "benzinga": {
+      "label": "Benzinga",
       "kind": "newswire",
       "initial_trust": 0.55
-    },
-    "benzinga_insights": {
-      "label": "Benzinga Insights automated notes (via Alpaca news API)",
-      "kind": "newswire",
-      "initial_trust": 0.45
     },
     "globenewswire": {
       "label": "GlobeNewswire company press releases",
@@ -138,5 +128,104 @@
   },
   "report": {
     "send_minutes_before_open": 90
-  }
+  },
+  "publishers": {
+    "default_trust": 0.45,
+    "known": {
+      "benzinga.com": {
+        "key": "benzinga",
+        "label": "Benzinga",
+        "trust": 0.55
+      },
+      "globenewswire.com": {
+        "key": "globenewswire",
+        "trust": 0.5
+      },
+      "prnewswire.com": {
+        "key": "prnewswire",
+        "trust": 0.5
+      },
+      "newswire.ca": {
+        "key": "prnewswire",
+        "trust": 0.5
+      },
+      "businesswire.com": {
+        "label": "Business Wire (company press releases)",
+        "trust": 0.55
+      },
+      "accessnewswire.com": {
+        "label": "ACCESS Newswire (company press releases)",
+        "trust": 0.45
+      },
+      "accesswire.com": {
+        "label": "ACCESS Newswire (company press releases)",
+        "trust": 0.45
+      },
+      "sec.gov": {
+        "key": "sec_edgar_8k",
+        "trust": 0.7
+      },
+      "reuters.com": {
+        "label": "Reuters",
+        "trust": 0.65
+      },
+      "apnews.com": {
+        "label": "Associated Press",
+        "trust": 0.6
+      },
+      "cnbc.com": {
+        "label": "CNBC",
+        "trust": 0.55
+      },
+      "stockhouse.com": {
+        "label": "Stockhouse (reprinted wire releases)",
+        "trust": 0.45
+      },
+      "finanzen.ch": {
+        "label": "finanzen.ch",
+        "trust": 0.4
+      },
+      "finanzen.net": {
+        "label": "finanzen.net",
+        "trust": 0.4
+      }
+    },
+    "links_that_may_not_open": [
+      "marketscreener.com",
+      "seekingalpha.com",
+      "wsj.com",
+      "bloomberg.com",
+      "barrons.com",
+      "ft.com",
+      "investors.com",
+      "marketwatch.com",
+      "nasdaq.com",
+      "zacks.com",
+      "fool.com",
+      "investing.com",
+      "tipranks.com"
+    ]
+  },
+  "infra_costs": [
+    {
+      "item": "GitHub Actions (runs the system; public repository)",
+      "usd_per_day": 0
+    },
+    {
+      "item": "Vercel (hosts the dashboard, Hobby plan)",
+      "usd_per_day": 0
+    },
+    {
+      "item": "Alpaca paper account and market data (IEX)",
+      "usd_per_day": 0
+    },
+    {
+      "item": "News and filings feeds (Alpaca news, GlobeNewswire, PR Newswire, SEC EDGAR, Federal Reserve)",
+      "usd_per_day": 0
+    },
+    {
+      "item": "Email (the system's Mesa Google Workspace mailbox)",
+      "usd_per_day": 0
+    }
+  ]
 }
