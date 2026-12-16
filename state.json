@@ -899,9 +899,9 @@
    "entry_date": "2026-12-16",
    "cost": 5075.52,
    "qty_bought": 96,
-   "last_price": 52.5191,
-   "unrealized": -33.69,
-   "unrealized_pct": -0.664,
+   "last_price": 52.62,
+   "unrealized": -24,
+   "unrealized_pct": -0.473,
    "pct_of_portfolio": 5.04,
    "sessions_held": 1
   },
@@ -943,9 +943,9 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 327.01,
-   "unrealized": 37.35,
-   "unrealized_pct": 0.767,
+   "last_price": 327.295,
+   "unrealized": 41.63,
+   "unrealized_pct": 0.855,
    "pct_of_portfolio": 4.9,
    "sessions_held": 1
   },
@@ -987,9 +987,9 @@
    "entry_date": "2026-12-16",
    "cost": 4355.12,
    "qty_bought": 28,
-   "last_price": 155.29,
-   "unrealized": -7,
-   "unrealized_pct": -0.161,
+   "last_price": 155.28,
+   "unrealized": -7.28,
+   "unrealized_pct": -0.167,
    "pct_of_portfolio": 4.34,
    "sessions_held": 1
   },
@@ -1038,10 +1038,10 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 443.16,
-   "unrealized": 56.97,
-   "unrealized_pct": 1.449,
-   "pct_of_portfolio": 3.98,
+   "last_price": 443.62,
+   "unrealized": 61.11,
+   "unrealized_pct": 1.554,
+   "pct_of_portfolio": 3.99,
    "sessions_held": 1
   },
   {
@@ -1089,9 +1089,9 @@
    "entry_date": "2026-12-16",
    "cost": 5623.2,
    "qty_bought": 213,
-   "last_price": 26.475,
-   "unrealized": 15.98,
-   "unrealized_pct": 0.284,
+   "last_price": 26.485,
+   "unrealized": 18.11,
+   "unrealized_pct": 0.322,
    "pct_of_portfolio": 5.63,
    "sessions_held": 1
   },
@@ -1146,10 +1146,10 @@
    "entry_date": "2026-12-16",
    "cost": 4378.57,
    "qty_bought": 497,
-   "last_price": 8.832,
-   "unrealized": 10.93,
-   "unrealized_pct": 0.25,
-   "pct_of_portfolio": 4.38,
+   "last_price": 8.84,
+   "unrealized": 14.91,
+   "unrealized_pct": 0.341,
+   "pct_of_portfolio": 4.39,
    "sessions_held": 1
   },
   {
@@ -1190,10 +1190,10 @@
    "entry_date": "2026-12-16",
    "cost": 4264.23,
    "qty_bought": 463,
-   "last_price": 9.235,
-   "unrealized": 11.57,
-   "unrealized_pct": 0.271,
-   "pct_of_portfolio": 4.27,
+   "last_price": 9.225,
+   "unrealized": 6.94,
+   "unrealized_pct": 0.163,
+   "pct_of_portfolio": 4.26,
    "sessions_held": 1
   },
   {
@@ -1234,10 +1234,10 @@
    "entry_date": "2026-12-16",
    "cost": 4237.24,
    "qty_bought": 74,
-   "last_price": 57.695,
-   "unrealized": 32.19,
-   "unrealized_pct": 0.76,
-   "pct_of_portfolio": 4.26,
+   "last_price": 57.805,
+   "unrealized": 40.33,
+   "unrealized_pct": 0.952,
+   "pct_of_portfolio": 4.27,
    "sessions_held": 1
   }
  ],
@@ -4833,6 +4833,17 @@
    "action": "skip",
    "bucket": "no clear catalyst",
    "reason": "The appointment of a regional executive vice president is routine management turnover and unlikely to move the stock significantly over the short term."
+  },
+  {
+   "t": "2026-12-16T20:22:57.294Z",
+   "symbol": "ASTC",
+   "headline": "ASTC Investigation: Robbins LLP Reminds Shareholders It is Investigating the Officers and Directors of Astrotech Corporation for Violations of Securities Laws and Breaches of Fiduciary Duties",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/astc-investigation-robbins-llp-reminds-shareholders-it-is-investigating-the-officers-and-directors-of-astrotech-corporation-for-violations-of-securities-laws-and-breaches-of-fiduciary-duties-302969631.html",
+   "published_at": "2026-12-16T20:21:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine law firm investigation announcement which typically does not represent a material stock-moving event."
   }
  ],
  "seen": {
@@ -5394,7 +5405,8 @@
   "prnewswire:https://www.prnewswire.com/news-releases/karim-mansour-sapprete-a-rejoindre-bd-en-tant-que-vice-president-executif-et-president-pour-leurope-302969797.html": 1797451805538,
   "prnewswire:https://www.prnewswire.com/news-releases/slp-shareholder-investigation--robbins-llp-reminds-investors-it-is-investigating-possible-violations-of-securities-laws-and-breaches-of-fiduciary-duties-by-simulations-plus-inc-and-its-board-members-302969623.html": 1797452075452,
   "prnewswire:https://www.prnewswire.com/news-releases/glnd-shareholder-alert-robbins-llp-is-investigating-allegations-that-the-officers-and-directors-of-greenland-energy-company-violated-securities-laws-and-breached-fiduciary-duties-to-shareholders-302969616.html": 1797452075452,
-  "prnewswire:https://www.prnewswire.com/news-releases/vhub-shareholder-investigation---robbins-llp-reminds-investors-it-is-investigating-the-venhub-global-inc-for-violations-of-securities-laws-302969643.html": 1797452331037
+  "prnewswire:https://www.prnewswire.com/news-releases/vhub-shareholder-investigation---robbins-llp-reminds-investors-it-is-investigating-the-venhub-global-inc-for-violations-of-securities-laws-302969643.html": 1797452331037,
+  "prnewswire:https://www.prnewswire.com/news-releases/astc-investigation-robbins-llp-reminds-shareholders-it-is-investigating-the-officers-and-directors-of-astrotech-corporation-for-violations-of-securities-laws-and-breaches-of-fiduciary-duties-302969631.html": 1797452575376
  },
  "recent": {
   "CFFI": [
@@ -9474,20 +9486,28 @@
     "url": "https://www.prnewswire.com/news-releases/vhub-shareholder-investigation---robbins-llp-reminds-investors-it-is-investigating-the-venhub-global-inc-for-violations-of-securities-laws-302969643.html",
     "t": "2026-12-16T20:16:00.000Z"
    }
+  ],
+  "ASTC": [
+   {
+    "source": "prnewswire",
+    "headline": "ASTC Investigation: Robbins LLP Reminds Shareholders It is Investigating the Officers and Directors of Astrotech Corporation for Violations of Securities Laws and Breaches of Fiduciary Duties",
+    "url": "https://www.prnewswire.com/news-releases/astc-investigation-robbins-llp-reminds-shareholders-it-is-investigating-the-officers-and-directors-of-astrotech-corporation-for-violations-of-securities-laws-and-breaches-of-fiduciary-duties-302969631.html",
+    "t": "2026-12-16T20:21:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1287,
-  "news_since": "2026-12-16T20:18:51.191Z"
+  "news_since": "2026-12-16T20:22:57.342Z"
  },
  "days": {
   "2026-12-16": {
-   "news_read": 559,
-   "screened": 430,
+   "news_read": 560,
+   "screened": 431,
    "entered": 8,
    "exited": 0,
    "skipped": {
-    "no clear catalyst": 304,
+    "no clear catalyst": 305,
     "negative news (long-only pilot)": 25,
     "conviction too low": 17,
     "not a company event": 5,
@@ -9505,11 +9525,11 @@
  },
  "costs": {
   "2026-12-16": {
-   "runs": 82,
-   "llm_calls": 25,
-   "input_tokens": 46463,
-   "output_tokens": 40977,
-   "llm_usd": 0.188513,
+   "runs": 83,
+   "llm_calls": 26,
+   "input_tokens": 46928,
+   "output_tokens": 41047,
+   "llm_usd": 0.189124,
    "infra_usd": 0
   }
  },
@@ -9528,99 +9548,99 @@
   }
  ],
  "account": {
-  "equity": 100124.31,
+  "equity": 100151.75,
   "cash": 63266.85,
-  "positions_value": 36857.46,
+  "positions_value": 36884.9,
   "last_equity": 100000,
-  "updated_at": "2026-12-16T20:18:51.314Z"
+  "updated_at": "2026-12-16T20:22:57.407Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 327.01,
-   "value": 4905.15,
-   "pnl": 37.35,
-   "pnl_pct": 0.77,
+   "price": 327.295,
+   "value": 4909.425,
+   "pnl": 41.625,
+   "pnl_pct": 0.86,
    "pct_of_portfolio": 4.9
   },
   {
    "symbol": "ABM",
    "qty": 96,
    "avg_entry": 52.87,
-   "price": 52.5191,
-   "value": 5041.8336,
-   "pnl": -33.6864,
-   "pnl_pct": -0.66,
+   "price": 52.62,
+   "value": 5051.52,
+   "pnl": -24,
+   "pnl_pct": -0.47,
    "pct_of_portfolio": 5.04
   },
   {
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 443.16,
-   "value": 3988.44,
-   "pnl": 56.97,
-   "pnl_pct": 1.45,
-   "pct_of_portfolio": 3.98
+   "price": 443.62,
+   "value": 3992.58,
+   "pnl": 61.11,
+   "pnl_pct": 1.55,
+   "pct_of_portfolio": 3.99
   },
   {
    "symbol": "CRTO",
    "qty": 213,
    "avg_entry": 26.4,
-   "price": 26.475,
-   "value": 5639.175,
-   "pnl": 15.975,
-   "pnl_pct": 0.28,
+   "price": 26.485,
+   "value": 5641.305,
+   "pnl": 18.105,
+   "pnl_pct": 0.32,
    "pct_of_portfolio": 5.63
   },
   {
    "symbol": "FLG",
    "qty": 463,
    "avg_entry": 9.21,
-   "price": 9.235,
-   "value": 4275.805,
-   "pnl": 11.575,
-   "pnl_pct": 0.27,
-   "pct_of_portfolio": 4.27
+   "price": 9.225,
+   "value": 4271.175,
+   "pnl": 6.945,
+   "pnl_pct": 0.16,
+   "pct_of_portfolio": 4.26
   },
   {
    "symbol": "GILD",
    "qty": 28,
    "avg_entry": 155.54,
-   "price": 155.29,
-   "value": 4348.12,
-   "pnl": -7,
-   "pnl_pct": -0.16,
+   "price": 155.28,
+   "value": 4347.84,
+   "pnl": -7.28,
+   "pnl_pct": -0.17,
    "pct_of_portfolio": 4.34
   },
   {
    "symbol": "QBTS",
    "qty": 497,
    "avg_entry": 8.81,
-   "price": 8.832,
-   "value": 4389.504,
-   "pnl": 10.934,
-   "pnl_pct": 0.25,
-   "pct_of_portfolio": 4.38
+   "price": 8.84,
+   "value": 4393.48,
+   "pnl": 14.91,
+   "pnl_pct": 0.34,
+   "pct_of_portfolio": 4.39
   },
   {
    "symbol": "UBER",
    "qty": 74,
    "avg_entry": 57.26,
-   "price": 57.695,
-   "value": 4269.43,
-   "pnl": 32.19,
-   "pnl_pct": 0.76,
-   "pct_of_portfolio": 4.26
+   "price": 57.805,
+   "value": 4277.57,
+   "pnl": 40.33,
+   "pnl_pct": 0.95,
+   "pct_of_portfolio": 4.27
   }
  ],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-17T09:30:00-05:00",
   "next_close": "2026-12-16T16:00:00-05:00",
-  "checked_at": "2026-12-16T20:18:51.314Z"
+  "checked_at": "2026-12-16T20:22:57.407Z"
  },
  "calendar": [
   "2026-12-02",
@@ -9654,33 +9674,33 @@
   "prnewswire": {
    "ok": true,
    "count": 2,
-   "checked_at": "2026-12-16T20:18:38.562Z"
+   "checked_at": "2026-12-16T20:22:55.212Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T20:18:38.616Z"
+   "checked_at": "2026-12-16T20:22:55.276Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T20:18:38.614Z"
+   "checked_at": "2026-12-16T20:22:55.350Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T20:18:38.562Z"
+   "checked_at": "2026-12-16T20:22:55.248Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T20:18:51.037Z"
+   "checked_at": "2026-12-16T20:22:55.376Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 82,
-  "last_tick": "2026-12-16T20:18:37.269Z",
+  "ticks": 83,
+  "last_tick": "2026-12-16T20:22:53.741Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -9689,7 +9709,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-16T20:18:51.315Z",
+ "updated_at": "2026-12-16T20:22:57.408Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
