@@ -623,10 +623,10 @@
    "entry_date": "2026-12-16",
    "cost": 5075.52,
    "qty_bought": 96,
-   "last_price": 52.77,
-   "unrealized": -9.6,
-   "unrealized_pct": -0.189,
-   "pct_of_portfolio": 5.07,
+   "last_price": 52.66,
+   "unrealized": -20.16,
+   "unrealized_pct": -0.397,
+   "pct_of_portfolio": 5.06,
    "sessions_held": 1
   },
   {
@@ -667,10 +667,10 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 325.005,
-   "unrealized": 7.28,
-   "unrealized_pct": 0.149,
-   "pct_of_portfolio": 4.88,
+   "last_price": 324.62,
+   "unrealized": 1.5,
+   "unrealized_pct": 0.031,
+   "pct_of_portfolio": 4.87,
    "sessions_held": 1
   },
   {
@@ -711,9 +711,9 @@
    "entry_date": "2026-12-16",
    "cost": 4355.12,
    "qty_bought": 28,
-   "last_price": 155.665,
-   "unrealized": 3.5,
-   "unrealized_pct": 0.08,
+   "last_price": 155.555,
+   "unrealized": 0.42,
+   "unrealized_pct": 0.01,
    "pct_of_portfolio": 4.36,
    "sessions_held": 1
   },
@@ -762,9 +762,9 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 436.855,
-   "unrealized": 0.23,
-   "unrealized_pct": 0.006,
+   "last_price": 436.13,
+   "unrealized": -6.3,
+   "unrealized_pct": -0.16,
    "pct_of_portfolio": 3.93,
    "sessions_held": 1
   },
@@ -2394,6 +2394,28 @@
    "action": "enter",
    "trade_id": "tr_mxqcr9izqine",
    "reason": "AppLovin's binding all-cash buyout offer at $27.50 per share represents a clear, high-impact acquisition catalyst likely to cause the stock to trade up toward the offer price immediately."
+  },
+  {
+   "t": "2026-12-16T16:52:44.451Z",
+   "symbol": "COOT",
+   "headline": "Australian Oilseeds Holdings Limited Announces 80-for-1 Share Consolidation Effective December 18, 2026",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422954/0/en/australian-oilseeds-holdings-limited-announces-80-for-1-share-consolidation-effective-december-18-2026.html",
+   "published_at": "2026-12-16T16:50:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A reverse share split is generally a non-fundamental structural change primarily executed to maintain listing compliance and typically does not provide a reliable short-term catalyst."
+  },
+  {
+   "t": "2026-12-16T16:52:44.452Z",
+   "symbol": "CTSH",
+   "headline": "Cognizant lanceert AI-ondersteunde Mortgage Utility voor Europese financiële instellingen",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/cognizant-lanceert-ai-ondersteunde-mortgage-utility-voor-europese-financiele-instellingen-302969564.html",
+   "published_at": "2026-12-16T16:48:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "The launch of a mortgage utility service following a previously disclosed acquisition is an incremental business update that is unlikely to meaningfully move CTSH's stock over the next 1-2 sessions."
   }
  ],
  "seen": {
@@ -2688,7 +2710,9 @@
   "bz:145641756": 1797438946017,
   "bz:145641755": 1797438946017,
   "bz:145641754": 1797438946017,
-  "bz:145641753": 1797438946017
+  "bz:145641753": 1797438946017,
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/16/3422954/0/en/australian-oilseeds-holdings-limited-announces-80-for-1-share-consolidation-effective-december-18-2026.html": 1797439962000,
+  "prnewswire:https://www.prnewswire.com/news-releases/cognizant-lanceert-ai-ondersteunde-mortgage-utility-voor-europese-financiele-instellingen-302969564.html": 1797439962000
  },
  "recent": {
   "CFFI": [
@@ -4822,20 +4846,36 @@
     "url": "https://www.prnewswire.com/news-releases/bank-of-america-and-shell-deliver-more-savings-at-the-pump-302969289.html",
     "t": "2026-12-16T16:31:35Z"
    }
+  ],
+  "COOT": [
+   {
+    "source": "globenewswire",
+    "headline": "Australian Oilseeds Holdings Limited Announces 80-for-1 Share Consolidation Effective December 18, 2026",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422954/0/en/australian-oilseeds-holdings-limited-announces-80-for-1-share-consolidation-effective-december-18-2026.html",
+    "t": "2026-12-16T16:50:00.000Z"
+   }
+  ],
+  "CTSH": [
+   {
+    "source": "prnewswire",
+    "headline": "Cognizant lanceert AI-ondersteunde Mortgage Utility voor Europese financiële instellingen",
+    "url": "https://www.prnewswire.com/news-releases/cognizant-lanceert-ai-ondersteunde-mortgage-utility-voor-europese-financiele-instellingen-302969564.html",
+    "t": "2026-12-16T16:48:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1287,
-  "news_since": "2026-12-16T16:48:38.176Z"
+  "news_since": "2026-12-16T16:52:44.496Z"
  },
  "days": {
   "2026-12-16": {
-   "news_read": 292,
-   "screened": 190,
+   "news_read": 294,
+   "screened": 192,
    "entered": 5,
    "exited": 0,
    "skipped": {
-    "no clear catalyst": 151,
+    "no clear catalyst": 153,
     "negative news (long-only pilot)": 14,
     "conviction too low": 12,
     "not a company event": 2,
@@ -4849,11 +4889,11 @@
  },
  "costs": {
   "2026-12-16": {
-   "runs": 24,
-   "llm_calls": 6,
-   "input_tokens": 17310,
-   "output_tokens": 24876,
-   "llm_usd": 0.106268,
+   "runs": 25,
+   "llm_calls": 7,
+   "input_tokens": 17924,
+   "output_tokens": 25038,
+   "llm_usd": 0.107336,
    "infra_usd": 0
   }
  },
@@ -4872,41 +4912,41 @@
   }
  ],
  "account": {
-  "equity": 99993.95,
+  "equity": 99968.01,
   "cash": 76146.89,
-  "positions_value": 23847.05,
+  "positions_value": 23821.12,
   "last_equity": 100000,
-  "updated_at": "2026-12-16T16:48:38.344Z"
+  "updated_at": "2026-12-16T16:52:44.643Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 325.005,
-   "value": 4875.075,
-   "pnl": 7.275,
-   "pnl_pct": 0.15,
-   "pct_of_portfolio": 4.88
+   "price": 324.62,
+   "value": 4869.3,
+   "pnl": 1.5,
+   "pnl_pct": 0.03,
+   "pct_of_portfolio": 4.87
   },
   {
    "symbol": "ABM",
    "qty": 96,
    "avg_entry": 52.87,
-   "price": 52.77,
-   "value": 5065.92,
-   "pnl": -9.6,
-   "pnl_pct": -0.19,
-   "pct_of_portfolio": 5.07
+   "price": 52.66,
+   "value": 5055.36,
+   "pnl": -20.16,
+   "pnl_pct": -0.4,
+   "pct_of_portfolio": 5.06
   },
   {
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 436.855,
-   "value": 3931.695,
-   "pnl": 0.225,
-   "pnl_pct": 0.01,
+   "price": 436.13,
+   "value": 3925.17,
+   "pnl": -6.3,
+   "pnl_pct": -0.16,
    "pct_of_portfolio": 3.93
   },
   {
@@ -4923,10 +4963,10 @@
    "symbol": "GILD",
    "qty": 28,
    "avg_entry": 155.54,
-   "price": 155.665,
-   "value": 4358.62,
-   "pnl": 3.5,
-   "pnl_pct": 0.08,
+   "price": 155.555,
+   "value": 4355.54,
+   "pnl": 0.42,
+   "pnl_pct": 0.01,
    "pct_of_portfolio": 4.36
   }
  ],
@@ -4934,7 +4974,7 @@
   "is_open": true,
   "next_open": "2026-12-17T09:30:00-05:00",
   "next_close": "2026-12-16T16:00:00-05:00",
-  "checked_at": "2026-12-16T16:48:38.344Z"
+  "checked_at": "2026-12-16T16:52:44.643Z"
  },
  "calendar": [
   "2026-12-02",
@@ -4967,34 +5007,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-16T16:48:30.819Z"
+   "count": 1,
+   "checked_at": "2026-12-16T16:52:41.627Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T16:48:30.790Z"
+   "checked_at": "2026-12-16T16:52:41.693Z"
   },
   "globenewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-16T16:48:30.784Z"
+   "count": 1,
+   "checked_at": "2026-12-16T16:52:41.689Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T16:48:30.817Z"
+   "checked_at": "2026-12-16T16:52:41.733Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T16:48:38.046Z"
+   "checked_at": "2026-12-16T16:52:42.000Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 24,
-  "last_tick": "2026-12-16T16:48:29.160Z",
+  "ticks": 25,
+  "last_tick": "2026-12-16T16:52:40.161Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -5003,7 +5043,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-16T16:48:38.345Z",
+ "updated_at": "2026-12-16T16:52:44.645Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
