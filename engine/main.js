@@ -113,7 +113,11 @@ export async function tick(overrides = {}) {
     syncPositions({ cfg, state, positions, account });
     const sess = sessionInfo(state, cfg, clock);
 
-    if (sess.open) {
+    if (sess.open && sess.minutesSinceOpen < cfg.screen.no_entry_first_min) {
+      // First minutes of the session: prices are erratic. Only manage existing positions now;
+      // the news is read at the next check so that nothing from overnight is lost.
+      await runExits(ctx, sess, new Map());
+    } else if (sess.open) {
       const d = day(state, sess.date);
       const sinceBase = state.cursors.news_since ? new Date(state.cursors.news_since) : new Date(now().getTime() - 18 * 3600e3);
       const since = new Date(Math.max(sinceBase.getTime() - 3 * 60e3, now().getTime() - 18 * 3600e3)).toISOString();
