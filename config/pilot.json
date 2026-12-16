@@ -1,0 +1,80 @@
+{
+  "pilot": {
+    "name": "Anchorline Capital news-driven pilot",
+    "start_date": "2026-12-14",
+    "end_date": "2026-12-18",
+    "start_equity": 100000,
+    "target_completed_trades": 20
+  },
+  "people": {
+    "authorised_sender": "squad_1@pg27.mesaschool.co",
+    "report_recipient": "squad_1@pg27.mesaschool.co"
+  },
+  "rules": {
+    "max_position_pct": 10,
+    "max_hold_days": 3,
+    "target_hold_days": 2,
+    "min_cash_pct": 10,
+    "max_open_positions": 14,
+    "max_new_positions_per_day": 8,
+    "base_position_pct": 4,
+    "stop_loss_pct": 2.5,
+    "take_profit_pct": 4,
+    "min_price": 5,
+    "max_price": 2000,
+    "banned_symbols": [],
+    "allowed_symbols": null,
+    "trading_halted": false,
+    "liquidate_all": false
+  },
+  "screen": {
+    "min_score": 0.55,
+    "mute_source_below_trust": 0.2,
+    "max_news_age_min": 120,
+    "open_grace_min": 45,
+    "no_entry_first_min": 5,
+    "no_entry_last_min": 30,
+    "no_entry_last_min_final_day": 90,
+    "flatten_before_close_min": 20,
+    "hold_exit_before_close_min": 25,
+    "min_day_change_pct": -1.5,
+    "max_day_change_pct": 15,
+    "max_spread_pct": 0.8,
+    "min_prev_iex_dollar_volume": 300000
+  },
+  "sources": {
+    "benzinga_newsdesk": { "label": "Benzinga Newsdesk (via Alpaca news API)", "kind": "newswire", "initial_trust": 0.6 },
+    "benzinga_staff": { "label": "Benzinga staff reporting (via Alpaca news API)", "kind": "newswire", "initial_trust": 0.55 },
+    "benzinga_insights": { "label": "Benzinga Insights automated notes (via Alpaca news API)", "kind": "newswire", "initial_trust": 0.45 },
+    "globenewswire": { "label": "GlobeNewswire company press releases", "kind": "press_release", "initial_trust": 0.5 },
+    "prnewswire": { "label": "PR Newswire company press releases", "kind": "press_release", "initial_trust": 0.5 },
+    "sec_edgar_8k": { "label": "SEC EDGAR 8-K filings", "kind": "regulator_filing", "initial_trust": 0.7 },
+    "federal_reserve": { "label": "Federal Reserve press releases", "kind": "economic", "initial_trust": 0.7 }
+  },
+  "feeds": {
+    "globenewswire": "https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies",
+    "prnewswire": "https://www.prnewswire.com/rss/news-releases-list.rss",
+    "sec_edgar_8k": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=8-K&company=&dateb=&owner=include&count=100&output=atom",
+    "sec_tickers": "https://www.sec.gov/files/company_tickers.json",
+    "federal_reserve": "https://www.federalreserve.gov/feeds/press_all.xml"
+  },
+  "learning": {
+    "rate": 0.12,
+    "corroborator_weight": 0.5,
+    "min_trust": 0.05,
+    "max_trust": 0.95
+  },
+  "llm": {
+    "model": "claude-haiku-5-5",
+    "fallback_models": ["claude-sonnet-5-5", "claude-haiku-4-5"],
+    "price_per_mtok": {
+      "claude-haiku-5-5": { "in": 0.1, "out": 0.5 },
+      "claude-sonnet-5-5": { "in": 2, "out": 10 },
+      "claude-haiku-4-5": { "in": 1, "out": 5 }
+    },
+    "default_price_per_mtok": { "in": 2, "out": 10 }
+  },
+  "report": {
+    "send_minutes_before_open": 90
+  }
+}

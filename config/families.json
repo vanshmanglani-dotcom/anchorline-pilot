@@ -1,0 +1,20 @@
+{
+  "note": "The pilot brief does not say how the $100,000 practice portfolio is split across the 14 families, so an assumed split is used here. Each family's value moves in proportion to the whole portfolio.",
+  "representative": "F07",
+  "families": [
+    { "id": "F01", "name": "Family 01", "contribution": 12000 },
+    { "id": "F02", "name": "Family 02", "contribution": 10000 },
+    { "id": "F03", "name": "Family 03", "contribution": 9500 },
+    { "id": "F04", "name": "Family 04", "contribution": 9000 },
+    { "id": "F05", "name": "Family 05", "contribution": 8500 },
+    { "id": "F06", "name": "Family 06", "contribution": 8000 },
+    { "id": "F07", "name": "Family 07", "contribution": 7500 },
+    { "id": "F08", "name": "Family 08", "contribution": 7000 },
+    { "id": "F09", "name": "Family 09", "contribution": 6500 },
+    { "id": "F10", "name": "Family 10", "contribution": 6000 },
+    { "id": "F11", "name": "Family 11", "contribution": 5000 },
+    { "id": "F12", "name": "Family 12", "contribution": 4500 },
+    { "id": "F13", "name": "Family 13", "contribution": 3500 },
+    { "id": "F14", "name": "Family 14", "contribution": 3000 }
+  ]
+}
