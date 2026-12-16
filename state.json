@@ -887,10 +887,10 @@
    "entry_date": "2026-12-16",
    "cost": 5075.52,
    "qty_bought": 96,
-   "last_price": 53.55,
-   "unrealized": 65.28,
-   "unrealized_pct": 1.286,
-   "pct_of_portfolio": 5.13,
+   "last_price": 53.43,
+   "unrealized": 53.76,
+   "unrealized_pct": 1.059,
+   "pct_of_portfolio": 5.12,
    "sessions_held": 1
   },
   {
@@ -931,9 +931,9 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 327.14,
-   "unrealized": 39.3,
-   "unrealized_pct": 0.807,
+   "last_price": 327.1,
+   "unrealized": 38.7,
+   "unrealized_pct": 0.795,
    "pct_of_portfolio": 4.9,
    "sessions_held": 1
   },
@@ -975,10 +975,10 @@
    "entry_date": "2026-12-16",
    "cost": 4355.12,
    "qty_bought": 28,
-   "last_price": 155.19,
-   "unrealized": -9.8,
-   "unrealized_pct": -0.225,
-   "pct_of_portfolio": 4.34,
+   "last_price": 154.8,
+   "unrealized": -20.72,
+   "unrealized_pct": -0.476,
+   "pct_of_portfolio": 4.33,
    "sessions_held": 1
   },
   {
@@ -1026,9 +1026,9 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 445.33,
-   "unrealized": 76.5,
-   "unrealized_pct": 1.946,
+   "last_price": 444.96,
+   "unrealized": 73.17,
+   "unrealized_pct": 1.861,
    "pct_of_portfolio": 4,
    "sessions_held": 1
   },
@@ -1134,10 +1134,10 @@
    "entry_date": "2026-12-16",
    "cost": 4378.57,
    "qty_bought": 497,
-   "last_price": 8.801,
-   "unrealized": -4.47,
-   "unrealized_pct": -0.102,
-   "pct_of_portfolio": 4.37,
+   "last_price": 8.835,
+   "unrealized": 12.43,
+   "unrealized_pct": 0.284,
+   "pct_of_portfolio": 4.38,
    "sessions_held": 1
   },
   {
@@ -1178,10 +1178,10 @@
    "entry_date": "2026-12-16",
    "cost": 4264.23,
    "qty_bought": 463,
-   "last_price": 9.225,
-   "unrealized": 6.94,
-   "unrealized_pct": 0.163,
-   "pct_of_portfolio": 4.26,
+   "last_price": 9.235,
+   "unrealized": 11.57,
+   "unrealized_pct": 0.271,
+   "pct_of_portfolio": 4.27,
    "sessions_held": 1
   },
   {
@@ -1222,9 +1222,9 @@
    "entry_date": "2026-12-16",
    "cost": 4237.24,
    "qty_bought": 74,
-   "last_price": 57.465,
-   "unrealized": 15.17,
-   "unrealized_pct": 0.358,
+   "last_price": 57.415,
+   "unrealized": 11.47,
+   "unrealized_pct": 0.271,
    "pct_of_portfolio": 4.24,
    "sessions_held": 1
   }
@@ -4700,6 +4700,17 @@
    "action": "skip",
    "bucket": "no clear catalyst",
    "reason": "Initial customer results for a software platform constitute a routine promotional press release rather than a financially material catalyst."
+  },
+  {
+   "t": "2026-12-16T19:32:33.273Z",
+   "symbol": "MELI",
+   "headline": "Jefferies Maintains Buy Rating on MercadoLibre",
+   "source": "pub:moomoo.com",
+   "url": "https://www.moomoo.com/news/post/1007761434/jefferies-maintains-mercadolibre-melius-with-buy-rating",
+   "published_at": "2026-12-16T19:31:29Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A maintained buy rating without a significant price target revision or upgrade is routine and unlikely to materially move the stock."
   }
  ],
  "seen": {
@@ -5245,7 +5256,8 @@
   "bz:145817398": 1797448010751,
   "sec:urn:tag:sec.gov,2008:accession-number=0000714562-26-000074": 1797448310847,
   "prnewswire:https://www.prnewswire.com/news-releases/medlines-mpower-demonstrates-measurable-impact-across-healthcare-supply-chains-302969743.html": 1797448814360,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-079551": 1797449307351
+  "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-079551": 1797449307351,
+  "bz:145856011": 1797449551196
  },
  "recent": {
   "CFFI": [
@@ -9207,20 +9219,28 @@
     "url": "https://www.sec.gov/Archives/edgar/data/819793/000162828026079551/0001628280-26-079551-index.htm",
     "t": "2026-12-16T19:26:06.000Z"
    }
+  ],
+  "MELI": [
+   {
+    "source": "pub:moomoo.com",
+    "headline": "Jefferies Maintains Buy Rating on MercadoLibre",
+    "url": "https://www.moomoo.com/news/post/1007761434/jefferies-maintains-mercadolibre-melius-with-buy-rating",
+    "t": "2026-12-16T19:31:29Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1287,
-  "news_since": "2026-12-16T19:28:27.365Z"
+  "news_since": "2026-12-16T19:32:33.317Z"
  },
  "days": {
   "2026-12-16": {
-   "news_read": 543,
-   "screened": 418,
+   "news_read": 544,
+   "screened": 419,
    "entered": 8,
    "exited": 0,
    "skipped": {
-    "no clear catalyst": 296,
+    "no clear catalyst": 297,
     "negative news (long-only pilot)": 24,
     "conviction too low": 17,
     "not a company event": 2,
@@ -9238,11 +9258,11 @@
  },
  "costs": {
   "2026-12-16": {
-   "runs": 68,
-   "llm_calls": 20,
-   "input_tokens": 43564,
-   "output_tokens": 40102,
-   "llm_usd": 0.183057,
+   "runs": 69,
+   "llm_calls": 21,
+   "input_tokens": 43968,
+   "output_tokens": 40175,
+   "llm_usd": 0.183634,
    "infra_usd": 0
   }
  },
@@ -9261,41 +9281,41 @@
   }
  ],
  "account": {
-  "equity": 100208.09,
+  "equity": 100199.55,
   "cash": 63266.85,
-  "positions_value": 36941.24,
+  "positions_value": 36932.7,
   "last_equity": 100000,
-  "updated_at": "2026-12-16T19:28:27.378Z"
+  "updated_at": "2026-12-16T19:32:33.331Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 327.14,
-   "value": 4907.1,
-   "pnl": 39.3,
-   "pnl_pct": 0.81,
+   "price": 327.1,
+   "value": 4906.5,
+   "pnl": 38.7,
+   "pnl_pct": 0.8,
    "pct_of_portfolio": 4.9
   },
   {
    "symbol": "ABM",
    "qty": 96,
    "avg_entry": 52.87,
-   "price": 53.55,
-   "value": 5140.8,
-   "pnl": 65.28,
-   "pnl_pct": 1.29,
-   "pct_of_portfolio": 5.13
+   "price": 53.43,
+   "value": 5129.28,
+   "pnl": 53.76,
+   "pnl_pct": 1.06,
+   "pct_of_portfolio": 5.12
   },
   {
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 445.33,
-   "value": 4007.97,
-   "pnl": 76.5,
-   "pnl_pct": 1.95,
+   "price": 444.96,
+   "value": 4004.64,
+   "pnl": 73.17,
+   "pnl_pct": 1.86,
    "pct_of_portfolio": 4
   },
   {
@@ -9312,40 +9332,40 @@
    "symbol": "FLG",
    "qty": 463,
    "avg_entry": 9.21,
-   "price": 9.225,
-   "value": 4271.175,
-   "pnl": 6.945,
-   "pnl_pct": 0.16,
-   "pct_of_portfolio": 4.26
+   "price": 9.235,
+   "value": 4275.805,
+   "pnl": 11.575,
+   "pnl_pct": 0.27,
+   "pct_of_portfolio": 4.27
   },
   {
    "symbol": "GILD",
    "qty": 28,
    "avg_entry": 155.54,
-   "price": 155.19,
-   "value": 4345.32,
-   "pnl": -9.8,
-   "pnl_pct": -0.22,
-   "pct_of_portfolio": 4.34
+   "price": 154.8,
+   "value": 4334.4,
+   "pnl": -20.72,
+   "pnl_pct": -0.48,
+   "pct_of_portfolio": 4.33
   },
   {
    "symbol": "QBTS",
    "qty": 497,
    "avg_entry": 8.81,
-   "price": 8.801,
-   "value": 4374.097,
-   "pnl": -4.473,
-   "pnl_pct": -0.1,
-   "pct_of_portfolio": 4.37
+   "price": 8.835,
+   "value": 4390.995,
+   "pnl": 12.425,
+   "pnl_pct": 0.28,
+   "pct_of_portfolio": 4.38
   },
   {
    "symbol": "UBER",
    "qty": 74,
    "avg_entry": 57.26,
-   "price": 57.465,
-   "value": 4252.41,
-   "pnl": 15.17,
-   "pnl_pct": 0.36,
+   "price": 57.415,
+   "value": 4248.71,
+   "pnl": 11.47,
+   "pnl_pct": 0.27,
    "pct_of_portfolio": 4.24
   }
  ],
@@ -9353,7 +9373,7 @@
   "is_open": true,
   "next_open": "2026-12-17T09:30:00-05:00",
   "next_close": "2026-12-16T16:00:00-05:00",
-  "checked_at": "2026-12-16T19:28:27.378Z"
+  "checked_at": "2026-12-16T19:32:33.331Z"
  },
  "calendar": [
   "2026-12-02",
@@ -9387,33 +9407,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T19:28:25.191Z"
+   "checked_at": "2026-12-16T19:32:30.780Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T19:28:25.220Z"
+   "checked_at": "2026-12-16T19:32:30.866Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T19:28:25.296Z"
+   "checked_at": "2026-12-16T19:32:30.870Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-16T19:28:25.175Z"
+   "count": 1,
+   "checked_at": "2026-12-16T19:32:30.777Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-16T19:28:27.351Z"
+   "checked_at": "2026-12-16T19:32:31.196Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 68,
-  "last_tick": "2026-12-16T19:28:23.815Z",
+  "ticks": 69,
+  "last_tick": "2026-12-16T19:32:29.416Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -9422,7 +9442,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-16T19:28:27.380Z",
+ "updated_at": "2026-12-16T19:32:33.333Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
