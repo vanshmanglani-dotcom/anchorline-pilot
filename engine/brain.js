@@ -1,12 +1,16 @@
 // Judgement: reading news and reading Karthik's emails.
-// Uses Claude when ANTHROPIC_API_KEY is set; otherwise a transparent keyword
+// Uses Claude (ANTHROPIC_API_KEY) or Gemini (GEMINI_API_KEY) when a key is set; otherwise a transparent keyword
 // rulebook so the system still runs on its own.
 import { http, log, nyDate, round } from './util.js';
 
 export function createLLM(cfg, state, env = process.env) {
-  const key = (env.ANTHROPIC_API_KEY || '').trim();
-  const models = [env.LLM_MODEL, state.health?.model, cfg.llm.model, ...(cfg.llm.fallback_models || [])].filter(Boolean);
-  const order = [...new Set(models)];
+  const claudeKey = (env.ANTHROPIC_API_KEY || '').trim();
+  const geminiKey = (env.GEMINI_API_KEY || '').trim();
+  const provider = claudeKey ? 'claude' : geminiKey ? 'gemini' : null;
+  const name = provider === 'claude' ? 'Claude' : provider === 'gemini' ? 'Gemini' : null;
+  const pc = provider ? cfg.llm[provider] : null;
+  const remembered = state.health?.model_provider === provider ? state.health.model : null;
+  const order = [...new Set([env.LLM_MODEL, remembered, pc?.model, ...(pc?.fallback_models || [])].filter(Boolean))];
 
   function addCost(model, usage) {
     const day = nyDate();
@@ -20,33 +24,57 @@ export function createLLM(cfg, state, env = process.env) {
     c.llm_usd = round(c.llm_usd + (inTok * p.in + outTok * p.out) / 1e6, 6);
   }
 
-  async function call({ system, user, maxTokens = 2500 }) {
-    if (!key) return null;
+  async function askClaude(model, { system, user, maxTokens }) {
+    const res = await http('https://api.anthropic.com/v1/messages', {
+      method: 'POST', timeoutMs: 60000, retries: 1,
+      headers: { 'x-api-key': claudeKey, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
+      body: { model, max_tokens: maxTokens, system, messages: [{ role: 'user', content: user }] },
+    });
+    return { text: (res.content || []).filter((b) => b.type === 'text').map((b) => b.text).join(''), usage: res.usage };
+  }
+
+  async function askGemini(model, { system, user, maxTokens }) {
+    const res = await http(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, {
+      method: 'POST', timeoutMs: 90000, retries: 1,
+      headers: { 'x-goog-api-key': geminiKey, 'content-type': 'application/json' },
+      body: {
+        systemInstruction: { parts: [{ text: system }] },
+        contents: [{ role: 'user', parts: [{ text: user }] }],
+        // Generous ceiling: on Gemini the model's own reasoning counts against the output limit.
+        generationConfig: { maxOutputTokens: Math.max(maxTokens * 4, 8192), temperature: 0.2, responseMimeType: 'application/json' },
+      },
+    });
+    const parts = res.candidates?.[0]?.content?.parts || [];
+    const u = res.usageMetadata || {};
+    return {
+      text: parts.filter((p) => !p.thought).map((p) => p.text || '').join(''),
+      usage: { input_tokens: u.promptTokenCount || 0, output_tokens: (u.candidatesTokenCount || 0) + (u.thoughtsTokenCount || 0) },
+    };
+  }
+
+  async function call(args) {
+    if (!provider) return null;
     let lastErr;
     for (const model of order) {
       try {
-        const res = await http('https://api.anthropic.com/v1/messages', {
-          method: 'POST', timeoutMs: 60000, retries: 1,
-          headers: { 'x-api-key': key, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
-          body: { model, max_tokens: maxTokens, system, messages: [{ role: 'user', content: user }] },
-        });
-        addCost(model, res.usage);
+        const out = provider === 'claude' ? await askClaude(model, args) : await askGemini(model, args);
+        addCost(model, out.usage);
         state.health.model = model;
-        const text = (res.content || []).filter((b) => b.type === 'text').map((b) => b.text).join('');
-        return text;
+        state.health.model_provider = provider;
+        return out.text;
       } catch (e) {
         lastErr = e;
-        // Unknown model -> try the next one. Anything else -> give up for this tick.
+        // Unknown or retired model -> try the next one. Anything else -> give up for this check.
         if (!(e.status === 404 || (e.status === 400 && /model/i.test(e.body || '')))) break;
       }
     }
-    log('LLM call failed:', String(lastErr?.message || lastErr).slice(0, 200));
-    state.health.warnings.push(`LLM call failed: ${String(lastErr?.message || lastErr).slice(0, 120)}`);
+    log('AI call failed:', String(lastErr?.message || lastErr).slice(0, 200));
+    state.health.warnings.push(`${name} call failed, so the keyword rulebook was used: ${String(lastErr?.message || lastErr).slice(0, 110)}`);
     return null;
   }
 
   async function json(args) {
-    const text = await call(args);
+    const text = await call({ maxTokens: 2500, ...args });
     if (!text) return null;
     const a = text.indexOf('{');
     const b = text.lastIndexOf('}');
@@ -54,7 +82,7 @@ export function createLLM(cfg, state, env = process.env) {
     try { return JSON.parse(text.slice(a, b + 1)); } catch { return null; }
   }
 
-  return { enabled: Boolean(key), json };
+  return { enabled: Boolean(provider), name, provider, json };
 }
 
 // ---------- News screening ----------
@@ -107,10 +135,10 @@ Reply with JSON only, in this shape:
 
 export async function screenNews(llm, items, conditions) {
   const out = new Map();
-  if (!items.length) return { verdicts: out, mode: llm.enabled ? 'claude' : 'rules' };
+  if (!items.length) return { verdicts: out, mode: llm.enabled ? llm.name : 'rules' };
   let usedLLM = false;
   if (llm.enabled) {
-    // Up to 120 items a check go to Claude (4 batches); any overflow falls back to the rulebook.
+    // Up to 120 items a check go to the AI model (4 batches); any overflow falls back to the rulebook.
     for (let start = 0; start < items.length && start < 120; start += 30) {
       const batch = items.slice(start, start + 30);
       const payload = {
@@ -135,7 +163,7 @@ export async function screenNews(llm, items, conditions) {
           thesis: String(v.thesis || '').slice(0, 300),
           allowed: v.allowed !== false,
           blocked_reason: String(v.blocked_reason || '').slice(0, 200),
-          judged_by: 'claude',
+          judged_by: llm.name,
         });
       }
     }
@@ -145,7 +173,7 @@ export async function screenNews(llm, items, conditions) {
     const v = ruleScreen(it);
     out.set(it.id, { symbol: it.symbols[0], ...v, allowed: true, blocked_reason: '', judged_by: 'rules' });
   }
-  return { verdicts: out, mode: usedLLM ? 'claude' : 'rules' };
+  return { verdicts: out, mode: usedLLM ? llm.name : 'rules' };
 }
 
 // ---------- Email interpretation ----------
@@ -204,7 +232,7 @@ export async function interpretEmail(llm, { subject, text }, conditions) {
       user: JSON.stringify({ current_conditions: current, email: { subject, body: String(text || '').slice(0, 6000) } }),
       maxTokens: 900,
     });
-    if (res?.type) return { ...res, changes: res.changes || {}, judged_by: 'claude' };
+    if (res?.type) return { ...res, changes: res.changes || {}, judged_by: llm.name };
   }
   return ruleParseEmail(`${subject || ''}. ${text || ''}`);
 }

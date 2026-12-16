@@ -86,7 +86,7 @@ export async function tick(overrides = {}) {
   }
   const mailer = overrides.mailer || await createMailer().catch((e) => { warn(state, `Mail setup failed: ${e.message}`); return { enabled: false }; });
   const llm = overrides.llm || createLLM(cfg, state);
-  state.health.llm = llm.enabled ? 'Claude' : 'keyword rulebook (no AI key set)';
+  state.health.llm = llm.enabled ? llm.name : 'keyword rulebook (no AI key set)';
   if (!mailer.enabled) state.health.mail = 'not configured';
 
   let clock = null; let account = null; let positions = [];
@@ -171,7 +171,7 @@ async function selftest() {
   const cfg = loadConfig();
   const out = {};
   const present = (k) => (process.env[k] ? 'set' : 'MISSING');
-  out.secrets = Object.fromEntries(['ALPACA_KEY_ID', 'ALPACA_SECRET_KEY', 'MAIL_USER', 'MAIL_APP_PASSWORD', 'ANTHROPIC_API_KEY'].map((k) => [k, present(k)]));
+  out.secrets = Object.fromEntries(['ALPACA_KEY_ID', 'ALPACA_SECRET_KEY', 'MAIL_USER', 'MAIL_APP_PASSWORD', 'ANTHROPIC_API_KEY', 'GEMINI_API_KEY'].map((k) => [k, present(k)]));
   let broker = null;
   try {
     broker = createAlpaca();
@@ -192,8 +192,8 @@ async function selftest() {
   try {
     const state = loadState(cfg);
     const llm = createLLM(cfg, state);
-    if (!llm.enabled) out.llm = { ok: false, error: 'ANTHROPIC_API_KEY not set (the keyword rulebook will be used)' };
-    else { const r = await llm.json({ system: 'Reply with JSON only.', user: 'Return {"ok":true}', maxTokens: 20 }); out.llm = { ok: Boolean(r?.ok), model: state.health.model }; }
+    if (!llm.enabled) out.llm = { ok: false, error: 'No ANTHROPIC_API_KEY or GEMINI_API_KEY set (the keyword rulebook will be used)' };
+    else { const r = await llm.json({ system: 'Reply with JSON only.', user: 'Return {"ok":true}', maxTokens: 20 }); out.llm = { ok: Boolean(r?.ok), provider: llm.name, model: state.health.model, note: r?.ok ? undefined : state.health.warnings.slice(-1)[0] }; }
   } catch (e) { out.llm = { ok: false, error: String(e.message).slice(0, 200) }; }
   console.log(JSON.stringify(out, null, 2));
 }

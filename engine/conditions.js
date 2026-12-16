@@ -102,9 +102,9 @@ export async function processInbox({ mailer, llm, cfg, state }) {
     if (read.type === 'refused') {
       record.verdict = 'refused';
       replyText ||= 'I cannot act on this request. The pilot runs only on the paper account, keeps its keys private and records a written reason for every trade.';
-    } else if (read.type === 'condition_change' || Object.keys(read.changes || {}).length || (read.standing_instruction && read.judged_by === 'claude')) {
+    } else if (read.type === 'condition_change' || Object.keys(read.changes || {}).length || (read.standing_instruction && read.judged_by !== 'rules')) {
       const { applied, notes } = applyChanges(state.conditions, read.changes);
-      if (read.standing_instruction && read.judged_by === 'claude') {
+      if (read.standing_instruction && read.judged_by !== 'rules') {
         state.conditions.standing_instructions.push({ text: String(read.standing_instruction).slice(0, 400), since: iso(), email_subject: msg.subject });
         applied.push({ key: 'standing_instruction', label: 'Standing instruction', from: '', to: read.standing_instruction });
       }
