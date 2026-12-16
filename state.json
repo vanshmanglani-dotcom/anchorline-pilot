@@ -902,7 +902,7 @@
    "last_price": 51.76,
    "unrealized": -106.56,
    "unrealized_pct": -2.099,
-   "pct_of_portfolio": 4.96,
+   "pct_of_portfolio": 4.97,
    "sessions_held": 1
   },
   {
@@ -943,9 +943,9 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 326.06,
-   "unrealized": 23.1,
-   "unrealized_pct": 0.475,
+   "last_price": 325.99,
+   "unrealized": 22.05,
+   "unrealized_pct": 0.453,
    "pct_of_portfolio": 4.89,
    "sessions_held": 1
   },
@@ -987,9 +987,9 @@
    "entry_date": "2026-12-16",
    "cost": 4355.12,
    "qty_bought": 28,
-   "last_price": 155.47,
-   "unrealized": -1.96,
-   "unrealized_pct": -0.045,
+   "last_price": 155.37,
+   "unrealized": -4.76,
+   "unrealized_pct": -0.109,
    "pct_of_portfolio": 4.35,
    "sessions_held": 1
   },
@@ -1038,9 +1038,9 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 444.515,
-   "unrealized": 69.17,
-   "unrealized_pct": 1.759,
+   "last_price": 445.08,
+   "unrealized": 74.25,
+   "unrealized_pct": 1.889,
    "pct_of_portfolio": 4,
    "sessions_held": 1
   },
@@ -1146,10 +1146,10 @@
    "entry_date": "2026-12-16",
    "cost": 4378.57,
    "qty_bought": 497,
-   "last_price": 8.825,
-   "unrealized": 7.45,
-   "unrealized_pct": 0.17,
-   "pct_of_portfolio": 4.38,
+   "last_price": 8.795,
+   "unrealized": -7.46,
+   "unrealized_pct": -0.17,
+   "pct_of_portfolio": 4.37,
    "sessions_held": 1
   },
   {
@@ -1190,9 +1190,9 @@
    "entry_date": "2026-12-16",
    "cost": 4264.23,
    "qty_bought": 463,
-   "last_price": 9.215,
-   "unrealized": 2.31,
-   "unrealized_pct": 0.054,
+   "last_price": 9.205,
+   "unrealized": -2.32,
+   "unrealized_pct": -0.054,
    "pct_of_portfolio": 4.26,
    "sessions_held": 1
   },
@@ -1234,9 +1234,9 @@
    "entry_date": "2026-12-16",
    "cost": 4237.24,
    "qty_bought": 74,
-   "last_price": 58.155,
-   "unrealized": 66.23,
-   "unrealized_pct": 1.563,
+   "last_price": 58.1583,
+   "unrealized": 66.47,
+   "unrealized_pct": 1.569,
    "pct_of_portfolio": 4.3,
    "sessions_held": 1
   }
@@ -5431,7 +5431,8 @@
   "prnewswire:https://www.prnewswire.com/news-releases/astc-investigation-robbins-llp-reminds-shareholders-it-is-investigating-the-officers-and-directors-of-astrotech-corporation-for-violations-of-securities-laws-and-breaches-of-fiduciary-duties-302969631.html": 1797452575376,
   "prnewswire:https://www.prnewswire.com/news-releases/investors-of-starfighters-space-inc-should-contact-robbins-llp-for-information-about-our-investigation-into-jfet-302969696.html": 1797452823059,
   "prnewswire:https://www.prnewswire.com/news-releases/investors-of-sweetgreen-inc-should-contact-robbins-llp-for-information-about-our-investigation-into-sg-302969658.html": 1797452823059,
-  "bz:145937336": 1797453313549
+  "bz:145937336": 1797453313549,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-137851": 1797453581396
  },
  "recent": {
   "CFFI": [
@@ -9543,15 +9544,23 @@
     "url": "https://www.marketscreener.com/news/goldman-sachs-downgrades-arcos-dorados-to-neutral-from-buy-7-70-price-target-ce7850dfd08ff626",
     "t": "2026-12-16T20:32:03Z"
    }
+  ],
+  "PRXA": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by PROCACCIANTI HOTEL REIT, INC.: 1.01 Entry into a Material Definitive Agreement; 1.02 Termination of a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant",
+    "url": "https://www.sec.gov/Archives/edgar/data/1692345/000110465926137851/0001104659-26-137851-index.htm",
+    "t": "2026-12-16T20:39:10.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1287,
-  "news_since": "2026-12-16T20:39:19.323Z"
+  "news_since": "2026-12-16T20:39:41.471Z"
  },
  "days": {
   "2026-12-16": {
-   "news_read": 563,
+   "news_read": 564,
    "screened": 434,
    "entered": 8,
    "exited": 0,
@@ -9574,7 +9583,7 @@
  },
  "costs": {
   "2026-12-16": {
-   "runs": 87,
+   "runs": 88,
    "llm_calls": 28,
    "input_tokens": 47927,
    "output_tokens": 41259,
@@ -9597,21 +9606,21 @@
   }
  ],
  "account": {
-  "equity": 100081.05,
+  "equity": 100062.98,
   "cash": 63266.85,
-  "positions_value": 36814.2,
+  "positions_value": 36796.13,
   "last_equity": 100000,
-  "updated_at": "2026-12-16T20:39:19.365Z"
+  "updated_at": "2026-12-16T20:39:41.552Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 326.06,
-   "value": 4890.9,
-   "pnl": 23.1,
-   "pnl_pct": 0.48,
+   "price": 325.99,
+   "value": 4889.85,
+   "pnl": 22.05,
+   "pnl_pct": 0.45,
    "pct_of_portfolio": 4.89
   },
   {
@@ -9622,16 +9631,16 @@
    "value": 4968.96,
    "pnl": -106.56,
    "pnl_pct": -2.1,
-   "pct_of_portfolio": 4.96
+   "pct_of_portfolio": 4.97
   },
   {
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 444.515,
-   "value": 4000.635,
-   "pnl": 69.165,
-   "pnl_pct": 1.76,
+   "price": 445.08,
+   "value": 4005.72,
+   "pnl": 74.25,
+   "pnl_pct": 1.89,
    "pct_of_portfolio": 4
   },
   {
@@ -9648,40 +9657,40 @@
    "symbol": "FLG",
    "qty": 463,
    "avg_entry": 9.21,
-   "price": 9.215,
-   "value": 4266.545,
-   "pnl": 2.315,
-   "pnl_pct": 0.05,
+   "price": 9.205,
+   "value": 4261.915,
+   "pnl": -2.315,
+   "pnl_pct": -0.05,
    "pct_of_portfolio": 4.26
   },
   {
    "symbol": "GILD",
    "qty": 28,
    "avg_entry": 155.54,
-   "price": 155.47,
-   "value": 4353.16,
-   "pnl": -1.96,
-   "pnl_pct": -0.04,
+   "price": 155.37,
+   "value": 4350.36,
+   "pnl": -4.76,
+   "pnl_pct": -0.11,
    "pct_of_portfolio": 4.35
   },
   {
    "symbol": "QBTS",
    "qty": 497,
    "avg_entry": 8.81,
-   "price": 8.825,
-   "value": 4386.025,
-   "pnl": 7.455,
-   "pnl_pct": 0.17,
-   "pct_of_portfolio": 4.38
+   "price": 8.795,
+   "value": 4371.115,
+   "pnl": -7.455,
+   "pnl_pct": -0.17,
+   "pct_of_portfolio": 4.37
   },
   {
    "symbol": "UBER",
    "qty": 74,
    "avg_entry": 57.26,
-   "price": 58.155,
-   "value": 4303.47,
-   "pnl": 66.23,
-   "pnl_pct": 1.56,
+   "price": 58.1583,
+   "value": 4303.7142,
+   "pnl": 66.4742,
+   "pnl_pct": 1.57,
    "pct_of_portfolio": 4.3
   }
  ],
@@ -9689,7 +9698,7 @@
   "is_open": true,
   "next_open": "2026-12-17T09:30:00-05:00",
   "next_close": "2026-12-16T16:00:00-05:00",
-  "checked_at": "2026-12-16T20:39:19.365Z"
+  "checked_at": "2026-12-16T20:39:41.552Z"
  },
  "calendar": [
   "2026-12-02",
@@ -9723,33 +9732,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T20:39:18.930Z"
+   "checked_at": "2026-12-16T20:39:41.152Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T20:39:18.985Z"
+   "checked_at": "2026-12-16T20:39:41.159Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T20:39:18.887Z"
+   "checked_at": "2026-12-16T20:39:41.150Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T20:39:18.865Z"
+   "checked_at": "2026-12-16T20:39:41.230Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-16T20:39:19.277Z"
+   "count": 1,
+   "checked_at": "2026-12-16T20:39:41.396Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 87,
-  "last_tick": "2026-12-16T20:39:17.376Z",
+  "ticks": 88,
+  "last_tick": "2026-12-16T20:39:39.280Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -9758,7 +9767,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-16T20:39:19.367Z",
+ "updated_at": "2026-12-16T20:39:41.553Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
