@@ -203,7 +203,7 @@
  "days": {},
  "costs": {
   "2026-12-16": {
-   "runs": 2,
+   "runs": 3,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -225,12 +225,12 @@
   "warnings": [
    "Alpaca paper keys are not set (ALPACA_KEY_ID / ALPACA_SECRET_KEY)."
   ],
-  "ticks": 2,
-  "last_tick": "2026-12-16T14:50:41.489Z",
+  "ticks": 3,
+  "last_tick": "2026-12-16T14:57:44.293Z",
   "broker": "not configured",
   "broker_ok": false,
   "llm": "keyword rulebook (no AI key set)",
   "mail": "ok"
  },
- "updated_at": "2026-12-16T14:50:42.679Z"
+ "updated_at": "2026-12-16T14:57:45.492Z"
 }
