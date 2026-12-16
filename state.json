@@ -1,0 +1,234 @@
+{
+ "version": 1,
+ "created_at": "2026-12-16T11:38:43.354Z",
+ "pilot": {
+  "name": "Anchorline Capital news-driven pilot",
+  "start_date": "2026-12-14",
+  "end_date": "2026-12-18",
+  "start_equity": 100000,
+  "target_completed_trades": 20
+ },
+ "people": {
+  "authorised_sender": "squad_1@pg27.mesaschool.co",
+  "report_recipient": "squad_1@pg27.mesaschool.co"
+ },
+ "families": {
+  "note": "The pilot brief does not say how the $100,000 practice portfolio is split across the 14 families, so an assumed split is used here. Each family's value moves in proportion to the whole portfolio.",
+  "representative": "F07",
+  "families": [
+   {
+    "id": "F01",
+    "name": "Family 01",
+    "contribution": 12000
+   },
+   {
+    "id": "F02",
+    "name": "Family 02",
+    "contribution": 10000
+   },
+   {
+    "id": "F03",
+    "name": "Family 03",
+    "contribution": 9500
+   },
+   {
+    "id": "F04",
+    "name": "Family 04",
+    "contribution": 9000
+   },
+   {
+    "id": "F05",
+    "name": "Family 05",
+    "contribution": 8500
+   },
+   {
+    "id": "F06",
+    "name": "Family 06",
+    "contribution": 8000
+   },
+   {
+    "id": "F07",
+    "name": "Family 07",
+    "contribution": 7500
+   },
+   {
+    "id": "F08",
+    "name": "Family 08",
+    "contribution": 7000
+   },
+   {
+    "id": "F09",
+    "name": "Family 09",
+    "contribution": 6500
+   },
+   {
+    "id": "F10",
+    "name": "Family 10",
+    "contribution": 6000
+   },
+   {
+    "id": "F11",
+    "name": "Family 11",
+    "contribution": 5000
+   },
+   {
+    "id": "F12",
+    "name": "Family 12",
+    "contribution": 4500
+   },
+   {
+    "id": "F13",
+    "name": "Family 13",
+    "contribution": 3500
+   },
+   {
+    "id": "F14",
+    "name": "Family 14",
+    "contribution": 3000
+   }
+  ]
+ },
+ "conditions": {
+  "max_position_pct": 10,
+  "max_hold_days": 3,
+  "target_hold_days": 2,
+  "min_cash_pct": 10,
+  "max_open_positions": 14,
+  "max_new_positions_per_day": 8,
+  "base_position_pct": 4,
+  "stop_loss_pct": 2.5,
+  "take_profit_pct": 4,
+  "min_price": 5,
+  "max_price": 2000,
+  "banned_symbols": [],
+  "allowed_symbols": null,
+  "trading_halted": false,
+  "liquidate_all": false,
+  "standing_instructions": [],
+  "history": []
+ },
+ "sources": {
+  "benzinga_newsdesk": {
+   "label": "Benzinga Newsdesk (via Alpaca news API)",
+   "kind": "newswire",
+   "initial_trust": 0.6,
+   "trust": 0.6,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
+  },
+  "benzinga_staff": {
+   "label": "Benzinga staff reporting (via Alpaca news API)",
+   "kind": "newswire",
+   "initial_trust": 0.55,
+   "trust": 0.55,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
+  },
+  "benzinga_insights": {
+   "label": "Benzinga Insights automated notes (via Alpaca news API)",
+   "kind": "newswire",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
+  },
+  "globenewswire": {
+   "label": "GlobeNewswire company press releases",
+   "kind": "press_release",
+   "initial_trust": 0.5,
+   "trust": 0.5,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
+  },
+  "prnewswire": {
+   "label": "PR Newswire company press releases",
+   "kind": "press_release",
+   "initial_trust": 0.5,
+   "trust": 0.5,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
+  },
+  "sec_edgar_8k": {
+   "label": "SEC EDGAR 8-K filings",
+   "kind": "regulator_filing",
+   "initial_trust": 0.7,
+   "trust": 0.7,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
+  },
+  "federal_reserve": {
+   "label": "Federal Reserve press releases",
+   "kind": "economic",
+   "initial_trust": 0.7,
+   "trust": 0.7,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
+  }
+ },
+ "trades": [],
+ "decisions": [],
+ "seen": {},
+ "recent": {},
+ "cursors": {},
+ "days": {},
+ "costs": {
+  "2026-12-16": {
+   "runs": 1,
+   "llm_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_usd": 0,
+   "infra_usd": 0
+  }
+ },
+ "emails": [],
+ "reports": [],
+ "account": {},
+ "positions": [],
+ "clock": {},
+ "calendar": [],
+ "macro": {
+  "items": []
+ },
+ "feeds": {},
+ "health": {
+  "warnings": [
+   "Alpaca paper keys are not set (ALPACA_KEY_ID / ALPACA_SECRET_KEY)."
+  ],
+  "ticks": 1,
+  "last_tick": "2026-12-16T11:38:43.355Z",
+  "broker": "not configured",
+  "broker_ok": false,
+  "llm": "keyword rulebook (no AI key set)",
+  "mail": "not configured"
+ },
+ "updated_at": "2026-12-16T11:38:43.377Z"
+}
