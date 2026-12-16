@@ -193,21 +193,3324 @@
    "history": []
   }
  },
- "trades": [],
- "decisions": [],
- "seen": {},
- "recent": {},
- "cursors": {
-  "mail_last_uid": 1287
+ "trades": [
+  {
+   "id": "tr_mxqcfw06zn4t",
+   "symbol": "ABM",
+   "status": "pending_entry",
+   "news": {
+    "id": "bz:145521919",
+    "source": "benzinga_staff",
+    "source_label": "Benzinga staff reporting (via Alpaca news API)",
+    "headline": "ABM Industries Reports Q4 Financial Results, Initiates FY2027 Guidance and Increases Dividend",
+    "summary": "ABM Industries reported fourth-quarter financial results, provided fiscal 2027 earnings and revenue guidance, and announced an 11% increase in its cash dividend.",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/abm-industries-sees-growth-in-fy27;-boosts-dividend-11percent-update-1036843937",
+    "published_at": "2026-12-16T14:32:22Z"
+   },
+   "corroboration": [
+    {
+     "source": "sec_edgar_8k",
+     "source_label": "SEC EDGAR 8-K filings",
+     "headline": "8-K filed by ABM INDUSTRIES INC /DE/: 2.02 Results of Operations and Financial Condition; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
+     "url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/0001193125-26-498453-index.htm"
+    }
+   ],
+   "event_type": "earnings",
+   "thesis": "Full Q4 earnings release with new FY2027 guidance and an 11% dividend increase constitutes a material catalyst.",
+   "judged_by": "Gemini",
+   "conviction": 0.77,
+   "trust_at_entry": 0.55,
+   "score": 0.889,
+   "checks": {
+    "day_change_pct": 0.74,
+    "spread_pct": 28.76,
+    "size_pct": 5.08,
+    "cap_pct": 10,
+    "cash_floor_pct": 10
+   },
+   "reason": "Bought {{FILL}} (about 5.08% of the portfolio). News event: \"ABM Industries Reports Q4 Financial Results, Initiates FY2027 Guidance and Increases Dividend\" from Benzinga staff reporting (via Alpaca news API), published 16 Dec, 08:02 pm IST. Why: Full Q4 earnings release with new FY2027 guidance and an 11% dividend increase constitutes a material catalyst. Also seen in: SEC EDGAR 8-K filings. Checks passed: stock was +0.74% on the day, so the market was confirming the news without having run away; score 0.889 against a bar of 0.55 (event strength 0.77, source trust 0.55); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.",
+   "qty": 96,
+   "est_cost": 5077.44,
+   "entry_submitted_at": "2026-12-16T16:27:24.486Z",
+   "trims": [],
+   "entry_order_id": "2d01a44b-53a1-4b83-b1fc-1e1900cc5512"
+  },
+  {
+   "id": "tr_mxqcfw6468ti",
+   "symbol": "AAPL",
+   "status": "open",
+   "news": {
+    "id": "bz:145610623",
+    "source": "benzinga_staff",
+    "source_label": "Benzinga staff reporting (via Alpaca news API)",
+    "headline": "Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory",
+    "summary": "Apple and Micron Technology have entered into a strategic partnership involving approximately $8.5 billion in commitments to produce advanced memory for Apple's in-house 5G cellular modems in Virginia.",
+    "url": "https://stockhouse.com/news/newswire/2026/12/16/micron-and-apple-sign-deals-for-modem-memory-made-virginia",
+    "published_at": "2026-12-16T16:01:38Z"
+   },
+   "corroboration": [],
+   "event_type": "large contract",
+   "thesis": "The $8.5 billion strategic commitment secures domestic advanced memory supply for Apple's proprietary 5G modems, marking a key milestone in its vertical integration.",
+   "judged_by": "Gemini",
+   "conviction": 0.76,
+   "trust_at_entry": 0.55,
+   "score": 0.798,
+   "checks": {
+    "day_change_pct": -0.95,
+    "spread_pct": 0.03,
+    "size_pct": 4.87,
+    "cap_pct": 10,
+    "cash_floor_pct": 10
+   },
+   "reason": "Bought 15 AAPL shares at $324.52 (about 4.87% of the portfolio). News event: \"Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory\" from Benzinga staff reporting (via Alpaca news API), published 16 Dec, 09:31 pm IST. Why: The $8.5 billion strategic commitment secures domestic advanced memory supply for Apple's proprietary 5G modems, marking a key milestone in its vertical integration. Checks passed: stock was -0.95% on the day, so the market was confirming the news without having run away; score 0.798 against a bar of 0.55 (event strength 0.76, source trust 0.55); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.",
+   "qty": 15,
+   "est_cost": 4868.4,
+   "entry_submitted_at": "2026-12-16T16:27:24.700Z",
+   "trims": [],
+   "entry_order_id": "1c744782-c931-4019-9bca-3049c371e3c7",
+   "entry_price": 324.52,
+   "entry_time": "2026-12-16T16:27:25.190121919Z",
+   "entry_date": "2026-12-16",
+   "cost": 4867.8,
+   "qty_bought": 15,
+   "last_price": 324.48,
+   "unrealized": -0.6,
+   "unrealized_pct": -0.012,
+   "pct_of_portfolio": 4.87,
+   "sessions_held": 1
+  },
+  {
+   "id": "tr_mxqcfw9mp7s7",
+   "symbol": "GILD",
+   "status": "open",
+   "news": {
+    "id": "bz:145610629",
+    "source": "benzinga_staff",
+    "source_label": "Benzinga staff reporting (via Alpaca news API)",
+    "headline": "Gilead Sciences Completes Negotiations with pCPA for HEPCLUDEX® in Canada",
+    "summary": "Gilead Sciences has successfully concluded negotiations with the pan-Canadian Pharmaceutical Alliance (pCPA) regarding public funding for its hepatitis delta treatment, HEPCLUDEX® (bulevirtide).",
+    "url": "https://www.newswire.ca/news-releases/gilead-concludes-pan-canadian-negotiations-for-hepcludex-r-bulevirtide-advancing-public-access-for-canadians-with-hepatitis-delta-815847956.html",
+    "published_at": "2026-12-16T16:01:44Z"
+   },
+   "corroboration": [],
+   "event_type": "pricing_agreement",
+   "thesis": "Public funding agreements in Canada represent positive commercial progress but are financially minor for a large pharma company.",
+   "judged_by": "Gemini",
+   "conviction": 0.57,
+   "trust_at_entry": 0.55,
+   "score": 0.598,
+   "checks": {
+    "day_change_pct": 0.74,
+    "spread_pct": 0.08,
+    "size_pct": 4.35,
+    "cap_pct": 10,
+    "cash_floor_pct": 10
+   },
+   "reason": "Bought 28 GILD shares at $155.54 (about 4.35% of the portfolio). News event: \"Gilead Sciences Completes Negotiations with pCPA for HEPCLUDEX® in Canada\" from Benzinga staff reporting (via Alpaca news API), published 16 Dec, 09:31 pm IST. Why: Public funding agreements in Canada represent positive commercial progress but are financially minor for a large pharma company. Checks passed: stock was +0.74% on the day, so the market was confirming the news without having run away; score 0.598 against a bar of 0.55 (event strength 0.57, source trust 0.55); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.",
+   "qty": 28,
+   "est_cost": 4354.84,
+   "entry_submitted_at": "2026-12-16T16:27:24.826Z",
+   "trims": [],
+   "entry_order_id": "8450dab3-a2ea-4e17-8d0d-2c6bff6cd81b",
+   "entry_price": 155.54,
+   "entry_time": "2026-12-16T16:27:25.811129298Z",
+   "entry_date": "2026-12-16",
+   "cost": 4355.12,
+   "qty_bought": 28,
+   "last_price": 155.53,
+   "unrealized": -0.28,
+   "unrealized_pct": -0.006,
+   "pct_of_portfolio": 4.36,
+   "sessions_held": 1
+  },
+  {
+   "id": "tr_mxqcfwdmr00o",
+   "symbol": "APP",
+   "status": "open",
+   "news": {
+    "id": "bz:145521951",
+    "source": "benzinga_staff",
+    "source_label": "Benzinga staff reporting (via Alpaca news API)",
+    "headline": "Mizuho Initiates Coverage on AppLovin With Outperform Rating",
+    "summary": "Mizuho has initiated coverage on AppLovin Corporation with an 'Outperform' rating and a price target of $550.",
+    "url": "https://www.marketscreener.com/news/mizuho-initiates-applovin-at-outperform-with-550-price-target-ce7850dfd08ef122",
+    "published_at": "2026-12-16T14:32:34Z"
+   },
+   "corroboration": [
+    {
+     "source": "sec_edgar_8k",
+     "source_label": "SEC EDGAR 8-K filings",
+     "headline": "8-K filed by AppLovin Corp: 1.01 Entry into a Material Definitive Agreement; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+     "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/0001193125-26-498548-index.htm"
+    }
+   ],
+   "event_type": "analyst_initiation",
+   "thesis": "New coverage initiation with an Outperform rating provides minor positive sentiment support but is generally not a major standalone catalyst.",
+   "judged_by": "Gemini",
+   "conviction": 0.49,
+   "trust_at_entry": 0.55,
+   "score": 0.594,
+   "checks": {
+    "day_change_pct": 0.89,
+    "spread_pct": 0.38,
+    "size_pct": 3.93,
+    "cap_pct": 10,
+    "cash_floor_pct": 10
+   },
+   "reason": "Bought 9 APP shares at $436.83 (about 3.93% of the portfolio). News event: \"Mizuho Initiates Coverage on AppLovin With Outperform Rating\" from Benzinga staff reporting (via Alpaca news API), published 16 Dec, 08:02 pm IST. Why: New coverage initiation with an Outperform rating provides minor positive sentiment support but is generally not a major standalone catalyst. Also seen in: SEC EDGAR 8-K filings. Checks passed: stock was +0.89% on the day, so the market was confirming the news without having run away; score 0.594 against a bar of 0.55 (event strength 0.49, source trust 0.55); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.",
+   "qty": 9,
+   "est_cost": 3926.97,
+   "entry_submitted_at": "2026-12-16T16:27:24.970Z",
+   "trims": [],
+   "entry_order_id": "df74ddc0-557e-474b-83ea-d70f3366b54b",
+   "entry_price": 436.83,
+   "entry_time": "2026-12-16T16:27:25.446061765Z",
+   "entry_date": "2026-12-16",
+   "cost": 3931.47,
+   "qty_bought": 9,
+   "last_price": 436.52,
+   "unrealized": -2.79,
+   "unrealized_pct": -0.071,
+   "pct_of_portfolio": 3.93,
+   "sessions_held": 1
+  }
+ ],
+ "decisions": [
+  {
+   "t": "2026-12-16T16:27:24.125Z",
+   "symbol": "CAH",
+   "headline": "Baird Adjusts Price Target on Cardinal Health to $306 From $305",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/baird-adjusts-price-target-on-cardinal-health-to-306-from-305-ce7850dcd88cf620",
+   "published_at": "2026-12-16T16:03:17Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A nominal one-dollar price target adjustment is immaterial."
+  },
+  {
+   "t": "2026-12-16T16:27:24.125Z",
+   "symbol": "COR",
+   "headline": "Baird Adjusts Price Target on Cencora to $408 From $405",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/baird-adjusts-price-target-on-cencora-to-408-from-405-ce7850dcd88cf622",
+   "published_at": "2026-12-16T16:02:32Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A minor price target tweak without a rating upgrade is not a market-moving event."
+  },
+  {
+   "t": "2026-12-16T16:27:24.126Z",
+   "symbol": "ESLT",
+   "headline": "Morgan Stanley Maintains Elbit Systems Hold Rating and Raises Price Target",
+   "source": "benzinga_staff",
+   "url": "https://www.moomoo.com/news/post/1007776569/morgan-stanley-maintains-elbit-systems-esltus-with-hold-rating-raises",
+   "published_at": "2026-12-16T16:02:27Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "The analyst maintained a Hold rating, which limits the catalytic impact of the price target increase."
+  },
+  {
+   "t": "2026-12-16T16:27:24.126Z",
+   "symbol": "MCO",
+   "headline": "Moody's Ratings Upgrades First Horizon Corporation's Long-Term Issuer Rating",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/first-horizon-s-long-term-issuer-rating-earns-moody-s-upgrade-ce7850dfde8eff27",
+   "published_at": "2026-12-16T16:02:21Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine credit rating action issued by Moody's on a third-party company has negligible impact on Moody's stock."
+  },
+  {
+   "t": "2026-12-16T16:27:24.126Z",
+   "symbol": "BMY",
+   "headline": "Jefferies Adjusts Price Target on Bristol-Myers Squibb to $80 From $77",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-bristol-myers-squibb-to-80-from-77-ce7850dcd88df027",
+   "published_at": "2026-12-16T16:02:19Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A minor price target bump from $77 to $80 is not a significant catalyst for a large-cap pharma stock."
+  },
+  {
+   "t": "2026-12-16T16:27:24.126Z",
+   "symbol": "META",
+   "headline": "Meta Introduces Scroll Break Reminders and Algorithm Controls for Teens in the US",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/meta-introduces-scroll-break-reminders-algorithm-controls-in-us-for-teens-using-instagram-facebook-ce7850dcd88cf52d",
+   "published_at": "2026-12-16T16:02:13Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine platform safety features do not materially affect Meta's financials or stock price."
+  },
+  {
+   "t": "2026-12-16T16:27:24.126Z",
+   "symbol": "ROST",
+   "headline": "Erste Group Downgrades Ross Stores, Inc. to Hold",
+   "source": "benzinga_staff",
+   "url": "https://www.streetinsider.com/Analyst+Comments//27481027.html",
+   "published_at": "2026-12-16T16:02:12Z",
+   "action": "skip",
+   "bucket": "negative news (long-only pilot)",
+   "reason": "A downgrade to Hold by Erste Group is a minor negative sentiment headwind, but the pilot is long-only."
+  },
+  {
+   "t": "2026-12-16T16:27:24.126Z",
+   "symbol": "MCK",
+   "headline": "Baird Adjusts Price Target on McKesson to $1,228 From $1,225",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/baird-adjusts-price-target-on-mckesson-to-1-228-from-1-225-ce7850dcd88cf524",
+   "published_at": "2026-12-16T16:02:09Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A three-dollar price target change on a stock trading above $1,200 is negligible."
+  },
+  {
+   "t": "2026-12-16T16:27:24.126Z",
+   "symbol": "RCL",
+   "headline": "Royal Caribbean Group Announces New Celebrity Cruises 'Nirvana Series' Ship Class",
+   "source": "benzinga_staff",
+   "url": "https://www.prnewswire.com/news-releases/following-the-award-winning-edge-series-celebrity-cruises-unveils-nirvana-its-most-revolutionary-ship-class-yet-302969247.html",
+   "published_at": "2026-12-16T16:02:05Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Standard long-term fleet expansion and shipbuilding contract does not create an immediate short-term trading catalyst."
+  },
+  {
+   "t": "2026-12-16T16:27:24.126Z",
+   "symbol": "MFC",
+   "headline": "Manulife John Hancock Investments Launches Disciplined Value Mid Cap Select ETF",
+   "source": "benzinga_staff",
+   "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/banking-financial-services-list/",
+   "published_at": "2026-12-16T16:02:02Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine ETF product launch by an asset manager has no material impact on earnings."
+  },
+  {
+   "t": "2026-12-16T16:27:24.126Z",
+   "symbol": "SPGI",
+   "headline": "S&P Global Announces 27th Annual TPM Conference",
+   "source": "benzinga_staff",
+   "url": "https://www.prnewswire.com/news-releases/tpm-by-sp-global-to-convene-shipping-and-supply-chain-leaders-in-long-beach-february-28march-3-2027-302969380.html",
+   "published_at": "2026-12-16T16:02:01Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine announcement of an annual industry conference date is non-material."
+  },
+  {
+   "t": "2026-12-16T16:27:24.126Z",
+   "symbol": "USB",
+   "headline": "U.S. Bank Named Inaugural Winner of AI Enterprise Innovation Award",
+   "source": "benzinga_staff",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422636/0/en/u-s-bank-named-inaugural-winner-of-quantum-metric-s-ai-enterprise-innovation-award.html",
+   "published_at": "2026-12-16T16:01:59Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Industry vendor awards are promotional press releases with no financial impact."
+  },
+  {
+   "t": "2026-12-16T16:27:24.126Z",
+   "symbol": "NFLX",
+   "headline": "ScribeUp Data Indicates Netflix Maintains Lowest Subscriber Churn Rate Among Major Streamers",
+   "source": "benzinga_staff",
+   "url": "https://www.morningstar.com/news/accesswire/1554293msn/scribeup-finds-more-than-1-in-3-streaming-subscribers-dropped-a-service-in-2026-netflix-had-the-lowest-drop-rate",
+   "published_at": "2026-12-16T16:01:58Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Third-party churn analysis is incremental commentary already largely reflected in expectations."
+  },
+  {
+   "t": "2026-12-16T16:27:24.126Z",
+   "symbol": "LMT",
+   "headline": "Leidos Advances Sensor Technology for Lockheed Martin's PrSM Program",
+   "source": "benzinga_staff",
+   "url": "https://www.prnewswire.com/news-releases/leidos-missile-sensor-advances-us-army-precision-strike-capabilities-302968409.html",
+   "published_at": "2026-12-16T16:01:57Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A supplier's flight-test milestone on an ongoing missile program is normal course of business."
+  },
+  {
+   "t": "2026-12-16T16:27:24.126Z",
+   "symbol": "TMO",
+   "headline": "Surplus Solutions to Auction Manufacturing Assets from Thermo Fisher Scientific's Asheville, North Carolina, Facility",
+   "source": "benzinga_staff",
+   "url": "https://www.einpresswire.com/article/962000742/surplus-solutions-to-auction-manufacturing-assets-from-thermo-fisher-scientific-s-asheville-north-carolina-facility",
+   "published_at": "2026-12-16T16:01:56Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Surplus asset auction notice for a single facility is immaterial for Thermo Fisher."
+  },
+  {
+   "t": "2026-12-16T16:27:24.126Z",
+   "symbol": "METSO",
+   "headline": "Metso Selected as Preferred Plant Supplier for Mayfair Gold's Fenn-Gib Project",
+   "source": "benzinga_staff",
+   "url": "https://www.newsfilecorp.com/release/328903/Mayfair-Gold-Delivers-Q4-FennGib-Milestones-with-the-Selection-of-Plant-OEM-EPCM-Firm-and-Advancement-of-LongLead-Electrical-Procurement",
+   "published_at": "2026-12-16T16:01:55Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Preferred OEM selection without disclosed contract size is not a defined short-term mover."
+  },
+  {
+   "t": "2026-12-16T16:27:24.126Z",
+   "symbol": "CTAS",
+   "headline": "UniFirst Corporation Limits Financial Disclosure Ahead of Cintas Acquisition",
+   "source": "benzinga_staff",
+   "url": "https://www.quantisnow.com/insight/unifirst-corporation-plans-to-announce-first-quarter-results-on-january-6830857",
+   "published_at": "2026-12-16T16:01:53Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Target company routine operational silence ahead of a closed deal is administrative."
+  },
+  {
+   "t": "2026-12-16T16:27:24.126Z",
+   "symbol": "COST",
+   "headline": "Like Air® Expands Drizzled Rice Cakes Variety Pack to Additional Costco Regions",
+   "source": "benzinga_staff",
+   "url": "https://www.prnewswire.com/news-releases/like-air-gears-up-for-januarys-better-for-you-season-with-light-flavorful-snacks-302969455.html",
+   "published_at": "2026-12-16T16:01:52Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Supplier product rollouts into Costco regions are minor promotional news for the supplier and negligible for Costco."
+  },
+  {
+   "t": "2026-12-16T16:27:24.126Z",
+   "symbol": "BAC",
+   "headline": "Bank of America Corporation Discloses Change in Vistry Group Holding",
+   "source": "benzinga_staff",
+   "url": "https://www.investegate.co.uk/announcement/rns/vistry-group--vty/holding-s-in-company/9928828",
+   "published_at": "2026-12-16T16:01:49Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Technical disclosure of minor holdings in an international stock is routine bank operations."
+  },
+  {
+   "t": "2026-12-16T16:27:24.126Z",
+   "symbol": "UPS",
+   "headline": "Bank of America Adjusts UPS Price Target",
+   "source": "benzinga_staff",
+   "url": "https://www.moomoo.com/ja/news/post/1007769493/bofa-securities-maintains-united-parcel-service-upsus-with-hold-rating",
+   "published_at": "2026-12-16T16:01:49Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A $1 target increase alongside a maintained Neutral rating carries no trading signal."
+  },
+  {
+   "t": "2026-12-16T16:27:24.126Z",
+   "symbol": "CAMT",
+   "headline": "Cantor Fitzgerald Adjusts Camtek Price Target to $100",
+   "source": "benzinga_staff",
+   "url": "https://www.moomoo.com/ja/news/post/1007782918/cantor-fitzgerald-maintains-camtek-camtus-with-hold-rating-cuts-target",
+   "published_at": "2026-12-16T16:01:48Z",
+   "action": "skip",
+   "bucket": "negative news (long-only pilot)",
+   "reason": "A cut in price target while maintaining Neutral is slightly negative, not suitable for long-only trading."
+  },
+  {
+   "t": "2026-12-16T16:27:24.126Z",
+   "symbol": "AXP",
+   "headline": "American Express Cobalt Card Recognized as Best Card for Overall Value by Borrowell",
+   "source": "benzinga_staff",
+   "url": "https://www.newswire.ca/news-releases/borrowell-announces-its-first-annual-credit-card-awards-naming-the-18-best-credit-cards-in-canada-for-2027-824249064.html",
+   "published_at": "2026-12-16T16:01:47Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Promotional recognition for a credit card product provides no immediate stock impact."
+  },
+  {
+   "t": "2026-12-16T16:27:24.126Z",
+   "symbol": "AMD",
+   "headline": "Deloitte and AMD Announce Strategic Relationship",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/deloitte-llp-announces-strategic-relationship-with-advanced-micro-devices-inc-to-accelerate-enterp-ce7850dcdb8cf323",
+   "published_at": "2026-12-16T16:01:47Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Broad enterprise consulting partnership lacks specific revenue commitments to move the stock."
+  },
+  {
+   "t": "2026-12-16T16:27:24.126Z",
+   "symbol": "CVS",
+   "headline": "CVS Health Releases Report on Women's Cardiovascular Health",
+   "source": "benzinga_staff",
+   "url": "https://www.accessnewswire.com/newsroom/en/healthcare-and-pharmaceutical/cvs-health-beyond-the-heart-what-womens-health-can-reveal-about-cardi-1554449",
+   "published_at": "2026-12-16T16:01:46Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Corporate health reports and whitepapers have zero financial impact."
+  },
+  {
+   "t": "2026-12-16T16:27:24.126Z",
+   "symbol": "DIS",
+   "headline": "The Walt Disney Company Ranked No. 1 Global Licensor for 28th Consecutive Year",
+   "source": "benzinga_staff",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422541/0/en/toys-pok%C3%A9mon-and-breakout-fandoms-reshape-the-2027-brand-licensing-landscape-as-disney-holds-the-throne.html",
+   "published_at": "2026-12-16T16:01:44Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Industry licensing revenue rank confirms established status and does not act as a new catalyst."
+  },
+  {
+   "t": "2026-12-16T16:27:24.126Z",
+   "symbol": "TITC",
+   "headline": "NBG Securities Adjusts Titan S.A. Target Price to €62.50",
+   "source": "benzinga_staff",
+   "url": "https://www.euro2day.gr/news/market/article/2385122/titan-nea-timhstohos-apo-nbg-sec-perithorio-anodoy.html",
+   "published_at": "2026-12-16T16:01:42Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Small target price cut on an international listing is not a compelling catalyst."
+  },
+  {
+   "t": "2026-12-16T16:27:24.127Z",
+   "symbol": "AMZN",
+   "headline": "Research Highlights Divergent AI Visibility Strategies for Amazon and Walmart",
+   "source": "benzinga_staff",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422630/0/en/brightedge-amazon-s-chatgpt-shopping-citations-fall-96-as-it-restricts-ai-shopping-agents.html",
+   "published_at": "2026-12-16T16:01:40Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Third-party commentary on search optimization strategies carries no immediate financial impact."
+  },
+  {
+   "t": "2026-12-16T16:27:24.127Z",
+   "symbol": "MSFT",
+   "headline": "Microsoft Discloses Security Incidents Involving Azure AI Agents",
+   "source": "benzinga_staff",
+   "url": "https://www.varindia.com/news/Microsoft%E2%80%99s-60-Day-AI-Warning%3A-Is-the-World-Prepared%3F",
+   "published_at": "2026-12-16T16:01:39Z",
+   "action": "skip",
+   "bucket": "negative news (long-only pilot)",
+   "reason": "Security incidents involving internal AI agents accessing credentials pose reputational risk, but the pilot is long-only."
+  },
+  {
+   "t": "2026-12-16T16:27:24.127Z",
+   "symbol": "NXL",
+   "headline": "Nexalin Announces Pricing of $3.5 Million Follow-On Offering",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422881/0/en/nexalin-announces-pricing-of-3-5-million-follow-on-offering.html",
+   "published_at": "2026-12-16T15:55:00.000Z",
+   "action": "skip",
+   "bucket": "negative news (long-only pilot)",
+   "reason": "The pricing of a dilutive follow-on offering exerts immediate downward pressure on the stock."
+  },
+  {
+   "t": "2026-12-16T16:27:24.127Z",
+   "symbol": "NYAX",
+   "headline": "Nayax Strengthens Payment Infrastructure in Hungary Through Partnership With SimplePay",
+   "source": "benzinga_staff",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422490/0/en/nayax-strengthens-payment-infrastructure-in-hungary-through-partnership-with-simplepay-of-otp-bank-group.html",
+   "published_at": "2026-12-16T15:31:37Z",
+   "action": "skip",
+   "bucket": "conviction too low",
+   "score": 0.473,
+   "reason": "Score 0.473 is below the bar of 0.55 (event strength 0.45, source trust 0.55). Headline reports a partnership, which usually lifts a stock over the next session or two."
+  },
+  {
+   "t": "2026-12-16T16:27:24.127Z",
+   "symbol": "ABBN",
+   "headline": "ABB Appoints Usain Bolt as Chief Outrun Officer",
+   "source": "benzinga_staff",
+   "url": "https://www.einpresswire.com/article/962940624/effective-immediately-abb-appoints-usain-bolt-as-chief-outrun-officer",
+   "published_at": "2026-12-16T15:31:32Z",
+   "action": "skip",
+   "bucket": "conviction too low",
+   "score": 0.473,
+   "reason": "Score 0.473 is below the bar of 0.55 (event strength 0.45, source trust 0.55). Headline reports a partnership, which usually lifts a stock over the next session or two."
+  },
+  {
+   "t": "2026-12-16T16:27:24.127Z",
+   "symbol": "MS",
+   "headline": "Morgan Stanley Involved in AS Watson Group IPO Preparations",
+   "source": "benzinga_staff",
+   "url": "https://themalaysianreserve.com/2026/12/16/ck-hutchisons-as-watson-said-to-be-planning-ipo-filings-by-year-end/",
+   "published_at": "2026-12-16T14:35:38Z",
+   "action": "skip",
+   "bucket": "negative news (long-only pilot)",
+   "reason": "Headline signals a share offering."
+  },
+  {
+   "t": "2026-12-16T16:27:24.127Z",
+   "symbol": "TFX",
+   "headline": "UK Regulator Initiates Probe into Planned Intersurgical-Teleflex Deal",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/uk-regulator-starts-probing-planned-intersurgical-teleflex-deal-ce7850dfd18cf525",
+   "published_at": "2026-12-16T14:32:54Z",
+   "action": "skip",
+   "bucket": "negative news (long-only pilot)",
+   "reason": "The UK competition regulator's probe into the Intersurgical transaction introduces substantial regulatory risk and potential delay or blocking of the deal."
+  },
+  {
+   "t": "2026-12-16T16:27:24.127Z",
+   "symbol": "PIPR",
+   "headline": "Piper Sandler Downgrades The Hershey Company to Neutral",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/piper-sandler-downgrades-hershey-to-neutral-from-overweight-ce7850dfd18cf420",
+   "published_at": "2026-12-16T14:32:46Z",
+   "action": "skip",
+   "bucket": "negative news (long-only pilot)",
+   "reason": "Headline signals a analyst downgrade."
+  },
+  {
+   "t": "2026-12-16T16:27:24.127Z",
+   "symbol": "GLPI",
+   "headline": "Scotiabank Upgrades Gaming and Leisure Properties to Sector Outperform",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/scotiabank-upgrades-gaming-and-leisure-properties-to-sector-outperform-from-sector-perform-ce7850dfd08ff22d",
+   "published_at": "2026-12-16T14:32:40Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A single broker upgrade without accompanying catalyst is generally routine and unlikely to generate sustained multi-day momentum."
+  },
+  {
+   "t": "2026-12-16T16:27:24.127Z",
+   "symbol": "JOBY",
+   "headline": "Joby Aviation Subsidiary Blade, Tropic Ocean to Offer Miami-Palm Beach Seaplane Service",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/joby-aviation-subsidiary-blade-tropic-ocean-to-offer-miami-palm-beach-seaplane-service-ce7850dcd98ef025",
+   "published_at": "2026-12-16T14:32:40Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A regional seaplane route via a subsidiary is routine operational news that is immaterial to Joby's core eVTOL commercialization timeline."
+  },
+  {
+   "t": "2026-12-16T16:27:24.127Z",
+   "symbol": "VICI",
+   "headline": "Scotiabank Adjusts VICI Properties Price Target to $25 From $26",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/scotiabank-adjusts-vici-properties-price-target-to-25-from-26-ce7850dfd081f724",
+   "published_at": "2026-12-16T14:32:38Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Minor price target trim represents routine analyst maintenance."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "NOC",
+   "headline": "Morgan Stanley Adjusts Northrop Grumman Price Target to $627 From $765",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-northrop-grumman-price-target-to-627-from-765-maintains-overweight-rating-ce7850dcd888f321",
+   "published_at": "2026-12-16T14:32:37Z",
+   "action": "skip",
+   "bucket": "negative news (long-only pilot)",
+   "reason": "Substantial price target reduction may weigh on sentiment, but firm maintained Overweight rating and shorting is disallowed."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "CNS",
+   "headline": "Cohen & Steers Closed-End Funds Declare Distributions for January, February and March 2027",
+   "source": "benzinga_staff",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F8_98b82a61-57d1-4d51-aa1f-29c5a6f7ffc4",
+   "published_at": "2026-12-16T14:32:37Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine closed-end fund distribution announcements are non-material to parent share price."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "UNH",
+   "headline": "UnitedHealth Group Announces 2027 Financial Outlook and Restructuring of Pharmacy Care Services",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/unitedhealth-to-move-pharmacy-care-delivery-services-under-optum-health-and-optum-insight-ce7850dfd081f522",
+   "published_at": "2026-12-16T14:32:35Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Annual financial outlook is an important company event, but the release lacks specific metrics indicating whether guidance is above or below market consensus."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "SRE",
+   "headline": "Scotiabank Adjusts Sempra Price Target to $98 From $83",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/scotiabank-adjusts-sempra-price-target-to-98-from-83-ce7850dfd081f52c",
+   "published_at": "2026-12-16T14:32:35Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine analyst price target increase does not constitute a primary trading catalyst."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "FCN",
+   "headline": "FTI Consulting Releases 2027 U.S. Healthcare & Life Sciences Industry Outlook",
+   "source": "benzinga_staff",
+   "url": "https://www.fticonsulting.com/about/newsroom/press-releases/fti-consulting-survey-finds-healthcare-and-life-sciences-leaders-optimistic-about-company-performanc",
+   "published_at": "2026-12-16T14:32:35Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Publication of an annual industry trends report is standard promotional marketing with no impact on earnings."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "APP",
+   "headline": "AppLovin Submits Bid to Acquire Criteo for $27.50 Per Share",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/applovin-submits-bid-to-acquire-criteo-for-27-50-per-share-ce7850dcd98fff2d",
+   "published_at": "2026-12-16T14:32:34Z",
+   "action": "skip",
+   "bucket": "negative news (long-only pilot)",
+   "reason": "Acquirers typically face near-term selling pressure following a $1.5 billion all-cash takeover bid due to integration risk and capital outlay."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "CNP",
+   "headline": "Scotiabank Adjusts CenterPoint Energy Price Target to $49 From $46",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/scotiabank-adjusts-centerpoint-energy-price-target-to-49-from-46-ce7850dfd080f724",
+   "published_at": "2026-12-16T14:32:33Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Small price target adjustment constitutes routine broker coverage maintenance."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "SNDK",
+   "headline": "Bernstein Adjusts Price Target on Sandisk Corporation to $160 From $375",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/bernstein-adjusts-price-target-on-sandisk-corporation-to-160-from-375-ce7850dcd98df326",
+   "published_at": "2026-12-16T14:32:33Z",
+   "action": "skip",
+   "bucket": "negative news (long-only pilot)",
+   "reason": "Sharp price target cut is negative for sentiment, but negative directional trades are not actionable for a long-only mandate."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "PPL",
+   "headline": "Scotiabank Adjusts PPL Corporation Price Target to $41 From $36",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/scotiabank-adjusts-ppl-price-target-to-41-from-36-ce7850dfd081f523",
+   "published_at": "2026-12-16T14:32:31Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Modest price target increase is routine and unlikely to generate short-term alpha."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "XEL",
+   "headline": "Ladenburg Thalmann Initiates Coverage of Xcel Energy",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/ladenburg-thalmann-initiates-xcel-energy-at-neutral-with-77-50-price-target-ce7850dfd08ef127",
+   "published_at": "2026-12-16T14:32:30Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Neutral coverage initiation produces negligible market impact."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "GNTX",
+   "headline": "Gentex Launches Electronics Manufacturing Services Business Unit",
+   "source": "benzinga_staff",
+   "url": "https://newsroom.notified.com/news/459447/gentex-launches-gentex-electronics-manufactur",
+   "published_at": "2026-12-16T14:32:30Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Creation of an electronics manufacturing services business unit is a long-term strategic evolution rather than a short-term catalyst."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "ADBE",
+   "headline": "Adobe Launches New Tools for Personal AI Agent Engagement",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/adobe-unveils-new-tools-to-help-brands-engage-personal-ai-agents-ce7850dcd88dfe22",
+   "published_at": "2026-12-16T14:32:30Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Incremental enterprise software feature rollouts are routine for Adobe and seldom move the stock significantly over 1-2 sessions."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "LH",
+   "headline": "Barclays Adjusts Labcorp Price Target to $400 From $380",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/barclays-adjusts-labcorp-price-target-to-400-from-380-ce7850dcd98df627",
+   "published_at": "2026-12-16T14:32:30Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Minor price target revision is non-material analyst maintenance."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "PPG",
+   "headline": "Deutsche Bank Trims Price Target on PPG Industries to $134 From $135",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/deutsche-bank-trims-price-target-on-ppg-industries-to-134-from-135-keeps-buy-rating-ce7850dfd081f421",
+   "published_at": "2026-12-16T14:32:29Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Negligible $1 price target adjustment is immaterial."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "RVTY",
+   "headline": "Barclays Adjusts Revvity Price Target to $165 From $175",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/barclays-adjusts-revvity-price-target-to-165-from-175-ce7850dcd98df625",
+   "published_at": "2026-12-16T14:32:29Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Modest price target trim is routine analyst activity."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "ES",
+   "headline": "Scotiabank Adjusts Price Target on Eversource Energy to $68 From $59",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/scotiabank-adjusts-price-target-on-eversource-energy-to-68-from-59-ce7850dfd081fe2c",
+   "published_at": "2026-12-16T14:32:29Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Standard analyst price target revision is insufficient to drive short-term momentum."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "EWBC",
+   "headline": "Stephens Upgrades East West Bancorp to Overweight From Equalweight",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/stephens-upgrades-east-west-bancorp-to-overweight-from-equalweight-ce7850dfd08ff321",
+   "published_at": "2026-12-16T14:32:29Z",
+   "action": "skip",
+   "bucket": "conviction too low",
+   "score": 0.536,
+   "reason": "Score 0.536 is below the bar of 0.55 (event strength 0.51, source trust 0.55). Upgrade to Overweight offers positive sentiment, though broker upgrades alone rarely warrant short-term swing positions."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "REG",
+   "headline": "Scotiabank Adjusts Price Target on Regency Centers to $82 From $81",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/scotiabank-adjusts-price-target-on-regency-centers-to-82-from-81-ce7850dfd080f525",
+   "published_at": "2026-12-16T14:32:27Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine one-dollar price target change."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "FRT",
+   "headline": "Scotiabank Adjusts Price Target on Federal Realty Investment Trust",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/scotiabank-adjusts-price-target-on-federal-realty-investment-trust-to-129-from-126-ce7850dfd080f32d",
+   "published_at": "2026-12-16T14:32:27Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine broker price target adjustment with negligible pricing implications."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "LUNR",
+   "headline": "Executive Appointment at T2S Involving Intuitive Machines Subsidiary",
+   "source": "benzinga_staff",
+   "url": "https://www.prnewswire.com/news-releases/t2s-solutions-appoints-chris-johnson-as-president-to-lead-next-phase-of-growth-302968425.html",
+   "published_at": "2026-12-16T14:32:27Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "An executive transition between subsidiaries and external entities is immaterial to core operations."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "FGMC",
+   "headline": "BOXABL Inc. Launches BOXABL Rewards Program",
+   "source": "benzinga_staff",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70403686-5-things-to-know-about-boxabl-s-new-rewards-program-011.htm",
+   "published_at": "2026-12-16T14:32:26Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Launch of a customer rewards referral scheme has negligible short-term financial impact."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "TTD",
+   "headline": "Mizuho Initiates Coverage of The Trade Desk with Underperform Rating",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/mizuho-initiates-trade-desk-at-underperform-with-12-price-target-ce7850dfd08ef124",
+   "published_at": "2026-12-16T14:32:26Z",
+   "action": "skip",
+   "bucket": "negative news (long-only pilot)",
+   "reason": "Highly bearish new coverage initiation is negative for sentiment, but negative ideas cannot be traded long."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "CRC",
+   "headline": "California Resources Corporation Announces January Investor Conference Participation",
+   "source": "benzinga_staff",
+   "url": "https://www.morningstar.com/news/globe-newswire/9896992/california-resources-corporation-announces-january-investor-conference-participation",
+   "published_at": "2026-12-16T14:32:26Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine participation notices for investor conferences do not constitute material tradeable events."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "NEOG",
+   "headline": "Neogen Corporation to Participate in 45th Annual J.P. Morgan Healthcare Conference",
+   "source": "benzinga_staff",
+   "url": "https://www.businesswire.com/newsroom/industry/retail",
+   "published_at": "2026-12-16T14:32:26Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Standard announcement of attendance at the J.P. Morgan Healthcare Conference carries no market-moving information."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "PRAX",
+   "headline": "Deutsche Bank Trims Price Target on Praxis Precision Medicines",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/deutsche-bank-trims-price-target-on-praxis-precision-medicines-to-467-from-483-keeps-buy-rating-ce7850dfd081f326",
+   "published_at": "2026-12-16T14:32:26Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine small price target trim by Deutsche Bank is not a material catalyst."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "TIC",
+   "headline": "TIC Solutions Reaffirms Full-Year 2026 Guidance and Provides Preliminary 2027 Outlook",
+   "source": "benzinga_staff",
+   "url": "https://www.businesswire.com/newsroom/industry/construction-property/residential-real-estate",
+   "published_at": "2026-12-16T14:32:25Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Reaffirming current guidance with preliminary outlook lacks immediate market-moving surprise."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "EXC",
+   "headline": "Scotiabank Adjusts Price Target on Exelon to $47 From $44",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/scotiabank-adjusts-price-target-on-exelon-to-47-from-44-ce7850dcd98afe26",
+   "published_at": "2026-12-16T14:32:24Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Minor price target increase by Scotiabank is not material."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "IFC",
+   "headline": "Intact Financial Corporation Announces Ex-Dividend Date for Class A Series 5 Shares",
+   "source": "benzinga_staff",
+   "url": "https://www.moomoo.com/hant/news/post/1007703284/intact-financial-corporation-non-cum-shares-class-a-series-5",
+   "published_at": "2026-12-16T14:32:24Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine preferred share ex-dividend notice is not tradeable."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "IFC",
+   "headline": "Intact Insurance Launches Climate Risk Assessment Feature",
+   "source": "benzinga_staff",
+   "url": "https://www.newswire.ca/news-releases/know-your-home-s-risks-intact-insurance-adds-new-climate-risk-assessment-feature-to-its-app-to-help-canadians-prepare-for-extreme-weather-839747193.html",
+   "published_at": "2026-12-16T14:32:24Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Minor mobile app feature launch is a routine press release with no material impact."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "MPC",
+   "headline": "Evercore ISI Adjusts Price Target on Marathon Petroleum to $390 From $420",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/evercore-isi-adjusts-price-target-on-marathon-petroleum-to-390-from-420-ce7850dfd08cf524",
+   "published_at": "2026-12-16T14:32:23Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Standard price target adjustment without rating change is not material."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "WEC",
+   "headline": "Scotiabank Adjusts WEC Energy Group Price Target",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/scotiabank-adjusts-wec-energy-price-target-to-136-from-128-ce7850dfd08cf22c",
+   "published_at": "2026-12-16T14:32:23Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Minor price target change by Scotiabank is not material."
+  },
+  {
+   "t": "2026-12-16T16:27:24.128Z",
+   "symbol": "STGW",
+   "headline": "Stagwell's HarrisQuest Launches AI Visibility Tool",
+   "source": "benzinga_staff",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70403061-stagwell-harrisquest-launches-ai-visibility-showing-where-chatgpt-gemini-and-claude-disagree-with-consumers-about-brands-200.htm",
+   "published_at": "2026-12-16T14:32:23Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine sub-brand intelligence product launch with negligible revenue impact."
+  },
+  {
+   "t": "2026-12-16T16:27:24.129Z",
+   "symbol": "TFC",
+   "headline": "Truist Securities Adjusts Price Target on Doximity",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/truist-adjusts-price-target-on-doximity-to-25-from-24-maintains-hold-rating-ce7850dfd18bf026",
+   "published_at": "2026-12-16T14:32:23Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "TFC is the broker, not the subject company, and the underlying note on Doximity is an immaterial price target tweak."
+  },
+  {
+   "t": "2026-12-16T16:27:24.129Z",
+   "symbol": "TFC",
+   "headline": "Truist Reduces Price Target on Nebius Group",
+   "source": "benzinga_staff",
+   "url": "https://www.barchart.com/story/news/9307870/nebius-stock-has-plunged-70-this-a-golden-buying-opportunity-with-180-upside-ahead",
+   "published_at": "2026-12-16T14:32:23Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "TFC is the broker, not the subject company, and the note pertains to Nebius Group."
+  },
+  {
+   "t": "2026-12-16T16:27:24.129Z",
+   "symbol": "FISV",
+   "headline": "American Express and Fiserv to Launch Credit Card for Small Businesses",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/american-express-fiserv-to-launch-credit-card-for-small-businesses-ce7850dcd88df222",
+   "published_at": "2026-12-16T14:32:22Z",
+   "action": "skip",
+   "bucket": "conviction too low",
+   "score": 0.536,
+   "reason": "Score 0.536 is below the bar of 0.55 (event strength 0.51, source trust 0.55). New credit card partnership with American Express expands SMB offerings but near-term financial impact is incremental."
+  },
+  {
+   "t": "2026-12-16T16:27:24.129Z",
+   "symbol": "HLNE",
+   "headline": "Hamilton Lane SCOPE Tokenized Feeder Fund Integrates with Injective Network",
+   "source": "benzinga_staff",
+   "url": "https://www.prnewswire.com/news-releases/securitize-launches-three-institutional-tokenized-funds-on-injective-302968578.html",
+   "published_at": "2026-12-16T14:32:22Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Niche blockchain integration for a tokenized feeder fund is not financially material."
+  },
+  {
+   "t": "2026-12-16T16:27:24.129Z",
+   "symbol": "FISV",
+   "headline": "Wells Fargo Analyst Raises Fiserv Price Target to $62",
+   "source": "benzinga_staff",
+   "url": "https://www.moomoo.com/ja/news/post/1007776609/wells-fargo-maintains-fiserv-fisvus-with-hold-rating-raises-target",
+   "published_at": "2026-12-16T14:32:22Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Price target tweak while maintaining a Neutral rating is immaterial."
+  },
+  {
+   "t": "2026-12-16T16:27:24.129Z",
+   "symbol": "UNF",
+   "headline": "UniFirst Corporation to Report First Quarter Fiscal 2027 Results on January 6, 2027",
+   "source": "benzinga_staff",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422597/33488/en/unifirst-corporation-plans-to-announce-first-quarter-results-on-january-6-2027.html",
+   "published_at": "2026-12-16T14:32:22Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine earnings release date announcement with no guidance update due to pending acquisition."
+  },
+  {
+   "t": "2026-12-16T16:27:24.129Z",
+   "symbol": "HOG",
+   "headline": "Harley-Davidson Extends Partnership with Dunlop for Bagger World Cup",
+   "source": "benzinga_staff",
+   "url": "https://motorsportsnewswire.com/2026/12/16/harley-davidson-secures-over-580000-in-dunlop-racing-awards-and-new-tires-for-bagger-world-cup/",
+   "published_at": "2026-12-16T14:32:22Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine racing sponsorship renewal is not financially material."
+  },
+  {
+   "t": "2026-12-16T16:27:24.129Z",
+   "symbol": "DTE",
+   "headline": "Scotiabank Adjusts Price Target on DTE Energy to $159 From $140",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/scotiabank-adjusts-price-target-on-dte-energy-to-159-from-140-ce7850dcd98af02d",
+   "published_at": "2026-12-16T14:32:21Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Standard price target adjustment by Scotiabank without rating change."
+  },
+  {
+   "t": "2026-12-16T16:27:24.129Z",
+   "symbol": "ENPH",
+   "headline": "Enphase Energy Launches AI Assistant for Installers",
+   "source": "benzinga_staff",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422539/20176/en/enphase-energy-advances-ai-powered-customer-support-and-expands-enphase-care.html",
+   "published_at": "2026-12-16T14:32:20Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine software support tool launch does not represent a material immediate revenue catalyst."
+  },
+  {
+   "t": "2026-12-16T16:27:24.129Z",
+   "symbol": "RHI",
+   "headline": "Robert Half Releases Survey on 2027 Job Search Trends",
+   "source": "benzinga_staff",
+   "url": "https://www.prnewswire.com/news-releases/robert-half-survey-nearly-4-in-10-professionals-plan-to-look-for-a-new-job-in-the-first-half-of-2027-302969265.html",
+   "published_at": "2026-12-16T14:32:20Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Publication of a generic industry survey is marketing content and not material."
+  },
+  {
+   "t": "2026-12-16T16:27:24.129Z",
+   "symbol": "AVA",
+   "headline": "Avista Utilities Subcontractor to Perform Natural Gas Line Maintenance in Roseburg",
+   "source": "benzinga_staff",
+   "url": "https://kqennewsradio.com/2026/12/16/northeast-winchester-street-to-close-overnight-for-natural-gas-line-work-beginning-december-21st/",
+   "published_at": "2026-12-16T14:32:19Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine local gas line maintenance notice has no market impact."
+  },
+  {
+   "t": "2026-12-16T16:27:24.129Z",
+   "symbol": "CRWD",
+   "headline": "CrowdStrike to Integrate Falcon Platform Into Perplexity Computer",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/crowdstrike-to-integrate-falcon-platform-into-perplexity-computer-ce7850dcd981f221",
+   "published_at": "2026-12-16T14:32:18Z",
+   "action": "skip",
+   "bucket": "conviction too low",
+   "score": 0.515,
+   "reason": "Score 0.515 is below the bar of 0.55 (event strength 0.49, source trust 0.55). Integration partnership with Perplexity expands distribution but is unlikely to substantially alter near-term financials."
+  },
+  {
+   "t": "2026-12-16T16:27:24.129Z",
+   "symbol": "GIS",
+   "headline": "Wells Fargo Adjusts Price Target on General Mills to $30",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-general-mills-to-30-from-33-ce7850dfd08ff723",
+   "published_at": "2026-12-16T14:32:18Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Modest price target cut without rating change is not a major catalyst."
+  },
+  {
+   "t": "2026-12-16T16:27:24.129Z",
+   "symbol": "DOW",
+   "headline": "Deutsche Bank Lowers Price Target on Dow Inc. to $28",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/deutsche-bank-lowers-price-target-on-dow-to-28-from-33-keeps-hold-rating-ce7850dfd08ef226",
+   "published_at": "2026-12-16T14:32:17Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Price target reduction with a reiterated Hold rating is not material."
+  },
+  {
+   "t": "2026-12-16T16:27:24.129Z",
+   "symbol": "XE",
+   "headline": "X-Energy and Tract Announce Strategic Partnership for SMR Data Center Projects",
+   "source": "benzinga_staff",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422538/0/en/tract-x-energy-advancing-xe-100-smr-deployments-in-the-western-united-states.html",
+   "published_at": "2026-12-16T14:32:17Z",
+   "action": "skip",
+   "bucket": "conviction too low",
+   "score": 0.546,
+   "reason": "Score 0.546 is below the bar of 0.55 (event strength 0.52, source trust 0.55). Strategic partnership for deploying up to 1,920 MW of SMRs for data centers is a notable operational milestone."
+  },
+  {
+   "t": "2026-12-16T16:27:24.129Z",
+   "symbol": "BCO",
+   "headline": "Brink's CEO Discusses Digital Innovation and Cash Protection",
+   "source": "benzinga_staff",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422650/0/en/payment-choice-coalition-applauds-european-agreement-protecting-cash-payments.html",
+   "published_at": "2026-12-16T14:32:16Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "CEO speaking comments and general strategy discussion provide no new material news."
+  },
+  {
+   "t": "2026-12-16T16:27:24.129Z",
+   "symbol": "GM",
+   "headline": "General Motors to Support 17 Affordable Housing Developments with $210 Million Investment",
+   "source": "benzinga_staff",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F8_98b82a61-57d1-4d51-aa1f-29c5a6f7ffc4",
+   "published_at": "2026-12-16T14:32:15Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Philanthropic or community investment in housing is immaterial to GM's broad equity valuation."
+  },
+  {
+   "t": "2026-12-16T16:27:24.427Z",
+   "symbol": "FRVO",
+   "headline": "Fervo Energy Secures $4.8 Billion Conditional Commitment from the U.S. Department of Energy",
+   "source": "benzinga_staff",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422659/0/en/fervo-energy-secures-4-8-billion-conditional-commitment-from-the-u-s-department-of-energy-to-fund-1-gw-expansion-at-cape-station.html",
+   "score": 0.931,
+   "action": "skip",
+   "bucket": "move already happened",
+   "reason": "The stock is already up 15.65% today; buying now would be chasing."
+  },
+  {
+   "t": "2026-12-16T16:27:24.428Z",
+   "symbol": "COGT",
+   "headline": "Cogent Biosciences Says Ekitne Added to NCCN Guidelines as Preferred Second-Line Gastrointestinal Stromal Tumor Treatment",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/cogent-biosciences-says-ekitne-added-to-nccn-guidelines-as-preferred-second-line-gastrointestinal-st-ce7850dcd88bf026",
+   "score": 0.903,
+   "action": "skip",
+   "bucket": "market disagrees",
+   "reason": "The stock is -1.99% on the day despite the news, so the market is not confirming it."
+  },
+  {
+   "t": "2026-12-16T16:27:24.618Z",
+   "symbol": "ABM",
+   "headline": "ABM Industries Reports Q4 Financial Results, Initiates FY2027 Guidance and Increases Dividend",
+   "source": "benzinga_staff",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/abm-industries-sees-growth-in-fy27;-boosts-dividend-11percent-update-1036843937",
+   "score": 0.889,
+   "action": "enter",
+   "trade_id": "tr_mxqcfw06zn4t",
+   "reason": "Full Q4 earnings release with new FY2027 guidance and an 11% dividend increase constitutes a material catalyst."
+  },
+  {
+   "t": "2026-12-16T16:27:24.618Z",
+   "symbol": "QBTS",
+   "headline": "QuantumCT Enters Into $15 Million Purchase Agreement for D-Wave Gate-Model Quantum Computer",
+   "source": "benzinga_staff",
+   "url": "https://www.businesswire.com/newsroom/industry/technology/semiconductor",
+   "score": 0.889,
+   "action": "skip",
+   "bucket": "market disagrees",
+   "reason": "The stock is -2.46% on the day despite the news, so the market is not confirming it."
+  },
+  {
+   "t": "2026-12-16T16:27:24.744Z",
+   "symbol": "AAPL",
+   "headline": "Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory",
+   "source": "benzinga_staff",
+   "url": "https://stockhouse.com/news/newswire/2026/12/16/micron-and-apple-sign-deals-for-modem-memory-made-virginia",
+   "score": 0.798,
+   "action": "enter",
+   "trade_id": "tr_mxqcfw6468ti",
+   "reason": "The $8.5 billion strategic commitment secures domestic advanced memory supply for Apple's proprietary 5G modems, marking a key milestone in its vertical integration."
+  },
+  {
+   "t": "2026-12-16T16:27:24.744Z",
+   "symbol": "WULF",
+   "headline": "TeraWulf Completes 168 MW AI Data Center Expansion at Lake Mariner",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/terawulf-completes-168-mw-ai-data-center-at-lake-mariner-ce7850dcd980fe20",
+   "score": 0.745,
+   "action": "skip",
+   "bucket": "market disagrees",
+   "reason": "The stock is -2.02% on the day despite the news, so the market is not confirming it."
+  },
+  {
+   "t": "2026-12-16T16:27:24.744Z",
+   "symbol": "FOUR",
+   "headline": "Wells Fargo Upgrades Shift4 Payments to Overweight, Raises Price Target to $55",
+   "source": "benzinga_staff",
+   "url": "https://www.moomoo.com/ja/news/post/1007776678/wells-fargo-upgrades-shift4-payments-fourus-to-buy-rating-raises",
+   "score": 0.641,
+   "action": "skip",
+   "bucket": "spread too wide",
+   "reason": "Bid-ask spread of 6.53% is too wide."
+  },
+  {
+   "t": "2026-12-16T16:27:24.744Z",
+   "symbol": "BELFA",
+   "headline": "Bel Fuse Completes Acquisition of Remaining 20% Stake in Enercon Technologies",
+   "source": "benzinga_staff",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422599/0/en/bel-fuse-completes-acquisition-of-remaining-20-stake-in-enercon.html",
+   "score": 0.63,
+   "action": "skip",
+   "bucket": "spread too wide",
+   "reason": "Bid-ask spread of 13.86% is too wide."
+  },
+  {
+   "t": "2026-12-16T16:27:24.919Z",
+   "symbol": "GILD",
+   "headline": "Gilead Sciences Completes Negotiations with pCPA for HEPCLUDEX® in Canada",
+   "source": "benzinga_staff",
+   "url": "https://www.newswire.ca/news-releases/gilead-concludes-pan-canadian-negotiations-for-hepcludex-r-bulevirtide-advancing-public-access-for-canadians-with-hepatitis-delta-815847956.html",
+   "score": 0.598,
+   "action": "enter",
+   "trade_id": "tr_mxqcfw9mp7s7",
+   "reason": "Public funding agreements in Canada represent positive commercial progress but are financially minor for a large pharma company."
+  },
+  {
+   "t": "2026-12-16T16:27:25.007Z",
+   "symbol": "APP",
+   "headline": "Mizuho Initiates Coverage on AppLovin With Outperform Rating",
+   "source": "benzinga_staff",
+   "url": "https://www.marketscreener.com/news/mizuho-initiates-applovin-at-outperform-with-550-price-target-ce7850dfd08ef122",
+   "score": 0.594,
+   "action": "enter",
+   "trade_id": "tr_mxqcfwdmr00o",
+   "reason": "New coverage initiation with an Outperform rating provides minor positive sentiment support but is generally not a major standalone catalyst."
+  },
+  {
+   "t": "2026-12-16T16:27:25.007Z",
+   "symbol": "CLBT",
+   "headline": "Cellebrite Acquires Web Intelligence Firm Vetric",
+   "source": "benzinga_staff",
+   "url": "https://www.prnewswire.com/news-releases/cellebrite-acquires-leading-web-intelligence-firm-vetric-302969082.html",
+   "score": 0.588,
+   "action": "skip",
+   "bucket": "market disagrees",
+   "reason": "The stock is -1.83% on the day despite the news, so the market is not confirming it."
+  },
+  {
+   "t": "2026-12-16T16:27:25.008Z",
+   "symbol": "ATZ",
+   "headline": "CIBC Initiates Coverage on Aritzia with Outperform Rating",
+   "source": "benzinga_staff",
+   "url": "https://www.moomoo.com/hans/news/post/1007784973",
+   "score": 0.567,
+   "action": "skip",
+   "bucket": "no reliable price",
+   "reason": "No recent price available for this stock."
+  }
+ ],
+ "seen": {
+  "sec:urn:tag:sec.gov,2008:accession-number=0000913341-26-000056": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001185185-26-006069": 1797438313065,
+  "bz:145612715": 1797438313065,
+  "bz:145611678": 1797438313065,
+  "bz:145611677": 1797438313065,
+  "bz:145611676": 1797438313065,
+  "bz:145611675": 1797438313065,
+  "bz:145611674": 1797438313065,
+  "bz:145611673": 1797438313065,
+  "bz:145611672": 1797438313065,
+  "bz:145611671": 1797438313065,
+  "bz:145611670": 1797438313065,
+  "bz:145611669": 1797438313065,
+  "bz:145610642": 1797438313065,
+  "bz:145610641": 1797438313065,
+  "bz:145610640": 1797438313065,
+  "bz:145610639": 1797438313065,
+  "bz:145610638": 1797438313065,
+  "bz:145610637": 1797438313065,
+  "bz:145610636": 1797438313065,
+  "bz:145610635": 1797438313065,
+  "bz:145610634": 1797438313065,
+  "bz:145610633": 1797438313065,
+  "bz:145610632": 1797438313065,
+  "bz:145610631": 1797438313065,
+  "bz:145610630": 1797438313065,
+  "bz:145610629": 1797438313065,
+  "bz:145610628": 1797438313065,
+  "bz:145610627": 1797438313065,
+  "bz:145610626": 1797438313065,
+  "bz:145610625": 1797438313065,
+  "bz:145610624": 1797438313065,
+  "bz:145610623": 1797438313065,
+  "bz:145610622": 1797438313065,
+  "bz:145610621": 1797438313065,
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/16/3422881/0/en/nexalin-announces-pricing-of-3-5-million-follow-on-offering.html": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001171843-26-008086": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001683168-26-009567": 1797438313065,
+  "bz:145583512": 1797438313065,
+  "bz:145581505": 1797438313065,
+  "bz:145581504": 1797438313065,
+  "bz:145581503": 1797438313065,
+  "bz:145580502": 1797438313065,
+  "bz:145580501": 1797438313065,
+  "bz:145580500": 1797438313065,
+  "bz:145580499": 1797438313065,
+  "bz:145580498": 1797438313065,
+  "bz:145580497": 1797438313065,
+  "bz:145580496": 1797438313065,
+  "bz:145580495": 1797438313065,
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/16/3422763/0/en/j-star-holding-announces-key-commercial-contract-dates-for-houston-property-and-progress-on-supply-chain-and-customer-scheduling.html": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-498698": 1797438313065,
+  "bz:145524942": 1797438313065,
+  "bz:145524941": 1797438313065,
+  "bz:145522960": 1797438313065,
+  "bz:145522959": 1797438313065,
+  "bz:145522958": 1797438313065,
+  "bz:145522957": 1797438313065,
+  "bz:145522956": 1797438313065,
+  "bz:145521970": 1797438313065,
+  "bz:145521969": 1797438313065,
+  "bz:145521968": 1797438313065,
+  "bz:145521967": 1797438313065,
+  "bz:145521966": 1797438313065,
+  "bz:145521965": 1797438313065,
+  "bz:145521964": 1797438313065,
+  "bz:145521963": 1797438313065,
+  "bz:145521962": 1797438313065,
+  "bz:145521961": 1797438313065,
+  "bz:145521960": 1797438313065,
+  "bz:145521959": 1797438313065,
+  "bz:145521958": 1797438313065,
+  "bz:145521957": 1797438313065,
+  "bz:145521956": 1797438313065,
+  "bz:145521955": 1797438313065,
+  "bz:145521954": 1797438313065,
+  "bz:145521953": 1797438313065,
+  "bz:145521952": 1797438313065,
+  "bz:145521951": 1797438313065,
+  "bz:145521950": 1797438313065,
+  "bz:145521949": 1797438313065,
+  "bz:145521948": 1797438313065,
+  "bz:145521947": 1797438313065,
+  "bz:145521946": 1797438313065,
+  "bz:145521945": 1797438313065,
+  "bz:145521944": 1797438313065,
+  "bz:145521943": 1797438313065,
+  "bz:145521942": 1797438313065,
+  "bz:145521941": 1797438313065,
+  "bz:145521940": 1797438313065,
+  "bz:145521939": 1797438313065,
+  "bz:145521938": 1797438313065,
+  "bz:145521937": 1797438313065,
+  "bz:145521936": 1797438313065,
+  "bz:145521935": 1797438313065,
+  "bz:145521934": 1797438313065,
+  "bz:145521933": 1797438313065,
+  "bz:145521932": 1797438313065,
+  "bz:145521931": 1797438313065,
+  "bz:145521930": 1797438313065,
+  "bz:145521929": 1797438313065,
+  "bz:145521928": 1797438313065,
+  "bz:145521927": 1797438313065,
+  "bz:145521926": 1797438313065,
+  "bz:145521925": 1797438313065,
+  "bz:145521924": 1797438313065,
+  "bz:145521923": 1797438313065,
+  "bz:145521922": 1797438313065,
+  "bz:145521921": 1797438313065,
+  "bz:145521920": 1797438313065,
+  "bz:145521919": 1797438313065,
+  "bz:145521918": 1797438313065,
+  "bz:145521917": 1797438313065,
+  "bz:145521916": 1797438313065,
+  "bz:145521915": 1797438313065,
+  "bz:145521914": 1797438313065,
+  "bz:145521913": 1797438313065,
+  "bz:145521912": 1797438313065,
+  "bz:145521911": 1797438313065,
+  "bz:145521910": 1797438313065,
+  "bz:145521909": 1797438313065,
+  "bz:145521908": 1797438313065,
+  "bz:145521907": 1797438313065,
+  "bz:145521906": 1797438313065,
+  "bz:145521905": 1797438313065,
+  "bz:145521904": 1797438313065,
+  "bz:145521903": 1797438313065,
+  "bz:145521902": 1797438313065,
+  "bz:145521901": 1797438313065,
+  "bz:145521900": 1797438313065,
+  "bz:145521899": 1797438313065,
+  "bz:145521898": 1797438313065,
+  "bz:145521897": 1797438313065,
+  "bz:145521896": 1797438313065,
+  "bz:145521895": 1797438313065,
+  "bz:145521894": 1797438313065,
+  "bz:145521893": 1797438313065,
+  "bz:145521892": 1797438313065,
+  "bz:145521891": 1797438313065,
+  "bz:145521890": 1797438313065,
+  "bz:145521889": 1797438313065,
+  "bz:145521888": 1797438313065,
+  "bz:145521887": 1797438313065,
+  "bz:145521886": 1797438313065,
+  "bz:145521885": 1797438313065,
+  "bz:145521884": 1797438313065,
+  "bz:145521883": 1797438313065,
+  "bz:145521882": 1797438313065,
+  "bz:145521881": 1797438313065,
+  "bz:145521880": 1797438313065,
+  "bz:145521879": 1797438313065,
+  "bz:145521878": 1797438313065,
+  "bz:145521877": 1797438313065,
+  "bz:145521876": 1797438313065,
+  "bz:145521875": 1797438313065,
+  "bz:145521874": 1797438313065,
+  "bz:145521873": 1797438313065,
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/16/3422723/0/en/gyre-therapeutics-conpray-hydropirfenidone-granted-approval-in-china-for-the-treatment-of-significant-liver-fibrosis-and-early-stage-cirrhosis-in-adult-patients-with-chronic-hepati.html": 1797438313065,
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/16/3422724/0/en/two-brain-cancer-programs-two-regulatory-paths-neonc-enters-a-critical-period-that-sets-the-stage-for-a-defining-year.html": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001849820-26-000185": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-498652": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-079482": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001467623-26-000065": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-137651": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001575872-26-000837": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-137646": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-079475": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-137643": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-129945": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-137629": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0000080661-26-000393": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-137621": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001437749-26-039966": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-056968": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-498548": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-056965": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001476204-26-000058": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0000737758-26-000064": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-498526": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001140361-26-048245": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-498524": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001474098-26-000079": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001339970-26-000091": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001140361-26-048243": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-056961": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-129927": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-498519": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-079456": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001437749-26-039964": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-056957": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-129920": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-137591": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-079452": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-498464": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-498458": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-498454": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-498453": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-498451": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001711279-26-000076": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001720580-26-000071": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001907982-26-000196": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-129910": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001504008-26-000098": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-137568": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-137565": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-129904": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-079447": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-129893": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001140361-26-048221": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-137510": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-137508": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001437749-26-039961": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001528396-26-000086": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-129877": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-129876": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-498068": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001564708-26-000283": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001937653-26-000074": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001128361-26-000058": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001537435-26-000100": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0000866374-26-000054": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-079401": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-056913": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0000014707-26-000189": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-079393": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-129816": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-129813": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-497759": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001541119-26-000030": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-497744": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0000950103-26-019315": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0000812011-26-000183": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-056906": 1797438313065,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-056899": 1797438313065
  },
- "days": {},
+ "recent": {
+  "CFFI": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by C & F FINANCIAL CORP: 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/913341/000091334126000056/0000913341-26-000056-index.htm",
+    "t": "2026-12-16T16:19:18.000Z"
+   }
+  ],
+  "XLAB": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Exascale Labs Holdings Inc.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/2109869/000118518526006069/0001185185-26-006069-index.htm",
+    "t": "2026-12-16T16:04:47.000Z"
+   }
+  ],
+  "CAH": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Baird Adjusts Price Target on Cardinal Health to $306 From $305",
+    "url": "https://www.marketscreener.com/news/baird-adjusts-price-target-on-cardinal-health-to-306-from-305-ce7850dcd88cf620",
+    "t": "2026-12-16T16:03:17Z"
+   }
+  ],
+  "COR": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Baird Adjusts Price Target on Cencora to $408 From $405",
+    "url": "https://www.marketscreener.com/news/baird-adjusts-price-target-on-cencora-to-408-from-405-ce7850dcd88cf622",
+    "t": "2026-12-16T16:02:32Z"
+   }
+  ],
+  "ESLT": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Morgan Stanley Maintains Elbit Systems Hold Rating and Raises Price Target",
+    "url": "https://www.moomoo.com/news/post/1007776569/morgan-stanley-maintains-elbit-systems-esltus-with-hold-rating-raises",
+    "t": "2026-12-16T16:02:27Z"
+   }
+  ],
+  "MCO": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Moody's Ratings Upgrades First Horizon Corporation's Long-Term Issuer Rating",
+    "url": "https://www.marketscreener.com/news/first-horizon-s-long-term-issuer-rating-earns-moody-s-upgrade-ce7850dfde8eff27",
+    "t": "2026-12-16T16:02:21Z"
+   }
+  ],
+  "BMY": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Jefferies Adjusts Price Target on Bristol-Myers Squibb to $80 From $77",
+    "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-bristol-myers-squibb-to-80-from-77-ce7850dcd88df027",
+    "t": "2026-12-16T16:02:19Z"
+   }
+  ],
+  "META": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Meta Introduces Scroll Break Reminders and Algorithm Controls for Teens in the US",
+    "url": "https://www.marketscreener.com/news/meta-introduces-scroll-break-reminders-algorithm-controls-in-us-for-teens-using-instagram-facebook-ce7850dcd88cf52d",
+    "t": "2026-12-16T16:02:13Z"
+   }
+  ],
+  "ROST": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Erste Group Downgrades Ross Stores, Inc. to Hold",
+    "url": "https://www.streetinsider.com/Analyst+Comments//27481027.html",
+    "t": "2026-12-16T16:02:12Z"
+   }
+  ],
+  "MCK": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Baird Adjusts Price Target on McKesson to $1,228 From $1,225",
+    "url": "https://www.marketscreener.com/news/baird-adjusts-price-target-on-mckesson-to-1-228-from-1-225-ce7850dcd88cf524",
+    "t": "2026-12-16T16:02:09Z"
+   }
+  ],
+  "RCL": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Royal Caribbean Group Announces New Celebrity Cruises 'Nirvana Series' Ship Class",
+    "url": "https://www.prnewswire.com/news-releases/following-the-award-winning-edge-series-celebrity-cruises-unveils-nirvana-its-most-revolutionary-ship-class-yet-302969247.html",
+    "t": "2026-12-16T16:02:05Z"
+   },
+   {
+    "source": "benzinga_staff",
+    "headline": "Celebrity Cruises Unveils New 'Nirvana' Ship Class",
+    "url": "https://www.prnewswire.com/news-releases/travel-latest-news/hotels-and-resorts-list/",
+    "t": "2026-12-16T14:32:00Z"
+   }
+  ],
+  "MFC": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Manulife John Hancock Investments Launches Disciplined Value Mid Cap Select ETF",
+    "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/banking-financial-services-list/",
+    "t": "2026-12-16T16:02:02Z"
+   }
+  ],
+  "SPGI": [
+   {
+    "source": "benzinga_staff",
+    "headline": "S&P Global Announces 27th Annual TPM Conference",
+    "url": "https://www.prnewswire.com/news-releases/tpm-by-sp-global-to-convene-shipping-and-supply-chain-leaders-in-long-beach-february-28march-3-2027-302969380.html",
+    "t": "2026-12-16T16:02:01Z"
+   }
+  ],
+  "USB": [
+   {
+    "source": "benzinga_staff",
+    "headline": "U.S. Bank Named Inaugural Winner of AI Enterprise Innovation Award",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422636/0/en/u-s-bank-named-inaugural-winner-of-quantum-metric-s-ai-enterprise-innovation-award.html",
+    "t": "2026-12-16T16:01:59Z"
+   }
+  ],
+  "NFLX": [
+   {
+    "source": "benzinga_staff",
+    "headline": "ScribeUp Data Indicates Netflix Maintains Lowest Subscriber Churn Rate Among Major Streamers",
+    "url": "https://www.morningstar.com/news/accesswire/1554293msn/scribeup-finds-more-than-1-in-3-streaming-subscribers-dropped-a-service-in-2026-netflix-had-the-lowest-drop-rate",
+    "t": "2026-12-16T16:01:58Z"
+   }
+  ],
+  "LMT": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Leidos Advances Sensor Technology for Lockheed Martin's PrSM Program",
+    "url": "https://www.prnewswire.com/news-releases/leidos-missile-sensor-advances-us-army-precision-strike-capabilities-302968409.html",
+    "t": "2026-12-16T16:01:57Z"
+   },
+   {
+    "source": "benzinga_staff",
+    "headline": "Morgan Stanley Adjusts Price Target on Lockheed Martin to $696 From $835",
+    "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-lockheed-martin-to-696-from-835-keeps-overweight-rating-ce7850dcd888f323",
+    "t": "2026-12-16T14:33:55Z"
+   }
+  ],
+  "TMO": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Surplus Solutions to Auction Manufacturing Assets from Thermo Fisher Scientific's Asheville, North Carolina, Facility",
+    "url": "https://www.einpresswire.com/article/962000742/surplus-solutions-to-auction-manufacturing-assets-from-thermo-fisher-scientific-s-asheville-north-carolina-facility",
+    "t": "2026-12-16T16:01:56Z"
+   },
+   {
+    "source": "benzinga_staff",
+    "headline": "Deutsche Bank Raises Price Target on Thermo Fisher Scientific",
+    "url": "https://www.marketscreener.com/news/deutsche-bank-raises-price-target-on-thermo-fisher-scientific-to-800-from-750-ce7850dfd08ff426",
+    "t": "2026-12-16T14:32:02Z"
+   }
+  ],
+  "METSO": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Metso Selected as Preferred Plant Supplier for Mayfair Gold's Fenn-Gib Project",
+    "url": "https://www.newsfilecorp.com/release/328903/Mayfair-Gold-Delivers-Q4-FennGib-Milestones-with-the-Selection-of-Plant-OEM-EPCM-Firm-and-Advancement-of-LongLead-Electrical-Procurement",
+    "t": "2026-12-16T16:01:55Z"
+   }
+  ],
+  "CTAS": [
+   {
+    "source": "benzinga_staff",
+    "headline": "UniFirst Corporation Limits Financial Disclosure Ahead of Cintas Acquisition",
+    "url": "https://www.quantisnow.com/insight/unifirst-corporation-plans-to-announce-first-quarter-results-on-january-6830857",
+    "t": "2026-12-16T16:01:53Z"
+   }
+  ],
+  "COST": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Like Air® Expands Drizzled Rice Cakes Variety Pack to Additional Costco Regions",
+    "url": "https://www.prnewswire.com/news-releases/like-air-gears-up-for-januarys-better-for-you-season-with-light-flavorful-snacks-302969455.html",
+    "t": "2026-12-16T16:01:52Z"
+   }
+  ],
+  "BAC": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Bank of America Corporation Discloses Change in Vistry Group Holding",
+    "url": "https://www.investegate.co.uk/announcement/rns/vistry-group--vty/holding-s-in-company/9928828",
+    "t": "2026-12-16T16:01:49Z"
+   }
+  ],
+  "UPS": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Bank of America Adjusts UPS Price Target",
+    "url": "https://www.moomoo.com/ja/news/post/1007769493/bofa-securities-maintains-united-parcel-service-upsus-with-hold-rating",
+    "t": "2026-12-16T16:01:49Z"
+   }
+  ],
+  "CAMT": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Cantor Fitzgerald Adjusts Camtek Price Target to $100",
+    "url": "https://www.moomoo.com/ja/news/post/1007782918/cantor-fitzgerald-maintains-camtek-camtus-with-hold-rating-cuts-target",
+    "t": "2026-12-16T16:01:48Z"
+   }
+  ],
+  "AXP": [
+   {
+    "source": "benzinga_staff",
+    "headline": "American Express Cobalt Card Recognized as Best Card for Overall Value by Borrowell",
+    "url": "https://www.newswire.ca/news-releases/borrowell-announces-its-first-annual-credit-card-awards-naming-the-18-best-credit-cards-in-canada-for-2027-824249064.html",
+    "t": "2026-12-16T16:01:47Z"
+   }
+  ],
+  "AMD": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Deloitte and AMD Announce Strategic Relationship",
+    "url": "https://www.marketscreener.com/news/deloitte-llp-announces-strategic-relationship-with-advanced-micro-devices-inc-to-accelerate-enterp-ce7850dcdb8cf323",
+    "t": "2026-12-16T16:01:47Z"
+   }
+  ],
+  "CVS": [
+   {
+    "source": "benzinga_staff",
+    "headline": "CVS Health Releases Report on Women's Cardiovascular Health",
+    "url": "https://www.accessnewswire.com/newsroom/en/healthcare-and-pharmaceutical/cvs-health-beyond-the-heart-what-womens-health-can-reveal-about-cardi-1554449",
+    "t": "2026-12-16T16:01:46Z"
+   }
+  ],
+  "GILD": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Gilead Sciences Completes Negotiations with pCPA for HEPCLUDEX® in Canada",
+    "url": "https://www.newswire.ca/news-releases/gilead-concludes-pan-canadian-negotiations-for-hepcludex-r-bulevirtide-advancing-public-access-for-canadians-with-hepatitis-delta-815847956.html",
+    "t": "2026-12-16T16:01:44Z"
+   }
+  ],
+  "DIS": [
+   {
+    "source": "benzinga_staff",
+    "headline": "The Walt Disney Company Ranked No. 1 Global Licensor for 28th Consecutive Year",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422541/0/en/toys-pok%C3%A9mon-and-breakout-fandoms-reshape-the-2027-brand-licensing-landscape-as-disney-holds-the-throne.html",
+    "t": "2026-12-16T16:01:44Z"
+   }
+  ],
+  "TITC": [
+   {
+    "source": "benzinga_staff",
+    "headline": "NBG Securities Adjusts Titan S.A. Target Price to €62.50",
+    "url": "https://www.euro2day.gr/news/market/article/2385122/titan-nea-timhstohos-apo-nbg-sec-perithorio-anodoy.html",
+    "t": "2026-12-16T16:01:42Z"
+   }
+  ],
+  "CLBT": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Cellebrite Acquires Web Intelligence Firm Vetric",
+    "url": "https://www.prnewswire.com/news-releases/cellebrite-acquires-leading-web-intelligence-firm-vetric-302969082.html",
+    "t": "2026-12-16T16:01:41Z"
+   }
+  ],
+  "AMZN": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Research Highlights Divergent AI Visibility Strategies for Amazon and Walmart",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422630/0/en/brightedge-amazon-s-chatgpt-shopping-citations-fall-96-as-it-restricts-ai-shopping-agents.html",
+    "t": "2026-12-16T16:01:40Z"
+   }
+  ],
+  "MSFT": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Microsoft Discloses Security Incidents Involving Azure AI Agents",
+    "url": "https://www.varindia.com/news/Microsoft%E2%80%99s-60-Day-AI-Warning%3A-Is-the-World-Prepared%3F",
+    "t": "2026-12-16T16:01:39Z"
+   }
+  ],
+  "AAPL": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory",
+    "url": "https://stockhouse.com/news/newswire/2026/12/16/micron-and-apple-sign-deals-for-modem-memory-made-virginia",
+    "t": "2026-12-16T16:01:38Z"
+   }
+  ],
+  "T": [
+   {
+    "source": "benzinga_staff",
+    "headline": "AT&T Challenges SpaceX and Grain Management in FCC Filing Regarding 800-MHz Licenses",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/spacex-aktie-musk-wehrt-sich-gegen-at&t-im-streit-um-milliarden-frequenzen-1036841553",
+    "t": "2026-12-16T16:01:35Z"
+   }
+  ],
+  "SPCX": [
+   {
+    "source": "benzinga_staff",
+    "headline": "SpaceX Rebuts AT&T Allegations in FCC Spectrum License Dispute",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/spacex-aktie-musk-wehrt-sich-gegen-at&t-im-streit-um-milliarden-frequenzen-1036841553",
+    "t": "2026-12-16T16:01:32Z"
+   }
+  ],
+  "NXL": [
+   {
+    "source": "globenewswire",
+    "headline": "Nexalin Announces Pricing of $3.5 Million Follow-On Offering",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422881/0/en/nexalin-announces-pricing-of-3-5-million-follow-on-offering.html",
+    "t": "2026-12-16T15:55:00.000Z"
+   }
+  ],
+  "CHMG": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by CHEMUNG FINANCIAL CORP: 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/763563/000117184326008086/0001171843-26-008086-index.htm",
+    "t": "2026-12-16T15:45:16.000Z"
+   }
+  ],
+  "CSAI": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by CLOUDASTRUCTURE, INC.: 1.01 Entry into a Material Definitive Agreement; 3.02 Unregistered Sales of Equity Securities; 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1709628/000168316826009567/0001683168-26-009567-index.htm",
+    "t": "2026-12-16T15:44:25.000Z"
+   }
+  ],
+  "DB": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Deutsche Bank Survey Identifies Cyberattacks as Top Market Risk for 2027",
+    "url": "https://themalaysianreserve.com/2026/12/16/cyberattacks-top-market-risks-in-2027-deutsche-bank-survey-says/",
+    "t": "2026-12-16T15:34:22Z"
+   }
+  ],
+  "ALV": [
+   {
+    "source": "benzinga_staff",
+    "headline": "RBC Capital Markets Raises Allianz Price Target",
+    "url": "https://www.marketscreener.com/news/allianz-price-target-raised-as-rbc-notes-strength-in-diversification-capital-position-ce7850dcd98df420",
+    "t": "2026-12-16T15:32:14Z"
+   }
+  ],
+  "WISA": [
+   {
+    "source": "benzinga_staff",
+    "headline": "WISA Group Plc Revises Financial Reporting Schedule for 2027",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F8_04c75d5f-09aa-48ab-8d04-8f7c67470900",
+    "t": "2026-12-16T15:32:04Z"
+   }
+  ],
+  "SPOT": [
+   {
+    "source": "benzinga_staff",
+    "headline": "DoubleVerify Expands Podcast Brand Suitability Controls to Spotify",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422619/0/en/dv-ushers-in-greater-cross-platform-brand-suitability-precision-and-control-across-podcasts-on-adswizz-audacy-and-spotify.html",
+    "t": "2026-12-16T15:31:42Z"
+   },
+   {
+    "source": "benzinga_staff",
+    "headline": "beehiiv Launches Video Podcast Integration for Spotify and YouTube",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422675/0/en/beehiiv-launches-video-podcasts-letting-creators-publish-to-youtube-and-spotify-from-a-single-upload.html",
+    "t": "2026-12-16T15:31:42Z"
+   }
+  ],
+  "SAN": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Santander Climate Fund Co-Leads €25 Million Series A for QphoX",
+    "url": "https://www.einpresswire.com/article/962835919/qphox-announces-25-million-series-a-to-connect-and-scale-quantum-computers",
+    "t": "2026-12-16T15:31:39Z"
+   }
+  ],
+  "NYAX": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Nayax Strengthens Payment Infrastructure in Hungary Through Partnership With SimplePay",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422490/0/en/nayax-strengthens-payment-infrastructure-in-hungary-through-partnership-with-simplepay-of-otp-bank-group.html",
+    "t": "2026-12-16T15:31:37Z"
+   }
+  ],
+  "ABBN": [
+   {
+    "source": "benzinga_staff",
+    "headline": "ABB Appoints Usain Bolt as Chief Outrun Officer",
+    "url": "https://www.einpresswire.com/article/962940624/effective-immediately-abb-appoints-usain-bolt-as-chief-outrun-officer",
+    "t": "2026-12-16T15:31:32Z"
+   }
+  ],
+  "NVS": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Citi Analysts Project Growth for Novartis in 2027",
+    "url": "https://www.moomoo.com/news/post/1007764009/novartis-s-long-term-outlook-is-improving-market-talk",
+    "t": "2026-12-16T15:31:30Z"
+   }
+  ],
+  "YMAT": [
+   {
+    "source": "globenewswire",
+    "headline": "J-Star Holding Announces Key Commercial Contract Dates for Houston Property and Progress on Supply Chain and Customer Scheduling",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422763/0/en/j-star-holding-announces-key-commercial-contract-dates-for-houston-property-and-progress-on-supply-chain-and-customer-scheduling.html",
+    "t": "2026-12-16T14:54:00.000Z"
+   }
+  ],
+  "VYLR": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Vylor Inc.: 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/2128626/000119312526498698/0001193125-26-498698-index.htm",
+    "t": "2026-12-16T14:52:27.000Z"
+   }
+  ],
+  "MS": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Morgan Stanley Involved in AS Watson Group IPO Preparations",
+    "url": "https://themalaysianreserve.com/2026/12/16/ck-hutchisons-as-watson-said-to-be-planning-ipo-filings-by-year-end/",
+    "t": "2026-12-16T14:35:38Z"
+   },
+   {
+    "source": "benzinga_staff",
+    "headline": "Morgan Stanley & Co. LLC Serves as Financial Advisor in Reservoir Media Acquisition",
+    "url": "https://www.prnewswire.com/news-releases/reservoir-media-to-be-acquired-by-wesbild-and-richmond-hill-for-1-2-billion-302968719.html",
+    "t": "2026-12-16T14:35:38Z"
+   }
+  ],
+  "TPG": [
+   {
+    "source": "benzinga_staff",
+    "headline": "TPG Co-Leads $4 Billion Funding Round for Databricks",
+    "url": "https://www.marketscreener.com/news/tpg-jpmorgan-t-rowe-price-lead-4-billion-funding-round-for-databricks-ce7850dcd98ef62d",
+    "t": "2026-12-16T14:33:48Z"
+   },
+   {
+    "source": "benzinga_staff",
+    "headline": "TPG Participates in Funding Round for Ramp",
+    "url": "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html",
+    "t": "2026-12-16T14:33:48Z"
+   }
+  ],
+  "TROW": [
+   {
+    "source": "benzinga_staff",
+    "headline": "T. Rowe Price Leads $4 Billion Funding Round for Databricks",
+    "url": "https://www.marketscreener.com/news/tpg-jpmorgan-t-rowe-price-lead-4-billion-funding-round-for-databricks-ce7850dcd98ef62d",
+    "t": "2026-12-16T14:33:16Z"
+   }
+  ],
+  "LNT": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Scotiabank Adjusts Price Target on Alliant Energy to $77 From $73",
+    "url": "https://www.marketscreener.com/news/scotiabank-adjusts-price-target-on-alliant-energy-to-77-from-73-ce7850dcd98aff27",
+    "t": "2026-12-16T14:33:06Z"
+   }
+  ],
+  "INCY": [
+   {
+    "source": "benzinga_staff",
+    "headline": "BofA Securities Adjusts Price Target on Incyte to $169",
+    "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-incyte-to-169-from-168-maintains-buy-rating-ce7850dcd88bf124",
+    "t": "2026-12-16T14:32:54Z"
+   }
+  ],
+  "TFX": [
+   {
+    "source": "benzinga_staff",
+    "headline": "UK Regulator Initiates Probe into Planned Intersurgical-Teleflex Deal",
+    "url": "https://www.marketscreener.com/news/uk-regulator-starts-probing-planned-intersurgical-teleflex-deal-ce7850dfd18cf525",
+    "t": "2026-12-16T14:32:54Z"
+   }
+  ],
+  "ILMN": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Barclays Adjusts Illumina Price Target to $180 From $200",
+    "url": "https://www.marketscreener.com/news/barclays-adjusts-illumina-price-target-to-180-from-200-ce7850dcd98afe2c",
+    "t": "2026-12-16T14:32:49Z"
+   }
+  ],
+  "PRK": [
+   {
+    "source": "benzinga_staff",
+    "headline": "DA Davidson Initiates Park National Corporation at Neutral With $176 Price Target",
+    "url": "https://www.marketscreener.com/news/da-davidson-initiates-park-national-corporation-at-neutral-with-176-price-target-ce7850dfd08ef121",
+    "t": "2026-12-16T14:32:47Z"
+   }
+  ],
+  "PIPR": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Piper Sandler Downgrades The Hershey Company to Neutral",
+    "url": "https://www.marketscreener.com/news/piper-sandler-downgrades-hershey-to-neutral-from-overweight-ce7850dfd18cf420",
+    "t": "2026-12-16T14:32:46Z"
+   }
+  ],
+  "FE": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Scotiabank Adjusts Price Target on FirstEnergy to $56 From $54",
+    "url": "https://www.marketscreener.com/news/scotiabank-adjusts-price-target-on-firstenergy-to-56-from-54-ce7850dfd08ef027",
+    "t": "2026-12-16T14:32:45Z"
+   }
+  ],
+  "CAG": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Conagra Brands Announces New Product Options for Healthy Choice and evol",
+    "url": "https://www.prnewswire.com/news-releases/new-year-new-you-conagra-brands-serves-up-convenient-protein-packed-options-for-a-healthier-start-302968274.html",
+    "t": "2026-12-16T14:32:44Z"
+   }
+  ],
+  "COGT": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Cogent Biosciences Says Ekitne Added to NCCN Guidelines as Preferred Second-Line Gastrointestinal Stromal Tumor Treatment",
+    "url": "https://www.marketscreener.com/news/cogent-biosciences-says-ekitne-added-to-nccn-guidelines-as-preferred-second-line-gastrointestinal-st-ce7850dcd88bf026",
+    "t": "2026-12-16T14:32:43Z"
+   }
+  ],
+  "CMS": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Scotiabank Adjusts CMS Energy Price Target to $82 From $78",
+    "url": "https://www.marketscreener.com/news/scotiabank-adjusts-cms-energy-price-target-to-82-from-78-ce7850dfd080f526",
+    "t": "2026-12-16T14:32:43Z"
+   }
+  ],
+  "GLPI": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Scotiabank Upgrades Gaming and Leisure Properties to Sector Outperform",
+    "url": "https://www.marketscreener.com/news/scotiabank-upgrades-gaming-and-leisure-properties-to-sector-outperform-from-sector-perform-ce7850dfd08ff22d",
+    "t": "2026-12-16T14:32:40Z"
+   }
+  ],
+  "JOBY": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Joby Aviation Subsidiary Blade, Tropic Ocean to Offer Miami-Palm Beach Seaplane Service",
+    "url": "https://www.marketscreener.com/news/joby-aviation-subsidiary-blade-tropic-ocean-to-offer-miami-palm-beach-seaplane-service-ce7850dcd98ef025",
+    "t": "2026-12-16T14:32:40Z"
+   }
+  ],
+  "VICI": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Scotiabank Adjusts VICI Properties Price Target to $25 From $26",
+    "url": "https://www.marketscreener.com/news/scotiabank-adjusts-vici-properties-price-target-to-25-from-26-ce7850dfd081f724",
+    "t": "2026-12-16T14:32:38Z"
+   }
+  ],
+  "NOC": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Morgan Stanley Adjusts Northrop Grumman Price Target to $627 From $765",
+    "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-northrop-grumman-price-target-to-627-from-765-maintains-overweight-rating-ce7850dcd888f321",
+    "t": "2026-12-16T14:32:37Z"
+   }
+  ],
+  "CNS": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Cohen & Steers Closed-End Funds Declare Distributions for January, February and March 2027",
+    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F8_98b82a61-57d1-4d51-aa1f-29c5a6f7ffc4",
+    "t": "2026-12-16T14:32:37Z"
+   }
+  ],
+  "UNH": [
+   {
+    "source": "benzinga_staff",
+    "headline": "UnitedHealth Group Announces 2027 Financial Outlook and Restructuring of Pharmacy Care Services",
+    "url": "https://www.marketscreener.com/news/unitedhealth-to-move-pharmacy-care-delivery-services-under-optum-health-and-optum-insight-ce7850dfd081f522",
+    "t": "2026-12-16T14:32:35Z"
+   }
+  ],
+  "SRE": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Scotiabank Adjusts Sempra Price Target to $98 From $83",
+    "url": "https://www.marketscreener.com/news/scotiabank-adjusts-sempra-price-target-to-98-from-83-ce7850dfd081f52c",
+    "t": "2026-12-16T14:32:35Z"
+   }
+  ],
+  "FCN": [
+   {
+    "source": "benzinga_staff",
+    "headline": "FTI Consulting Releases 2027 U.S. Healthcare & Life Sciences Industry Outlook",
+    "url": "https://www.fticonsulting.com/about/newsroom/press-releases/fti-consulting-survey-finds-healthcare-and-life-sciences-leaders-optimistic-about-company-performanc",
+    "t": "2026-12-16T14:32:35Z"
+   }
+  ],
+  "WULF": [
+   {
+    "source": "benzinga_staff",
+    "headline": "TeraWulf Completes 168 MW AI Data Center Expansion at Lake Mariner",
+    "url": "https://www.marketscreener.com/news/terawulf-completes-168-mw-ai-data-center-at-lake-mariner-ce7850dcd980fe20",
+    "t": "2026-12-16T14:32:34Z"
+   }
+  ],
+  "APP": [
+   {
+    "source": "benzinga_staff",
+    "headline": "AppLovin Submits Bid to Acquire Criteo for $27.50 Per Share",
+    "url": "https://www.marketscreener.com/news/applovin-submits-bid-to-acquire-criteo-for-27-50-per-share-ce7850dcd98fff2d",
+    "t": "2026-12-16T14:32:34Z"
+   },
+   {
+    "source": "benzinga_staff",
+    "headline": "Mizuho Initiates Coverage on AppLovin With Outperform Rating",
+    "url": "https://www.marketscreener.com/news/mizuho-initiates-applovin-at-outperform-with-550-price-target-ce7850dfd08ef122",
+    "t": "2026-12-16T14:32:34Z"
+   },
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by AppLovin Corp: 1.01 Entry into a Material Definitive Agreement; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/0001193125-26-498548-index.htm",
+    "t": "2026-12-16T13:16:38.000Z"
+   }
+  ],
+  "CNP": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Scotiabank Adjusts CenterPoint Energy Price Target to $49 From $46",
+    "url": "https://www.marketscreener.com/news/scotiabank-adjusts-centerpoint-energy-price-target-to-49-from-46-ce7850dfd080f724",
+    "t": "2026-12-16T14:32:33Z"
+   }
+  ],
+  "SNDK": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Bernstein Adjusts Price Target on Sandisk Corporation to $160 From $375",
+    "url": "https://www.marketscreener.com/news/bernstein-adjusts-price-target-on-sandisk-corporation-to-160-from-375-ce7850dcd98df326",
+    "t": "2026-12-16T14:32:33Z"
+   }
+  ],
+  "PPL": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Scotiabank Adjusts PPL Corporation Price Target to $41 From $36",
+    "url": "https://www.marketscreener.com/news/scotiabank-adjusts-ppl-price-target-to-41-from-36-ce7850dfd081f523",
+    "t": "2026-12-16T14:32:31Z"
+   }
+  ],
+  "XEL": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Ladenburg Thalmann Initiates Coverage of Xcel Energy",
+    "url": "https://www.marketscreener.com/news/ladenburg-thalmann-initiates-xcel-energy-at-neutral-with-77-50-price-target-ce7850dfd08ef127",
+    "t": "2026-12-16T14:32:30Z"
+   }
+  ],
+  "GNTX": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Gentex Launches Electronics Manufacturing Services Business Unit",
+    "url": "https://newsroom.notified.com/news/459447/gentex-launches-gentex-electronics-manufactur",
+    "t": "2026-12-16T14:32:30Z"
+   }
+  ],
+  "ADBE": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Adobe Launches New Tools for Personal AI Agent Engagement",
+    "url": "https://www.marketscreener.com/news/adobe-unveils-new-tools-to-help-brands-engage-personal-ai-agents-ce7850dcd88dfe22",
+    "t": "2026-12-16T14:32:30Z"
+   }
+  ],
+  "LH": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Barclays Adjusts Labcorp Price Target to $400 From $380",
+    "url": "https://www.marketscreener.com/news/barclays-adjusts-labcorp-price-target-to-400-from-380-ce7850dcd98df627",
+    "t": "2026-12-16T14:32:30Z"
+   }
+  ],
+  "PPG": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Deutsche Bank Trims Price Target on PPG Industries to $134 From $135",
+    "url": "https://www.marketscreener.com/news/deutsche-bank-trims-price-target-on-ppg-industries-to-134-from-135-keeps-buy-rating-ce7850dfd081f421",
+    "t": "2026-12-16T14:32:29Z"
+   }
+  ],
+  "RVTY": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Barclays Adjusts Revvity Price Target to $165 From $175",
+    "url": "https://www.marketscreener.com/news/barclays-adjusts-revvity-price-target-to-165-from-175-ce7850dcd98df625",
+    "t": "2026-12-16T14:32:29Z"
+   }
+  ],
+  "BELFA": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Bel Fuse Completes Acquisition of Remaining 20% Stake in Enercon Technologies",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422599/0/en/bel-fuse-completes-acquisition-of-remaining-20-stake-in-enercon.html",
+    "t": "2026-12-16T14:32:29Z"
+   }
+  ],
+  "ES": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Scotiabank Adjusts Price Target on Eversource Energy to $68 From $59",
+    "url": "https://www.marketscreener.com/news/scotiabank-adjusts-price-target-on-eversource-energy-to-68-from-59-ce7850dfd081fe2c",
+    "t": "2026-12-16T14:32:29Z"
+   }
+  ],
+  "EWBC": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Stephens Upgrades East West Bancorp to Overweight From Equalweight",
+    "url": "https://www.marketscreener.com/news/stephens-upgrades-east-west-bancorp-to-overweight-from-equalweight-ce7850dfd08ff321",
+    "t": "2026-12-16T14:32:29Z"
+   }
+  ],
+  "REG": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Scotiabank Adjusts Price Target on Regency Centers to $82 From $81",
+    "url": "https://www.marketscreener.com/news/scotiabank-adjusts-price-target-on-regency-centers-to-82-from-81-ce7850dfd080f525",
+    "t": "2026-12-16T14:32:27Z"
+   }
+  ],
+  "FRT": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Scotiabank Adjusts Price Target on Federal Realty Investment Trust",
+    "url": "https://www.marketscreener.com/news/scotiabank-adjusts-price-target-on-federal-realty-investment-trust-to-129-from-126-ce7850dfd080f32d",
+    "t": "2026-12-16T14:32:27Z"
+   }
+  ],
+  "LUNR": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Executive Appointment at T2S Involving Intuitive Machines Subsidiary",
+    "url": "https://www.prnewswire.com/news-releases/t2s-solutions-appoints-chris-johnson-as-president-to-lead-next-phase-of-growth-302968425.html",
+    "t": "2026-12-16T14:32:27Z"
+   }
+  ],
+  "FGMC": [
+   {
+    "source": "benzinga_staff",
+    "headline": "BOXABL Inc. Launches BOXABL Rewards Program",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70403686-5-things-to-know-about-boxabl-s-new-rewards-program-011.htm",
+    "t": "2026-12-16T14:32:26Z"
+   }
+  ],
+  "TTD": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Mizuho Initiates Coverage of The Trade Desk with Underperform Rating",
+    "url": "https://www.marketscreener.com/news/mizuho-initiates-trade-desk-at-underperform-with-12-price-target-ce7850dfd08ef124",
+    "t": "2026-12-16T14:32:26Z"
+   }
+  ],
+  "CRC": [
+   {
+    "source": "benzinga_staff",
+    "headline": "California Resources Corporation Announces January Investor Conference Participation",
+    "url": "https://www.morningstar.com/news/globe-newswire/9896992/california-resources-corporation-announces-january-investor-conference-participation",
+    "t": "2026-12-16T14:32:26Z"
+   }
+  ],
+  "NEOG": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Neogen Corporation to Participate in 45th Annual J.P. Morgan Healthcare Conference",
+    "url": "https://www.businesswire.com/newsroom/industry/retail",
+    "t": "2026-12-16T14:32:26Z"
+   }
+  ],
+  "PRAX": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Deutsche Bank Trims Price Target on Praxis Precision Medicines",
+    "url": "https://www.marketscreener.com/news/deutsche-bank-trims-price-target-on-praxis-precision-medicines-to-467-from-483-keeps-buy-rating-ce7850dfd081f326",
+    "t": "2026-12-16T14:32:26Z"
+   }
+  ],
+  "TIC": [
+   {
+    "source": "benzinga_staff",
+    "headline": "TIC Solutions Reaffirms Full-Year 2026 Guidance and Provides Preliminary 2027 Outlook",
+    "url": "https://www.businesswire.com/newsroom/industry/construction-property/residential-real-estate",
+    "t": "2026-12-16T14:32:25Z"
+   },
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by TIC Solutions, Inc.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/2032966/000162828026079452/0001628280-26-079452-index.htm",
+    "t": "2026-12-16T12:11:29.000Z"
+   }
+  ],
+  "EXC": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Scotiabank Adjusts Price Target on Exelon to $47 From $44",
+    "url": "https://www.marketscreener.com/news/scotiabank-adjusts-price-target-on-exelon-to-47-from-44-ce7850dcd98afe26",
+    "t": "2026-12-16T14:32:24Z"
+   }
+  ],
+  "IFC": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Intact Financial Corporation Announces Ex-Dividend Date for Class A Series 5 Shares",
+    "url": "https://www.moomoo.com/hant/news/post/1007703284/intact-financial-corporation-non-cum-shares-class-a-series-5",
+    "t": "2026-12-16T14:32:24Z"
+   },
+   {
+    "source": "benzinga_staff",
+    "headline": "Intact Insurance Launches Climate Risk Assessment Feature",
+    "url": "https://www.newswire.ca/news-releases/know-your-home-s-risks-intact-insurance-adds-new-climate-risk-assessment-feature-to-its-app-to-help-canadians-prepare-for-extreme-weather-839747193.html",
+    "t": "2026-12-16T14:32:24Z"
+   }
+  ],
+  "MPC": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Evercore ISI Adjusts Price Target on Marathon Petroleum to $390 From $420",
+    "url": "https://www.marketscreener.com/news/evercore-isi-adjusts-price-target-on-marathon-petroleum-to-390-from-420-ce7850dfd08cf524",
+    "t": "2026-12-16T14:32:23Z"
+   }
+  ],
+  "WEC": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Scotiabank Adjusts WEC Energy Group Price Target",
+    "url": "https://www.marketscreener.com/news/scotiabank-adjusts-wec-energy-price-target-to-136-from-128-ce7850dfd08cf22c",
+    "t": "2026-12-16T14:32:23Z"
+   }
+  ],
+  "STGW": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Stagwell's HarrisQuest Launches AI Visibility Tool",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70403061-stagwell-harrisquest-launches-ai-visibility-showing-where-chatgpt-gemini-and-claude-disagree-with-consumers-about-brands-200.htm",
+    "t": "2026-12-16T14:32:23Z"
+   }
+  ],
+  "FOUR": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Wells Fargo Upgrades Shift4 Payments to Overweight, Raises Price Target to $55",
+    "url": "https://www.moomoo.com/ja/news/post/1007776678/wells-fargo-upgrades-shift4-payments-fourus-to-buy-rating-raises",
+    "t": "2026-12-16T14:32:23Z"
+   }
+  ],
+  "TFC": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Truist Securities Adjusts Price Target on Doximity",
+    "url": "https://www.marketscreener.com/news/truist-adjusts-price-target-on-doximity-to-25-from-24-maintains-hold-rating-ce7850dfd18bf026",
+    "t": "2026-12-16T14:32:23Z"
+   },
+   {
+    "source": "benzinga_staff",
+    "headline": "Truist Reduces Price Target on Nebius Group",
+    "url": "https://www.barchart.com/story/news/9307870/nebius-stock-has-plunged-70-this-a-golden-buying-opportunity-with-180-upside-ahead",
+    "t": "2026-12-16T14:32:23Z"
+   }
+  ],
+  "ABM": [
+   {
+    "source": "benzinga_staff",
+    "headline": "ABM Industries Reports Q4 Financial Results, Initiates FY2027 Guidance and Increases Dividend",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/abm-industries-sees-growth-in-fy27;-boosts-dividend-11percent-update-1036843937",
+    "t": "2026-12-16T14:32:22Z"
+   },
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by ABM INDUSTRIES INC /DE/: 2.02 Results of Operations and Financial Condition; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/0001193125-26-498453-index.htm",
+    "t": "2026-12-16T12:05:28.000Z"
+   }
+  ],
+  "FISV": [
+   {
+    "source": "benzinga_staff",
+    "headline": "American Express and Fiserv to Launch Credit Card for Small Businesses",
+    "url": "https://www.marketscreener.com/news/american-express-fiserv-to-launch-credit-card-for-small-businesses-ce7850dcd88df222",
+    "t": "2026-12-16T14:32:22Z"
+   },
+   {
+    "source": "benzinga_staff",
+    "headline": "Wells Fargo Analyst Raises Fiserv Price Target to $62",
+    "url": "https://www.moomoo.com/ja/news/post/1007776609/wells-fargo-maintains-fiserv-fisvus-with-hold-rating-raises-target",
+    "t": "2026-12-16T14:32:22Z"
+   }
+  ],
+  "HLNE": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Hamilton Lane SCOPE Tokenized Feeder Fund Integrates with Injective Network",
+    "url": "https://www.prnewswire.com/news-releases/securitize-launches-three-institutional-tokenized-funds-on-injective-302968578.html",
+    "t": "2026-12-16T14:32:22Z"
+   }
+  ],
+  "UNF": [
+   {
+    "source": "benzinga_staff",
+    "headline": "UniFirst Corporation to Report First Quarter Fiscal 2027 Results on January 6, 2027",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422597/33488/en/unifirst-corporation-plans-to-announce-first-quarter-results-on-january-6-2027.html",
+    "t": "2026-12-16T14:32:22Z"
+   }
+  ],
+  "HOG": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Harley-Davidson Extends Partnership with Dunlop for Bagger World Cup",
+    "url": "https://motorsportsnewswire.com/2026/12/16/harley-davidson-secures-over-580000-in-dunlop-racing-awards-and-new-tires-for-bagger-world-cup/",
+    "t": "2026-12-16T14:32:22Z"
+   }
+  ],
+  "DTE": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Scotiabank Adjusts Price Target on DTE Energy to $159 From $140",
+    "url": "https://www.marketscreener.com/news/scotiabank-adjusts-price-target-on-dte-energy-to-159-from-140-ce7850dcd98af02d",
+    "t": "2026-12-16T14:32:21Z"
+   }
+  ],
+  "ENPH": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Enphase Energy Launches AI Assistant for Installers",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422539/20176/en/enphase-energy-advances-ai-powered-customer-support-and-expands-enphase-care.html",
+    "t": "2026-12-16T14:32:20Z"
+   }
+  ],
+  "RHI": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Robert Half Releases Survey on 2027 Job Search Trends",
+    "url": "https://www.prnewswire.com/news-releases/robert-half-survey-nearly-4-in-10-professionals-plan-to-look-for-a-new-job-in-the-first-half-of-2027-302969265.html",
+    "t": "2026-12-16T14:32:20Z"
+   }
+  ],
+  "QBTS": [
+   {
+    "source": "benzinga_staff",
+    "headline": "QuantumCT Enters Into $15 Million Purchase Agreement for D-Wave Gate-Model Quantum Computer",
+    "url": "https://www.businesswire.com/newsroom/industry/technology/semiconductor",
+    "t": "2026-12-16T14:32:19Z"
+   },
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by D-Wave Quantum Inc.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000196/0001907982-26-000196-index.htm",
+    "t": "2026-12-16T12:01:34.000Z"
+   }
+  ],
+  "AVA": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Avista Utilities Subcontractor to Perform Natural Gas Line Maintenance in Roseburg",
+    "url": "https://kqennewsradio.com/2026/12/16/northeast-winchester-street-to-close-overnight-for-natural-gas-line-work-beginning-december-21st/",
+    "t": "2026-12-16T14:32:19Z"
+   }
+  ],
+  "CRWD": [
+   {
+    "source": "benzinga_staff",
+    "headline": "CrowdStrike to Integrate Falcon Platform Into Perplexity Computer",
+    "url": "https://www.marketscreener.com/news/crowdstrike-to-integrate-falcon-platform-into-perplexity-computer-ce7850dcd981f221",
+    "t": "2026-12-16T14:32:18Z"
+   }
+  ],
+  "GIS": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Wells Fargo Adjusts Price Target on General Mills to $30",
+    "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-general-mills-to-30-from-33-ce7850dfd08ff723",
+    "t": "2026-12-16T14:32:18Z"
+   }
+  ],
+  "ATZ": [
+   {
+    "source": "benzinga_staff",
+    "headline": "CIBC Initiates Coverage on Aritzia with Outperform Rating",
+    "url": "https://www.moomoo.com/hans/news/post/1007784973",
+    "t": "2026-12-16T14:32:17Z"
+   }
+  ],
+  "DOW": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Deutsche Bank Lowers Price Target on Dow Inc. to $28",
+    "url": "https://www.marketscreener.com/news/deutsche-bank-lowers-price-target-on-dow-to-28-from-33-keeps-hold-rating-ce7850dfd08ef226",
+    "t": "2026-12-16T14:32:17Z"
+   }
+  ],
+  "XE": [
+   {
+    "source": "benzinga_staff",
+    "headline": "X-Energy and Tract Announce Strategic Partnership for SMR Data Center Projects",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422538/0/en/tract-x-energy-advancing-xe-100-smr-deployments-in-the-western-united-states.html",
+    "t": "2026-12-16T14:32:17Z"
+   }
+  ],
+  "BCO": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Brink's CEO Discusses Digital Innovation and Cash Protection",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422650/0/en/payment-choice-coalition-applauds-european-agreement-protecting-cash-payments.html",
+    "t": "2026-12-16T14:32:16Z"
+   }
+  ],
+  "GM": [
+   {
+    "source": "benzinga_staff",
+    "headline": "General Motors to Support 17 Affordable Housing Developments with $210 Million Investment",
+    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F8_98b82a61-57d1-4d51-aa1f-29c5a6f7ffc4",
+    "t": "2026-12-16T14:32:15Z"
+   }
+  ],
+  "FRVO": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Fervo Energy Secures $4.8 Billion Conditional Commitment from the U.S. Department of Energy",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422659/0/en/fervo-energy-secures-4-8-billion-conditional-commitment-from-the-u-s-department-of-energy-to-fund-1-gw-expansion-at-cape-station.html",
+    "t": "2026-12-16T14:32:15Z"
+   },
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Fervo Energy Co: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026079475/0001628280-26-079475-index.htm",
+    "t": "2026-12-16T14:02:57.000Z"
+   }
+  ],
+  "MCY": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Mercury Insurance Partners with NSF NCAR and NASA for Wildfire Risk Modeling",
+    "url": "https://www.prnewswire.com/news-releases/accurately-estimating-wildfire-risk-302968653.html",
+    "t": "2026-12-16T14:32:14Z"
+   }
+  ],
+  "VVV": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Valvoline Inc. Raises Record $2.17 Million for Children's Miracle Network",
+    "url": "https://www.businesswire.com/newsroom/industry/automotive",
+    "t": "2026-12-16T14:32:13Z"
+   }
+  ],
+  "MNST": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Monster Energy Announces AYYBO as Headliner for Spring 2027 Up & Up Festival",
+    "url": "https://www.bevnet.com/pr/2026/12/16/monster-energy-up--up-festival-announces-ayybo-as-headliner-for-spring-2027-national-college-tour",
+    "t": "2026-12-16T14:32:12Z"
+   }
+  ],
+  "FCX": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Freeport-McMoRan Maintains Quarterly Dividend at $0.15 per Share",
+    "url": "https://www.marketscreener.com/news/freeport-mcmoran-maintains-quarterly-dividend-at-0-15-a-share-payable-feb-1-to-shareholders-of-re-ce7850dcd981f02c",
+    "t": "2026-12-16T14:32:12Z"
+   }
+  ],
+  "WELL": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Scotiabank Adjusts Welltower Price Target to $278 From $251",
+    "url": "https://www.marketscreener.com/news/scotiabank-adjusts-welltower-price-target-to-278-from-251-ce7850dfd081f72d",
+    "t": "2026-12-16T14:32:11Z"
+   }
+  ],
+  "JPM": [
+   {
+    "source": "benzinga_staff",
+    "headline": "JPMorgan Chase Leads $4 Billion Funding Round for Databricks",
+    "url": "https://www.marketscreener.com/news/tpg-jpmorgan-t-rowe-price-lead-4-billion-funding-round-for-databricks-ce7850dcd98ef62d",
+    "t": "2026-12-16T14:32:11Z"
+   },
+   {
+    "source": "benzinga_staff",
+    "headline": "JPMorgan Chase Updates Analyst Rating for EssilorLuxottica",
+    "url": "https://www.finanzen.at/nachrichten/aktien/analyse-flash-jpmorgan-senkt-essilorluxottica-ziel-auf-280-euro-overweight-1036843404",
+    "t": "2026-12-16T14:32:11Z"
+   }
+  ],
+  "DGX": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Barclays Adjusts Quest Diagnostics Price Target",
+    "url": "https://www.marketscreener.com/news/barclays-adjusts-quest-diagnostics-price-target-to-290-from-260-ce7850dcd98aff2d",
+    "t": "2026-12-16T14:32:10Z"
+   }
+  ],
+  "WSM": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Baird Adjusts Price Target on Williams-Sonoma to $220 From $255",
+    "url": "https://www.marketscreener.com/news/baird-adjusts-price-target-on-williams-sonoma-to-220-from-255-ce7850dcd88df12d",
+    "t": "2026-12-16T14:32:10Z"
+   }
+  ],
+  "SPHR": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Sphere Entertainment and NBCUniversal Announce Plans for New Sphere Venue in Orlando",
+    "url": "https://wjno.iheart.com/content/2026-12-16-sphere-and-nbcuniversal-plan-new-venue-in-orlando/",
+    "t": "2026-12-16T14:32:09Z"
+   }
+  ],
+  "PG": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Piper Sandler Takes Positive Stance on The Procter & Gamble Company",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/procter-gamble-company-piper-sandler-nimmt-eine-positive-haltung-ein-ce7850dcd988f520",
+    "t": "2026-12-16T14:32:09Z"
+   }
+  ],
+  "SMMT": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Citigroup Raises Summit Therapeutics Price Target to $64",
+    "url": "https://www.moomoo.com/ja/news/post/1007782952/citi-maintains-summit-therapeutics-smmtus-with-buy-rating-raises-target",
+    "t": "2026-12-16T14:32:09Z"
+   }
+  ],
+  "A": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Barclays Adjusts Agilent Technologies Price Target",
+    "url": "https://www.marketscreener.com/news/barclays-adjusts-agilent-technologies-price-target-to-205-from-195-ce7850dcd98df72c",
+    "t": "2026-12-16T14:32:09Z"
+   }
+  ],
+  "NI": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Scotiabank Adjusts NiSource Price Target to $46 From $43",
+    "url": "https://www.marketscreener.com/news/scotiabank-adjusts-nisource-price-target-to-46-from-43-ce7850dfd081f424",
+    "t": "2026-12-16T14:32:08Z"
+   }
+  ],
+  "LHX": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Morgan Stanley Adjusts L3Harris Technologies Price Target to $307",
+    "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-l3harris-technologies-pt-to-307-from-402-maintains-overweight-rating-ce7850dcd888f220",
+    "t": "2026-12-16T14:32:06Z"
+   }
+  ],
+  "LULU": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Consumer Class Action Lawsuit Filed Against Lululemon USA Inc. Regarding Tariff Refunds",
+    "url": "https://www.prnewswire.com/news-releases/mantese-honigman-pc-lululemon-received-227-8-million-back-in-tariff-refunds-its-shoppers-are-still-waiting-302968799.html",
+    "t": "2026-12-16T14:32:05Z"
+   }
+  ],
+  "AAL": [
+   {
+    "source": "benzinga_staff",
+    "headline": "U.S. Senators Question Major Airlines on Automatic Refund Compliance",
+    "url": "https://kqennewsradio.com/2026/12/16/wyden-colleagues-press-for-answers-on-automatic-refunds-for-cancelled-delayed-flights/",
+    "t": "2026-12-16T14:32:04Z"
+   }
+  ],
+  "BA": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Morgan Stanley Adjusts Boeing Price Target to $185",
+    "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-boeing-to-185-from-195-keeps-equalweight-rating-ce7850dcd888f127",
+    "t": "2026-12-16T14:32:03Z"
+   }
+  ],
+  "HLI": [
+   {
+    "source": "benzinga_staff",
+    "headline": "Houlihan Lokey Advises ThermAvant in Acquisition",
+    "url": "https://dealroom.co/news/182446-blackstone-backed-act-buys-creare-and-thermavant-for-space-cooling/",
+    "t": "2026-12-16T14:32:02Z"
+   }
+  ],
+  "ACM": [
+   {
+    "source": "benzinga_staff",
+    "headline": "AECOM Appointed to Transpower New Zealand Engineering Services Panel",
+    "url": "https://www.businesswire.com/newsroom/industry/technology/telecommunications",
+    "t": "2026-12-16T14:31:59Z"
+   }
+  ],
+  "ULS": [
+   {
+    "source": "benzinga_staff",
+    "headline": "UL Solutions Certifies Eaton's Solid-State Transformer for AI Data Centers",
+    "url": "https://www.businesswire.com/newsroom/industry/energy",
+    "t": "2026-12-16T14:31:59Z"
+   },
+   {
+    "source": "benzinga_staff",
+    "headline": "UL Solutions Grants First UL 3700 System-Level Certification for Plug-In Solar",
+    "url": "https://www.prnewswire.com/news-releases/hoymiles-achieves-first-ul-3700-system-level-certification-for-plug-in-solar-in-the-us-302969000.html",
+    "t": "2026-12-16T14:31:59Z"
+   }
+  ],
+  "CNR": [
+   {
+    "source": "benzinga_staff",
+    "headline": "CN Files Notice of Dispute in Negotiations with Canadian Track Workers' Union",
+    "url": "https://www.trains.com/pro/freight/",
+    "t": "2026-12-16T14:31:58Z"
+   }
+  ],
+  "GYRE": [
+   {
+    "source": "globenewswire",
+    "headline": "Gyre Therapeutics’ CONPRAY™ (hydropirfenidone) Granted Approval in China for the Treatment of Significant Liver Fibrosis and Early-Stage Cirrhosis in Adult Patients with Chronic Hepatitis B",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422723/0/en/gyre-therapeutics-conpray-hydropirfenidone-granted-approval-in-china-for-the-treatment-of-significant-liver-fibrosis-and-early-stage-cirrhosis-in-adult-patients-with-chronic-hepati.html",
+    "t": "2026-12-16T14:30:00.000Z"
+   }
+  ],
+  "NTHI": [
+   {
+    "source": "globenewswire",
+    "headline": "Two Brain-Cancer Programs, Two Regulatory Paths: NeOnc Enters a Critical Period that Sets the Stage for a Defining Year",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422724/0/en/two-brain-cancer-programs-two-regulatory-paths-neonc-enters-a-critical-period-that-sets-the-stage-for-a-defining-year.html",
+    "t": "2026-12-16T14:30:00.000Z"
+   }
+  ],
+  "KITT": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Nauticus Robotics, Inc.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849820/000184982026000185/0001849820-26-000185-index.htm",
+    "t": "2026-12-16T14:18:57.000Z"
+   }
+  ],
+  "XENE": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Xenon Pharmaceuticals Inc.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526498652/0001193125-26-498652-index.htm",
+    "t": "2026-12-16T14:18:04.000Z"
+   }
+  ],
+  "DAKT": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by DAKTRONICS INC /SD/: 5.04 Temporary Suspension of Trading Under Registrant's Employee Benefit Plans; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/915779/000162828026079482/0001628280-26-079482-index.htm",
+    "t": "2026-12-16T14:17:15.000Z"
+   }
+  ],
+  "DBX": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by DROPBOX, INC.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1467623/000146762326000065/0001467623-26-000065-index.htm",
+    "t": "2026-12-16T14:15:19.000Z"
+   }
+  ],
+  "CHRS": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Coherus Oncology, Inc.: 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
+    "url": "https://www.sec.gov/Archives/edgar/data/1512762/000110465926137651/0001104659-26-137651-index.htm",
+    "t": "2026-12-16T14:10:27.000Z"
+   }
+  ],
+  "NUMD": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Nu-Med Plus, Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 5.07 Submission of Matters to a Vote of Security Holders; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1543637/000157587226000837/0001575872-26-000837-index.htm",
+    "t": "2026-12-16T14:03:43.000Z"
+   }
+  ],
+  "BKV": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by BKV Corp: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926137646/0001104659-26-137646-index.htm",
+    "t": "2026-12-16T14:03:28.000Z"
+   }
+  ],
+  "MTVA": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by MetaVia Inc.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1638287/000110465926137643/0001104659-26-137643-index.htm",
+    "t": "2026-12-16T14:01:17.000Z"
+   }
+  ],
+  "AERG": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by APPLIED ENERGETICS, INC.: 5.07 Submission of Matters to a Vote of Security Holders",
+    "url": "https://www.sec.gov/Archives/edgar/data/879911/000121390026129945/0001213900-26-129945-index.htm",
+    "t": "2026-12-16T14:00:30.000Z"
+   }
+  ],
+  "RSVR": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Reservoir Media, Inc.: 1.01 Entry into a Material Definitive Agreement; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926137629/0001104659-26-137629-index.htm",
+    "t": "2026-12-16T13:45:29.000Z"
+   }
+  ],
+  "PGR": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by PROGRESSIVE CORP/OH/: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000393/0000080661-26-000393-index.htm",
+    "t": "2026-12-16T13:45:23.000Z"
+   }
+  ],
+  "SYY": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by SYSCO CORP: 2.01 Completion of Acquisition or Disposition of Assets; 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; 3.03 Material Modifications to Rights of Security Holders",
+    "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/0001104659-26-137621-index.htm",
+    "t": "2026-12-16T13:34:47.000Z"
+   }
+  ],
+  "PKBK": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by PARKE BANCORP, INC.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1315399/000143774926039966/0001437749-26-039966-index.htm",
+    "t": "2026-12-16T13:31:56.000Z"
+   }
+  ],
+  "JTAI": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Jet.AI Inc.: 1.01 Entry into a Material Definitive Agreement; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1861622/000149315226056968/0001493152-26-056968-index.htm",
+    "t": "2026-12-16T13:31:28.000Z"
+   }
+  ],
+  "ECOR": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by electroCore, Inc.: 1.01 Entry into a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1560258/000149315226056965/0001493152-26-056965-index.htm",
+    "t": "2026-12-16T13:15:37.000Z"
+   }
+  ],
+  "PECO": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Phillips Edison & Company, Inc.: 7.01 Regulation FD Disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/1476204/000147620426000058/0001476204-26-000058-index.htm",
+    "t": "2026-12-16T13:07:10.000Z"
+   }
+  ],
+  "TTC": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by TORO CO: 2.02 Results of Operations and Financial Condition; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/737758/000073775826000064/0000737758-26-000064-index.htm",
+    "t": "2026-12-16T13:07:03.000Z"
+   }
+  ],
+  "CRTO": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Criteo S.A.: 1.01 Entry into a Material Definitive Agreement; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498526/0001193125-26-498526-index.htm",
+    "t": "2026-12-16T13:05:21.000Z"
+   }
+  ],
+  "PDSB": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by PDS Biotechnology Corp: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1472091/000114036126048245/0001140361-26-048245-index.htm",
+    "t": "2026-12-16T13:05:13.000Z"
+   }
+  ],
+  "IRON": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Disc Medicine, Inc.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526498524/0001193125-26-498524-index.htm",
+    "t": "2026-12-16T13:04:07.000Z"
+   }
+  ],
+  "PEB": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Pebblebrook Hotel Trust: 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1474098/000147409826000079/0001474098-26-000079-index.htm",
+    "t": "2026-12-16T13:03:14.000Z"
+   }
+  ],
+  "ATYR": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by aTYR PHARMA INC: 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1339970/000133997026000091/0001339970-26-000091-index.htm",
+    "t": "2026-12-16T13:03:03.000Z"
+   }
+  ],
+  "LFCR": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by LIFECORE BIOMEDICAL, INC. \\DE\\: 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126048243/0001140361-26-048243-index.htm",
+    "t": "2026-12-16T13:01:12.000Z"
+   }
+  ],
+  "SAFX": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by XCF Global, Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 7.01 Regulation FD Disclosure; 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056961/0001493152-26-056961-index.htm",
+    "t": "2026-12-16T13:00:37.000Z"
+   }
+  ],
+  "OMC": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by OMNICOM GROUP INC.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+    "url": "https://www.sec.gov/Archives/edgar/data/29989/000121390026129927/0001213900-26-129927-index.htm",
+    "t": "2026-12-16T13:00:22.000Z"
+   }
+  ],
+  "MSTR": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Strategy Inc: 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526498519/0001193125-26-498519-index.htm",
+    "t": "2026-12-16T13:00:15.000Z"
+   }
+  ],
+  "JBL": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by JABIL INC: 2.02 Results of Operations and Financial Condition; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/0001628280-26-079456-index.htm",
+    "t": "2026-12-16T12:33:12.000Z"
+   }
+  ],
+  "TPB": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Turning Point Brands, Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1290677/000143774926039964/0001437749-26-039964-index.htm",
+    "t": "2026-12-16T12:31:58.000Z"
+   }
+  ],
+  "SDCH": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by SideChannel, Inc.: 2.02 Results of Operations and Financial Condition; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1022505/000149315226056957/0001493152-26-056957-index.htm",
+    "t": "2026-12-16T12:30:30.000Z"
+   }
+  ],
+  "IXHL": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Incannex Healthcare Inc.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1873875/000121390026129920/0001213900-26-129920-index.htm",
+    "t": "2026-12-16T12:30:17.000Z"
+   }
+  ],
+  "HRMY": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Harmony Biosciences Holdings, Inc.: 1.01 Entry into a Material Definitive Agreement; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/0001104659-26-137591-index.htm",
+    "t": "2026-12-16T12:30:16.000Z"
+   }
+  ],
+  "ALKS": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Alkermes plc.: 7.01 Regulation FD Disclosure; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526498464/0001193125-26-498464-index.htm",
+    "t": "2026-12-16T12:08:01.000Z"
+   }
+  ],
+  "AURA": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Aura Biosciences, Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+    "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526498458/0001193125-26-498458-index.htm",
+    "t": "2026-12-16T12:06:22.000Z"
+   }
+  ],
+  "EYPT": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by EyePoint, Inc.: 2.05 Cost Associated with Exit or Disposal Activities; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1314102/000119312526498454/0001193125-26-498454-index.htm",
+    "t": "2026-12-16T12:05:39.000Z"
+   }
+  ],
+  "BSEM": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by BioStem Technologies, Inc.: 1.01 Entry into a Material Definitive Agreement; 7.01 Regulation FD Disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/1658678/000119312526498451/0001193125-26-498451-index.htm",
+    "t": "2026-12-16T12:05:14.000Z"
+   }
+  ],
+  "KRYS": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Krystal Biotech, Inc.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1711279/000171127926000076/0001711279-26-000076-index.htm",
+    "t": "2026-12-16T12:04:15.000Z"
+   }
+  ],
+  "ACET": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Adicet Bio, Inc.: 2.05 Cost Associated with Exit or Disposal Activities; 7.01 Regulation FD Disclosure; 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/0001720580-26-000071-index.htm",
+    "t": "2026-12-16T12:02:45.000Z"
+   }
+  ],
+  "JSPR": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Jasper Therapeutics, Inc.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026129910/0001213900-26-129910-index.htm",
+    "t": "2026-12-16T12:00:21.000Z"
+   }
+  ],
+  "BKU": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by BankUnited, Inc.: 7.01 Regulation FD Disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/1504008/000150400826000098/0001504008-26-000098-index.htm",
+    "t": "2026-12-16T11:47:19.000Z"
+   }
+  ],
+  "AEE": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by AMEREN CORP: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+    "url": "https://www.sec.gov/Archives/edgar/data/1002910/000110465926137568/0001104659-26-137568-index.htm",
+    "t": "2026-12-16T11:46:56.000Z"
+   }
+  ],
+  "GANX": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Gain Therapeutics, Inc.: 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819411/000110465926137565/0001104659-26-137565-index.htm",
+    "t": "2026-12-16T11:45:30.000Z"
+   }
+  ],
+  "JBS": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by JBS N.V.: 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; 5.07 Submission of Matters to a Vote of Security Holders; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1791942/000121390026129904/0001213900-26-129904-index.htm",
+    "t": "2026-12-16T11:43:07.000Z"
+   }
+  ],
+  "TT": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Trane Technologies plc: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026079447/0001628280-26-079447-index.htm",
+    "t": "2026-12-16T11:14:06.000Z"
+   }
+  ],
+  "XTIA": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by XTI Aerospace, Inc.: 1.01 Entry into a Material Definitive Agreement; 7.01 Regulation FD Disclosure; 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1529113/000121390026129893/0001213900-26-129893-index.htm",
+    "t": "2026-12-16T11:08:45.000Z"
+   }
+  ],
+  "NGVT": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Ingevity Corp: 1.01 Entry into a Material Definitive Agreement; 2.06 Material Impairments; 7.01 Regulation FD Disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/1653477/000114036126048221/0001140361-26-048221-index.htm",
+    "t": "2026-12-16T11:05:20.000Z"
+   }
+  ],
+  "IEP": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by ICAHN ENTERPRISES L.P.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/813762/000110465926137510/0001104659-26-137510-index.htm",
+    "t": "2026-12-16T11:01:42.000Z"
+   }
+  ],
+  "AVAT": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Avalanche Treasury Corp: 1.01 Entry into a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/2092446/000110465926137508/0001104659-26-137508-index.htm",
+    "t": "2026-12-16T11:01:33.000Z"
+   }
+  ],
+  "VXRT": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Vaxart, Inc.: 1.01 Entry into a Material Definitive Agreement; 3.02 Unregistered Sales of Equity Securities; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/72444/000143774926039961/0001437749-26-039961-index.htm",
+    "t": "2026-12-16T11:01:05.000Z"
+   }
+  ],
+  "GWRE": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Guidewire Software, Inc.: 1.01 Entry into a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; 7.01 Regulation FD Disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000086/0001528396-26-000086-index.htm",
+    "t": "2026-12-16T11:00:51.000Z"
+   }
+  ],
+  "AXIN": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Axiom Intelligence Acquisition Corp 1: 1.01 Entry into a Material Definitive Agreement; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/2057030/000121390026129877/0001213900-26-129877-index.htm",
+    "t": "2026-12-16T02:45:52.000Z"
+   }
+  ],
+  "SVAQ": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Silicon Valley Acquisition Corp.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026129876/0001213900-26-129876-index.htm",
+    "t": "2026-12-16T02:45:10.000Z"
+   }
+  ],
+  "AXM": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Axiom Solutions International, Inc.: 3.02 Unregistered Sales of Equity Securities; 3.03 Material Modifications to Rights of Security Holders; 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130999/000119312526498068/0001193125-26-498068-index.htm",
+    "t": "2026-12-16T01:34:20.000Z"
+   }
+  ],
+  "NWSA": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by NEWS CORP: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000283/0001564708-26-000283-index.htm",
+    "t": "2026-12-16T01:00:50.000Z"
+   }
+  ],
+  "ZYME": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Zymeworks Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 5.07 Submission of Matters to a Vote of Security Holders; 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000074/0001937653-26-000074-index.htm",
+    "t": "2026-12-16T00:49:25.000Z"
+   }
+  ],
+  "HOPE": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by HOPE BANCORP INC: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1128361/000112836126000058/0001128361-26-000058-index.htm",
+    "t": "2026-12-16T00:27:14.000Z"
+   }
+  ],
+  "TGEN": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by TECOGEN INC.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1537435/000153743526000100/0001537435-26-000100-index.htm",
+    "t": "2026-12-15T23:59:22.000Z"
+   }
+  ],
+  "FLEX": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by FLEX LTD.: 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/866374/000086637426000054/0000866374-26-000054-index.htm",
+    "t": "2026-12-15T23:50:53.000Z"
+   }
+  ],
+  "HBCP": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by HOME BANCORP, INC.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1436425/000162828026079401/0001628280-26-079401-index.htm",
+    "t": "2026-12-15T23:48:39.000Z"
+   }
+  ],
+  "AREB": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by AMERICAN REBEL HOLDINGS INC: 1.01 Entry into a Material Definitive Agreement; 3.02 Unregistered Sales of Equity Securities; 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1648087/000149315226056913/0001493152-26-056913-index.htm",
+    "t": "2026-12-15T23:29:55.000Z"
+   }
+  ],
+  "CAL": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by CALERES INC: 5.04 Temporary Suspension of Trading Under Registrant's Employee Benefit Plans; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/14707/000001470726000189/0000014707-26-000189-index.htm",
+    "t": "2026-12-15T23:29:06.000Z"
+   }
+  ],
+  "TMC": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by TMC the metals Co Inc.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1798562/000162828026079393/0001628280-26-079393-index.htm",
+    "t": "2026-12-15T23:24:10.000Z"
+   }
+  ],
+  "FFAI": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by FARADAY FUTURE INTELLIGENT ELECTRIC INC.: 3.03 Material Modifications to Rights of Security Holders; 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; 5.07 Submission of Matters to a Vote of Security Holders",
+    "url": "https://www.sec.gov/Archives/edgar/data/1805521/000121390026129816/0001213900-26-129816-index.htm",
+    "t": "2026-12-15T23:17:51.000Z"
+   }
+  ],
+  "PFSA": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Profusa, Inc.: 5.07 Submission of Matters to a Vote of Security Holders",
+    "url": "https://www.sec.gov/Archives/edgar/data/1859807/000121390026129813/0001213900-26-129813-index.htm",
+    "t": "2026-12-15T23:09:08.000Z"
+   }
+  ],
+  "SWK": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by STANLEY BLACK & DECKER, INC.: 5.04 Temporary Suspension of Trading Under Registrant's Employee Benefit Plans; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/93556/000119312526497759/0001193125-26-497759-index.htm",
+    "t": "2026-12-15T22:41:12.000Z"
+   }
+  ],
+  "SFBC": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Sound Financial Bancorp, Inc.: 5.04 Temporary Suspension of Trading Under Registrant's Employee Benefit Plans; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1541119/000154111926000030/0001541119-26-000030-index.htm",
+    "t": "2026-12-15T22:38:12.000Z"
+   }
+  ],
+  "GLXZ": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Galaxy Gaming, Inc.: 5.07 Submission of Matters to a Vote of Security Holders",
+    "url": "https://www.sec.gov/Archives/edgar/data/13156/000119312526497744/0001193125-26-497744-index.htm",
+    "t": "2026-12-15T22:36:26.000Z"
+   }
+  ],
+  "BRZE": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Braze, Inc.: 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1676238/000095010326019315/0000950103-26-019315-index.htm",
+    "t": "2026-12-15T22:30:54.000Z"
+   }
+  ],
+  "MTN": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by VAIL RESORTS INC: 5.07 Submission of Matters to a Vote of Security Holders; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000183/0000812011-26-000183-index.htm",
+    "t": "2026-12-15T22:28:41.000Z"
+   }
+  ],
+  "ORBS": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Eightco Holdings Inc.: 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; 5.07 Submission of Matters to a Vote of Security Holders; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1892492/000149315226056906/0001493152-26-056906-index.htm",
+    "t": "2026-12-15T22:28:13.000Z"
+   }
+  ],
+  "KAPA": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Kairos Pharma, LTD.: 5.07 Submission of Matters to a Vote of Security Holders; 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1962011/000149315226056899/0001493152-26-056899-index.htm",
+    "t": "2026-12-15T22:25:16.000Z"
+   }
+  ]
+ },
+ "cursors": {
+  "mail_last_uid": 1287,
+  "news_since": "2026-12-16T16:27:27.725Z"
+ },
+ "days": {
+  "2026-12-16": {
+   "news_read": 234,
+   "screened": 146,
+   "entered": 4,
+   "exited": 0,
+   "skipped": {
+    "no clear catalyst": 117,
+    "negative news (long-only pilot)": 11,
+    "conviction too low": 6,
+    "not a company event": 1,
+    "move already happened": 1,
+    "market disagrees": 4,
+    "spread too wide": 2,
+    "no reliable price": 1
+   },
+   "notes": []
+  }
+ },
  "costs": {
   "2026-12-16": {
-   "runs": 18,
-   "llm_calls": 0,
-   "input_tokens": 0,
-   "output_tokens": 0,
-   "llm_usd": 0,
+   "runs": 19,
+   "llm_calls": 4,
+   "input_tokens": 12658,
+   "output_tokens": 20130,
+   "llm_usd": 0.084982,
    "infra_usd": 0
   }
  },
@@ -240,25 +3543,236 @@
    "summary": "Sender is not authorised to change the pilot, so the message was not read or acted on."
   }
  ],
- "reports": [],
- "account": {},
- "positions": [],
- "clock": {},
- "calendar": [],
+ "reports": [
+  {
+   "date": "2026-12-16",
+   "subject": "Daily report | Anchorline news-driven pilot | Wednesday, 16 December 2026",
+   "file": "reports/2026-12-16.txt",
+   "quiet": false,
+   "final": false,
+   "late": true,
+   "sent_at": "2026-12-16T16:27:29.191Z",
+   "message_id": "<214f5d07-329b-180e-b54d-c9104704b0ef@pg27.mesaschool.co>",
+   "to": "squad_1@pg27.mesaschool.co"
+  }
+ ],
+ "account": {
+  "equity": 99985.15,
+  "cash": 82298.79,
+  "positions_value": 17686.36,
+  "last_equity": 100000,
+  "updated_at": "2026-12-16T16:27:27.897Z"
+ },
+ "positions": [
+  {
+   "symbol": "AAPL",
+   "qty": 15,
+   "avg_entry": 324.52,
+   "price": 324.48,
+   "value": 4867.2,
+   "pnl": -0.6,
+   "pnl_pct": -0.01,
+   "pct_of_portfolio": 4.87
+  },
+  {
+   "symbol": "ABM",
+   "qty": 86,
+   "avg_entry": 52.87,
+   "price": 52.74,
+   "value": 4535.64,
+   "pnl": -11.18,
+   "pnl_pct": -0.25,
+   "pct_of_portfolio": 4.54
+  },
+  {
+   "symbol": "APP",
+   "qty": 9,
+   "avg_entry": 436.83,
+   "price": 436.52,
+   "value": 3928.68,
+   "pnl": -2.79,
+   "pnl_pct": -0.07,
+   "pct_of_portfolio": 3.93
+  },
+  {
+   "symbol": "GILD",
+   "qty": 28,
+   "avg_entry": 155.54,
+   "price": 155.53,
+   "value": 4354.84,
+   "pnl": -0.28,
+   "pnl_pct": -0.01,
+   "pct_of_portfolio": 4.36
+  }
+ ],
+ "clock": {
+  "is_open": true,
+  "next_open": "2026-12-17T09:30:00-05:00",
+  "next_close": "2026-12-16T16:00:00-05:00",
+  "checked_at": "2026-12-16T16:27:27.897Z"
+ },
+ "calendar": [
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11",
+  "2026-12-14",
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-17",
+  "2026-12-18",
+  "2026-12-21",
+  "2026-12-22",
+  "2026-12-23",
+  "2026-12-24",
+  "2026-12-28",
+  "2026-12-29",
+  "2026-12-30",
+  "2026-12-31",
+  "2027-01-04",
+  "2027-01-05"
+ ],
  "macro": {
   "items": []
  },
- "feeds": {},
- "health": {
-  "warnings": [
-   "Alpaca paper keys are not set (ALPACA_KEY_ID / ALPACA_SECRET_KEY)."
-  ],
-  "ticks": 18,
-  "last_tick": "2026-12-16T16:23:30.751Z",
-  "broker": "not configured",
-  "broker_ok": false,
-  "llm": "Gemini",
-  "mail": "ok"
+ "feeds": {
+  "prnewswire": {
+   "ok": true,
+   "count": 0,
+   "checked_at": "2026-12-16T16:25:12.426Z"
+  },
+  "federal_reserve": {
+   "ok": true,
+   "count": 0,
+   "checked_at": "2026-12-16T16:25:12.469Z"
+  },
+  "globenewswire": {
+   "ok": true,
+   "count": 4,
+   "checked_at": "2026-12-16T16:25:12.482Z"
+  },
+  "benzinga": {
+   "ok": true,
+   "count": 150,
+   "checked_at": "2026-12-16T16:25:12.557Z"
+  },
+  "sec_edgar_8k": {
+   "ok": true,
+   "count": 80,
+   "checked_at": "2026-12-16T16:25:13.065Z"
+  }
  },
- "updated_at": "2026-12-16T16:23:33.630Z"
+ "health": {
+  "warnings": [],
+  "ticks": 19,
+  "last_tick": "2026-12-16T16:25:10.622Z",
+  "broker": "ok (paper account)",
+  "broker_ok": true,
+  "llm": "Gemini",
+  "mail": "ok",
+  "model": "gemini-3.8-flash",
+  "model_provider": "gemini",
+  "screening": "Gemini"
+ },
+ "updated_at": "2026-12-16T16:27:29.192Z",
+ "calendar_detail": {
+  "2026-12-02": {
+   "open": "09:30",
+   "close": "16:00"
+  },
+  "2026-12-03": {
+   "open": "09:30",
+   "close": "16:00"
+  },
+  "2026-12-04": {
+   "open": "09:30",
+   "close": "16:00"
+  },
+  "2026-12-07": {
+   "open": "09:30",
+   "close": "16:00"
+  },
+  "2026-12-08": {
+   "open": "09:30",
+   "close": "16:00"
+  },
+  "2026-12-09": {
+   "open": "09:30",
+   "close": "16:00"
+  },
+  "2026-12-10": {
+   "open": "09:30",
+   "close": "16:00"
+  },
+  "2026-12-11": {
+   "open": "09:30",
+   "close": "16:00"
+  },
+  "2026-12-14": {
+   "open": "09:30",
+   "close": "16:00"
+  },
+  "2026-12-15": {
+   "open": "09:30",
+   "close": "16:00"
+  },
+  "2026-12-16": {
+   "open": "09:30",
+   "close": "16:00"
+  },
+  "2026-12-17": {
+   "open": "09:30",
+   "close": "16:00"
+  },
+  "2026-12-18": {
+   "open": "09:30",
+   "close": "16:00"
+  },
+  "2026-12-21": {
+   "open": "09:30",
+   "close": "16:00"
+  },
+  "2026-12-22": {
+   "open": "09:30",
+   "close": "16:00"
+  },
+  "2026-12-23": {
+   "open": "09:30",
+   "close": "16:00"
+  },
+  "2026-12-24": {
+   "open": "09:30",
+   "close": "13:00"
+  },
+  "2026-12-28": {
+   "open": "09:30",
+   "close": "16:00"
+  },
+  "2026-12-29": {
+   "open": "09:30",
+   "close": "16:00"
+  },
+  "2026-12-30": {
+   "open": "09:30",
+   "close": "16:00"
+  },
+  "2026-12-31": {
+   "open": "09:30",
+   "close": "16:00"
+  },
+  "2027-01-04": {
+   "open": "09:30",
+   "close": "16:00"
+  },
+  "2027-01-05": {
+   "open": "09:30",
+   "close": "16:00"
+  }
+ },
+ "calendar_checked": "2026-12-16",
+ "unsent_report": null
 }

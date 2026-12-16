@@ -1,0 +1,33 @@
+Subject: Daily report | Anchorline news-driven pilot | Wednesday, 16 December 2026
+Saved: 2026-12-16T16:27:27.899Z
+
+Karthik,
+This is the automated report ahead of the US market open on Wednesday, 16 December 2026. It covers everything since 16 Dec, 05:08 pm IST.
+
+PORTFOLIO
+Value $99,985.15 (-0.01% since the $100,000 start). Cash $82,298.79. 3 open positions.
+Completed trades: 0 of the 20 the committee needs (0 gained, 0 lost; realised result $0.00).
+
+BOUGHT (3)
+- AAPL: Bought 15 AAPL shares at $324.52 (about 4.87% of the portfolio). News event: "Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory" from Benzinga staff reporting (via Alpaca news API), published 16 Dec, 09:31 pm IST. Why: The $8.5 billion strategic commitment secures domestic advanced memory supply for Apple's proprietary 5G modems, marking a key milestone in its vertical integration. Checks passed: stock was -0.95% on the day, so the market was confirming the news without having run away; score 0.798 against a bar of 0.55 (event strength 0.76, source trust 0.55); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.
+  news link: https://stockhouse.com/news/newswire/2026/12/16/micron-and-apple-sign-deals-for-modem-memory-made-virginia
+- GILD: Bought 28 GILD shares at $155.54 (about 4.35% of the portfolio). News event: "Gilead Sciences Completes Negotiations with pCPA for HEPCLUDEX® in Canada" from Benzinga staff reporting (via Alpaca news API), published 16 Dec, 09:31 pm IST. Why: Public funding agreements in Canada represent positive commercial progress but are financially minor for a large pharma company. Checks passed: stock was +0.74% on the day, so the market was confirming the news without having run away; score 0.598 against a bar of 0.55 (event strength 0.57, source trust 0.55); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.
+  news link: https://www.newswire.ca/news-releases/gilead-concludes-pan-canadian-negotiations-for-hepcludex-r-bulevirtide-advancing-public-access-for-canadians-with-hepatitis-delta-815847956.html
+- APP: Bought 9 APP shares at $436.83 (about 3.93% of the portfolio). News event: "Mizuho Initiates Coverage on AppLovin With Outperform Rating" from Benzinga staff reporting (via Alpaca news API), published 16 Dec, 08:02 pm IST. Why: New coverage initiation with an Outperform rating provides minor positive sentiment support but is generally not a major standalone catalyst. Also seen in: SEC EDGAR 8-K filings. Checks passed: stock was +0.89% on the day, so the market was confirming the news without having run away; score 0.594 against a bar of 0.55 (event strength 0.49, source trust 0.55); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.
+  news link: https://www.marketscreener.com/news/mizuho-initiates-applovin-at-outperform-with-550-price-target-ce7850dfd08ef122
+  supporting link: https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/0001193125-26-498548-index.htm
+
+WHAT HAPPENED TO EARLIER TRADES
+There are no earlier trades yet.
+
+WHAT THE SYSTEM HAS LEARNED ABOUT ITS SOURCES
+No trade has closed yet, so source trust is unchanged from its starting values.
+
+PILOT CONDITIONS IN FORCE
+No single stock above 10% of the portfolio. Sell within 3 trading days. Keep at least 10% in cash. At most 8 new positions a day.
+No change to the conditions was received since the last report.
+
+RUNNING COST
+Latest day: $0.085 (4 AI calls, 19 system runs). Total so far: $0.085. Hosting and scheduling run on free tiers.
+
+Sent automatically by the Anchorline pilot system. Paper trading only; no real money is involved.
