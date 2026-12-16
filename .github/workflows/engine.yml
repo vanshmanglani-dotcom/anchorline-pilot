@@ -1,0 +1,84 @@
+name: Pilot engine
+
+# Runs the trading system on its own. Nobody presses a button.
+on:
+  schedule:
+    # Around US market hours (13:00-21:59 UTC = 6:30 pm-3:30 am IST), Monday to Friday: every 15 minutes.
+    - cron: '3,18,33,48 13-21 * * 1-5'
+    # Outside those hours: check the mailbox every two hours.
+    - cron: '41 */2 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'tick = one normal run; selftest = connectivity check only, places no orders'
+        type: choice
+        default: tick
+        options: [tick, selftest]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pilot-engine
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      ALPACA_KEY_ID: ${{ secrets.ALPACA_KEY_ID }}
+      ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+      MAIL_USER: ${{ secrets.MAIL_USER }}
+      MAIL_APP_PASSWORD: ${{ secrets.MAIL_APP_PASSWORD }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      DATA_DIR: ${{ github.workspace }}/data
+      TICK_STATUS_FILE: /tmp/anchorline_tick_status
+      MODE: ${{ inputs.mode || 'tick' }}
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v4
+
+      - name: Check out the records (data branch)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          REMOTE="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git ls-remote --exit-code --heads "$REMOTE" data >/dev/null 2>&1; then
+            git clone -q --depth 1 --branch data "$REMOTE" data
+          else
+            mkdir -p data && cd data && git init -q -b data && git remote add origin "$REMOTE"
+            printf '# Pilot records\n\nWritten by the system after every run: state.json (trades, reasons, conditions, sources, costs), equity.json (portfolio value over time) and reports/ (each daily email).\n' > README.md
+          fi
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci --omit=dev
+
+      - name: Connectivity check (no orders)
+        if: env.MODE == 'selftest'
+        run: node engine/main.js selftest
+
+      - name: Run the system and save its records
+        if: env.MODE != 'selftest'
+        run: |
+          save() {
+            cd "$DATA_DIR"
+            git add -A
+            if ! git diff --cached --quiet; then
+              git -c user.name="anchorline-pilot-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "records: $(date -u +%Y-%m-%dT%H:%MZ)"
+              git push -q origin HEAD:data || { git pull -q --rebase origin data && git push -q origin HEAD:data; }
+            fi
+            cd "$GITHUB_WORKSPACE"
+          }
+          # While the market is open, check three times per run (about every 4.5 minutes).
+          for i in 1 2 3; do
+            node engine/main.js tick || echo "::warning::tick failed"
+            save
+            if [ "$(cat "$TICK_STATUS_FILE" 2>/dev/null)" != "open" ] || [ "$i" = "3" ]; then break; fi
+            sleep 270
+          done
