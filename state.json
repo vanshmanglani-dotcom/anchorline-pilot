@@ -899,9 +899,9 @@
    "entry_date": "2026-12-16",
    "cost": 5075.52,
    "qty_bought": 96,
-   "last_price": 52.62,
-   "unrealized": -24,
-   "unrealized_pct": -0.473,
+   "last_price": 52.5191,
+   "unrealized": -33.69,
+   "unrealized_pct": -0.664,
    "pct_of_portfolio": 5.04,
    "sessions_held": 1
   },
@@ -943,10 +943,10 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 326.63,
-   "unrealized": 31.65,
-   "unrealized_pct": 0.65,
-   "pct_of_portfolio": 4.89,
+   "last_price": 327.01,
+   "unrealized": 37.35,
+   "unrealized_pct": 0.767,
+   "pct_of_portfolio": 4.9,
    "sessions_held": 1
   },
   {
@@ -987,9 +987,9 @@
    "entry_date": "2026-12-16",
    "cost": 4355.12,
    "qty_bought": 28,
-   "last_price": 155.28,
-   "unrealized": -7.28,
-   "unrealized_pct": -0.167,
+   "last_price": 155.29,
+   "unrealized": -7,
+   "unrealized_pct": -0.161,
    "pct_of_portfolio": 4.34,
    "sessions_held": 1
   },
@@ -1038,10 +1038,10 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 443.97,
-   "unrealized": 64.26,
-   "unrealized_pct": 1.635,
-   "pct_of_portfolio": 3.99,
+   "last_price": 443.16,
+   "unrealized": 56.97,
+   "unrealized_pct": 1.449,
+   "pct_of_portfolio": 3.98,
    "sessions_held": 1
   },
   {
@@ -1089,9 +1089,9 @@
    "entry_date": "2026-12-16",
    "cost": 5623.2,
    "qty_bought": 213,
-   "last_price": 26.48,
-   "unrealized": 17.04,
-   "unrealized_pct": 0.303,
+   "last_price": 26.475,
+   "unrealized": 15.98,
+   "unrealized_pct": 0.284,
    "pct_of_portfolio": 5.63,
    "sessions_held": 1
   },
@@ -1146,9 +1146,9 @@
    "entry_date": "2026-12-16",
    "cost": 4378.57,
    "qty_bought": 497,
-   "last_price": 8.83,
-   "unrealized": 9.94,
-   "unrealized_pct": 0.227,
+   "last_price": 8.832,
+   "unrealized": 10.93,
+   "unrealized_pct": 0.25,
    "pct_of_portfolio": 4.38,
    "sessions_held": 1
   },
@@ -1190,9 +1190,9 @@
    "entry_date": "2026-12-16",
    "cost": 4264.23,
    "qty_bought": 463,
-   "last_price": 9.225,
-   "unrealized": 6.94,
-   "unrealized_pct": 0.163,
+   "last_price": 9.235,
+   "unrealized": 11.57,
+   "unrealized_pct": 0.271,
    "pct_of_portfolio": 4.27,
    "sessions_held": 1
   },
@@ -1234,9 +1234,9 @@
    "entry_date": "2026-12-16",
    "cost": 4237.24,
    "qty_bought": 74,
-   "last_price": 57.6782,
-   "unrealized": 30.95,
-   "unrealized_pct": 0.73,
+   "last_price": 57.695,
+   "unrealized": 32.19,
+   "unrealized_pct": 0.76,
    "pct_of_portfolio": 4.26,
    "sessions_held": 1
   }
@@ -5393,7 +5393,8 @@
   "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-130098": 1797451805538,
   "prnewswire:https://www.prnewswire.com/news-releases/karim-mansour-sapprete-a-rejoindre-bd-en-tant-que-vice-president-executif-et-president-pour-leurope-302969797.html": 1797451805538,
   "prnewswire:https://www.prnewswire.com/news-releases/slp-shareholder-investigation--robbins-llp-reminds-investors-it-is-investigating-possible-violations-of-securities-laws-and-breaches-of-fiduciary-duties-by-simulations-plus-inc-and-its-board-members-302969623.html": 1797452075452,
-  "prnewswire:https://www.prnewswire.com/news-releases/glnd-shareholder-alert-robbins-llp-is-investigating-allegations-that-the-officers-and-directors-of-greenland-energy-company-violated-securities-laws-and-breached-fiduciary-duties-to-shareholders-302969616.html": 1797452075452
+  "prnewswire:https://www.prnewswire.com/news-releases/glnd-shareholder-alert-robbins-llp-is-investigating-allegations-that-the-officers-and-directors-of-greenland-energy-company-violated-securities-laws-and-breached-fiduciary-duties-to-shareholders-302969616.html": 1797452075452,
+  "prnewswire:https://www.prnewswire.com/news-releases/vhub-shareholder-investigation---robbins-llp-reminds-investors-it-is-investigating-the-venhub-global-inc-for-violations-of-securities-laws-302969643.html": 1797452331037
  },
  "recent": {
   "CFFI": [
@@ -9465,15 +9466,23 @@
     "url": "https://www.prnewswire.com/news-releases/glnd-shareholder-alert-robbins-llp-is-investigating-allegations-that-the-officers-and-directors-of-greenland-energy-company-violated-securities-laws-and-breached-fiduciary-duties-to-shareholders-302969616.html",
     "t": "2026-12-16T20:09:00.000Z"
    }
+  ],
+  "VHUB": [
+   {
+    "source": "prnewswire",
+    "headline": "VHUB Shareholder Investigation - Robbins LLP Reminds Investors It is Investigating the VenHub Global, Inc. for Violations of Securities Laws",
+    "url": "https://www.prnewswire.com/news-releases/vhub-shareholder-investigation---robbins-llp-reminds-investors-it-is-investigating-the-venhub-global-inc-for-violations-of-securities-laws-302969643.html",
+    "t": "2026-12-16T20:16:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1287,
-  "news_since": "2026-12-16T20:14:35.497Z"
+  "news_since": "2026-12-16T20:18:51.191Z"
  },
  "days": {
   "2026-12-16": {
-   "news_read": 558,
+   "news_read": 559,
    "screened": 430,
    "entered": 8,
    "exited": 0,
@@ -9481,7 +9490,7 @@
     "no clear catalyst": 304,
     "negative news (long-only pilot)": 25,
     "conviction too low": 17,
-    "not a company event": 4,
+    "not a company event": 5,
     "move already happened": 1,
     "market disagrees": 5,
     "spread too wide": 3,
@@ -9496,7 +9505,7 @@
  },
  "costs": {
   "2026-12-16": {
-   "runs": 81,
+   "runs": 82,
    "llm_calls": 25,
    "input_tokens": 46463,
    "output_tokens": 40977,
@@ -9519,91 +9528,91 @@
   }
  ],
  "account": {
-  "equity": 100129.5,
+  "equity": 100124.31,
   "cash": 63266.85,
-  "positions_value": 36862.65,
+  "positions_value": 36857.46,
   "last_equity": 100000,
-  "updated_at": "2026-12-16T20:14:35.540Z"
+  "updated_at": "2026-12-16T20:18:51.314Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 326.63,
-   "value": 4899.45,
-   "pnl": 31.65,
-   "pnl_pct": 0.65,
-   "pct_of_portfolio": 4.89
+   "price": 327.01,
+   "value": 4905.15,
+   "pnl": 37.35,
+   "pnl_pct": 0.77,
+   "pct_of_portfolio": 4.9
   },
   {
    "symbol": "ABM",
    "qty": 96,
    "avg_entry": 52.87,
-   "price": 52.62,
-   "value": 5051.52,
-   "pnl": -24,
-   "pnl_pct": -0.47,
+   "price": 52.5191,
+   "value": 5041.8336,
+   "pnl": -33.6864,
+   "pnl_pct": -0.66,
    "pct_of_portfolio": 5.04
   },
   {
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 443.97,
-   "value": 3995.73,
-   "pnl": 64.26,
-   "pnl_pct": 1.64,
-   "pct_of_portfolio": 3.99
+   "price": 443.16,
+   "value": 3988.44,
+   "pnl": 56.97,
+   "pnl_pct": 1.45,
+   "pct_of_portfolio": 3.98
   },
   {
    "symbol": "CRTO",
    "qty": 213,
    "avg_entry": 26.4,
-   "price": 26.48,
-   "value": 5640.24,
-   "pnl": 17.04,
-   "pnl_pct": 0.3,
+   "price": 26.475,
+   "value": 5639.175,
+   "pnl": 15.975,
+   "pnl_pct": 0.28,
    "pct_of_portfolio": 5.63
   },
   {
    "symbol": "FLG",
    "qty": 463,
    "avg_entry": 9.21,
-   "price": 9.225,
-   "value": 4271.175,
-   "pnl": 6.945,
-   "pnl_pct": 0.16,
+   "price": 9.235,
+   "value": 4275.805,
+   "pnl": 11.575,
+   "pnl_pct": 0.27,
    "pct_of_portfolio": 4.27
   },
   {
    "symbol": "GILD",
    "qty": 28,
    "avg_entry": 155.54,
-   "price": 155.28,
-   "value": 4347.84,
-   "pnl": -7.28,
-   "pnl_pct": -0.17,
+   "price": 155.29,
+   "value": 4348.12,
+   "pnl": -7,
+   "pnl_pct": -0.16,
    "pct_of_portfolio": 4.34
   },
   {
    "symbol": "QBTS",
    "qty": 497,
    "avg_entry": 8.81,
-   "price": 8.83,
-   "value": 4388.51,
-   "pnl": 9.94,
-   "pnl_pct": 0.23,
+   "price": 8.832,
+   "value": 4389.504,
+   "pnl": 10.934,
+   "pnl_pct": 0.25,
    "pct_of_portfolio": 4.38
   },
   {
    "symbol": "UBER",
    "qty": 74,
    "avg_entry": 57.26,
-   "price": 57.6782,
-   "value": 4268.1868,
-   "pnl": 30.9468,
-   "pnl_pct": 0.73,
+   "price": 57.695,
+   "value": 4269.43,
+   "pnl": 32.19,
+   "pnl_pct": 0.76,
    "pct_of_portfolio": 4.26
   }
  ],
@@ -9611,7 +9620,7 @@
   "is_open": true,
   "next_open": "2026-12-17T09:30:00-05:00",
   "next_close": "2026-12-16T16:00:00-05:00",
-  "checked_at": "2026-12-16T20:14:35.540Z"
+  "checked_at": "2026-12-16T20:18:51.314Z"
  },
  "calendar": [
   "2026-12-02",
@@ -9645,33 +9654,33 @@
   "prnewswire": {
    "ok": true,
    "count": 2,
-   "checked_at": "2026-12-16T20:14:35.015Z"
+   "checked_at": "2026-12-16T20:18:38.562Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T20:14:35.049Z"
+   "checked_at": "2026-12-16T20:18:38.616Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T20:14:35.075Z"
+   "checked_at": "2026-12-16T20:18:38.614Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T20:14:35.052Z"
+   "checked_at": "2026-12-16T20:18:38.562Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-16T20:14:35.452Z"
+   "count": 0,
+   "checked_at": "2026-12-16T20:18:51.037Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 81,
-  "last_tick": "2026-12-16T20:14:33.639Z",
+  "ticks": 82,
+  "last_tick": "2026-12-16T20:18:37.269Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -9680,7 +9689,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-16T20:14:35.542Z",
+ "updated_at": "2026-12-16T20:18:51.315Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
