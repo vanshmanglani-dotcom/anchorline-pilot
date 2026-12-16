@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+!.env.example
+data/
+sim-data/
+.cache/
+*.log
+.DS_Store
