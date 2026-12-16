@@ -198,12 +198,12 @@
  "seen": {},
  "recent": {},
  "cursors": {
-  "mail_last_uid": 1284
+  "mail_last_uid": 1285
  },
  "days": {},
  "costs": {
   "2026-12-16": {
-   "runs": 8,
+   "runs": 9,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -211,7 +211,17 @@
    "infra_usd": 0
   }
  },
- "emails": [],
+ "emails": [
+  {
+   "t": "2026-12-16T15:33:26.775Z",
+   "received_at": "2026-12-16T15:28:45.000Z",
+   "message_id": "<mdqDgRKBRS6ZacDfR70ULg@geopod-ismtpd-5>",
+   "from": "n***@otter.ai",
+   "subject": null,
+   "verdict": "ignored",
+   "summary": "Sender is not authorised to change the pilot, so the message was not read or acted on."
+  }
+ ],
  "reports": [],
  "account": {},
  "positions": [],
@@ -225,12 +235,12 @@
   "warnings": [
    "Alpaca paper keys are not set (ALPACA_KEY_ID / ALPACA_SECRET_KEY)."
   ],
-  "ticks": 8,
-  "last_tick": "2026-12-16T15:26:23.237Z",
+  "ticks": 9,
+  "last_tick": "2026-12-16T15:33:25.631Z",
   "broker": "not configured",
   "broker_ok": false,
   "llm": "keyword rulebook (no AI key set)",
   "mail": "ok"
  },
- "updated_at": "2026-12-16T15:26:24.055Z"
+ "updated_at": "2026-12-16T15:33:26.776Z"
 }
