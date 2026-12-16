@@ -683,6 +683,30 @@
    "pnl": 0,
    "muted": false,
    "history": []
+  },
+  "pub:pluang.com": {
+   "label": "pluang.com",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
+  },
+  "pub:natlawreview.com": {
+   "label": "natlawreview.com",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
   }
  },
  "trades": [
@@ -731,9 +755,9 @@
    "entry_date": "2026-12-16",
    "cost": 5075.52,
    "qty_bought": 96,
-   "last_price": 52.97,
-   "unrealized": 9.6,
-   "unrealized_pct": 0.189,
+   "last_price": 52.9,
+   "unrealized": 2.88,
+   "unrealized_pct": 0.057,
    "pct_of_portfolio": 5.08,
    "sessions_held": 1
   },
@@ -775,10 +799,10 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 326.685,
-   "unrealized": 32.48,
-   "unrealized_pct": 0.667,
-   "pct_of_portfolio": 4.9,
+   "last_price": 326.49,
+   "unrealized": 29.55,
+   "unrealized_pct": 0.607,
+   "pct_of_portfolio": 4.89,
    "sessions_held": 1
   },
   {
@@ -819,9 +843,9 @@
    "entry_date": "2026-12-16",
    "cost": 4355.12,
    "qty_bought": 28,
-   "last_price": 155.56,
-   "unrealized": 0.56,
-   "unrealized_pct": 0.013,
+   "last_price": 155.62,
+   "unrealized": 2.24,
+   "unrealized_pct": 0.051,
    "pct_of_portfolio": 4.35,
    "sessions_held": 1
   },
@@ -870,9 +894,9 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 438.53,
-   "unrealized": 15.3,
-   "unrealized_pct": 0.389,
+   "last_price": 437.955,
+   "unrealized": 10.13,
+   "unrealized_pct": 0.258,
    "pct_of_portfolio": 3.94,
    "sessions_held": 1
   },
@@ -921,10 +945,10 @@
    "entry_date": "2026-12-16",
    "cost": 5623.2,
    "qty_bought": 213,
-   "last_price": 26.48,
-   "unrealized": 17.04,
-   "unrealized_pct": 0.303,
-   "pct_of_portfolio": 5.64,
+   "last_price": 26.47,
+   "unrealized": 14.91,
+   "unrealized_pct": 0.265,
+   "pct_of_portfolio": 5.63,
    "sessions_held": 1
   }
  ],
@@ -3163,6 +3187,116 @@
    "action": "skip",
    "bucket": "no clear catalyst",
    "reason": "Routine quarterly dividend declaration which is generally not material enough to drive a significant one- to two-day price move."
+  },
+  {
+   "t": "2026-12-16T18:04:59.940Z",
+   "symbol": "ISP",
+   "headline": "Intesa Sanpaolo Initiates Coverage on DNB",
+   "source": "pub:avanza.se",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_301fc918-4c3d-4420-95be-f27badc4eed3",
+   "published_at": "2026-12-16T18:02:09Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Neutral coverage initiation on an external company is not a catalyst for ISP."
+  },
+  {
+   "t": "2026-12-16T18:04:59.940Z",
+   "symbol": "EMG",
+   "headline": "Man Group PLC Discloses Interest in Vesuvius plc",
+   "source": "pub:pluang.com",
+   "url": "https://pluang.com/en/news-feed/man-group-ungkap-penjualan-saham-vesuvius-dalam-tawaran-akuisisi",
+   "published_at": "2026-12-16T18:02:02Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine Form 8.3 disclosure of a minor stake has negligible market impact."
+  },
+  {
+   "t": "2026-12-16T18:04:59.941Z",
+   "symbol": "PSO",
+   "headline": "Pearson Hosts Roundtable on AI in Education",
+   "source": "pub:natlawreview.com",
+   "url": "https://natlawreview.com/press-releases/qadt-aljamat-alkhlyjyt-yhddwn-5-awlwyat-ltahyl-alkhryjyn-lsr-aldhka-alastnay",
+   "published_at": "2026-12-16T18:01:58Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Hosting a general roundtable on AI in education is routine corporate PR without direct financial impact."
+  },
+  {
+   "t": "2026-12-16T18:04:59.941Z",
+   "symbol": "INF",
+   "headline": "Technomic, an Informa Company, Launches Ignite AI MCP",
+   "source": "pub:einpresswire.com",
+   "url": "https://www.einpresswire.com/article/962532433/technomic-launches-ignite-ai-mcp-to-bring-foodservice-data-into-the-ai-tools-teams-already-use",
+   "published_at": "2026-12-16T18:01:55Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A minor subsidiary product integration is not financially material enough to shift the parent stock."
+  },
+  {
+   "t": "2026-12-16T18:04:59.941Z",
+   "symbol": "KRX",
+   "headline": "Kingspan Announces Primary Sponsorship of Alex Dunne for 2027 IndyCar Season",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/es/comunicados-de-prensa/kingspan-apoya-al-campeon-de-formula-2-de-2026-alex-dunne-en-su-paso-a-la-indycar-para-la-temporada-2027-302968170.html",
+   "published_at": "2026-12-16T18:01:51Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A racing sponsorship agreement is standard marketing expense and non-material for stock valuation."
+  },
+  {
+   "t": "2026-12-16T18:04:59.941Z",
+   "symbol": "MRO",
+   "headline": "Ninety One UK Limited Discloses Position in Melrose Industries PLC",
+   "source": "pub:finanznachrichten.de",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70401226-ninety-one-uk-limited-form-8-3-melrose-industries-plc-008.htm",
+   "published_at": "2026-12-16T18:01:37Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Standard regulatory filing disclosing position changes is not a tradable catalyst."
+  },
+  {
+   "t": "2026-12-16T18:04:59.941Z",
+   "symbol": "SCT",
+   "headline": "Softcat plc Announces Results of Annual General Meeting",
+   "source": "pub:investegate.co.uk",
+   "url": "https://www.investegate.co.uk/announcement/rns/softcat--sct/result-of-agm/9929289",
+   "published_at": "2026-12-16T18:01:36Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Passing of routine AGM resolutions is fully expected and non-material."
+  },
+  {
+   "t": "2026-12-16T18:05:00.155Z",
+   "symbol": "EZJ",
+   "headline": "Apollo's Bid for easyJet Expected to Receive EU Competition Approval",
+   "source": "pub:avanza.se",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Ftesla-ansoker-om-tillstand-for-forarlosa-tester-2026-12-16",
+   "score": 0.741,
+   "action": "skip",
+   "bucket": "too thinly traded",
+   "reason": "Too little trading volume to get in and out at a fair price."
+  },
+  {
+   "t": "2026-12-16T18:05:00.155Z",
+   "symbol": "HTWS",
+   "headline": "Helios Towers Raises Full-Year Guidance Following Record Leasing Activity",
+   "source": "pub:avanza.se",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_72e20c29-f47a-4efd-8347-9d16af5b59cc",
+   "score": 0.694,
+   "action": "skip",
+   "bucket": "no reliable price",
+   "reason": "No recent price available for this stock."
+  },
+  {
+   "t": "2026-12-16T18:05:00.155Z",
+   "symbol": "GLNG",
+   "headline": "Golar LNG Closes $960 Million Refinancing for FLNG Hilli",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422578/0/en/golar-lng-closes-960-million-flng-hilli-refinancing.html",
+   "score": 0.58,
+   "action": "skip",
+   "bucket": "spread too wide",
+   "reason": "Bid-ask spread of 12.95% is too wide."
   }
  ],
  "seen": {
@@ -3548,7 +3682,26 @@
   "bz:145708978": 1797442537392,
   "bz:145708977": 1797442537392,
   "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-056988": 1797443294924,
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/16/3423005/0/en/vornado-declares-common-dividend-of-74-per-share.html": 1797443294924
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/16/3423005/0/en/vornado-declares-common-dividend-of-74-per-share.html": 1797443294924,
+  "bz:145745539": 1797444291769,
+  "bz:145745538": 1797444291769,
+  "bz:145745537": 1797444291769,
+  "bz:145745536": 1797444291769,
+  "bz:145745535": 1797444291769,
+  "bz:145745534": 1797444291769,
+  "bz:145745533": 1797444291769,
+  "bz:145745532": 1797444291769,
+  "bz:145745531": 1797444291769,
+  "bz:145745530": 1797444291769,
+  "bz:145745529": 1797444291769,
+  "bz:145744342": 1797444291769,
+  "bz:145744341": 1797444291769,
+  "bz:145744340": 1797444291769,
+  "bz:145744339": 1797444291769,
+  "bz:145744338": 1797444291769,
+  "bz:145744337": 1797444291769,
+  "bz:145744336": 1797444291769,
+  "bz:145744335": 1797444291769
  },
  "recent": {
   "CFFI": [
@@ -6308,40 +6461,177 @@
     "url": "https://www.globenewswire.com/news-release/2026/12/16/3423005/0/en/vornado-declares-common-dividend-of-74-per-share.html",
     "t": "2026-12-16T17:42:00.000Z"
    }
+  ],
+  "DPC": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Morgan Stanley Adjusts Price Target on DPC Holdings PLC",
+    "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-dpc-holdings-plc-to-42-from-47-maintains-equalweight-ratin-ce7850dcd888f124",
+    "t": "2026-12-16T18:02:38Z"
+   }
+  ],
+  "HTWS": [
+   {
+    "source": "pub:avanza.se",
+    "headline": "Helios Towers Raises Full-Year Guidance Following Record Leasing Activity",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_72e20c29-f47a-4efd-8347-9d16af5b59cc",
+    "t": "2026-12-16T18:02:26Z"
+   }
+  ],
+  "EG": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Citigroup Adjusts Price Target on Everest Group, Ltd.",
+    "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-everest-to-435-from-445-ce7850dcd88df424",
+    "t": "2026-12-16T18:02:22Z"
+   }
+  ],
+  "RNR": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "BofA Securities Adjusts RenaissanceRe Price Target to $466",
+    "url": "https://www.marketscreener.com/news/renaissancere-seen-stepping-up-buybacks-as-property-catastrophe-renewals-ease-bofa-says-ce7850dcda8ff123",
+    "t": "2026-12-16T18:02:21Z"
+   }
+  ],
+  "GLNG": [
+   {
+    "source": "globenewswire",
+    "headline": "Golar LNG Closes $960 Million Refinancing for FLNG Hilli",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422578/0/en/golar-lng-closes-960-million-flng-hilli-refinancing.html",
+    "t": "2026-12-16T18:02:17Z"
+   }
+  ],
+  "IAG": [
+   {
+    "source": "pub:de.marketscreener.com",
+    "headline": "UK Aviation Regulator Proposes Heathrow Fee Cap Below Airport's Demands",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/nachrichten/UBERBLICK-am-Morgen-Konjunktur-Zentralbanken-Politik-54957203/?utm_medium=RSS&utm_source=googlenews&utm_content=20261216",
+    "t": "2026-12-16T18:02:15Z"
+   }
+  ],
+  "IMB": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Altria and Japan Tobacco Increase Takeover Offer for Imperial Brands",
+    "url": "https://www.marketscreener.com/news/altria-japan-tobacco-raise-latest-offer-for-imperial-brands-to-about-48-per-share-ce7850dcda89f521",
+    "t": "2026-12-16T18:02:14Z"
+   }
+  ],
+  "SBRY": [
+   {
+    "source": "pub:de.marketscreener.com",
+    "headline": "Sainsbury's Appoints Kingfisher plc Chair as Chair-Elect",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/sainsbury-s-ernennt-vorsitzende-von-kingfisher-plc-zur-kuenftigen-vorsitzenden-ce7850dcdb8af022",
+    "t": "2026-12-16T18:02:12Z"
+   }
+  ],
+  "ISP": [
+   {
+    "source": "pub:avanza.se",
+    "headline": "Intesa Sanpaolo Initiates Coverage on DNB",
+    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_301fc918-4c3d-4420-95be-f27badc4eed3",
+    "t": "2026-12-16T18:02:09Z"
+   }
+  ],
+  "EZJ": [
+   {
+    "source": "pub:avanza.se",
+    "headline": "Apollo's Bid for easyJet Expected to Receive EU Competition Approval",
+    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Ftesla-ansoker-om-tillstand-for-forarlosa-tester-2026-12-16",
+    "t": "2026-12-16T18:02:04Z"
+   }
+  ],
+  "EMG": [
+   {
+    "source": "pub:pluang.com",
+    "headline": "Man Group PLC Discloses Interest in Vesuvius plc",
+    "url": "https://pluang.com/en/news-feed/man-group-ungkap-penjualan-saham-vesuvius-dalam-tawaran-akuisisi",
+    "t": "2026-12-16T18:02:02Z"
+   }
+  ],
+  "PSO": [
+   {
+    "source": "pub:natlawreview.com",
+    "headline": "Pearson Hosts Roundtable on AI in Education",
+    "url": "https://natlawreview.com/press-releases/qadt-aljamat-alkhlyjyt-yhddwn-5-awlwyat-ltahyl-alkhryjyn-lsr-aldhka-alastnay",
+    "t": "2026-12-16T18:01:58Z"
+   }
+  ],
+  "INF": [
+   {
+    "source": "pub:einpresswire.com",
+    "headline": "Technomic, an Informa Company, Launches Ignite AI MCP",
+    "url": "https://www.einpresswire.com/article/962532433/technomic-launches-ignite-ai-mcp-to-bring-foodservice-data-into-the-ai-tools-teams-already-use",
+    "t": "2026-12-16T18:01:55Z"
+   }
+  ],
+  "KRX": [
+   {
+    "source": "prnewswire",
+    "headline": "Kingspan Announces Primary Sponsorship of Alex Dunne for 2027 IndyCar Season",
+    "url": "https://www.prnewswire.com/es/comunicados-de-prensa/kingspan-apoya-al-campeon-de-formula-2-de-2026-alex-dunne-en-su-paso-a-la-indycar-para-la-temporada-2027-302968170.html",
+    "t": "2026-12-16T18:01:51Z"
+   }
+  ],
+  "MRO": [
+   {
+    "source": "pub:finanznachrichten.de",
+    "headline": "Ninety One UK Limited Discloses Position in Melrose Industries PLC",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70401226-ninety-one-uk-limited-form-8-3-melrose-industries-plc-008.htm",
+    "t": "2026-12-16T18:01:37Z"
+   }
+  ],
+  "SCT": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "Softcat plc Announces Results of Annual General Meeting",
+    "url": "https://www.investegate.co.uk/announcement/rns/softcat--sct/result-of-agm/9929289",
+    "t": "2026-12-16T18:01:36Z"
+   }
+  ],
+  "OR": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "L'Oréal to Acquire 10% Stake in Giorgio Armani",
+    "url": "https://www.marketscreener.com/news/giorgio-armani-sells-15-stake-to-l-oreal-essilorluxottica-heirs-ce7850dcda80f32d",
+    "t": "2026-12-16T18:01:33Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1287,
-  "news_since": "2026-12-16T18:00:48.264Z"
+  "news_since": "2026-12-16T18:05:00.155Z"
  },
  "days": {
   "2026-12-16": {
-   "news_read": 383,
-   "screened": 268,
+   "news_read": 402,
+   "screened": 285,
    "entered": 5,
    "exited": 0,
    "skipped": {
-    "no clear catalyst": 204,
+    "no clear catalyst": 211,
     "negative news (long-only pilot)": 18,
     "conviction too low": 13,
     "not a company event": 2,
     "move already happened": 1,
     "market disagrees": 4,
-    "spread too wide": 2,
-    "no reliable price": 2,
+    "spread too wide": 3,
+    "no reliable price": 3,
     "price outside range": 1,
-    "news link may not open for readers": 18
+    "news link may not open for readers": 25,
+    "too thinly traded": 1
    },
    "notes": []
   }
  },
  "costs": {
   "2026-12-16": {
-   "runs": 44,
-   "llm_calls": 12,
-   "input_tokens": 26828,
-   "output_tokens": 29805,
-   "llm_usd": 0.131891,
+   "runs": 45,
+   "llm_calls": 13,
+   "input_tokens": 28724,
+   "output_tokens": 30939,
+   "llm_usd": 0.137566,
    "infra_usd": 0
   }
  },
@@ -6360,61 +6650,61 @@
   }
  ],
  "account": {
-  "equity": 100074.98,
+  "equity": 100059.71,
   "cash": 76146.89,
-  "positions_value": 23928.09,
+  "positions_value": 23912.82,
   "last_equity": 100000,
-  "updated_at": "2026-12-16T18:00:48.514Z"
+  "updated_at": "2026-12-16T18:05:00.246Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 326.685,
-   "value": 4900.275,
-   "pnl": 32.475,
-   "pnl_pct": 0.67,
-   "pct_of_portfolio": 4.9
+   "price": 326.49,
+   "value": 4897.35,
+   "pnl": 29.55,
+   "pnl_pct": 0.61,
+   "pct_of_portfolio": 4.89
   },
   {
    "symbol": "ABM",
    "qty": 96,
    "avg_entry": 52.87,
-   "price": 52.97,
-   "value": 5085.12,
-   "pnl": 9.6,
-   "pnl_pct": 0.19,
+   "price": 52.9,
+   "value": 5078.4,
+   "pnl": 2.88,
+   "pnl_pct": 0.06,
    "pct_of_portfolio": 5.08
   },
   {
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 438.53,
-   "value": 3946.77,
-   "pnl": 15.3,
-   "pnl_pct": 0.39,
+   "price": 437.955,
+   "value": 3941.595,
+   "pnl": 10.125,
+   "pnl_pct": 0.26,
    "pct_of_portfolio": 3.94
   },
   {
    "symbol": "CRTO",
    "qty": 213,
    "avg_entry": 26.4,
-   "price": 26.48,
-   "value": 5640.24,
-   "pnl": 17.04,
-   "pnl_pct": 0.3,
-   "pct_of_portfolio": 5.64
+   "price": 26.47,
+   "value": 5638.11,
+   "pnl": 14.91,
+   "pnl_pct": 0.27,
+   "pct_of_portfolio": 5.63
   },
   {
    "symbol": "GILD",
    "qty": 28,
    "avg_entry": 155.54,
-   "price": 155.56,
-   "value": 4355.68,
-   "pnl": 0.56,
-   "pnl_pct": 0.01,
+   "price": 155.62,
+   "value": 4357.36,
+   "pnl": 2.24,
+   "pnl_pct": 0.05,
    "pct_of_portfolio": 4.35
   }
  ],
@@ -6422,7 +6712,7 @@
   "is_open": true,
   "next_open": "2026-12-17T09:30:00-05:00",
   "next_close": "2026-12-16T16:00:00-05:00",
-  "checked_at": "2026-12-16T18:00:48.514Z"
+  "checked_at": "2026-12-16T18:05:00.246Z"
  },
  "calendar": [
   "2026-12-02",
@@ -6456,33 +6746,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T18:00:47.826Z"
+   "checked_at": "2026-12-16T18:04:51.240Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T18:00:47.873Z"
+   "checked_at": "2026-12-16T18:04:51.245Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T18:00:47.939Z"
+   "checked_at": "2026-12-16T18:04:51.254Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-16T18:00:47.838Z"
+   "count": 19,
+   "checked_at": "2026-12-16T18:04:51.222Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T18:00:48.062Z"
+   "checked_at": "2026-12-16T18:04:51.768Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 44,
-  "last_tick": "2026-12-16T18:00:46.570Z",
+  "ticks": 45,
+  "last_tick": "2026-12-16T18:04:50.133Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -6491,7 +6781,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-16T18:00:48.516Z",
+ "updated_at": "2026-12-16T18:05:00.248Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
