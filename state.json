@@ -707,6 +707,18 @@
    "pnl": 0,
    "muted": false,
    "history": []
+  },
+  "pub:erp-leaders.com": {
+   "label": "erp-leaders.com",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
   }
  },
  "trades": [
@@ -755,9 +767,9 @@
    "entry_date": "2026-12-16",
    "cost": 5075.52,
    "qty_bought": 96,
-   "last_price": 53.02,
-   "unrealized": 14.4,
-   "unrealized_pct": 0.284,
+   "last_price": 52.99,
+   "unrealized": 11.52,
+   "unrealized_pct": 0.227,
    "pct_of_portfolio": 5.08,
    "sessions_held": 1
   },
@@ -799,10 +811,10 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 327.645,
-   "unrealized": 46.88,
-   "unrealized_pct": 0.963,
-   "pct_of_portfolio": 4.91,
+   "last_price": 327.31,
+   "unrealized": 41.85,
+   "unrealized_pct": 0.86,
+   "pct_of_portfolio": 4.9,
    "sessions_held": 1
   },
   {
@@ -843,10 +855,10 @@
    "entry_date": "2026-12-16",
    "cost": 4355.12,
    "qty_bought": 28,
-   "last_price": 155.92,
-   "unrealized": 10.64,
-   "unrealized_pct": 0.244,
-   "pct_of_portfolio": 4.36,
+   "last_price": 155.59,
+   "unrealized": 1.4,
+   "unrealized_pct": 0.032,
+   "pct_of_portfolio": 4.35,
    "sessions_held": 1
   },
   {
@@ -894,9 +906,9 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 442.61,
-   "unrealized": 52.02,
-   "unrealized_pct": 1.323,
+   "last_price": 442.81,
+   "unrealized": 53.82,
+   "unrealized_pct": 1.369,
    "pct_of_portfolio": 3.98,
    "sessions_held": 1
   },
@@ -945,9 +957,9 @@
    "entry_date": "2026-12-16",
    "cost": 5623.2,
    "qty_bought": 213,
-   "last_price": 26.5,
-   "unrealized": 21.3,
-   "unrealized_pct": 0.379,
+   "last_price": 26.49,
+   "unrealized": 19.17,
+   "unrealized_pct": 0.341,
    "pct_of_portfolio": 5.64,
    "sessions_held": 1
   }
@@ -3308,6 +3320,160 @@
    "action": "skip",
    "bucket": "no clear catalyst",
    "reason": "This is a routine press release regarding a long-term charitable partnership and has no material impact on the company's financial outlook or share price."
+  },
+  {
+   "t": "2026-12-16T19:02:46.972Z",
+   "symbol": "CSCO",
+   "headline": "Cisco Announces Dividend Increase Following Annual General Meeting",
+   "source": "pub:finanzen.ch",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/dow-jones-30-industrial-wert-cisco-aktie-ueber-diese-dividende-koennen-sich-cisco-anleger-freuen-1036844427",
+   "published_at": "2026-12-16T19:01:59Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A modest 2.5% routine dividend increase is expected and unlikely to meaningfully move Cisco's mega-cap stock."
+  },
+  {
+   "t": "2026-12-16T19:02:46.972Z",
+   "symbol": "AXP",
+   "headline": "American Express and Fiserv Expand Global Strategic Partnership",
+   "source": "pub:barchart.com",
+   "url": "https://www.barchart.com/press-releases/9310521/american-express-and-fiserv-expand-global-strategic-partnership-to-bring-increased-value-and-payments-capabilities-to-businesses",
+   "published_at": "2026-12-16T19:01:59Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "The expanded partnership with Fiserv for a co-branded card is routine commercial business and not a significant short-term driver."
+  },
+  {
+   "t": "2026-12-16T19:02:46.972Z",
+   "symbol": "ADM",
+   "headline": "Mitsubishi Heavy Industries to Supply Technology for Broadwing Energy CCS Project",
+   "source": "pub:finanznachrichten.de",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70404749-mitsubishi-heavy-industries-mhi-mhi-group-to-supply-power-generation-carbon-capture-technology-and-equipment-to-broadwing-energy-011.htm",
+   "published_at": "2026-12-16T19:01:58Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A supplier carbon capture project powering an ADM site is immaterial to ADM's near-term share price."
+  },
+  {
+   "t": "2026-12-16T19:02:46.972Z",
+   "symbol": "VZ",
+   "headline": "Telit Cinterion 5G RedCap Module Receives Verizon VoNR Certification",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/telit-cinterion-fe910c04-ww-becomes-first-5g-redcap-module-approved-for-vonr-on-verizon-302969334.html",
+   "published_at": "2026-12-16T19:01:56Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Certification of a third-party module on Verizon's network is a routine technical development with negligible financial impact."
+  },
+  {
+   "t": "2026-12-16T19:02:46.972Z",
+   "symbol": "MU",
+   "headline": "Micron Commits $90 Million to Accelerate Boise Roadway Projects",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422938/14450/en/micron-commits-90-million-to-accelerate-lake-hazel-road-extension-and-orchard-street-realignment-projects-in-boise.html",
+   "published_at": "2026-12-16T19:01:56Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A $90 million local roadway commitment is a minor corporate responsibility spend with no material trading catalyst."
+  },
+  {
+   "t": "2026-12-16T19:02:46.972Z",
+   "symbol": "SPG",
+   "headline": "Simon Property Group Preferred Series J Ex-Dividend Date",
+   "source": "pub:moomoo.com",
+   "url": "https://www.moomoo.com/hans/news/post/1007703277/simon-property-group-inc-8-375-prf-ser-j-usd50",
+   "published_at": "2026-12-16T19:01:54Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine ex-dividend dates for preferred shares do not drive material moves in the underlying common stock."
+  },
+  {
+   "t": "2026-12-16T19:02:46.972Z",
+   "symbol": "AMZN",
+   "headline": "ButterflyMX Integrates with Amazon Key for Secure Property Access",
+   "source": "pub:morningstar.com",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261216ny21698/butterflymx-announces-amazon-key-integration-available-now-to-streamline-entry-for-authorized-delivery-drivers-to-more-than-25000-eligible-buildings",
+   "published_at": "2026-12-16T19:01:52Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine integration of Amazon Key with a property access vendor is immaterial to Amazon's stock."
+  },
+  {
+   "t": "2026-12-16T19:02:46.972Z",
+   "symbol": "AVGO",
+   "headline": "Broadcom Announces New Continuous Security Capabilities for TrueSource Data Services",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422637/19933/en/broadcom-s-truesource-brings-continuous-security-to-the-open-source-data-engines-enterprises-run-in-production.html",
+   "published_at": "2026-12-16T19:01:52Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Incremental product feature enhancements to TrueSource are routine press releases with no short-term stock impact."
+  },
+  {
+   "t": "2026-12-16T19:02:46.972Z",
+   "symbol": "ORCL",
+   "headline": "Oracle to Refund $13.3 Billion in Customer Prepayments Following Regulatory Changes",
+   "source": "pub:erp-leaders.com",
+   "url": "https://www.erp-leaders.com/news/oracle-will-refund-13-3-billion-of-prepayments-after-a-us-rule-its/",
+   "published_at": "2026-12-16T19:01:51Z",
+   "action": "skip",
+   "bucket": "negative news (long-only pilot)",
+   "reason": "Refunding $13.3 billion in customer prepayments represents a substantial cash outflow and potential working capital hit driven by regulatory action."
+  },
+  {
+   "t": "2026-12-16T19:02:46.972Z",
+   "symbol": "DHR",
+   "headline": "IDBS Launches AI-Powered Polar Co-Scientist for Biopharma",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/idbs-launches-polar-co-scientist-with-built-in-ai-to-help-scientists-unlock-the-value-of-connected-knowledge-302969315.html",
+   "published_at": "2026-12-16T19:01:50Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A software tool launch by a subsidiary is too small to move Danaher's large-cap stock."
+  },
+  {
+   "t": "2026-12-16T19:02:46.973Z",
+   "symbol": "V",
+   "headline": "Bitget Wallet and Reap Partner to Launch USD-Denominated Visa Credit Card",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422740/0/en/bitget-wallet-and-reap-partner-to-scale-stablecoin-payments.html",
+   "published_at": "2026-12-16T19:01:49Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A third-party crypto wallet launching a Visa card is standard network activity and immaterial to Visa."
+  },
+  {
+   "t": "2026-12-16T19:02:46.973Z",
+   "symbol": "PANW",
+   "headline": "Palo Alto Networks Named 2026 Enterprise Software Vendor of the Year",
+   "source": "pub:moomoo.com",
+   "url": "https://www.moomoo.com/news/post/1007809585/anthropic-palo-alto-networks-adobe-servicenow-and-databricks-lead-top",
+   "published_at": "2026-12-16T19:01:47Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Industry award recognitions do not generate material stock price movements."
+  },
+  {
+   "t": "2026-12-16T19:02:46.973Z",
+   "symbol": "WMT",
+   "headline": "Wet Brush and Goody Launch Limited-Edition Hair Collection Exclusively at Walmart",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/wet-brush-and-goody-partner-with-vera-bradley-facilitated-by-vera-bradleys-licensing-agency-img-licensing-for-a-limited-edition-walmart-exclusive-hair-collection-302968624.html",
+   "published_at": "2026-12-16T19:01:38Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A limited-edition hair care line launch has negligible impact on Walmart's massive top line."
+  },
+  {
+   "t": "2026-12-16T19:02:47.145Z",
+   "symbol": "THFF",
+   "headline": "First Financial Corporation Increases Quarterly Dividend 12.5%",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3423054/0/en/first-financial-corporation-increases-quarterly-dividend-12-5.html",
+   "score": 0.63,
+   "action": "skip",
+   "bucket": "too thinly traded",
+   "reason": "Too little trading volume to get in and out at a fair price."
   }
  ],
  "seen": {
@@ -3717,7 +3883,23 @@
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/16/3423028/0/en/willscot-and-habitat-for-humanity-celebrate-more-than-two-decades-of-building-together-surpassing-8-million-in-contributions.html": 1797445032499,
   "sec:urn:tag:sec.gov,2008:accession-number=0001437749-26-039996": 1797446032688,
   "sec:urn:tag:sec.gov,2008:accession-number=0001171843-26-008094": 1797446032688,
-  "sec:urn:tag:sec.gov,2008:accession-number=0000912767-26-000066": 1797447268468
+  "sec:urn:tag:sec.gov,2008:accession-number=0000912767-26-000066": 1797447268468,
+  "bz:145816182": 1797447756237,
+  "bz:145816181": 1797447756237,
+  "bz:145816180": 1797447756237,
+  "bz:145816179": 1797447756237,
+  "bz:145816178": 1797447756237,
+  "bz:145816177": 1797447756237,
+  "bz:145816176": 1797447756237,
+  "bz:145816175": 1797447756237,
+  "bz:145816174": 1797447756237,
+  "bz:145816173": 1797447756237,
+  "bz:145816172": 1797447756237,
+  "bz:145816171": 1797447756237,
+  "bz:145816170": 1797447756237,
+  "bz:145816169": 1797447756237,
+  "bz:145816168": 1797447756237,
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/16/3423054/0/en/first-financial-corporation-increases-quarterly-dividend-12-5.html": 1797447756237
  },
  "recent": {
   "CFFI": [
@@ -3928,6 +4110,12 @@
     "headline": "American Express Cobalt Card Recognized as Best Card for Overall Value by Borrowell",
     "url": "https://www.newswire.ca/news-releases/borrowell-announces-its-first-annual-credit-card-awards-naming-the-18-best-credit-cards-in-canada-for-2027-824249064.html",
     "t": "2026-12-16T16:01:47Z"
+   },
+   {
+    "source": "pub:barchart.com",
+    "headline": "American Express and Fiserv Expand Global Strategic Partnership",
+    "url": "https://www.barchart.com/press-releases/9310521/american-express-and-fiserv-expand-global-strategic-partnership-to-bring-increased-value-and-payments-capabilities-to-businesses",
+    "t": "2026-12-16T19:01:59Z"
    }
   ],
   "AMD": [
@@ -3984,6 +4172,12 @@
     "headline": "Research Highlights Divergent AI Visibility Strategies for Amazon and Walmart",
     "url": "https://www.globenewswire.com/news-release/2026/12/16/3422630/0/en/brightedge-amazon-s-chatgpt-shopping-citations-fall-96-as-it-restricts-ai-shopping-agents.html",
     "t": "2026-12-16T16:01:40Z"
+   },
+   {
+    "source": "pub:morningstar.com",
+    "headline": "ButterflyMX Integrates with Amazon Key for Secure Property Access",
+    "url": "https://www.morningstar.com/news/pr-newswire/20261216ny21698/butterflymx-announces-amazon-key-integration-available-now-to-streamline-entry-for-authorized-delivery-drivers-to-more-than-25000-eligible-buildings",
+    "t": "2026-12-16T19:01:52Z"
    }
   ],
   "MSFT": [
@@ -6653,21 +6847,125 @@
     "url": "https://www.sec.gov/Archives/edgar/data/912767/000091276726000066/0000912767-26-000066-index.htm",
     "t": "2026-12-16T18:49:52.000Z"
    }
+  ],
+  "CSCO": [
+   {
+    "source": "pub:finanzen.ch",
+    "headline": "Cisco Announces Dividend Increase Following Annual General Meeting",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/dow-jones-30-industrial-wert-cisco-aktie-ueber-diese-dividende-koennen-sich-cisco-anleger-freuen-1036844427",
+    "t": "2026-12-16T19:01:59Z"
+   }
+  ],
+  "ADM": [
+   {
+    "source": "pub:finanznachrichten.de",
+    "headline": "Mitsubishi Heavy Industries to Supply Technology for Broadwing Energy CCS Project",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70404749-mitsubishi-heavy-industries-mhi-mhi-group-to-supply-power-generation-carbon-capture-technology-and-equipment-to-broadwing-energy-011.htm",
+    "t": "2026-12-16T19:01:58Z"
+   }
+  ],
+  "VZ": [
+   {
+    "source": "prnewswire",
+    "headline": "Telit Cinterion 5G RedCap Module Receives Verizon VoNR Certification",
+    "url": "https://www.prnewswire.com/news-releases/telit-cinterion-fe910c04-ww-becomes-first-5g-redcap-module-approved-for-vonr-on-verizon-302969334.html",
+    "t": "2026-12-16T19:01:56Z"
+   }
+  ],
+  "MU": [
+   {
+    "source": "globenewswire",
+    "headline": "Micron Commits $90 Million to Accelerate Boise Roadway Projects",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422938/14450/en/micron-commits-90-million-to-accelerate-lake-hazel-road-extension-and-orchard-street-realignment-projects-in-boise.html",
+    "t": "2026-12-16T19:01:56Z"
+   }
+  ],
+  "SPG": [
+   {
+    "source": "pub:moomoo.com",
+    "headline": "Simon Property Group Preferred Series J Ex-Dividend Date",
+    "url": "https://www.moomoo.com/hans/news/post/1007703277/simon-property-group-inc-8-375-prf-ser-j-usd50",
+    "t": "2026-12-16T19:01:54Z"
+   }
+  ],
+  "AVGO": [
+   {
+    "source": "globenewswire",
+    "headline": "Broadcom Announces New Continuous Security Capabilities for TrueSource Data Services",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422637/19933/en/broadcom-s-truesource-brings-continuous-security-to-the-open-source-data-engines-enterprises-run-in-production.html",
+    "t": "2026-12-16T19:01:52Z"
+   }
+  ],
+  "ORCL": [
+   {
+    "source": "pub:erp-leaders.com",
+    "headline": "Oracle to Refund $13.3 Billion in Customer Prepayments Following Regulatory Changes",
+    "url": "https://www.erp-leaders.com/news/oracle-will-refund-13-3-billion-of-prepayments-after-a-us-rule-its/",
+    "t": "2026-12-16T19:01:51Z"
+   }
+  ],
+  "DHR": [
+   {
+    "source": "prnewswire",
+    "headline": "IDBS Launches AI-Powered Polar Co-Scientist for Biopharma",
+    "url": "https://www.prnewswire.com/news-releases/idbs-launches-polar-co-scientist-with-built-in-ai-to-help-scientists-unlock-the-value-of-connected-knowledge-302969315.html",
+    "t": "2026-12-16T19:01:50Z"
+   }
+  ],
+  "V": [
+   {
+    "source": "globenewswire",
+    "headline": "Bitget Wallet and Reap Partner to Launch USD-Denominated Visa Credit Card",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422740/0/en/bitget-wallet-and-reap-partner-to-scale-stablecoin-payments.html",
+    "t": "2026-12-16T19:01:49Z"
+   }
+  ],
+  "PANW": [
+   {
+    "source": "pub:moomoo.com",
+    "headline": "Palo Alto Networks Named 2026 Enterprise Software Vendor of the Year",
+    "url": "https://www.moomoo.com/news/post/1007809585/anthropic-palo-alto-networks-adobe-servicenow-and-databricks-lead-top",
+    "t": "2026-12-16T19:01:47Z"
+   }
+  ],
+  "ANT": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Arm and Anthropic Partner to Integrate AI with Physical Robots",
+    "url": "https://www.marketscreener.com/news/arm-and-anthropic-partner-to-bring-ai-to-physical-robots-ce7850dcda88f223",
+    "t": "2026-12-16T19:01:45Z"
+   }
+  ],
+  "WMT": [
+   {
+    "source": "prnewswire",
+    "headline": "Wet Brush and Goody Launch Limited-Edition Hair Collection Exclusively at Walmart",
+    "url": "https://www.prnewswire.com/news-releases/wet-brush-and-goody-partner-with-vera-bradley-facilitated-by-vera-bradleys-licensing-agency-img-licensing-for-a-limited-edition-walmart-exclusive-hair-collection-302968624.html",
+    "t": "2026-12-16T19:01:38Z"
+   }
+  ],
+  "THFF": [
+   {
+    "source": "globenewswire",
+    "headline": "First Financial Corporation Increases Quarterly Dividend 12.5%",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3423054/0/en/first-financial-corporation-increases-quarterly-dividend-12-5.html",
+    "t": "2026-12-16T19:00:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1287,
-  "news_since": "2026-12-16T18:58:32.492Z"
+  "news_since": "2026-12-16T19:02:47.145Z"
  },
  "days": {
   "2026-12-16": {
-   "news_read": 407,
-   "screened": 286,
+   "news_read": 423,
+   "screened": 301,
    "entered": 5,
    "exited": 0,
    "skipped": {
-    "no clear catalyst": 212,
-    "negative news (long-only pilot)": 18,
+    "no clear catalyst": 224,
+    "negative news (long-only pilot)": 19,
     "conviction too low": 13,
     "not a company event": 2,
     "move already happened": 1,
@@ -6675,19 +6973,19 @@
     "spread too wide": 3,
     "no reliable price": 3,
     "price outside range": 1,
-    "news link may not open for readers": 25,
-    "too thinly traded": 1
+    "news link may not open for readers": 26,
+    "too thinly traded": 2
    },
    "notes": []
   }
  },
  "costs": {
   "2026-12-16": {
-   "runs": 60,
-   "llm_calls": 14,
-   "input_tokens": 29189,
-   "output_tokens": 31021,
-   "llm_usd": 0.138222,
+   "runs": 61,
+   "llm_calls": 15,
+   "input_tokens": 30947,
+   "output_tokens": 32631,
+   "llm_usd": 0.145578,
    "infra_usd": 0
   }
  },
@@ -6706,69 +7004,69 @@
   }
  ],
  "account": {
-  "equity": 100145.24,
+  "equity": 100127.76,
   "cash": 76146.89,
-  "positions_value": 23998.35,
+  "positions_value": 23980.87,
   "last_equity": 100000,
-  "updated_at": "2026-12-16T18:58:32.528Z"
+  "updated_at": "2026-12-16T19:02:47.247Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 327.645,
-   "value": 4914.675,
-   "pnl": 46.875,
-   "pnl_pct": 0.96,
-   "pct_of_portfolio": 4.91
+   "price": 327.31,
+   "value": 4909.65,
+   "pnl": 41.85,
+   "pnl_pct": 0.86,
+   "pct_of_portfolio": 4.9
   },
   {
    "symbol": "ABM",
    "qty": 96,
    "avg_entry": 52.87,
-   "price": 53.02,
-   "value": 5089.92,
-   "pnl": 14.4,
-   "pnl_pct": 0.28,
+   "price": 52.99,
+   "value": 5087.04,
+   "pnl": 11.52,
+   "pnl_pct": 0.23,
    "pct_of_portfolio": 5.08
   },
   {
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 442.61,
-   "value": 3983.49,
-   "pnl": 52.02,
-   "pnl_pct": 1.32,
+   "price": 442.81,
+   "value": 3985.29,
+   "pnl": 53.82,
+   "pnl_pct": 1.37,
    "pct_of_portfolio": 3.98
   },
   {
    "symbol": "CRTO",
    "qty": 213,
    "avg_entry": 26.4,
-   "price": 26.5,
-   "value": 5644.5,
-   "pnl": 21.3,
-   "pnl_pct": 0.38,
+   "price": 26.49,
+   "value": 5642.37,
+   "pnl": 19.17,
+   "pnl_pct": 0.34,
    "pct_of_portfolio": 5.64
   },
   {
    "symbol": "GILD",
    "qty": 28,
    "avg_entry": 155.54,
-   "price": 155.92,
-   "value": 4365.76,
-   "pnl": 10.64,
-   "pnl_pct": 0.24,
-   "pct_of_portfolio": 4.36
+   "price": 155.59,
+   "value": 4356.52,
+   "pnl": 1.4,
+   "pnl_pct": 0.03,
+   "pct_of_portfolio": 4.35
   }
  ],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-17T09:30:00-05:00",
   "next_close": "2026-12-16T16:00:00-05:00",
-  "checked_at": "2026-12-16T18:58:32.528Z"
+  "checked_at": "2026-12-16T19:02:47.247Z"
  },
  "calendar": [
   "2026-12-02",
@@ -6802,33 +7100,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T18:58:32.037Z"
+   "checked_at": "2026-12-16T19:02:35.711Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T18:58:32.118Z"
+   "checked_at": "2026-12-16T19:02:35.750Z"
   },
   "globenewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-16T18:58:32.119Z"
+   "count": 1,
+   "checked_at": "2026-12-16T19:02:35.736Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-16T18:58:32.062Z"
+   "count": 15,
+   "checked_at": "2026-12-16T19:02:35.713Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T18:58:32.462Z"
+   "checked_at": "2026-12-16T19:02:36.236Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 60,
-  "last_tick": "2026-12-16T18:58:30.419Z",
+  "ticks": 61,
+  "last_tick": "2026-12-16T19:02:34.374Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -6837,7 +7135,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-16T18:58:32.530Z",
+ "updated_at": "2026-12-16T19:02:47.249Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
