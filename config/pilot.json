@@ -43,13 +43,41 @@
     "min_prev_iex_dollar_volume": 300000
   },
   "sources": {
-    "benzinga_newsdesk": { "label": "Benzinga Newsdesk (via Alpaca news API)", "kind": "newswire", "initial_trust": 0.6 },
-    "benzinga_staff": { "label": "Benzinga staff reporting (via Alpaca news API)", "kind": "newswire", "initial_trust": 0.55 },
-    "benzinga_insights": { "label": "Benzinga Insights automated notes (via Alpaca news API)", "kind": "newswire", "initial_trust": 0.45 },
-    "globenewswire": { "label": "GlobeNewswire company press releases", "kind": "press_release", "initial_trust": 0.5 },
-    "prnewswire": { "label": "PR Newswire company press releases", "kind": "press_release", "initial_trust": 0.5 },
-    "sec_edgar_8k": { "label": "SEC EDGAR 8-K filings", "kind": "regulator_filing", "initial_trust": 0.7 },
-    "federal_reserve": { "label": "Federal Reserve press releases", "kind": "economic", "initial_trust": 0.7 }
+    "benzinga_newsdesk": {
+      "label": "Benzinga Newsdesk (via Alpaca news API)",
+      "kind": "newswire",
+      "initial_trust": 0.6
+    },
+    "benzinga_staff": {
+      "label": "Benzinga staff reporting (via Alpaca news API)",
+      "kind": "newswire",
+      "initial_trust": 0.55
+    },
+    "benzinga_insights": {
+      "label": "Benzinga Insights automated notes (via Alpaca news API)",
+      "kind": "newswire",
+      "initial_trust": 0.45
+    },
+    "globenewswire": {
+      "label": "GlobeNewswire company press releases",
+      "kind": "press_release",
+      "initial_trust": 0.5
+    },
+    "prnewswire": {
+      "label": "PR Newswire company press releases",
+      "kind": "press_release",
+      "initial_trust": 0.5
+    },
+    "sec_edgar_8k": {
+      "label": "SEC EDGAR 8-K filings",
+      "kind": "regulator_filing",
+      "initial_trust": 0.7
+    },
+    "federal_reserve": {
+      "label": "Federal Reserve press releases",
+      "kind": "economic",
+      "initial_trust": 0.7
+    }
   },
   "feeds": {
     "globenewswire": "https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies",
@@ -65,14 +93,48 @@
     "max_trust": 0.95
   },
   "llm": {
-    "model": "claude-haiku-5-5",
-    "fallback_models": ["claude-sonnet-5-5", "claude-haiku-4-5"],
-    "price_per_mtok": {
-      "claude-haiku-5-5": { "in": 0.1, "out": 0.5 },
-      "claude-sonnet-5-5": { "in": 2, "out": 10 },
-      "claude-haiku-4-5": { "in": 1, "out": 5 }
+    "claude": {
+      "model": "claude-haiku-5-5",
+      "fallback_models": [
+        "claude-sonnet-5-5",
+        "claude-haiku-4-5"
+      ]
     },
-    "default_price_per_mtok": { "in": 2, "out": 10 }
+    "gemini": {
+      "model": "gemini-3.8-flash",
+      "fallback_models": [
+        "gemini-3.6-flash",
+        "gemini-3.5-flash",
+        "gemini-2.5-flash"
+      ]
+    },
+    "price_per_mtok": {
+      "claude-haiku-5-5": {
+        "in": 0.1,
+        "out": 0.5
+      },
+      "claude-sonnet-5-5": {
+        "in": 2,
+        "out": 10
+      },
+      "claude-haiku-4-5": {
+        "in": 1,
+        "out": 5
+      },
+      "gemini-3.8-flash": {
+        "in": 0.75,
+        "out": 3.75
+      },
+      "gemini-3.6-flash": {
+        "in": 0.75,
+        "out": 3.75
+      }
+    },
+    "default_price_per_mtok": {
+      "in": 2,
+      "out": 10
+    },
+    "price_note": "Costs are token usage at the paid list price. A Gemini key on Google's free tier is not actually billed."
   },
   "report": {
     "send_minutes_before_open": 90
