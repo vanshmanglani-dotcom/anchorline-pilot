@@ -887,10 +887,10 @@
    "entry_date": "2026-12-16",
    "cost": 5075.52,
    "qty_bought": 96,
-   "last_price": 53.34,
-   "unrealized": 45.12,
-   "unrealized_pct": 0.889,
-   "pct_of_portfolio": 5.11,
+   "last_price": 53.01,
+   "unrealized": 13.44,
+   "unrealized_pct": 0.265,
+   "pct_of_portfolio": 5.08,
    "sessions_held": 1
   },
   {
@@ -931,9 +931,9 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 327.16,
-   "unrealized": 39.6,
-   "unrealized_pct": 0.814,
+   "last_price": 327.3301,
+   "unrealized": 42.15,
+   "unrealized_pct": 0.866,
    "pct_of_portfolio": 4.9,
    "sessions_held": 1
   },
@@ -975,10 +975,10 @@
    "entry_date": "2026-12-16",
    "cost": 4355.12,
    "qty_bought": 28,
-   "last_price": 154.72,
-   "unrealized": -22.96,
-   "unrealized_pct": -0.527,
-   "pct_of_portfolio": 4.33,
+   "last_price": 154.61,
+   "unrealized": -26.04,
+   "unrealized_pct": -0.598,
+   "pct_of_portfolio": 4.32,
    "sessions_held": 1
   },
   {
@@ -1026,10 +1026,10 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 441.62,
-   "unrealized": 43.11,
-   "unrealized_pct": 1.097,
-   "pct_of_portfolio": 3.97,
+   "last_price": 442.535,
+   "unrealized": 51.35,
+   "unrealized_pct": 1.306,
+   "pct_of_portfolio": 3.98,
    "sessions_held": 1
   },
   {
@@ -1077,9 +1077,9 @@
    "entry_date": "2026-12-16",
    "cost": 5623.2,
    "qty_bought": 213,
-   "last_price": 26.485,
-   "unrealized": 18.11,
-   "unrealized_pct": 0.322,
+   "last_price": 26.49,
+   "unrealized": 19.17,
+   "unrealized_pct": 0.341,
    "pct_of_portfolio": 5.63,
    "sessions_held": 1
   },
@@ -1134,10 +1134,10 @@
    "entry_date": "2026-12-16",
    "cost": 4378.57,
    "qty_bought": 497,
-   "last_price": 8.83,
-   "unrealized": 9.94,
-   "unrealized_pct": 0.227,
-   "pct_of_portfolio": 4.38,
+   "last_price": 8.9,
+   "unrealized": 44.73,
+   "unrealized_pct": 1.022,
+   "pct_of_portfolio": 4.42,
    "sessions_held": 1
   },
   {
@@ -1178,10 +1178,10 @@
    "entry_date": "2026-12-16",
    "cost": 4264.23,
    "qty_bought": 463,
-   "last_price": 9.2,
-   "unrealized": -4.63,
-   "unrealized_pct": -0.109,
-   "pct_of_portfolio": 4.25,
+   "last_price": 9.225,
+   "unrealized": 6.94,
+   "unrealized_pct": 0.163,
+   "pct_of_portfolio": 4.26,
    "sessions_held": 1
   },
   {
@@ -1222,10 +1222,10 @@
    "entry_date": "2026-12-16",
    "cost": 4237.24,
    "qty_bought": 74,
-   "last_price": 57.295,
-   "unrealized": 2.59,
-   "unrealized_pct": 0.061,
-   "pct_of_portfolio": 4.23,
+   "last_price": 57.425,
+   "unrealized": 12.21,
+   "unrealized_pct": 0.288,
+   "pct_of_portfolio": 4.24,
    "sessions_held": 1
   }
  ],
@@ -4722,6 +4722,17 @@
    "action": "skip",
    "bucket": "no clear catalyst",
    "reason": "Routine quarterly dividend declaration and earnings call scheduling are standard corporate events that do not typically drive short-term price momentum."
+  },
+  {
+   "t": "2026-12-16T19:49:29.729Z",
+   "symbol": "RUBI",
+   "headline": "Rubico Inc. Announces Fiscal Year and Fourth Quarter 2026 Adjusted EBITDA Estimates of Approximately $10.0 to $10.4 Million and $3.7 to $4.1 Million",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3423069/0/en/rubico-inc-announces-fiscal-year-and-fourth-quarter-2026-adjusted-ebitda-estimates-of-approximately-10-0-to-10-4-million-and-3-7-to-4-1-million.html",
+   "score": 0.68,
+   "action": "skip",
+   "bucket": "daily or portfolio limit reached",
+   "reason": "Limit reached (8 new positions a day, 14 open at once)."
   }
  ],
  "seen": {
@@ -5269,7 +5280,8 @@
   "prnewswire:https://www.prnewswire.com/news-releases/medlines-mpower-demonstrates-measurable-impact-across-healthcare-supply-chains-302969743.html": 1797448814360,
   "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-079551": 1797449307351,
   "bz:145856011": 1797449551196,
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/16/3423066/0/en/brandywine-realty-trust-announces-quarterly-common-dividend-and-confirms-fourth-quarter-2026-earnings-release-and-conference-call.html": 1797449796339
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/16/3423066/0/en/brandywine-realty-trust-announces-quarterly-common-dividend-and-confirms-fourth-quarter-2026-earnings-release-and-conference-call.html": 1797449796339,
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/16/3423069/0/en/rubico-inc-announces-fiscal-year-and-fourth-quarter-2026-adjusted-ebitda-estimates-of-approximately-10-0-to-10-4-million-and-3-7-to-4-1-million.html": 1797450567590
  },
  "recent": {
   "CFFI": [
@@ -9247,16 +9259,24 @@
     "url": "https://www.globenewswire.com/news-release/2026/12/16/3423066/0/en/brandywine-realty-trust-announces-quarterly-common-dividend-and-confirms-fourth-quarter-2026-earnings-release-and-conference-call.html",
     "t": "2026-12-16T19:31:00.000Z"
    }
+  ],
+  "RUBI": [
+   {
+    "source": "globenewswire",
+    "headline": "Rubico Inc. Announces Fiscal Year and Fourth Quarter 2026 Adjusted EBITDA Estimates of Approximately $10.0 to $10.4 Million and $3.7 to $4.1 Million",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3423069/0/en/rubico-inc-announces-fiscal-year-and-fourth-quarter-2026-adjusted-ebitda-estimates-of-approximately-10-0-to-10-4-million-and-3-7-to-4-1-million.html",
+    "t": "2026-12-16T19:45:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1287,
-  "news_since": "2026-12-16T19:45:17.659Z"
+  "news_since": "2026-12-16T19:49:29.729Z"
  },
  "days": {
   "2026-12-16": {
-   "news_read": 545,
-   "screened": 420,
+   "news_read": 546,
+   "screened": 421,
    "entered": 8,
    "exited": 0,
    "skipped": {
@@ -9271,18 +9291,18 @@
     "price outside range": 1,
     "news link may not open for readers": 56,
     "too thinly traded": 2,
-    "daily or portfolio limit reached": 2
+    "daily or portfolio limit reached": 3
    },
    "notes": []
   }
  },
  "costs": {
   "2026-12-16": {
-   "runs": 73,
-   "llm_calls": 22,
-   "input_tokens": 44453,
-   "output_tokens": 40249,
-   "llm_usd": 0.184275,
+   "runs": 74,
+   "llm_calls": 23,
+   "input_tokens": 44941,
+   "output_tokens": 40326,
+   "llm_usd": 0.18493,
    "infra_usd": 0
   }
  },
@@ -9301,99 +9321,99 @@
   }
  ],
  "account": {
-  "equity": 100130.88,
+  "equity": 100163.95,
   "cash": 63266.85,
-  "positions_value": 36864.03,
+  "positions_value": 36897.1,
   "last_equity": 100000,
-  "updated_at": "2026-12-16T19:45:18.112Z"
+  "updated_at": "2026-12-16T19:49:29.941Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 327.16,
-   "value": 4907.4,
-   "pnl": 39.6,
-   "pnl_pct": 0.81,
+   "price": 327.3301,
+   "value": 4909.9515,
+   "pnl": 42.1515,
+   "pnl_pct": 0.87,
    "pct_of_portfolio": 4.9
   },
   {
    "symbol": "ABM",
    "qty": 96,
    "avg_entry": 52.87,
-   "price": 53.34,
-   "value": 5120.64,
-   "pnl": 45.12,
-   "pnl_pct": 0.89,
-   "pct_of_portfolio": 5.11
+   "price": 53.01,
+   "value": 5088.96,
+   "pnl": 13.44,
+   "pnl_pct": 0.27,
+   "pct_of_portfolio": 5.08
   },
   {
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 441.62,
-   "value": 3974.58,
-   "pnl": 43.11,
-   "pnl_pct": 1.1,
-   "pct_of_portfolio": 3.97
+   "price": 442.535,
+   "value": 3982.815,
+   "pnl": 51.345,
+   "pnl_pct": 1.31,
+   "pct_of_portfolio": 3.98
   },
   {
    "symbol": "CRTO",
    "qty": 213,
    "avg_entry": 26.4,
-   "price": 26.485,
-   "value": 5641.305,
-   "pnl": 18.105,
-   "pnl_pct": 0.32,
+   "price": 26.49,
+   "value": 5642.37,
+   "pnl": 19.17,
+   "pnl_pct": 0.34,
    "pct_of_portfolio": 5.63
   },
   {
    "symbol": "FLG",
    "qty": 463,
    "avg_entry": 9.21,
-   "price": 9.2,
-   "value": 4259.6,
-   "pnl": -4.63,
-   "pnl_pct": -0.11,
-   "pct_of_portfolio": 4.25
+   "price": 9.225,
+   "value": 4271.175,
+   "pnl": 6.945,
+   "pnl_pct": 0.16,
+   "pct_of_portfolio": 4.26
   },
   {
    "symbol": "GILD",
    "qty": 28,
    "avg_entry": 155.54,
-   "price": 154.72,
-   "value": 4332.16,
-   "pnl": -22.96,
-   "pnl_pct": -0.53,
-   "pct_of_portfolio": 4.33
+   "price": 154.61,
+   "value": 4329.08,
+   "pnl": -26.04,
+   "pnl_pct": -0.6,
+   "pct_of_portfolio": 4.32
   },
   {
    "symbol": "QBTS",
    "qty": 497,
    "avg_entry": 8.81,
-   "price": 8.83,
-   "value": 4388.51,
-   "pnl": 9.94,
-   "pnl_pct": 0.23,
-   "pct_of_portfolio": 4.38
+   "price": 8.9,
+   "value": 4423.3,
+   "pnl": 44.73,
+   "pnl_pct": 1.02,
+   "pct_of_portfolio": 4.42
   },
   {
    "symbol": "UBER",
    "qty": 74,
    "avg_entry": 57.26,
-   "price": 57.295,
-   "value": 4239.83,
-   "pnl": 2.59,
-   "pnl_pct": 0.06,
-   "pct_of_portfolio": 4.23
+   "price": 57.425,
+   "value": 4249.45,
+   "pnl": 12.21,
+   "pnl_pct": 0.29,
+   "pct_of_portfolio": 4.24
   }
  ],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-17T09:30:00-05:00",
   "next_close": "2026-12-16T16:00:00-05:00",
-  "checked_at": "2026-12-16T19:45:18.112Z"
+  "checked_at": "2026-12-16T19:49:29.941Z"
  },
  "calendar": [
   "2026-12-02",
@@ -9427,33 +9447,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T19:45:16.865Z"
+   "checked_at": "2026-12-16T19:49:26.432Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T19:45:16.893Z"
+   "checked_at": "2026-12-16T19:49:26.448Z"
   },
   "globenewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-16T19:45:16.962Z"
+   "count": 1,
+   "checked_at": "2026-12-16T19:49:26.502Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T19:45:17.031Z"
+   "checked_at": "2026-12-16T19:49:26.591Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T19:45:17.545Z"
+   "checked_at": "2026-12-16T19:49:27.590Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 73,
-  "last_tick": "2026-12-16T19:45:15.534Z",
+  "ticks": 74,
+  "last_tick": "2026-12-16T19:49:19.699Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -9462,7 +9482,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-16T19:45:18.114Z",
+ "updated_at": "2026-12-16T19:49:29.944Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
