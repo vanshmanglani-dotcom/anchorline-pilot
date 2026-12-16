@@ -899,10 +899,10 @@
    "entry_date": "2026-12-16",
    "cost": 5075.52,
    "qty_bought": 96,
-   "last_price": 52.68,
-   "unrealized": -18.24,
-   "unrealized_pct": -0.359,
-   "pct_of_portfolio": 5.05,
+   "last_price": 52.74,
+   "unrealized": -12.48,
+   "unrealized_pct": -0.246,
+   "pct_of_portfolio": 5.06,
    "sessions_held": 1
   },
   {
@@ -943,9 +943,9 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 327.13,
-   "unrealized": 39.15,
-   "unrealized_pct": 0.804,
+   "last_price": 327.04,
+   "unrealized": 37.8,
+   "unrealized_pct": 0.777,
    "pct_of_portfolio": 4.9,
    "sessions_held": 1
   },
@@ -987,9 +987,9 @@
    "entry_date": "2026-12-16",
    "cost": 4355.12,
    "qty_bought": 28,
-   "last_price": 154.83,
-   "unrealized": -19.88,
-   "unrealized_pct": -0.456,
+   "last_price": 154.805,
+   "unrealized": -20.58,
+   "unrealized_pct": -0.473,
    "pct_of_portfolio": 4.33,
    "sessions_held": 1
   },
@@ -1038,10 +1038,10 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 443.33,
-   "unrealized": 58.5,
-   "unrealized_pct": 1.488,
-   "pct_of_portfolio": 3.98,
+   "last_price": 444.54,
+   "unrealized": 69.39,
+   "unrealized_pct": 1.765,
+   "pct_of_portfolio": 4,
    "sessions_held": 1
   },
   {
@@ -1089,9 +1089,9 @@
    "entry_date": "2026-12-16",
    "cost": 5623.2,
    "qty_bought": 213,
-   "last_price": 26.495,
-   "unrealized": 20.24,
-   "unrealized_pct": 0.36,
+   "last_price": 26.475,
+   "unrealized": 15.98,
+   "unrealized_pct": 0.284,
    "pct_of_portfolio": 5.63,
    "sessions_held": 1
   },
@@ -1146,10 +1146,10 @@
    "entry_date": "2026-12-16",
    "cost": 4378.57,
    "qty_bought": 497,
-   "last_price": 8.8731,
-   "unrealized": 31.36,
-   "unrealized_pct": 0.716,
-   "pct_of_portfolio": 4.4,
+   "last_price": 8.82,
+   "unrealized": 4.97,
+   "unrealized_pct": 0.114,
+   "pct_of_portfolio": 4.38,
    "sessions_held": 1
   },
   {
@@ -1190,10 +1190,10 @@
    "entry_date": "2026-12-16",
    "cost": 4264.23,
    "qty_bought": 463,
-   "last_price": 9.255,
-   "unrealized": 20.83,
-   "unrealized_pct": 0.489,
-   "pct_of_portfolio": 4.28,
+   "last_price": 9.235,
+   "unrealized": 11.57,
+   "unrealized_pct": 0.271,
+   "pct_of_portfolio": 4.27,
    "sessions_held": 1
   },
   {
@@ -1234,9 +1234,9 @@
    "entry_date": "2026-12-16",
    "cost": 4237.24,
    "qty_bought": 74,
-   "last_price": 57.67,
-   "unrealized": 30.34,
-   "unrealized_pct": 0.716,
+   "last_price": 57.605,
+   "unrealized": 25.53,
+   "unrealized_pct": 0.603,
    "pct_of_portfolio": 4.26,
    "sessions_held": 1
   }
@@ -4822,6 +4822,17 @@
    "action": "skip",
    "bucket": "daily or portfolio limit reached",
    "reason": "Limit reached (8 new positions a day, 14 open at once)."
+  },
+  {
+   "t": "2026-12-16T20:10:07.820Z",
+   "symbol": "BDX",
+   "headline": "Karim Mansour s'apprête à rejoindre BD en tant que vice-président exécutif et président pour l'Europe",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/karim-mansour-sapprete-a-rejoindre-bd-en-tant-que-vice-president-executif-et-president-pour-leurope-302969797.html",
+   "published_at": "2026-12-16T20:06:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "The appointment of a regional executive vice president is routine management turnover and unlikely to move the stock significantly over the short term."
   }
  ],
  "seen": {
@@ -5378,7 +5389,9 @@
   "bz:145895885": 1797451554339,
   "bz:145895884": 1797451554339,
   "bz:145895883": 1797451554339,
-  "bz:145895882": 1797451554339
+  "bz:145895882": 1797451554339,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-130098": 1797451805538,
+  "prnewswire:https://www.prnewswire.com/news-releases/karim-mansour-sapprete-a-rejoindre-bd-en-tant-que-vice-president-executif-et-president-pour-leurope-302969797.html": 1797451805538
  },
  "recent": {
   "CFFI": [
@@ -9418,20 +9431,36 @@
     "url": "https://economia.ig.com.br/colunas/pedemilha/2026-12-16/a-farra-dos-cartoes-black-esta-chegando-ao-fim.html",
     "t": "2026-12-16T20:01:35Z"
    }
+  ],
+  "HIGR": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Hi-Great Group Holding Co: 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1807616/000121390026130098/0001213900-26-130098-index.htm",
+    "t": "2026-12-16T20:08:03.000Z"
+   }
+  ],
+  "BDX": [
+   {
+    "source": "prnewswire",
+    "headline": "Karim Mansour s'apprête à rejoindre BD en tant que vice-président exécutif et président pour l'Europe",
+    "url": "https://www.prnewswire.com/news-releases/karim-mansour-sapprete-a-rejoindre-bd-en-tant-que-vice-president-executif-et-president-pour-leurope-302969797.html",
+    "t": "2026-12-16T20:06:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1287,
-  "news_since": "2026-12-16T20:05:59.340Z"
+  "news_since": "2026-12-16T20:10:08.229Z"
  },
  "days": {
   "2026-12-16": {
-   "news_read": 554,
-   "screened": 429,
+   "news_read": 556,
+   "screened": 430,
    "entered": 8,
    "exited": 0,
    "skipped": {
-    "no clear catalyst": 303,
+    "no clear catalyst": 304,
     "negative news (long-only pilot)": 25,
     "conviction too low": 17,
     "not a company event": 2,
@@ -9449,11 +9478,11 @@
  },
  "costs": {
   "2026-12-16": {
-   "runs": 78,
-   "llm_calls": 24,
-   "input_tokens": 45991,
-   "output_tokens": 40904,
-   "llm_usd": 0.187885,
+   "runs": 79,
+   "llm_calls": 25,
+   "input_tokens": 46463,
+   "output_tokens": 40977,
+   "llm_usd": 0.188513,
    "infra_usd": 0
   }
  },
@@ -9472,91 +9501,91 @@
   }
  ],
  "account": {
-  "equity": 100162.15,
+  "equity": 100132.18,
   "cash": 63266.85,
-  "positions_value": 36895.45,
+  "positions_value": 36865.33,
   "last_equity": 100000,
-  "updated_at": "2026-12-16T20:05:59.548Z"
+  "updated_at": "2026-12-16T20:10:08.655Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 327.13,
-   "value": 4906.95,
-   "pnl": 39.15,
-   "pnl_pct": 0.8,
+   "price": 327.04,
+   "value": 4905.6,
+   "pnl": 37.8,
+   "pnl_pct": 0.78,
    "pct_of_portfolio": 4.9
   },
   {
    "symbol": "ABM",
    "qty": 96,
    "avg_entry": 52.87,
-   "price": 52.68,
-   "value": 5057.28,
-   "pnl": -18.24,
-   "pnl_pct": -0.36,
-   "pct_of_portfolio": 5.05
+   "price": 52.74,
+   "value": 5063.04,
+   "pnl": -12.48,
+   "pnl_pct": -0.25,
+   "pct_of_portfolio": 5.06
   },
   {
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 443.33,
-   "value": 3989.97,
-   "pnl": 58.5,
-   "pnl_pct": 1.49,
-   "pct_of_portfolio": 3.98
+   "price": 444.54,
+   "value": 4000.86,
+   "pnl": 69.39,
+   "pnl_pct": 1.77,
+   "pct_of_portfolio": 4
   },
   {
    "symbol": "CRTO",
    "qty": 213,
    "avg_entry": 26.4,
-   "price": 26.495,
-   "value": 5643.435,
-   "pnl": 20.235,
-   "pnl_pct": 0.36,
+   "price": 26.475,
+   "value": 5639.175,
+   "pnl": 15.975,
+   "pnl_pct": 0.28,
    "pct_of_portfolio": 5.63
   },
   {
    "symbol": "FLG",
    "qty": 463,
    "avg_entry": 9.21,
-   "price": 9.255,
-   "value": 4285.065,
-   "pnl": 20.835,
-   "pnl_pct": 0.49,
-   "pct_of_portfolio": 4.28
+   "price": 9.235,
+   "value": 4275.805,
+   "pnl": 11.575,
+   "pnl_pct": 0.27,
+   "pct_of_portfolio": 4.27
   },
   {
    "symbol": "GILD",
    "qty": 28,
    "avg_entry": 155.54,
-   "price": 154.83,
-   "value": 4335.24,
-   "pnl": -19.88,
-   "pnl_pct": -0.46,
+   "price": 154.805,
+   "value": 4334.54,
+   "pnl": -20.58,
+   "pnl_pct": -0.47,
    "pct_of_portfolio": 4.33
   },
   {
    "symbol": "QBTS",
    "qty": 497,
    "avg_entry": 8.81,
-   "price": 8.8731,
-   "value": 4409.9307,
-   "pnl": 31.3607,
-   "pnl_pct": 0.72,
-   "pct_of_portfolio": 4.4
+   "price": 8.82,
+   "value": 4383.54,
+   "pnl": 4.97,
+   "pnl_pct": 0.11,
+   "pct_of_portfolio": 4.38
   },
   {
    "symbol": "UBER",
    "qty": 74,
    "avg_entry": 57.26,
-   "price": 57.67,
-   "value": 4267.58,
-   "pnl": 30.34,
-   "pnl_pct": 0.72,
+   "price": 57.605,
+   "value": 4262.77,
+   "pnl": 25.53,
+   "pnl_pct": 0.6,
    "pct_of_portfolio": 4.26
   }
  ],
@@ -9564,7 +9593,7 @@
   "is_open": true,
   "next_open": "2026-12-17T09:30:00-05:00",
   "next_close": "2026-12-16T16:00:00-05:00",
-  "checked_at": "2026-12-16T20:05:59.548Z"
+  "checked_at": "2026-12-16T20:10:08.655Z"
  },
  "calendar": [
   "2026-12-02",
@@ -9597,34 +9626,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-16T20:05:53.960Z"
+   "count": 1,
+   "checked_at": "2026-12-16T20:10:04.200Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T20:05:53.988Z"
+   "checked_at": "2026-12-16T20:10:04.210Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T20:05:54.108Z"
+   "checked_at": "2026-12-16T20:10:04.227Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 8,
-   "checked_at": "2026-12-16T20:05:54.114Z"
+   "count": 0,
+   "checked_at": "2026-12-16T20:10:04.351Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-16T20:05:54.339Z"
+   "count": 1,
+   "checked_at": "2026-12-16T20:10:05.538Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 78,
-  "last_tick": "2026-12-16T20:05:52.907Z",
+  "ticks": 79,
+  "last_tick": "2026-12-16T20:10:01.299Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -9633,7 +9662,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-16T20:05:59.549Z",
+ "updated_at": "2026-12-16T20:10:08.656Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
