@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anchorline Capital | News-driven pilot dashboard</title>
+<meta name="description" content="Live dashboard for Anchorline Capital's news-driven paper-trading pilot.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23173a5e'/%3E%3Cpath d='M7 21l6-7 4 4 8-9' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="mark" aria-hidden="true"></span>
+    <div>
+      <strong>Anchorline Capital</strong>
+      <span>News-driven pilot &middot; paper trading, no real money</span>
+    </div>
+  </div>
+  <nav class="roles" aria-label="Choose a view">
+    <span class="roles-label">Viewing as</span>
+    <button data-role="karthik" type="button">Karthik <small>Investment head</small></button>
+    <button data-role="family" type="button">Client family <small>Point of contact</small></button>
+    <button data-role="anand" type="button">Mr Anand <small>Owner</small></button>
+  </nav>
+</header>
+
+<div id="status" class="statusbar" role="status">Loading the latest data&hellip;</div>
+<main id="app"></main>
+
+<footer class="foot">
+  <p>Every figure on this page comes from the system's own records, which are saved after each run to the <a id="repoData" href="#">data branch of the project repository</a>. This is a learning exercise. Nothing here is investment advice.</p>
+</footer>
+
+<div id="tip" class="tip" hidden></div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
