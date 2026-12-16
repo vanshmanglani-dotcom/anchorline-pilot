@@ -14,7 +14,7 @@ A scheduled GitHub Actions workflow runs the engine every 15 minutes around US m
 1. **Reads the mailbox.** A change to the pilot's conditions is applied before any trading in that check.
 2. **Reconciles with the broker.** Fills, positions and cash come from the paper account, which is the source of truth.
 3. **Collects news** from the sources below and drops anything it has already seen.
-4. **Judges each item.** Is it a specific, material event for one company? Claude does this when an API key is set; a keyword rulebook does it otherwise.
+4. **Judges each item.** Is it a specific, material event for one company? Claude or Gemini does this when an API key is set; a keyword rulebook does it otherwise.
 5. **Sells** what should be sold (see the rules below).
 6. **Buys** only what passes every check, and writes the reason with the news link at that moment.
 7. **Sends the daily report** when it is due, then saves all records to the `data` branch.
@@ -57,7 +57,7 @@ The stock must be exchange-listed and tradable, priced in range, liquid enough, 
 engine/main.js        one unattended check (tick) and a connectivity self-test
 engine/alpaca.js      Alpaca paper client (paper endpoint only)
 engine/news.js        news and filings collection
-engine/brain.js       news judgement and email reading (Claude, with a rulebook fallback)
+engine/brain.js       news judgement and email reading (Claude or Gemini, with a rulebook fallback)
 engine/trading.js     reconciliation, exits, entries, sizing, source-trust learning
 engine/conditions.js  inbound email: who may change conditions and how
 engine/report.js      the daily email
@@ -76,7 +76,7 @@ Add these as repository secrets under **Settings > Secrets and variables > Actio
 |---|---|
 | `ALPACA_KEY_ID`, `ALPACA_SECRET_KEY` | Alpaca **paper** trading key pair |
 | `MAIL_USER`, `MAIL_APP_PASSWORD` | The one mailbox the system sends from and reads (Gmail address and an app password) |
-| `ANTHROPIC_API_KEY` | Optional. Lets Claude judge the news and read emails |
+| `ANTHROPIC_API_KEY` or `GEMINI_API_KEY` | Optional. Lets an AI model judge the news and read emails |
 
 Then run the workflow once by hand with mode `selftest` to confirm every connection, without placing an order.
 
