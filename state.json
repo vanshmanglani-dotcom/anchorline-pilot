@@ -887,9 +887,9 @@
    "entry_date": "2026-12-16",
    "cost": 5075.52,
    "qty_bought": 96,
-   "last_price": 53.531,
-   "unrealized": 63.46,
-   "unrealized_pct": 1.25,
+   "last_price": 53.5,
+   "unrealized": 60.48,
+   "unrealized_pct": 1.192,
    "pct_of_portfolio": 5.13,
    "sessions_held": 1
   },
@@ -931,9 +931,9 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 327.03,
-   "unrealized": 37.65,
-   "unrealized_pct": 0.773,
+   "last_price": 327.19,
+   "unrealized": 40.05,
+   "unrealized_pct": 0.823,
    "pct_of_portfolio": 4.9,
    "sessions_held": 1
   },
@@ -975,9 +975,9 @@
    "entry_date": "2026-12-16",
    "cost": 4355.12,
    "qty_bought": 28,
-   "last_price": 155.285,
-   "unrealized": -7.14,
-   "unrealized_pct": -0.164,
+   "last_price": 155.16,
+   "unrealized": -10.64,
+   "unrealized_pct": -0.244,
    "pct_of_portfolio": 4.34,
    "sessions_held": 1
   },
@@ -1026,9 +1026,9 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 443.5,
-   "unrealized": 60.03,
-   "unrealized_pct": 1.527,
+   "last_price": 443.38,
+   "unrealized": 58.95,
+   "unrealized_pct": 1.499,
    "pct_of_portfolio": 3.98,
    "sessions_held": 1
   },
@@ -1077,9 +1077,9 @@
    "entry_date": "2026-12-16",
    "cost": 5623.2,
    "qty_bought": 213,
-   "last_price": 26.49,
-   "unrealized": 19.17,
-   "unrealized_pct": 0.341,
+   "last_price": 26.485,
+   "unrealized": 18.11,
+   "unrealized_pct": 0.322,
    "pct_of_portfolio": 5.63,
    "sessions_held": 1
   },
@@ -1134,10 +1134,10 @@
    "entry_date": "2026-12-16",
    "cost": 4378.57,
    "qty_bought": 497,
-   "last_price": 8.83,
-   "unrealized": 9.94,
-   "unrealized_pct": 0.227,
-   "pct_of_portfolio": 4.38,
+   "last_price": 8.791,
+   "unrealized": -9.44,
+   "unrealized_pct": -0.216,
+   "pct_of_portfolio": 4.36,
    "sessions_held": 1
   },
   {
@@ -1178,10 +1178,10 @@
    "entry_date": "2026-12-16",
    "cost": 4264.23,
    "qty_bought": 463,
-   "last_price": 9.205,
-   "unrealized": -2.32,
-   "unrealized_pct": -0.054,
-   "pct_of_portfolio": 4.25,
+   "last_price": 9.21,
+   "unrealized": 0,
+   "unrealized_pct": 0,
+   "pct_of_portfolio": 4.26,
    "sessions_held": 1
   },
   {
@@ -1222,9 +1222,9 @@
    "entry_date": "2026-12-16",
    "cost": 4237.24,
    "qty_bought": 74,
-   "last_price": 57.367,
-   "unrealized": 7.92,
-   "unrealized_pct": 0.187,
+   "last_price": 57.445,
+   "unrealized": 13.69,
+   "unrealized_pct": 0.323,
    "pct_of_portfolio": 4.24,
    "sessions_held": 1
   }
@@ -4689,6 +4689,17 @@
    "action": "skip",
    "bucket": "daily or portfolio limit reached",
    "reason": "Limit reached (8 new positions a day, 14 open at once)."
+  },
+  {
+   "t": "2026-12-16T19:20:16.355Z",
+   "symbol": "MLDN",
+   "headline": "Medline's Mpower™ demonstrates measurable impact across healthcare supply chains",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/medlines-mpower-demonstrates-measurable-impact-across-healthcare-supply-chains-302969743.html",
+   "published_at": "2026-12-16T19:14:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Initial customer results for a software platform constitute a routine promotional press release rather than a financially material catalyst."
   }
  ],
  "seen": {
@@ -5232,7 +5243,8 @@
   "bz:145817400": 1797448010751,
   "bz:145817399": 1797448010751,
   "bz:145817398": 1797448010751,
-  "sec:urn:tag:sec.gov,2008:accession-number=0000714562-26-000074": 1797448310847
+  "sec:urn:tag:sec.gov,2008:accession-number=0000714562-26-000074": 1797448310847,
+  "prnewswire:https://www.prnewswire.com/news-releases/medlines-mpower-demonstrates-measurable-impact-across-healthcare-supply-chains-302969743.html": 1797448814360
  },
  "recent": {
   "CFFI": [
@@ -9178,20 +9190,28 @@
     "url": "https://www.prnewswire.com/news-releases/bechtel-to-complete-intels-arizona-chipmaking-facility-302969397.html",
     "t": "2026-12-16T19:01:59Z"
    }
+  ],
+  "MLDN": [
+   {
+    "source": "prnewswire",
+    "headline": "Medline's Mpower™ demonstrates measurable impact across healthcare supply chains",
+    "url": "https://www.prnewswire.com/news-releases/medlines-mpower-demonstrates-measurable-impact-across-healthcare-supply-chains-302969743.html",
+    "t": "2026-12-16T19:14:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1287,
-  "news_since": "2026-12-16T19:16:10.546Z"
+  "news_since": "2026-12-16T19:20:16.442Z"
  },
  "days": {
   "2026-12-16": {
-   "news_read": 541,
-   "screened": 417,
+   "news_read": 542,
+   "screened": 418,
    "entered": 8,
    "exited": 0,
    "skipped": {
-    "no clear catalyst": 295,
+    "no clear catalyst": 296,
     "negative news (long-only pilot)": 24,
     "conviction too low": 17,
     "not a company event": 2,
@@ -9209,11 +9229,11 @@
  },
  "costs": {
   "2026-12-16": {
-   "runs": 65,
-   "llm_calls": 19,
-   "input_tokens": 43113,
-   "output_tokens": 40032,
-   "llm_usd": 0.182456,
+   "runs": 66,
+   "llm_calls": 20,
+   "input_tokens": 43564,
+   "output_tokens": 40102,
+   "llm_usd": 0.183057,
    "infra_usd": 0
   }
  },
@@ -9232,91 +9252,91 @@
   }
  ],
  "account": {
-  "equity": 100188.56,
+  "equity": 100171.19,
   "cash": 63266.85,
-  "positions_value": 36921.86,
+  "positions_value": 36904.34,
   "last_equity": 100000,
-  "updated_at": "2026-12-16T19:16:10.741Z"
+  "updated_at": "2026-12-16T19:20:16.541Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 327.03,
-   "value": 4905.45,
-   "pnl": 37.65,
-   "pnl_pct": 0.77,
+   "price": 327.19,
+   "value": 4907.85,
+   "pnl": 40.05,
+   "pnl_pct": 0.82,
    "pct_of_portfolio": 4.9
   },
   {
    "symbol": "ABM",
    "qty": 96,
    "avg_entry": 52.87,
-   "price": 53.531,
-   "value": 5138.976,
-   "pnl": 63.456,
-   "pnl_pct": 1.25,
+   "price": 53.5,
+   "value": 5136,
+   "pnl": 60.48,
+   "pnl_pct": 1.19,
    "pct_of_portfolio": 5.13
   },
   {
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 443.5,
-   "value": 3991.5,
-   "pnl": 60.03,
-   "pnl_pct": 1.53,
+   "price": 443.38,
+   "value": 3990.42,
+   "pnl": 58.95,
+   "pnl_pct": 1.5,
    "pct_of_portfolio": 3.98
   },
   {
    "symbol": "CRTO",
    "qty": 213,
    "avg_entry": 26.4,
-   "price": 26.49,
-   "value": 5642.37,
-   "pnl": 19.17,
-   "pnl_pct": 0.34,
+   "price": 26.485,
+   "value": 5641.305,
+   "pnl": 18.105,
+   "pnl_pct": 0.32,
    "pct_of_portfolio": 5.63
   },
   {
    "symbol": "FLG",
    "qty": 463,
    "avg_entry": 9.21,
-   "price": 9.205,
-   "value": 4261.915,
-   "pnl": -2.315,
-   "pnl_pct": -0.05,
-   "pct_of_portfolio": 4.25
+   "price": 9.21,
+   "value": 4264.23,
+   "pnl": 0,
+   "pnl_pct": 0,
+   "pct_of_portfolio": 4.26
   },
   {
    "symbol": "GILD",
    "qty": 28,
    "avg_entry": 155.54,
-   "price": 155.285,
-   "value": 4347.98,
-   "pnl": -7.14,
-   "pnl_pct": -0.16,
+   "price": 155.16,
+   "value": 4344.48,
+   "pnl": -10.64,
+   "pnl_pct": -0.24,
    "pct_of_portfolio": 4.34
   },
   {
    "symbol": "QBTS",
    "qty": 497,
    "avg_entry": 8.81,
-   "price": 8.83,
-   "value": 4388.51,
-   "pnl": 9.94,
-   "pnl_pct": 0.23,
-   "pct_of_portfolio": 4.38
+   "price": 8.791,
+   "value": 4369.127,
+   "pnl": -9.443,
+   "pnl_pct": -0.22,
+   "pct_of_portfolio": 4.36
   },
   {
    "symbol": "UBER",
    "qty": 74,
    "avg_entry": 57.26,
-   "price": 57.367,
-   "value": 4245.158,
-   "pnl": 7.918,
-   "pnl_pct": 0.19,
+   "price": 57.445,
+   "value": 4250.93,
+   "pnl": 13.69,
+   "pnl_pct": 0.32,
    "pct_of_portfolio": 4.24
   }
  ],
@@ -9324,7 +9344,7 @@
   "is_open": true,
   "next_open": "2026-12-17T09:30:00-05:00",
   "next_close": "2026-12-16T16:00:00-05:00",
-  "checked_at": "2026-12-16T19:16:10.741Z"
+  "checked_at": "2026-12-16T19:20:16.541Z"
  },
  "calendar": [
   "2026-12-02",
@@ -9357,34 +9377,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-16T19:16:10.200Z"
+   "count": 1,
+   "checked_at": "2026-12-16T19:20:13.984Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T19:16:10.203Z"
+   "checked_at": "2026-12-16T19:20:13.995Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T19:16:10.332Z"
+   "checked_at": "2026-12-16T19:20:14.014Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T19:16:10.189Z"
+   "checked_at": "2026-12-16T19:20:13.957Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-16T19:16:10.525Z"
+   "checked_at": "2026-12-16T19:20:14.360Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 65,
-  "last_tick": "2026-12-16T19:16:08.850Z",
+  "ticks": 66,
+  "last_tick": "2026-12-16T19:20:12.344Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -9393,7 +9413,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-16T19:16:10.743Z",
+ "updated_at": "2026-12-16T19:20:16.543Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
