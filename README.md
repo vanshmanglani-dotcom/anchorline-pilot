@@ -26,14 +26,14 @@ A GitHub Actions workflow keeps the engine running around the clock: each run wo
 | Runs with nobody awake | Self-continuing GitHub Actions workflow in `.github/workflows/engine.yml`, with an hourly schedule as a safety net; no manual step |
 | Every position opened on a specific news event | `engine/trading.js` builds a trade only from one news item; roundups, commentary and law-firm notices are filtered out |
 | A written, checkable reason with the news link | Stored on the trade when the order is placed (`reason`, `news.url`, supporting links) and shown on the dashboard and in the email |
-| Sold within three trading days | Planned exit at the close of trading day 2; hard exit on day 3; anything older is sold at once |
+| Sold within three trading days | Planned exit at the close of trading day 2; anything still held on day 3 is sold at the first check that day |
 | No stock above 10% of the portfolio | New positions are sized to at most 80% of the cap, and any holding that drifts above the cap is trimmed |
 | Never run out of cash | A buy is skipped if it would take cash below the floor (10% of the portfolio by default). Margin is never used |
 | At least 20 completed trades, but no trade without a reason | Up to 8 news-driven entries a day; every position is closed by the end of the last session so it counts as completed. There is no code path that trades to hit a number |
-| Learn which sources to trust | Each source has a trust score that moves after every closed trade (`learnFromTrade`); a source that falls below 0.2 is muted |
-| Follow Karthik's emailed changes | `engine/conditions.js`: only the authorised address is obeyed, the message must pass sender authentication, the change is applied at once, acknowledged by reply and shown on the dashboard |
+| Learn which sources to trust | Every news item is filed under the publisher that actually printed it (from its link), and each publisher has its own trust score that moves after every closed trade (`learnFromTrade`); a source that falls below 0.2 is muted |
+| Follow Karthik's emailed changes | `engine/conditions.js`: only the authorised address is obeyed, the message must pass sender authentication, the change is applied at once, acknowledged by reply and shown on the dashboard. Instructions that are not a number (for example a sector ban) are checked against stocks already held as well as new buys, and a holding that breaks one is sold |
 | Other emails may arrive | Mail from any other address is never read beyond its sender and is not acted on. Requests for keys, live trading or real money are refused |
-| Daily email before the US open, also on quiet days | `engine/report.js`, sent about 90 minutes before the open; a quiet day explains why nothing was done |
+| Daily email before the US open, also on quiet days | `engine/report.js`, sent about 90 minutes before the open; a quiet day explains why nothing was done. A final report goes out straight after the last session closes |
 | Dashboard for three kinds of users | `web/`: Karthik (every trade, reason, daily running cost), a client family (their share), Mr Anand (overall summary) |
 
 ## News sources and trust
@@ -49,7 +49,7 @@ A trade's score is `event strength x (0.5 + source trust)`, plus a small bonus w
 
 ## Before a buy order is sent
 
-The stock must be exchange-listed and tradable, priced in range, liquid enough, with a reasonable bid-ask spread. The market must be confirming the news (not down on the day) without having run away (not already up more than 15%). The item must be fresh. The stock must not already be held or traded that day. The daily and portfolio limits, the single-stock cap and the cash floor must all hold. Every item that was considered and passed on is logged with the reason.
+The stock must be exchange-listed and tradable, priced in range, liquid enough, with a reasonable bid-ask spread. The market must be confirming the news (not down on the day) without having run away (not already up more than 15%). The item must be fresh. The stock must not already be held or traded that day. The daily and portfolio limits, the single-stock cap and the cash floor must all hold. Every item that was considered and passed on is logged with the reason. News from publishers whose pages often block readers (paywalls) is not traded, so every news link behind a trade can be opened.
 
 ## Project layout
 
