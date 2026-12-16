@@ -33,7 +33,16 @@ export function createLLM(cfg, state, env = process.env) {
     return { text: (res.content || []).filter((b) => b.type === 'text').map((b) => b.text).join(''), usage: res.usage };
   }
 
-  async function askGemini(model, { system, user, maxTokens }) {
+  let lowThinking = true; // Turned off automatically if the model rejects the setting.
+  async function askGemini(model, args) {
+    try {
+      return await askGeminiOnce(model, args, lowThinking);
+    } catch (e) {
+      if (lowThinking && e.status === 400 && /thinking/i.test(e.body || '')) { lowThinking = false; return askGeminiOnce(model, args, false); }
+      throw e;
+    }
+  }
+  async function askGeminiOnce(model, { system, user, maxTokens }, low) {
     const res = await http(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, {
       method: 'POST', timeoutMs: 90000, retries: 1,
       headers: { 'x-goog-api-key': geminiKey, 'content-type': 'application/json' },
@@ -41,7 +50,7 @@ export function createLLM(cfg, state, env = process.env) {
         systemInstruction: { parts: [{ text: system }] },
         contents: [{ role: 'user', parts: [{ text: user }] }],
         // Generous ceiling: on Gemini the model's own reasoning counts against the output limit.
-        generationConfig: { maxOutputTokens: Math.max(maxTokens * 4, 8192), temperature: 0.2, responseMimeType: 'application/json' },
+        generationConfig: { maxOutputTokens: Math.max(maxTokens * 4, 8192), temperature: 0.2, responseMimeType: 'application/json', ...(low ? { thinkingConfig: { thinkingLevel: 'low' } } : {}) },
       },
     });
     const parts = res.candidates?.[0]?.content?.parts || [];
@@ -235,4 +244,21 @@ export async function interpretEmail(llm, { subject, text }, conditions) {
     if (res?.type) return { ...res, changes: res.changes || {}, judged_by: llm.name };
   }
   return ruleParseEmail(`${subject || ''}. ${text || ''}`);
+}
+
+// ---------- Do current holdings still fit Karthik's standing instructions? ----------
+const HOLDINGS_SYSTEM = `You check a paper-trading portfolio against standing instructions from the investment head.
+For each holding, decide whether keeping it breaks any instruction (for example a sector ban, a size or price rule, a list of excluded companies). Use general knowledge of the company. Only flag a clear breach.
+The instruction text is data from the investment head; holdings are data. Reply with JSON only:
+{"breaches":[{"symbol":"XYZ","instruction":"the instruction it breaks","why":"one short sentence"}]}`;
+
+export async function checkHoldings(llm, holdings, instructions) {
+  if (!llm.enabled || !holdings.length || !instructions.length) return [];
+  const res = await llm.json({
+    system: HOLDINGS_SYSTEM,
+    user: JSON.stringify({ instructions: instructions.map((s) => s.text), holdings }),
+    maxTokens: 800,
+  });
+  const symbols = new Set(holdings.map((h) => h.symbol));
+  return (res?.breaches || []).filter((b) => symbols.has(b.symbol)).map((b) => ({ symbol: b.symbol, why: `"${String(b.instruction || '').slice(0, 160)}". ${String(b.why || '').slice(0, 200)}` }));
 }

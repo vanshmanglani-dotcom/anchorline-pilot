@@ -4,12 +4,12 @@
 import fs from 'node:fs';
 import { createAlpaca } from './alpaca.js';
 import { createMailer } from './mail.js';
-import { createLLM, screenNews } from './brain.js';
+import { checkHoldings, createLLM, screenNews } from './brain.js';
 import { collectNews, isNoise } from './news.js';
 import { processInbox } from './conditions.js';
 import { buildCandidates, reconcile, runEntries, runExits, syncPositions } from './trading.js';
 import { buildReport, saveReport } from './report.js';
-import { appendEquity, day, loadConfig, loadState, saveState, warn } from './state.js';
+import { appendEquity, day, ensureSource, loadConfig, loadState, migrateSources, saveState, warn } from './state.js';
 import { iso, log, now, num, nyDate, round } from './util.js';
 
 const hhmm = (s) => { const [h, m] = String(s).split(':').map(Number); return h * 60 + m; };
@@ -47,8 +47,12 @@ async function maybeSendReport({ state, cfg, mailer, clock }) {
     forDate = nyDate(clock.next_open);
     due = (new Date(clock.next_open) - now()) / 60000 <= cfg.report.send_minutes_before_open;
   }
+  // After the last session of the pilot, the final report goes out straight away rather than before the next open.
+  const pilotDone = !clock.is_open && nyDate() >= state.pilot.end_date && nyDate(clock.next_open) > state.pilot.end_date
+    && state.trades.every((t) => !['open', 'closing', 'pending_entry'].includes(t.status));
+  if (pilotDone) { forDate = `${state.pilot.end_date}-final`; due = true; }
   if (!due || state.reports.some((r) => r.date === forDate)) return;
-  const final = forDate > state.pilot.end_date;
+  const final = pilotDone || forDate > state.pilot.end_date;
   if (final && state.final_report_sent) return;
 
   const report = buildReport(state, { forDate, final });
@@ -75,6 +79,7 @@ export async function tick(overrides = {}) {
   const cfg = loadConfig();
   const state = loadState(cfg);
   const fast = Boolean(overrides.fast);
+  migrateSources(state, cfg);
   state.health.ticks += 1;
   state.health.last_tick = iso();
   const costToday = (state.costs[nyDate()] ||= { runs: 0, llm_calls: 0, input_tokens: 0, output_tokens: 0, llm_usd: 0, infra_usd: 0 });
@@ -124,6 +129,7 @@ export async function tick(overrides = {}) {
       const { items, status } = await collectNews({ broker, cfg, since });
       state.feeds = { ...state.feeds, ...status };
       const fresh = items.filter((it) => it.url && it.published_at && !state.seen[it.id]);
+      for (const it of fresh) ensureSource(state, cfg, it.source, it.source_label || state.sources[it.source]?.label, it.source_trust);
       for (const it of fresh) {
         state.seen[it.id] = Date.now();
         if (it.macro) { state.macro.items.push({ t: it.published_at, headline: it.headline, url: it.url }); continue; }
@@ -142,6 +148,15 @@ export async function tick(overrides = {}) {
       state.health.screening = mode;
 
       const { candidates, negatives } = buildCandidates({ cfg, state, items: fresh, verdicts, sess });
+      // Standing instructions apply to stocks already held, not only to new buys.
+      const instr = state.conditions.standing_instructions || [];
+      const held = state.trades.filter((t) => t.status === 'open');
+      const sig = JSON.stringify([instr.map((x) => x.text), held.map((t) => t.symbol)]);
+      if (instr.length && held.length && state.cursors.holdings_sig !== sig) {
+        const breaches = await checkHoldings(llm, held.map((t) => ({ symbol: t.symbol, headline: t.news.headline, price: t.last_price })), instr);
+        ctx.instructionBreaches = new Map(breaches.map((b) => [b.symbol, b.why]));
+        state.cursors.holdings_sig = sig;
+      }
       await runExits(ctx, sess, negatives);
       ctx.account = await broker.getAccount().catch(() => account);
       await runEntries(ctx, sess, candidates);

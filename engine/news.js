@@ -1,6 +1,7 @@
 // News and filings collection. Every source is wrapped so that one failing feed
 // never stops the run. Each item keeps the public link it came from.
 import { http, log, now } from './util.js';
+import { publisherFor } from './state.js';
 
 const decode = (s = '') => s
   .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
@@ -45,17 +46,12 @@ export function extractTickers(text = '') {
 const NOISE_RE = /class action|investor alert|shareholder alert|shareholder rights|law offices?|law firm|lead plaintiff|securities fraud|investigation on behalf|reminds investors|deadline (alert|reminder)|encourages .* investors|rosen|pomerantz|levi & korsinsky/i;
 export const isNoise = (headline = '') => NOISE_RE.test(headline);
 
-function benzingaSource(author = '') {
-  if (/newsdesk/i.test(author)) return 'benzinga_newsdesk';
-  if (/insights/i.test(author)) return 'benzinga_insights';
-  return 'benzinga_staff';
-}
 
-async function fromAlpaca(broker, since) {
+async function fromAlpaca(broker, since, cfg) {
   const raw = await broker.getNews({ start: since });
   return raw.map((n) => ({
     id: `bz:${n.id}`,
-    source: benzingaSource(n.author),
+    ...(() => { const p = publisherFor(cfg, n.url); return { source: p.key, source_label: p.label, source_trust: p.trust }; })(),
     headline: clean(n.headline || ''),
     summary: clean(n.summary || '').slice(0, 500),
     url: n.url,
@@ -144,7 +140,7 @@ async function fromFed(url, since) {
 export async function collectNews({ broker, cfg, since, env = process.env }) {
   const ua = env.SEC_USER_AGENT || `AnchorlinePilot/1.0 (${env.MAIL_USER || 'student-project@example.com'})`;
   const jobs = {
-    benzinga: () => fromAlpaca(broker, since),
+    benzinga: () => fromAlpaca(broker, since, cfg),
     globenewswire: () => fromWire('globenewswire', cfg.feeds.globenewswire, since),
     prnewswire: () => fromWire('prnewswire', cfg.feeds.prnewswire, since),
     sec_edgar_8k: () => fromEdgar(cfg, since, ua),

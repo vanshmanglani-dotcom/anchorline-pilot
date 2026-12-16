@@ -1,11 +1,11 @@
 // Order handling, exits, entries and learning. The broker is the source of truth for fills.
 import { clamp, fmtIST, iso, log, money, now, num, nyDate, round, sleep, uid } from './util.js';
-import { day, decide, warn } from './state.js';
+import { day, decide, hostOf, warn } from './state.js';
 import { isNoise } from './news.js';
 
 const DEAD = ['canceled', 'expired', 'rejected', 'done_for_day', 'suspended'];
 const EXCHANGES = ['NASDAQ', 'NYSE', 'ARCA', 'AMEX', 'BATS', 'NYSEARCA'];
-const family = (source) => (source.startsWith('benzinga') ? 'benzinga' : source);
+const family = (source) => source;
 
 export function sessionIndex(state, date) {
   const i = state.calendar.indexOf(date);
@@ -165,7 +165,8 @@ export async function runExits(ctx, sess, negatives) {
     else if (sess.pilotOver) { reason = 'pilot ended'; detail = 'The pilot window has closed, so the position was sold.'; }
     else if (sess.isFinalDay && sess.minutesToClose <= cfg.screen.flatten_before_close_min) { reason = 'pilot end'; detail = 'Last session of the pilot: all positions are sold before the close so every trade is complete.'; }
     else if (dayNo > maxHold) { reason = 'holding limit'; detail = `Held into trading day ${dayNo}, past the ${maxHold}-day limit, so it was sold at once.`; }
-    else if (dayNo >= maxHold && nearClose) { reason = 'holding limit'; detail = `Trading day ${dayNo} of a ${maxHold}-day limit: sold before the close.`; }
+    else if (dayNo >= maxHold) { reason = 'holding limit'; detail = `Trading day ${dayNo} of the ${maxHold}-day limit, so it was sold at the first check of the day rather than risk running over.`; }
+    else if (ctx.instructionBreaches?.has(trade.symbol)) { reason = 'condition change'; detail = `No longer fits the investment head's instruction: ${ctx.instructionBreaches.get(trade.symbol)}`; }
     else if (dayNo >= targetHold && nearClose) { reason = 'planned exit'; detail = `News effects fade quickly, so the plan was to sell by the close of trading day ${targetHold}. Result at exit: ${round(pnlPct, 2)}%.`; }
     else if (pnlPct <= -num(c.stop_loss_pct)) { reason = 'stop-loss'; detail = `Down ${round(pnlPct, 2)}% from the purchase price, beyond the ${c.stop_loss_pct}% stop-loss. The news did not play out, so the loss was cut.`; }
     else if (pnlPct >= num(c.take_profit_pct)) { reason = 'take-profit'; detail = `Up ${round(pnlPct, 2)}%, past the ${c.take_profit_pct}% target, so the gain was banked.`; }
@@ -202,6 +203,8 @@ export function buildCandidates({ cfg, state, items, verdicts, sess }) {
     if (it.macro || it.filing || it.symbols.length === 0) continue;
     if (isNoise(it.headline)) { decide(state, { action: 'skip', quiet: true, bucket: 'not a company event' }); continue; }
     if (it.symbols.length > 2) { decide(state, { action: 'skip', quiet: true, bucket: 'roundup, not a specific event' }); continue; }
+    const host = hostOf(it.url);
+    if ((cfg.publishers.links_that_may_not_open || []).some((d) => host === d || host.endsWith(`.${d}`))) { decide(state, { action: 'skip', quiet: true, bucket: 'news link may not open for readers' }); continue; }
     const v = verdicts.get(it.id);
     if (!v) { decide(state, { action: 'skip', quiet: true, bucket: 'not screened this check' }); continue; }
     const symbol = v.symbol || it.symbols[0];

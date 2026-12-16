@@ -4,7 +4,7 @@ import path from 'node:path';
 import { escapeHtml as h, fmtIST, iso, money, num, pct, round } from './util.js';
 import { dataDir } from './state.js';
 
-const longDate = (d) => new Intl.DateTimeFormat('en-GB', { timeZone: 'America/New_York', weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(`${d}T12:00:00-05:00`));
+const longDate = (d) => /final/.test(d) ? 'end of pilot' : new Intl.DateTimeFormat('en-GB', { timeZone: 'America/New_York', weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(`${d}T12:00:00-05:00`));
 
 function quietReason(state, since) {
   const dates = Object.keys(state.days).filter((d) => d >= since.slice(0, 10)).sort();

@@ -1,6 +1,6 @@
 // Handling of inbound email: who may change the pilot's conditions, and how a change is applied.
 import { interpretEmail } from './brain.js';
-import { iso, maskEmail, fmtIST, log, clamp, now } from './util.js';
+import { iso, fmtIST, log, clamp, now } from './util.js';
 import { warn } from './state.js';
 
 const BOUNDS = {
@@ -81,8 +81,8 @@ export async function processInbox({ mailer, llm, cfg, state }) {
 
     if (msg.from !== authorised) {
       // On the very first run, older unrelated mail in the box is ignored silently.
-      if (firstRun) continue;
-      state.emails.push({ ...base, from: maskEmail(msg.from), subject: null, verdict: 'ignored', summary: 'Sender is not authorised to change the pilot, so the message was not read or acted on.' });
+      // Counted, not listed: the mailbox may also hold personal mail.
+      if (!firstRun) state.email_counts.ignored = (state.email_counts.ignored || 0) + 1;
       continue;
     }
     const auth = authVerdict(msg);
