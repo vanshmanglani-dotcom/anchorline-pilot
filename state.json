@@ -2178,10 +2178,10 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 76.5,
-   "unrealized": -12.76,
-   "unrealized_pct": -0.287,
-   "pct_of_portfolio": 4.41,
+   "last_price": 76.37,
+   "unrealized": -20.3,
+   "unrealized_pct": -0.456,
+   "pct_of_portfolio": 4.4,
    "sessions_held": 1
   },
   {
@@ -2229,9 +2229,9 @@
    "entry_date": "2026-12-17",
    "cost": 4185.91,
    "qty_bought": 17,
-   "last_price": 252.18,
-   "unrealized": 101.15,
-   "unrealized_pct": 2.416,
+   "last_price": 251.915,
+   "unrealized": 96.65,
+   "unrealized_pct": 2.309,
    "pct_of_portfolio": 4.26,
    "sessions_held": 1
   },
@@ -2273,9 +2273,9 @@
    "entry_date": "2026-12-17",
    "cost": 4303.29,
    "qty_bought": 152,
-   "last_price": 28.555,
-   "unrealized": 37.07,
-   "unrealized_pct": 0.861,
+   "last_price": 28.53,
+   "unrealized": 33.27,
+   "unrealized_pct": 0.773,
    "pct_of_portfolio": 4.31,
    "sessions_held": 1
   },
@@ -2324,9 +2324,9 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 271.105,
-   "unrealized": 18.27,
-   "unrealized_pct": 0.484,
+   "last_price": 271.135,
+   "unrealized": 18.69,
+   "unrealized_pct": 0.495,
    "pct_of_portfolio": 3.77,
    "sessions_held": 1
   },
@@ -2375,10 +2375,10 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 152.6581,
-   "unrealized": 4.7,
-   "unrealized_pct": 0.091,
-   "pct_of_portfolio": 5.16,
+   "last_price": 152.085,
+   "unrealized": -14.79,
+   "unrealized_pct": -0.285,
+   "pct_of_portfolio": 5.14,
    "sessions_held": 1
   },
   {
@@ -2426,25 +2426,14 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 841.95,
-   "unrealized": 65.05,
-   "unrealized_pct": 1.569,
+   "last_price": 841.12,
+   "unrealized": 60.9,
+   "unrealized_pct": 1.469,
    "pct_of_portfolio": 4.18,
    "sessions_held": 1
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-16T19:07:43.680Z",
-   "symbol": "AXSM",
-   "headline": "Axsome Therapeutics Commercial Chief Resigns",
-   "source": "pub:finanznachrichten.de",
-   "url": "https://www.finanznachrichten.de/nachrichten-branche/pharma.htm",
-   "published_at": "2026-12-16T19:02:43Z",
-   "action": "skip",
-   "bucket": "negative news (long-only pilot)",
-   "reason": "The resignation of the commercial chief can cause negative sentiment for a commercial-stage biotech, though market reaction may already be priced in."
-  },
   {
    "t": "2026-12-16T19:07:43.680Z",
    "symbol": "TTD",
@@ -6859,6 +6848,17 @@
    "action": "skip",
    "bucket": "no clear catalyst",
    "reason": "This is a law firm investigation notice regarding previously disclosed SEC charges, which does not constitute a new material catalyst."
+  },
+  {
+   "t": "2026-12-17T20:46:34.414Z",
+   "symbol": "INTC",
+   "headline": "Intel (INTC) Faces Expanded Class Period in Pending Securities Lawsuit",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/intel-intc-faces-expanded-class-period-in-pending-securities-lawsuit-302971122.html",
+   "published_at": "2026-12-17T20:41:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "This is a routine law firm announcement soliciting plaintiffs for a securities class action, which is not a tradeable catalyst."
   }
  ],
  "seen": {
@@ -8113,7 +8113,9 @@
   "prnewswire:https://www.prnewswire.com/news-releases/iva-investigation-alert-hagens-berman-investigates-inventiva-sa-nasdaq-iva-following-disclosure-that-phase-3-nativ3-liver-histology-reads-cannot-be-reliably-interpreted-302971113.html": 1797539863711,
   "prnewswire:https://www.prnewswire.com/news-releases/frhc-investigation-hagens-berman-examines-freedom-holding-corp-nasdaq-frhc-after-4-billion-sec-fraud-charges-and-governance-scrutiny-around-fide-leadership-302971108.html": 1797539863711,
   "prnewswire:https://www.prnewswire.com/news-releases/fervo-energy-company-nasdaq-frvo-securities-class-action-hagens-berman-alerts-frvo-ipo-investors-of-jan-19-2027-lead-plaintiff-deadline-following-q3-2026-losses-and-technology-disclosures-302971120.html": 1797540130025,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001140361-26-048556": 1797540144581
+  "sec:urn:tag:sec.gov,2008:accession-number=0001140361-26-048556": 1797540144581,
+  "prnewswire:https://www.prnewswire.com/news-releases/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-on-new-reporting-regarding-extended-payment-terms-amid-securities-class-action-and-regulatory-scrutiny-302971130.html": 1797540392911,
+  "prnewswire:https://www.prnewswire.com/news-releases/intel-intc-faces-expanded-class-period-in-pending-securities-lawsuit-302971122.html": 1797540392911
  },
  "recent": {
   "CFFI": [
@@ -12934,6 +12936,12 @@
     "headline": "INTC SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Intel (NASDAQ: INTC) Investors of Securities Class Action Lawsuit Deadline on January 12, 2027",
     "url": "https://www.prnewswire.com/news-releases/intc-shareholder-action-reminder-faruqi--faruqi-llp-reminds-intel-nasdaq-intc-investors-of-securities-class-action-lawsuit-deadline-on-january-12-2027-302969610.html",
     "t": "2026-12-17T14:38:00.000Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "Intel (INTC) Faces Expanded Class Period in Pending Securities Lawsuit",
+    "url": "https://www.prnewswire.com/news-releases/intel-intc-faces-expanded-class-period-in-pending-securities-lawsuit-302971122.html",
+    "t": "2026-12-17T20:41:00.000Z"
    }
   ],
   "MLDN": [
@@ -14048,6 +14056,12 @@
     "headline": "Commerce Department Discloses Timeline of NVIDIA-Megaspeed Investigation",
     "url": "https://www.moomoo.com/news/post/1007910223/the-two-months-that-could-shape-jensen-huang-s-future",
     "t": "2026-12-17T19:01:45Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "NVDA ALERT: Hagens Berman Updates NVIDIA Corporation (NASDAQ: NVDA) Investors on New Reporting Regarding Extended Payment Terms Amid Securities Class Action and Regulatory Scrutiny",
+    "url": "https://www.prnewswire.com/news-releases/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-on-new-reporting-regarding-extended-payment-terms-amid-securities-class-action-and-regulatory-scrutiny-302971130.html",
+    "t": "2026-12-17T20:43:00.000Z"
    }
   ],
   "CBOE": [
@@ -17013,7 +17027,7 @@
  },
  "cursors": {
   "mail_last_uid": 1308,
-  "news_since": "2026-12-17T20:42:24.603Z"
+  "news_since": "2026-12-17T20:46:34.472Z"
  },
  "days": {
   "2026-12-16": {
@@ -17038,16 +17052,16 @@
    "notes": []
   },
   "2026-12-17": {
-   "news_read": 683,
-   "screened": 504,
+   "news_read": 685,
+   "screened": 505,
    "entered": 8,
    "exited": 8,
    "skipped": {
     "news link may not open for readers": 134,
-    "no clear catalyst": 290,
+    "no clear catalyst": 291,
     "conviction too low": 24,
     "negative news (long-only pilot)": 13,
-    "not a company event": 32,
+    "not a company event": 33,
     "spread too wide": 4,
     "price outside range": 1,
     "too thinly traded": 2,
@@ -17067,11 +17081,11 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 202,
-   "llm_calls": 33,
-   "input_tokens": 54037,
-   "output_tokens": 32981,
-   "llm_usd": 0.16421,
+   "runs": 203,
+   "llm_calls": 34,
+   "input_tokens": 54482,
+   "output_tokens": 33054,
+   "llm_usd": 0.164818,
    "infra_usd": 0
   }
  },
@@ -17101,71 +17115,71 @@
   }
  ],
  "account": {
-  "equity": 100666.59,
+  "equity": 100627.53,
   "cash": 69838.17,
-  "positions_value": 30828.42,
+  "positions_value": 30789.36,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-17T20:42:24.624Z"
+  "updated_at": "2026-12-17T20:46:34.523Z"
  },
  "positions": [
   {
    "symbol": "ALL",
    "qty": 17,
    "avg_entry": 246.23,
-   "price": 252.18,
-   "value": 4287.06,
-   "pnl": 101.15,
-   "pnl_pct": 2.42,
+   "price": 251.915,
+   "value": 4282.555,
+   "pnl": 96.645,
+   "pnl_pct": 2.31,
    "pct_of_portfolio": 4.26
   },
   {
    "symbol": "BA",
    "qty": 34,
    "avg_entry": 152.52,
-   "price": 152.6581,
-   "value": 5190.3754,
-   "pnl": 4.6954,
-   "pnl_pct": 0.09,
-   "pct_of_portfolio": 5.16
+   "price": 152.085,
+   "value": 5170.89,
+   "pnl": -14.79,
+   "pnl_pct": -0.29,
+   "pct_of_portfolio": 5.14
   },
   {
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 271.105,
-   "value": 3795.47,
-   "pnl": 18.27,
-   "pnl_pct": 0.48,
+   "price": 271.135,
+   "value": 3795.89,
+   "pnl": 18.69,
+   "pnl_pct": 0.5,
    "pct_of_portfolio": 3.77
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 76.5,
-   "value": 4437,
-   "pnl": -12.76,
-   "pnl_pct": -0.29,
-   "pct_of_portfolio": 4.41
+   "price": 76.37,
+   "value": 4429.46,
+   "pnl": -20.3,
+   "pnl_pct": -0.46,
+   "pct_of_portfolio": 4.4
   },
   {
    "symbol": "HAL",
    "qty": 152,
    "avg_entry": 28.311053,
-   "price": 28.555,
-   "value": 4340.36,
-   "pnl": 37.079944,
-   "pnl_pct": 0.86,
+   "price": 28.53,
+   "value": 4336.56,
+   "pnl": 33.279944,
+   "pnl_pct": 0.77,
    "pct_of_portfolio": 4.31
   },
   {
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 841.95,
-   "value": 4209.75,
-   "pnl": 65.05,
-   "pnl_pct": 1.57,
+   "price": 841.12,
+   "value": 4205.6,
+   "pnl": 60.9,
+   "pnl_pct": 1.47,
    "pct_of_portfolio": 4.18
   },
   {
@@ -17183,7 +17197,7 @@
   "is_open": true,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-17T16:00:00-05:00",
-  "checked_at": "2026-12-17T20:42:24.624Z"
+  "checked_at": "2026-12-17T20:46:34.523Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17232,34 +17246,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-17T20:42:24.309Z"
+   "count": 2,
+   "checked_at": "2026-12-17T20:46:29.020Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T20:42:24.334Z"
+   "checked_at": "2026-12-17T20:46:29.059Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T20:42:24.315Z"
+   "checked_at": "2026-12-17T20:46:29.114Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T20:42:24.266Z"
+   "checked_at": "2026-12-17T20:46:29.012Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-17T20:42:24.581Z"
+   "checked_at": "2026-12-17T20:46:32.911Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 379,
-  "last_tick": "2026-12-17T20:42:22.856Z",
+  "ticks": 380,
+  "last_tick": "2026-12-17T20:46:27.668Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17268,7 +17282,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-17T20:42:24.626Z",
+ "updated_at": "2026-12-17T20:46:34.526Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
