@@ -2273,10 +2273,10 @@
    "entry_date": "2026-12-17",
    "cost": 4303.29,
    "qty_bought": 152,
-   "last_price": 28.66,
-   "unrealized": 53.03,
-   "unrealized_pct": 1.232,
-   "pct_of_portfolio": 4.33,
+   "last_price": 28.7713,
+   "unrealized": 69.95,
+   "unrealized_pct": 1.626,
+   "pct_of_portfolio": 4.35,
    "sessions_held": 1
   },
   {
@@ -2375,9 +2375,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 152.01,
-   "unrealized": -17.34,
-   "unrealized_pct": -0.334,
+   "last_price": 152.0813,
+   "unrealized": -14.92,
+   "unrealized_pct": -0.288,
    "pct_of_portfolio": 5.14,
    "sessions_held": 1
   },
@@ -2426,10 +2426,10 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 789.47,
-   "unrealized": -197.35,
-   "unrealized_pct": -4.762,
-   "pct_of_portfolio": 3.93,
+   "last_price": 791.4,
+   "unrealized": -187.7,
+   "unrealized_pct": -4.529,
+   "pct_of_portfolio": 3.94,
    "sessions_held": 1
   }
  ],
@@ -10355,22 +10355,6 @@
     "t": "2026-12-15T23:59:22.000Z"
    }
   ],
-  "FLEX": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by FLEX LTD.: 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/866374/000086637426000054/0000866374-26-000054-index.htm",
-    "t": "2026-12-15T23:50:53.000Z"
-   }
-  ],
-  "HBCP": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by HOME BANCORP, INC.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1436425/000162828026079401/0001628280-26-079401-index.htm",
-    "t": "2026-12-15T23:48:39.000Z"
-   }
-  ],
   "MTN": [
    {
     "source": "sec_edgar_8k",
@@ -17011,7 +16995,7 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 236,
+   "runs": 237,
    "llm_calls": 35,
    "input_tokens": 54950,
    "output_tokens": 33137,
@@ -17045,11 +17029,11 @@
   }
  ],
  "account": {
-  "equity": 100518.56,
+  "equity": 100547.55,
   "cash": 69838.17,
-  "positions_value": 30680.39,
+  "positions_value": 30709.38,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-17T23:48:14.909Z"
+  "updated_at": "2026-12-17T23:55:17.577Z"
  },
  "positions": [
   {
@@ -17066,10 +17050,10 @@
    "symbol": "BA",
    "qty": 34,
    "avg_entry": 152.52,
-   "price": 152.01,
-   "value": 5168.34,
-   "pnl": -17.34,
-   "pnl_pct": -0.33,
+   "price": 152.0813,
+   "value": 5170.7642,
+   "pnl": -14.9158,
+   "pnl_pct": -0.29,
    "pct_of_portfolio": 5.14
   },
   {
@@ -17096,21 +17080,21 @@
    "symbol": "HAL",
    "qty": 152,
    "avg_entry": 28.311053,
-   "price": 28.66,
-   "value": 4356.32,
-   "pnl": 53.039944,
-   "pnl_pct": 1.23,
-   "pct_of_portfolio": 4.33
+   "price": 28.7713,
+   "value": 4373.2376,
+   "pnl": 69.957544,
+   "pnl_pct": 1.63,
+   "pct_of_portfolio": 4.35
   },
   {
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 789.47,
-   "value": 3947.35,
-   "pnl": -197.35,
-   "pnl_pct": -4.76,
-   "pct_of_portfolio": 3.93
+   "price": 791.4,
+   "value": 3957,
+   "pnl": -187.7,
+   "pnl_pct": -4.53,
+   "pct_of_portfolio": 3.94
   },
   {
    "symbol": "TDS",
@@ -17127,7 +17111,7 @@
   "is_open": false,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-17T23:48:14.909Z"
+  "checked_at": "2026-12-17T23:55:17.577Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17202,8 +17186,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 413,
-  "last_tick": "2026-12-17T23:48:13.930Z",
+  "ticks": 414,
+  "last_tick": "2026-12-17T23:55:16.480Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17212,7 +17196,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-17T23:48:14.911Z",
+ "updated_at": "2026-12-17T23:55:17.579Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
