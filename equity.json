@@ -1222,5 +1222,11 @@
   "equity": 100452.4,
   "cash": 68200.17,
   "market_open": false
+ },
+ {
+  "t": "2026-12-17T11:30:33.543Z",
+  "equity": 100422.35,
+  "cash": 68200.17,
+  "market_open": false
  }
 ]
