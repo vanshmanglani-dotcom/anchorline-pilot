@@ -136,11 +136,11 @@
    "label": "SEC EDGAR 8-K filings",
    "kind": "regulator_filing",
    "initial_trust": 0.7,
-   "trust": 0.647,
-   "trades": 1,
-   "wins": 0,
+   "trust": 0.706,
+   "trades": 2,
+   "wins": 1,
    "losses": 1,
-   "pnl": -71.04,
+   "pnl": 45.76,
    "muted": false,
    "history": [
     {
@@ -150,6 +150,15 @@
      "pnl_pct": -2.799,
      "before": 0.7,
      "after": 0.647,
+     "role": "corroborating"
+    },
+    {
+     "t": "2026-12-17T14:40:53.708Z",
+     "trade_id": "tr_mxqi62dmse8c",
+     "symbol": "QBTS",
+     "pnl_pct": 5.335,
+     "before": 0.647,
+     "after": 0.706,
      "role": "corroborating"
     }
    ]
@@ -228,13 +237,23 @@
    "label": "barchart.com",
    "kind": "publisher",
    "initial_trust": 0.45,
-   "trust": 0.45,
-   "trades": 0,
-   "wins": 0,
+   "trust": 0.569,
+   "trades": 1,
+   "wins": 1,
    "losses": 0,
-   "pnl": 0,
+   "pnl": 233.59,
    "muted": false,
-   "history": []
+   "history": [
+    {
+     "t": "2026-12-17T14:40:53.708Z",
+     "trade_id": "tr_mxqi62dmse8c",
+     "symbol": "QBTS",
+     "pnl_pct": 5.335,
+     "before": 0.45,
+     "after": 0.569,
+     "role": "lead"
+    }
+   ]
   },
   "pub:moomoo.com": {
    "label": "moomoo.com",
@@ -420,13 +439,23 @@
    "label": "Business Wire (company press releases)",
    "kind": "publisher",
    "initial_trust": 0.55,
-   "trust": 0.55,
-   "trades": 0,
-   "wins": 0,
+   "trust": 0.609,
+   "trades": 1,
+   "wins": 1,
    "losses": 0,
-   "pnl": 0,
+   "pnl": 116.8,
    "muted": false,
-   "history": []
+   "history": [
+    {
+     "t": "2026-12-17T14:40:53.708Z",
+     "trade_id": "tr_mxqi62dmse8c",
+     "symbol": "QBTS",
+     "pnl_pct": 5.335,
+     "before": 0.55,
+     "after": 0.609,
+     "role": "corroborating"
+    }
+   ]
   },
   "pub:motorsportsnewswire.com": {
    "label": "motorsportsnewswire.com",
@@ -1093,10 +1122,10 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 325.6,
-   "unrealized": 16.2,
-   "unrealized_pct": 0.333,
-   "pct_of_portfolio": 4.86,
+   "last_price": 326.695,
+   "unrealized": 32.63,
+   "unrealized_pct": 0.67,
+   "pct_of_portfolio": 4.88,
    "sessions_held": 2
   },
   {
@@ -1137,10 +1166,10 @@
    "entry_date": "2026-12-16",
    "cost": 4355.12,
    "qty_bought": 28,
-   "last_price": 154.77,
-   "unrealized": -21.56,
-   "unrealized_pct": -0.495,
-   "pct_of_portfolio": 4.32,
+   "last_price": 154.48,
+   "unrealized": -29.68,
+   "unrealized_pct": -0.681,
+   "pct_of_portfolio": 4.31,
    "sessions_held": 2
   },
   {
@@ -1188,10 +1217,10 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 452.09,
-   "unrealized": 137.34,
-   "unrealized_pct": 3.493,
-   "pct_of_portfolio": 4.05,
+   "last_price": 450.37,
+   "unrealized": 121.86,
+   "unrealized_pct": 3.1,
+   "pct_of_portfolio": 4.04,
    "sessions_held": 2
   },
   {
@@ -1239,16 +1268,16 @@
    "entry_date": "2026-12-16",
    "cost": 5623.2,
    "qty_bought": 213,
-   "last_price": 26.58,
-   "unrealized": 38.34,
-   "unrealized_pct": 0.682,
-   "pct_of_portfolio": 5.64,
+   "last_price": 26.6,
+   "unrealized": 42.6,
+   "unrealized_pct": 0.758,
+   "pct_of_portfolio": 5.65,
    "sessions_held": 2
   },
   {
    "id": "tr_mxqi62dmse8c",
    "symbol": "QBTS",
-   "status": "closing",
+   "status": "closed",
    "news": {
     "id": "bz:145817494",
     "source": "pub:barchart.com",
@@ -1304,7 +1333,13 @@
    "exit_order_id": "72a02cf2-66ae-4462-bf9f-319b368f2541",
    "exit_submitted_at": "2026-12-17T14:36:45.203Z",
    "exit_reason": "take-profit",
-   "exit_detail": "Up 5.45%, past the 4% target, so the gain was banked."
+   "exit_detail": "Up 5.45%, past the 4% target, so the gain was banked.",
+   "exit_price": 9.28,
+   "exit_time": "2026-12-17T14:37:17.11856693Z",
+   "pnl": 233.59,
+   "pnl_pct": 5.335,
+   "held_sessions": 2,
+   "learned": true
   },
   {
    "id": "tr_mxqi62g65l25",
@@ -1344,9 +1379,9 @@
    "entry_date": "2026-12-16",
    "cost": 4264.23,
    "qty_bought": 463,
-   "last_price": 9.24,
-   "unrealized": 13.89,
-   "unrealized_pct": 0.326,
+   "last_price": 9.23,
+   "unrealized": 9.26,
+   "unrealized_pct": 0.217,
    "pct_of_portfolio": 4.26,
    "sessions_held": 2
   },
@@ -1388,16 +1423,16 @@
    "entry_date": "2026-12-16",
    "cost": 4237.24,
    "qty_bought": 74,
-   "last_price": 58.85,
-   "unrealized": 117.66,
-   "unrealized_pct": 2.777,
-   "pct_of_portfolio": 4.34,
+   "last_price": 59.495,
+   "unrealized": 165.39,
+   "unrealized_pct": 3.903,
+   "pct_of_portfolio": 4.39,
    "sessions_held": 2
   },
   {
    "id": "tr_mxrnxhfee5xm",
    "symbol": "WULF",
-   "status": "pending_entry",
+   "status": "open",
    "news": {
     "id": "bz:146456041",
     "source": "pub:stockanalysis.com",
@@ -1428,17 +1463,27 @@
     "cap_pct": 10,
     "cash_floor_pct": 10
    },
-   "reason": "Bought {{FILL}} (about 4.89% of the portfolio). News event: \"TeraWulf Announces Anthropic Lease and Sale of Abernathy Joint Venture Interest\" from stockanalysis.com, published 17 Dec, 08:02 pm IST. Why: Securing a long-term AI infrastructure lease with a high-profile partner like Anthropic significantly improves growth prospects. Also seen in: marketscreener.com. Checks passed: stock was +7.36% on the day, so the market was confirming the news without having run away; score 0.897 against a bar of 0.55 (event strength 0.86, source trust 0.45); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.",
+   "reason": "Bought 455 WULF shares at $10.77 (about 4.89% of the portfolio). News event: \"TeraWulf Announces Anthropic Lease and Sale of Abernathy Joint Venture Interest\" from stockanalysis.com, published 17 Dec, 08:02 pm IST. Why: Securing a long-term AI infrastructure lease with a high-profile partner like Anthropic significantly improves growth prospects. Also seen in: marketscreener.com. Checks passed: stock was +7.36% on the day, so the market was confirming the news without having run away; score 0.897 against a bar of 0.55 (event strength 0.86, source trust 0.45); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.",
    "qty": 455,
    "est_cost": 4911.73,
    "entry_submitted_at": "2026-12-17T14:36:47.354Z",
    "trims": [],
-   "entry_order_id": "3691c07c-73ec-4574-83c6-c509f2009b53"
+   "entry_order_id": "3691c07c-73ec-4574-83c6-c509f2009b53",
+   "entry_price": 10.7675,
+   "entry_time": "2026-12-17T14:37:19.219032616Z",
+   "entry_date": "2026-12-17",
+   "cost": 4899.21,
+   "qty_bought": 455,
+   "last_price": 10.73,
+   "unrealized": -17.06,
+   "unrealized_pct": -0.348,
+   "pct_of_portfolio": 4.87,
+   "sessions_held": 1
   },
   {
    "id": "tr_mxrnxhg5vtep",
    "symbol": "TDS",
-   "status": "pending_entry",
+   "status": "open",
    "news": {
     "id": "bz:146456045",
     "source": "pub:moomoo.com",
@@ -1462,17 +1507,27 @@
     "cap_pct": 10,
     "cash_floor_pct": 10
    },
-   "reason": "Bought {{FILL}} (about 4.5% of the portfolio). News event: \"Hawk Ridge Capital Management Calls for Sale Process of Array Digital Infrastructure Assets\" from moomoo.com, published 17 Dec, 08:02 pm IST. Why: Activist pressure to sell remaining infrastructure assets often spurs speculative buying. Checks passed: stock was +3% on the day, so the market was confirming the news without having run away; score 0.703 against a bar of 0.55 (event strength 0.74, source trust 0.45); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.",
+   "reason": "Bought 135 TDS shares at $33.68 (about 4.5% of the portfolio). News event: \"Hawk Ridge Capital Management Calls for Sale Process of Array Digital Infrastructure Assets\" from moomoo.com, published 17 Dec, 08:02 pm IST. Why: Activist pressure to sell remaining infrastructure assets often spurs speculative buying. Checks passed: stock was +3% on the day, so the market was confirming the news without having run away; score 0.703 against a bar of 0.55 (event strength 0.74, source trust 0.45); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.",
    "qty": 135,
    "est_cost": 4522.5,
    "entry_submitted_at": "2026-12-17T14:36:47.381Z",
    "trims": [],
-   "entry_order_id": "59d52cab-c326-470a-ae22-9d2f55482301"
+   "entry_order_id": "59d52cab-c326-470a-ae22-9d2f55482301",
+   "entry_price": 33.68,
+   "entry_time": "2026-12-17T14:37:19.286899736Z",
+   "entry_date": "2026-12-17",
+   "cost": 4546.8,
+   "qty_bought": 135,
+   "last_price": 33.22,
+   "unrealized": -62.1,
+   "unrealized_pct": -1.366,
+   "pct_of_portfolio": 4.47,
+   "sessions_held": 1
   },
   {
    "id": "tr_mxrnxhib3df3",
    "symbol": "GEHC",
-   "status": "pending_entry",
+   "status": "open",
    "news": {
     "id": "bz:146455979",
     "source": "pub:businesswire.com",
@@ -1503,17 +1558,27 @@
     "cap_pct": 10,
     "cash_floor_pct": 10
    },
-   "reason": "Bought {{FILL}} (about 4.43% of the portfolio). News event: \"Tufts Medicine and GE HealthCare Announce 10-Year Care Alliance\" from Business Wire (company press releases), published 17 Dec, 08:02 pm IST. Why: A 10-year alliance with a major health system represents solid commercial execution though typical for large equipment vendors. Also seen in: finanzen.at. Checks passed: stock was -0.65% on the day, so the market was confirming the news without having run away; score 0.678 against a bar of 0.55 (event strength 0.57, source trust 0.55); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.",
+   "reason": "Bought 58 GEHC shares at $76.72 (about 4.43% of the portfolio). News event: \"Tufts Medicine and GE HealthCare Announce 10-Year Care Alliance\" from Business Wire (company press releases), published 17 Dec, 08:02 pm IST. Why: A 10-year alliance with a major health system represents solid commercial execution though typical for large equipment vendors. Also seen in: finanzen.at. Checks passed: stock was -0.65% on the day, so the market was confirming the news without having run away; score 0.678 against a bar of 0.55 (event strength 0.57, source trust 0.55); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.",
    "qty": 58,
    "est_cost": 4446.28,
    "entry_submitted_at": "2026-12-17T14:36:47.459Z",
    "trims": [],
-   "entry_order_id": "ca5d9775-98f1-4c75-9531-bda5d8b019d0"
+   "entry_order_id": "ca5d9775-98f1-4c75-9531-bda5d8b019d0",
+   "entry_price": 76.72,
+   "entry_time": "2026-12-17T14:37:19.161671286Z",
+   "entry_date": "2026-12-17",
+   "cost": 4449.76,
+   "qty_bought": 58,
+   "last_price": 76.68,
+   "unrealized": -2.32,
+   "unrealized_pct": -0.052,
+   "pct_of_portfolio": 4.43,
+   "sessions_held": 1
   },
   {
    "id": "tr_mxrnxhj99glo",
    "symbol": "ALL",
-   "status": "pending_entry",
+   "status": "open",
    "news": {
     "id": "bz:146454842",
     "source": "prnewswire",
@@ -1544,17 +1609,27 @@
     "cap_pct": 10,
     "cash_floor_pct": 10
    },
-   "reason": "Bought {{FILL}} (about 4.16% of the portfolio). News event: \"The Allstate Corporation Announces New $5 Billion Share Repurchase Program\" from PR Newswire company press releases, published 17 Dec, 08:01 pm IST. Why: Headline reports a capital return, which usually lifts a stock over the next session or two. Also seen in: SEC EDGAR 8-K filings. Checks passed: stock was +0.33% on the day, so the market was confirming the news without having run away; score 0.66 against a bar of 0.55 (event strength 0.58, source trust 0.5); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.",
+   "reason": "Bought 17 ALL shares at $246.23 (about 4.16% of the portfolio). News event: \"The Allstate Corporation Announces New $5 Billion Share Repurchase Program\" from PR Newswire company press releases, published 17 Dec, 08:01 pm IST. Why: Headline reports a capital return, which usually lifts a stock over the next session or two. Also seen in: SEC EDGAR 8-K filings. Checks passed: stock was +0.33% on the day, so the market was confirming the news without having run away; score 0.66 against a bar of 0.55 (event strength 0.58, source trust 0.5); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.",
    "qty": 17,
    "est_cost": 4177.75,
    "entry_submitted_at": "2026-12-17T14:36:47.493Z",
    "trims": [],
-   "entry_order_id": "3e4ee5c5-2d5b-4870-92cc-8268b5c86b92"
+   "entry_order_id": "3e4ee5c5-2d5b-4870-92cc-8268b5c86b92",
+   "entry_price": 246.23,
+   "entry_time": "2026-12-17T14:37:19.714679727Z",
+   "entry_date": "2026-12-17",
+   "cost": 4185.91,
+   "qty_bought": 17,
+   "last_price": 246.44,
+   "unrealized": 3.57,
+   "unrealized_pct": 0.085,
+   "pct_of_portfolio": 4.17,
+   "sessions_held": 1
   },
   {
    "id": "tr_mxrnxhk24as5",
    "symbol": "HAL",
-   "status": "pending_entry",
+   "status": "open",
    "news": {
     "id": "bz:146454836",
     "source": "pub:finanznachrichten.de",
@@ -1578,17 +1653,27 @@
     "cap_pct": 10,
     "cash_floor_pct": 10
    },
-   "reason": "Bought {{FILL}} (about 4.28% of the portfolio). News event: \"Shell Selects Halliburton for Deepwater Completions Project in Malaysia\" from finanznachrichten.de, published 17 Dec, 08:01 pm IST. Why: Headline reports a contract win, which usually lifts a stock over the next session or two. Checks passed: stock was +2.17% on the day, so the market was confirming the news without having run away; score 0.627 against a bar of 0.55 (event strength 0.66, source trust 0.45); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.",
+   "reason": "Bought 152 HAL shares at $28.31 (about 4.28% of the portfolio). News event: \"Shell Selects Halliburton for Deepwater Completions Project in Malaysia\" from finanznachrichten.de, published 17 Dec, 08:01 pm IST. Why: Headline reports a contract win, which usually lifts a stock over the next session or two. Checks passed: stock was +2.17% on the day, so the market was confirming the news without having run away; score 0.627 against a bar of 0.55 (event strength 0.66, source trust 0.45); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.",
    "qty": 152,
    "est_cost": 4295.52,
    "entry_submitted_at": "2026-12-17T14:36:47.522Z",
    "trims": [],
-   "entry_order_id": "c85a6414-c3b0-48b5-a611-31c9ba6b1a02"
+   "entry_order_id": "c85a6414-c3b0-48b5-a611-31c9ba6b1a02",
+   "entry_price": 28.3111,
+   "entry_time": "2026-12-17T14:37:21.224721441Z",
+   "entry_date": "2026-12-17",
+   "cost": 4303.29,
+   "qty_bought": 152,
+   "last_price": 28.34,
+   "unrealized": 4.39,
+   "unrealized_pct": 0.102,
+   "pct_of_portfolio": 4.29,
+   "sessions_held": 1
   },
   {
    "id": "tr_mxrnxhllfeq9",
    "symbol": "DGX",
-   "status": "pending_entry",
+   "status": "open",
    "news": {
     "id": "bz:146455984",
     "source": "pub:avanza.se",
@@ -1619,12 +1704,22 @@
     "cap_pct": 10,
     "cash_floor_pct": 10
    },
-   "reason": "Bought {{FILL}} (about 3.75% of the portfolio). News event: \"Quest Diagnostics Labs Now Available in the Apple Health App Nationwide\" from avanza.se, published 17 Dec, 08:02 pm IST. Why: Direct integration into Apple Health broadens accessibility but offers limited immediate financial upside. Also seen in: marketscreener.com. Checks passed: stock was +0.21% on the day, so the market was confirming the news without having run away; score 0.583 against a bar of 0.55 (event strength 0.53, source trust 0.45); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.",
+   "reason": "Bought 14 DGX shares at $269.80 (about 3.75% of the portfolio). News event: \"Quest Diagnostics Labs Now Available in the Apple Health App Nationwide\" from avanza.se, published 17 Dec, 08:02 pm IST. Why: Direct integration into Apple Health broadens accessibility but offers limited immediate financial upside. Also seen in: marketscreener.com. Checks passed: stock was +0.21% on the day, so the market was confirming the news without having run away; score 0.583 against a bar of 0.55 (event strength 0.53, source trust 0.45); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.",
    "qty": 14,
    "est_cost": 3769.36,
    "entry_submitted_at": "2026-12-17T14:36:47.577Z",
    "trims": [],
-   "entry_order_id": "c45d6798-1f7f-4918-8199-acde098caa4b"
+   "entry_order_id": "c45d6798-1f7f-4918-8199-acde098caa4b",
+   "entry_price": 269.8,
+   "entry_time": "2026-12-17T14:37:19.399240936Z",
+   "entry_date": "2026-12-17",
+   "cost": 3777.2,
+   "qty_bought": 14,
+   "last_price": 268.97,
+   "unrealized": -11.62,
+   "unrealized_pct": -0.308,
+   "pct_of_portfolio": 3.75,
+   "sessions_held": 1
   }
  ],
  "decisions": [
@@ -6672,7 +6767,9 @@
   "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-499596": 1797518144702,
   "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057076": 1797518144702,
   "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-499588": 1797518144702,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057073": 1797518144702
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057073": 1797518144702,
+  "prnewswire:https://www.prnewswire.com/news-releases/eypt-shareholder-action-reminder-faruqi--faruqi-llp-reminds-eyepoint-nasdaq-eypt-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027-302969593.html": 1797518454480,
+  "prnewswire:https://www.prnewswire.com/news-releases/intc-shareholder-action-reminder-faruqi--faruqi-llp-reminds-intel-nasdaq-intc-investors-of-securities-class-action-lawsuit-deadline-on-january-12-2027-302969610.html": 1797518454480
  },
  "recent": {
   "CFFI": [
@@ -8461,6 +8558,12 @@
     "headline": "8-K filed by EyePoint, Inc.: 2.05 Cost Associated with Exit or Disposal Activities; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
     "url": "https://www.sec.gov/Archives/edgar/data/1314102/000119312526498454/0001193125-26-498454-index.htm",
     "t": "2026-12-16T12:05:39.000Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "EYPT SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds EyePoint (NASDAQ: EYPT) Investors of Securities Class Action Lawsuit Deadline on January 19, 2027",
+    "url": "https://www.prnewswire.com/news-releases/eypt-shareholder-action-reminder-faruqi--faruqi-llp-reminds-eyepoint-nasdaq-eypt-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027-302969593.html",
+    "t": "2026-12-17T14:40:00.000Z"
    }
   ],
   "BSEM": [
@@ -10953,6 +11056,12 @@
     "headline": "Intel Selects Bechtel to Complete Fab 62 Facility in Arizona",
     "url": "https://www.prnewswire.com/news-releases/bechtel-to-complete-intels-arizona-chipmaking-facility-302969397.html",
     "t": "2026-12-16T19:01:59Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "INTC SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Intel (NASDAQ: INTC) Investors of Securities Class Action Lawsuit Deadline on January 12, 2027",
+    "url": "https://www.prnewswire.com/news-releases/intc-shareholder-action-reminder-faruqi--faruqi-llp-reminds-intel-nasdaq-intc-investors-of-securities-class-action-lawsuit-deadline-on-january-12-2027-302969610.html",
+    "t": "2026-12-17T14:38:00.000Z"
    }
   ],
   "MLDN": [
@@ -12672,7 +12781,7 @@
  },
  "cursors": {
   "mail_last_uid": 1302,
-  "news_since": "2026-12-17T14:36:50.286Z"
+  "news_since": "2026-12-17T14:40:54.531Z"
  },
  "days": {
   "2026-12-16": {
@@ -12697,16 +12806,16 @@
    "notes": []
   },
   "2026-12-17": {
-   "news_read": 249,
+   "news_read": 251,
    "screened": 150,
    "entered": 6,
-   "exited": 0,
+   "exited": 1,
    "skipped": {
     "news link may not open for readers": 77,
     "no clear catalyst": 55,
     "conviction too low": 6,
     "negative news (long-only pilot)": 2,
-    "not a company event": 1,
+    "not a company event": 3,
     "spread too wide": 2,
     "price outside range": 1,
     "too thinly traded": 1
@@ -12724,7 +12833,7 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 101,
+   "runs": 102,
    "llm_calls": 4,
    "input_tokens": 12613,
    "output_tokens": 8672,
@@ -12758,89 +12867,139 @@
   }
  ],
  "account": {
-  "equity": 100408.17,
-  "cash": 68200.17,
-  "positions_value": 32208,
+  "equity": 100348.32,
+  "cash": 46650.17,
+  "positions_value": 53698.14,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-17T14:36:50.359Z"
+  "updated_at": "2026-12-17T14:40:54.564Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 325.6,
-   "value": 4884,
-   "pnl": 16.2,
-   "pnl_pct": 0.33,
-   "pct_of_portfolio": 4.86
+   "price": 326.695,
+   "value": 4900.425,
+   "pnl": 32.625,
+   "pnl_pct": 0.67,
+   "pct_of_portfolio": 4.88
+  },
+  {
+   "symbol": "ALL",
+   "qty": 17,
+   "avg_entry": 246.23,
+   "price": 246.44,
+   "value": 4189.48,
+   "pnl": 3.57,
+   "pnl_pct": 0.09,
+   "pct_of_portfolio": 4.17
   },
   {
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 452.09,
-   "value": 4068.81,
-   "pnl": 137.34,
-   "pnl_pct": 3.49,
-   "pct_of_portfolio": 4.05
+   "price": 450.37,
+   "value": 4053.33,
+   "pnl": 121.86,
+   "pnl_pct": 3.1,
+   "pct_of_portfolio": 4.04
   },
   {
    "symbol": "CRTO",
    "qty": 213,
    "avg_entry": 26.4,
-   "price": 26.58,
-   "value": 5661.54,
-   "pnl": 38.34,
-   "pnl_pct": 0.68,
-   "pct_of_portfolio": 5.64
+   "price": 26.6,
+   "value": 5665.8,
+   "pnl": 42.6,
+   "pnl_pct": 0.76,
+   "pct_of_portfolio": 5.65
+  },
+  {
+   "symbol": "DGX",
+   "qty": 14,
+   "avg_entry": 269.8,
+   "price": 268.97,
+   "value": 3765.58,
+   "pnl": -11.62,
+   "pnl_pct": -0.31,
+   "pct_of_portfolio": 3.75
   },
   {
    "symbol": "FLG",
    "qty": 463,
    "avg_entry": 9.21,
-   "price": 9.24,
-   "value": 4278.12,
-   "pnl": 13.89,
-   "pnl_pct": 0.33,
+   "price": 9.23,
+   "value": 4273.49,
+   "pnl": 9.26,
+   "pnl_pct": 0.22,
    "pct_of_portfolio": 4.26
+  },
+  {
+   "symbol": "GEHC",
+   "qty": 58,
+   "avg_entry": 76.72,
+   "price": 76.68,
+   "value": 4447.44,
+   "pnl": -2.32,
+   "pnl_pct": -0.05,
+   "pct_of_portfolio": 4.43
   },
   {
    "symbol": "GILD",
    "qty": 28,
    "avg_entry": 155.54,
-   "price": 154.77,
-   "value": 4333.56,
-   "pnl": -21.56,
-   "pnl_pct": -0.5,
-   "pct_of_portfolio": 4.32
+   "price": 154.48,
+   "value": 4325.44,
+   "pnl": -29.68,
+   "pnl_pct": -0.68,
+   "pct_of_portfolio": 4.31
   },
   {
-   "symbol": "QBTS",
-   "qty": 497,
-   "avg_entry": 8.81,
-   "price": 9.31,
-   "value": 4627.07,
-   "pnl": 248.5,
-   "pnl_pct": 5.68,
-   "pct_of_portfolio": 4.61
+   "symbol": "HAL",
+   "qty": 152,
+   "avg_entry": 28.311053,
+   "price": 28.34,
+   "value": 4307.68,
+   "pnl": 4.399944,
+   "pnl_pct": 0.1,
+   "pct_of_portfolio": 4.29
+  },
+  {
+   "symbol": "TDS",
+   "qty": 135,
+   "avg_entry": 33.68,
+   "price": 33.22,
+   "value": 4484.7,
+   "pnl": -62.1,
+   "pnl_pct": -1.37,
+   "pct_of_portfolio": 4.47
   },
   {
    "symbol": "UBER",
    "qty": 74,
    "avg_entry": 57.26,
-   "price": 58.85,
-   "value": 4354.9,
-   "pnl": 117.66,
-   "pnl_pct": 2.78,
-   "pct_of_portfolio": 4.34
+   "price": 59.495,
+   "value": 4402.63,
+   "pnl": 165.39,
+   "pnl_pct": 3.9,
+   "pct_of_portfolio": 4.39
+  },
+  {
+   "symbol": "WULF",
+   "qty": 455,
+   "avg_entry": 10.767495,
+   "price": 10.73,
+   "value": 4882.15,
+   "pnl": -17.060225,
+   "pnl_pct": -0.35,
+   "pct_of_portfolio": 4.87
   }
  ],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-17T16:00:00-05:00",
-  "checked_at": "2026-12-17T14:36:50.359Z"
+  "checked_at": "2026-12-17T14:40:54.564Z"
  },
  "calendar": [
   "2026-12-02",
@@ -12873,34 +13032,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-17T14:35:44.143Z"
+   "count": 2,
+   "checked_at": "2026-12-17T14:40:54.041Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T14:35:44.198Z"
+   "checked_at": "2026-12-17T14:40:54.052Z"
   },
   "globenewswire": {
    "ok": true,
-   "count": 3,
-   "checked_at": "2026-12-17T14:35:44.162Z"
+   "count": 0,
+   "checked_at": "2026-12-17T14:40:54.020Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 150,
-   "checked_at": "2026-12-17T14:35:44.215Z"
+   "count": 4,
+   "checked_at": "2026-12-17T14:40:53.986Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 95,
-   "checked_at": "2026-12-17T14:35:44.701Z"
+   "count": 0,
+   "checked_at": "2026-12-17T14:40:54.480Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 278,
-  "last_tick": "2026-12-17T14:35:42.642Z",
+  "ticks": 279,
+  "last_tick": "2026-12-17T14:40:52.387Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -12909,7 +13068,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-17T14:36:50.362Z",
+ "updated_at": "2026-12-17T14:40:54.567Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
