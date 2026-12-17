@@ -973,10 +973,10 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 327.4901,
-   "unrealized": 44.55,
-   "unrealized_pct": 0.915,
-   "pct_of_portfolio": 4.9,
+   "last_price": 326.08,
+   "unrealized": 23.4,
+   "unrealized_pct": 0.481,
+   "pct_of_portfolio": 4.88,
    "sessions_held": 2
   },
   {
@@ -1017,9 +1017,9 @@
    "entry_date": "2026-12-16",
    "cost": 4355.12,
    "qty_bought": 28,
-   "last_price": 154.85,
-   "unrealized": -19.32,
-   "unrealized_pct": -0.444,
+   "last_price": 154.89,
+   "unrealized": -18.2,
+   "unrealized_pct": -0.418,
    "pct_of_portfolio": 4.32,
    "sessions_held": 2
   },
@@ -1068,9 +1068,9 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 454.25,
-   "unrealized": 156.78,
-   "unrealized_pct": 3.988,
+   "last_price": 455,
+   "unrealized": 163.53,
+   "unrealized_pct": 4.16,
    "pct_of_portfolio": 4.08,
    "sessions_held": 2
   },
@@ -1176,10 +1176,10 @@
    "entry_date": "2026-12-16",
    "cost": 4378.57,
    "qty_bought": 497,
-   "last_price": 9.01,
-   "unrealized": 99.4,
-   "unrealized_pct": 2.27,
-   "pct_of_portfolio": 4.47,
+   "last_price": 9.07,
+   "unrealized": 129.22,
+   "unrealized_pct": 2.951,
+   "pct_of_portfolio": 4.49,
    "sessions_held": 2
   },
   {
@@ -1264,10 +1264,10 @@
    "entry_date": "2026-12-16",
    "cost": 4237.24,
    "qty_bought": 74,
-   "last_price": 58.67,
-   "unrealized": 104.34,
-   "unrealized_pct": 2.462,
-   "pct_of_portfolio": 4.33,
+   "last_price": 58.88,
+   "unrealized": 119.88,
+   "unrealized_pct": 2.829,
+   "pct_of_portfolio": 4.34,
    "sessions_held": 2
   }
  ],
@@ -9677,7 +9677,7 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 99,
+   "runs": 100,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -9711,31 +9711,31 @@
   }
  ],
  "account": {
-  "equity": 100266.33,
+  "equity": 100298.41,
   "cash": 68200.17,
-  "positions_value": 32066.16,
+  "positions_value": 32098.24,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-17T14:21:37.812Z"
+  "updated_at": "2026-12-17T14:28:40.841Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 327.4901,
-   "value": 4912.3515,
-   "pnl": 44.5515,
-   "pnl_pct": 0.92,
-   "pct_of_portfolio": 4.9
+   "price": 326.08,
+   "value": 4891.2,
+   "pnl": 23.4,
+   "pnl_pct": 0.48,
+   "pct_of_portfolio": 4.88
   },
   {
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 454.25,
-   "value": 4088.25,
-   "pnl": 156.78,
-   "pnl_pct": 3.99,
+   "price": 455,
+   "value": 4095,
+   "pnl": 163.53,
+   "pnl_pct": 4.16,
    "pct_of_portfolio": 4.08
   },
   {
@@ -9762,38 +9762,38 @@
    "symbol": "GILD",
    "qty": 28,
    "avg_entry": 155.54,
-   "price": 154.85,
-   "value": 4335.8,
-   "pnl": -19.32,
-   "pnl_pct": -0.44,
+   "price": 154.89,
+   "value": 4336.92,
+   "pnl": -18.2,
+   "pnl_pct": -0.42,
    "pct_of_portfolio": 4.32
   },
   {
    "symbol": "QBTS",
    "qty": 497,
    "avg_entry": 8.81,
-   "price": 9.01,
-   "value": 4477.97,
-   "pnl": 99.4,
-   "pnl_pct": 2.27,
-   "pct_of_portfolio": 4.47
+   "price": 9.07,
+   "value": 4507.79,
+   "pnl": 129.22,
+   "pnl_pct": 2.95,
+   "pct_of_portfolio": 4.49
   },
   {
    "symbol": "UBER",
    "qty": 74,
    "avg_entry": 57.26,
-   "price": 58.67,
-   "value": 4341.58,
-   "pnl": 104.34,
-   "pnl_pct": 2.46,
-   "pct_of_portfolio": 4.33
+   "price": 58.88,
+   "value": 4357.12,
+   "pnl": 119.88,
+   "pnl_pct": 2.83,
+   "pct_of_portfolio": 4.34
   }
  ],
  "clock": {
   "is_open": false,
   "next_open": "2026-12-17T09:30:00-05:00",
   "next_close": "2026-12-17T16:00:00-05:00",
-  "checked_at": "2026-12-17T14:21:37.812Z"
+  "checked_at": "2026-12-17T14:28:40.841Z"
  },
  "calendar": [
   "2026-12-02",
@@ -9852,8 +9852,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 276,
-  "last_tick": "2026-12-17T14:21:36.488Z",
+  "ticks": 277,
+  "last_tick": "2026-12-17T14:28:39.493Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -9862,7 +9862,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-17T14:21:37.814Z",
+ "updated_at": "2026-12-17T14:28:40.845Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
