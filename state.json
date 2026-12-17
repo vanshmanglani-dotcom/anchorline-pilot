@@ -2178,9 +2178,9 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 77.27,
-   "unrealized": 31.9,
-   "unrealized_pct": 0.717,
+   "last_price": 77.22,
+   "unrealized": 29,
+   "unrealized_pct": 0.652,
    "pct_of_portfolio": 4.45,
    "sessions_held": 1
   },
@@ -2327,7 +2327,7 @@
    "last_price": 271.33,
    "unrealized": 21.42,
    "unrealized_pct": 0.567,
-   "pct_of_portfolio": 3.77,
+   "pct_of_portfolio": 3.78,
    "sessions_held": 1
   },
   {
@@ -2375,9 +2375,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 152.5,
-   "unrealized": -0.68,
-   "unrealized_pct": -0.013,
+   "last_price": 152.5442,
+   "unrealized": 0.82,
+   "unrealized_pct": 0.016,
    "pct_of_portfolio": 5.15,
    "sessions_held": 1
   },
@@ -2426,10 +2426,10 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 811.73,
-   "unrealized": -86.05,
-   "unrealized_pct": -2.076,
-   "pct_of_portfolio": 4.03,
+   "last_price": 808.31,
+   "unrealized": -103.15,
+   "unrealized_pct": -2.489,
+   "pct_of_portfolio": 4.02,
    "sessions_held": 1
   }
  ],
@@ -10447,12 +10447,6 @@
    {
     "source": "sec_edgar_8k",
     "headline": "8-K filed by VAIL RESORTS INC: 5.07 Submission of Matters to a Vote of Security Holders; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000183/0000812011-26-000183-index.htm",
-    "t": "2026-12-15T22:28:41.000Z"
-   },
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by VAIL RESORTS INC: 5.07 Submission of Matters to a Vote of Security Holders; 9.01 Financial Statements and Exhibits",
     "url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000186/0000812011-26-000186-index.htm",
     "t": "2026-12-17T19:33:56.000Z"
    },
@@ -10461,22 +10455,6 @@
     "headline": "Vail Resorts Board of Directors Issues Update on its 2026 Annual Shareholder Meeting Vote",
     "url": "https://www.prnewswire.com/news-releases/vail-resorts-board-of-directors-issues-update-on-its-2026-annual-shareholder-meeting-vote-302971168.html",
     "t": "2026-12-17T19:30:00.000Z"
-   }
-  ],
-  "ORBS": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Eightco Holdings Inc.: 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; 5.07 Submission of Matters to a Vote of Security Holders; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1892492/000149315226056906/0001493152-26-056906-index.htm",
-    "t": "2026-12-15T22:28:13.000Z"
-   }
-  ],
-  "KAPA": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Kairos Pharma, LTD.: 5.07 Submission of Matters to a Vote of Security Holders; 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/1962011/000149315226056899/0001493152-26-056899-index.htm",
-    "t": "2026-12-15T22:25:16.000Z"
    }
   ],
   "SYSR": [
@@ -17105,7 +17083,7 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 221,
+   "runs": 222,
    "llm_calls": 35,
    "input_tokens": 54950,
    "output_tokens": 33137,
@@ -17139,11 +17117,11 @@
   }
  ],
  "account": {
-  "equity": 100636.8,
+  "equity": 100618.3,
   "cash": 69838.17,
-  "positions_value": 30798.63,
+  "positions_value": 30780.13,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-17T22:21:50.954Z"
+  "updated_at": "2026-12-17T22:28:54.438Z"
  },
  "positions": [
   {
@@ -17160,10 +17138,10 @@
    "symbol": "BA",
    "qty": 34,
    "avg_entry": 152.52,
-   "price": 152.5,
-   "value": 5185,
-   "pnl": -0.68,
-   "pnl_pct": -0.01,
+   "price": 152.5442,
+   "value": 5186.5028,
+   "pnl": 0.8228,
+   "pnl_pct": 0.02,
    "pct_of_portfolio": 5.15
   },
   {
@@ -17174,16 +17152,16 @@
    "value": 3798.62,
    "pnl": 21.42,
    "pnl_pct": 0.57,
-   "pct_of_portfolio": 3.77
+   "pct_of_portfolio": 3.78
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 77.27,
-   "value": 4481.66,
-   "pnl": 31.9,
-   "pnl_pct": 0.72,
+   "price": 77.22,
+   "value": 4478.76,
+   "pnl": 29,
+   "pnl_pct": 0.65,
    "pct_of_portfolio": 4.45
   },
   {
@@ -17200,11 +17178,11 @@
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 811.73,
-   "value": 4058.65,
-   "pnl": -86.05,
-   "pnl_pct": -2.08,
-   "pct_of_portfolio": 4.03
+   "price": 808.31,
+   "value": 4041.55,
+   "pnl": -103.15,
+   "pnl_pct": -2.49,
+   "pct_of_portfolio": 4.02
   },
   {
    "symbol": "TDS",
@@ -17221,7 +17199,7 @@
   "is_open": false,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-17T22:21:50.954Z"
+  "checked_at": "2026-12-17T22:28:54.438Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17296,8 +17274,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 398,
-  "last_tick": "2026-12-17T22:21:49.587Z",
+  "ticks": 399,
+  "last_tick": "2026-12-17T22:28:52.936Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17306,7 +17284,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-17T22:21:50.957Z",
+ "updated_at": "2026-12-17T22:28:54.442Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
