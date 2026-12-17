@@ -2375,10 +2375,10 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 152.28,
-   "unrealized": -8.16,
-   "unrealized_pct": -0.157,
-   "pct_of_portfolio": 5.15,
+   "last_price": 152.45,
+   "unrealized": -2.38,
+   "unrealized_pct": -0.046,
+   "pct_of_portfolio": 5.16,
    "sessions_held": 1
   },
   {
@@ -2426,10 +2426,10 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 807.5801,
-   "unrealized": -106.8,
-   "unrealized_pct": -2.577,
-   "pct_of_portfolio": 4.02,
+   "last_price": 806.19,
+   "unrealized": -113.75,
+   "unrealized_pct": -2.744,
+   "pct_of_portfolio": 4.01,
    "sessions_held": 1
   }
  ],
@@ -10411,30 +10411,6 @@
     "t": "2026-12-15T23:09:08.000Z"
    }
   ],
-  "SWK": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by STANLEY BLACK & DECKER, INC.: 5.04 Temporary Suspension of Trading Under Registrant's Employee Benefit Plans; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/93556/000119312526497759/0001193125-26-497759-index.htm",
-    "t": "2026-12-15T22:41:12.000Z"
-   }
-  ],
-  "SFBC": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Sound Financial Bancorp, Inc.: 5.04 Temporary Suspension of Trading Under Registrant's Employee Benefit Plans; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1541119/000154111926000030/0001541119-26-000030-index.htm",
-    "t": "2026-12-15T22:38:12.000Z"
-   }
-  ],
-  "GLXZ": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Galaxy Gaming, Inc.: 5.07 Submission of Matters to a Vote of Security Holders",
-    "url": "https://www.sec.gov/Archives/edgar/data/13156/000119312526497744/0001193125-26-497744-index.htm",
-    "t": "2026-12-15T22:36:26.000Z"
-   }
-  ],
   "MTN": [
    {
     "source": "sec_edgar_8k",
@@ -17075,7 +17051,7 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 224,
+   "runs": 225,
    "llm_calls": 35,
    "input_tokens": 54950,
    "output_tokens": 33137,
@@ -17109,11 +17085,11 @@
   }
  ],
  "account": {
-  "equity": 100530.43,
+  "equity": 100529.29,
   "cash": 69838.17,
-  "positions_value": 30692.26,
+  "positions_value": 30691.09,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-17T22:36:10.943Z"
+  "updated_at": "2026-12-17T22:43:15.604Z"
  },
  "positions": [
   {
@@ -17130,11 +17106,11 @@
    "symbol": "BA",
    "qty": 34,
    "avg_entry": 152.52,
-   "price": 152.28,
-   "value": 5177.52,
-   "pnl": -8.16,
-   "pnl_pct": -0.16,
-   "pct_of_portfolio": 5.15
+   "price": 152.45,
+   "value": 5183.3,
+   "pnl": -2.38,
+   "pnl_pct": -0.05,
+   "pct_of_portfolio": 5.16
   },
   {
    "symbol": "DGX",
@@ -17170,11 +17146,11 @@
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 807.5801,
-   "value": 4037.9005,
-   "pnl": -106.7995,
-   "pnl_pct": -2.58,
-   "pct_of_portfolio": 4.02
+   "price": 806.19,
+   "value": 4030.95,
+   "pnl": -113.75,
+   "pnl_pct": -2.74,
+   "pct_of_portfolio": 4.01
   },
   {
    "symbol": "TDS",
@@ -17191,7 +17167,7 @@
   "is_open": false,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-17T22:36:10.943Z"
+  "checked_at": "2026-12-17T22:43:15.604Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17266,8 +17242,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 401,
-  "last_tick": "2026-12-17T22:36:08.690Z",
+  "ticks": 402,
+  "last_tick": "2026-12-17T22:43:14.177Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17276,7 +17252,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-17T22:36:10.945Z",
+ "updated_at": "2026-12-17T22:43:15.607Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
