@@ -1368,9 +1368,9 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 329.22,
-   "unrealized": 70.5,
-   "unrealized_pct": 1.448,
+   "last_price": 329,
+   "unrealized": 67.2,
+   "unrealized_pct": 1.381,
    "pct_of_portfolio": 4.91,
    "sessions_held": 2
   },
@@ -1412,9 +1412,9 @@
    "entry_date": "2026-12-16",
    "cost": 4355.12,
    "qty_bought": 28,
-   "last_price": 154.86,
-   "unrealized": -19.04,
-   "unrealized_pct": -0.437,
+   "last_price": 154.93,
+   "unrealized": -17.08,
+   "unrealized_pct": -0.392,
    "pct_of_portfolio": 4.31,
    "sessions_held": 2
   },
@@ -1463,10 +1463,10 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 448.7,
-   "unrealized": 106.83,
-   "unrealized_pct": 2.717,
-   "pct_of_portfolio": 4.01,
+   "last_price": 448.91,
+   "unrealized": 108.72,
+   "unrealized_pct": 2.765,
+   "pct_of_portfolio": 4.02,
    "sessions_held": 2
   },
   {
@@ -1625,10 +1625,10 @@
    "entry_date": "2026-12-16",
    "cost": 4264.23,
    "qty_bought": 463,
-   "last_price": 9.435,
-   "unrealized": 104.17,
-   "unrealized_pct": 2.443,
-   "pct_of_portfolio": 4.34,
+   "last_price": 9.46,
+   "unrealized": 115.75,
+   "unrealized_pct": 2.714,
+   "pct_of_portfolio": 4.35,
    "sessions_held": 2
   },
   {
@@ -1784,9 +1784,9 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 33.38,
-   "unrealized": -40.5,
-   "unrealized_pct": -0.891,
+   "last_price": 33.4,
+   "unrealized": -37.8,
+   "unrealized_pct": -0.831,
    "pct_of_portfolio": 4.48,
    "sessions_held": 1
   },
@@ -1835,9 +1835,9 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 76.71,
-   "unrealized": -0.58,
-   "unrealized_pct": -0.013,
+   "last_price": 76.7,
+   "unrealized": -1.16,
+   "unrealized_pct": -0.026,
    "pct_of_portfolio": 4.42,
    "sessions_held": 1
   },
@@ -1886,9 +1886,9 @@
    "entry_date": "2026-12-17",
    "cost": 4185.91,
    "qty_bought": 17,
-   "last_price": 251.5725,
-   "unrealized": 90.82,
-   "unrealized_pct": 2.17,
+   "last_price": 251.48,
+   "unrealized": 89.25,
+   "unrealized_pct": 2.132,
    "pct_of_portfolio": 4.25,
    "sessions_held": 1
   },
@@ -1930,9 +1930,9 @@
    "entry_date": "2026-12-17",
    "cost": 4303.29,
    "qty_bought": 152,
-   "last_price": 28.6,
-   "unrealized": 43.91,
-   "unrealized_pct": 1.02,
+   "last_price": 28.57,
+   "unrealized": 39.35,
+   "unrealized_pct": 0.914,
    "pct_of_portfolio": 4.32,
    "sessions_held": 1
   },
@@ -1981,10 +1981,10 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 270.28,
-   "unrealized": 6.72,
-   "unrealized_pct": 0.178,
-   "pct_of_portfolio": 3.76,
+   "last_price": 270.53,
+   "unrealized": 10.22,
+   "unrealized_pct": 0.271,
+   "pct_of_portfolio": 3.77,
    "sessions_held": 1
   },
   {
@@ -2032,10 +2032,10 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 152.8,
-   "unrealized": 9.52,
-   "unrealized_pct": 0.184,
-   "pct_of_portfolio": 5.17,
+   "last_price": 152.485,
+   "unrealized": -1.19,
+   "unrealized_pct": -0.023,
+   "pct_of_portfolio": 5.15,
    "sessions_held": 1
   },
   {
@@ -2083,25 +2083,14 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 838.31,
-   "unrealized": 46.85,
-   "unrealized_pct": 1.13,
+   "last_price": 838.0445,
+   "unrealized": 45.52,
+   "unrealized_pct": 1.098,
    "pct_of_portfolio": 4.17,
    "sessions_held": 1
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-16T16:36:14.893Z",
-   "symbol": "LAR",
-   "headline": "Jefferies & Co. Downgrades Lithium Americas Corp. to Neutral",
-   "source": "pub:de.marketscreener.com",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/lithium-americas-corp-jefferies-co-senkt-seine-meinung-und-wechselt-zu-neutral-ce7850dfd08af422",
-   "published_at": "2026-12-16T16:32:29Z",
-   "action": "skip",
-   "bucket": "negative news (long-only pilot)",
-   "reason": "Analyst downgrade to Neutral without new fundamental data is a routine broker action."
-  },
   {
    "t": "2026-12-16T16:36:14.893Z",
    "symbol": "AGMB",
@@ -6511,6 +6500,17 @@
    "action": "skip",
    "bucket": "daily or portfolio limit reached",
    "reason": "Limit reached (8 new positions a day, 14 open at once)."
+  },
+  {
+   "t": "2026-12-17T17:21:11.567Z",
+   "symbol": "CNC",
+   "headline": "Carolina Complete Health Partners with the Diaper Bank of North Carolina to Open New Distribution Hub in Raleigh",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/carolina-complete-health-partners-with-the-diaper-bank-of-north-carolina-to-open-new-distribution-hub-in-raleigh-302971059.html",
+   "published_at": "2026-12-17T17:18:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "This is a routine community partnership and PR announcement that has no material impact on Centene's financials or stock price."
   }
  ],
  "seen": {
@@ -7539,7 +7539,8 @@
   "bz:146650098": 1797527060023,
   "bz:146650097": 1797527060023,
   "prnewswire:https://www.prnewswire.com/news-releases/kyndryl-accelerates-agentic-ai-innovation-with-the-autonomous-enterprise-302971006.html": 1797527060023,
-  "prnewswire:https://www.prnewswire.com/news-releases/washington-trust-bancorp-inc-announces-quarterly-dividend-302971031.html": 1797527060023
+  "prnewswire:https://www.prnewswire.com/news-releases/washington-trust-bancorp-inc-announces-quarterly-dividend-302971031.html": 1797527060023,
+  "prnewswire:https://www.prnewswire.com/news-releases/carolina-complete-health-partners-with-the-diaper-bank-of-north-carolina-to-open-new-distribution-hub-in-raleigh-302971059.html": 1797528069270
  },
  "recent": {
   "CFFI": [
@@ -14827,11 +14828,19 @@
     "url": "https://www.prnewswire.com/news-releases/washington-trust-bancorp-inc-announces-quarterly-dividend-302971031.html",
     "t": "2026-12-17T17:00:00.000Z"
    }
+  ],
+  "CNC": [
+   {
+    "source": "prnewswire",
+    "headline": "Carolina Complete Health Partners with the Diaper Bank of North Carolina to Open New Distribution Hub in Raleigh",
+    "url": "https://www.prnewswire.com/news-releases/carolina-complete-health-partners-with-the-diaper-bank-of-north-carolina-to-open-new-distribution-hub-in-raleigh-302971059.html",
+    "t": "2026-12-17T17:18:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1307,
-  "news_since": "2026-12-17T17:17:05.994Z"
+  "news_since": "2026-12-17T17:21:11.676Z"
  },
  "days": {
   "2026-12-16": {
@@ -14856,13 +14865,13 @@
    "notes": []
   },
   "2026-12-17": {
-   "news_read": 457,
-   "screened": 296,
+   "news_read": 458,
+   "screened": 297,
    "entered": 8,
    "exited": 3,
    "skipped": {
     "news link may not open for readers": 99,
-    "no clear catalyst": 155,
+    "no clear catalyst": 156,
     "conviction too low": 12,
     "negative news (long-only pilot)": 6,
     "not a company event": 26,
@@ -14884,11 +14893,11 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 145,
-   "llm_calls": 17,
-   "input_tokens": 31046,
-   "output_tokens": 20138,
-   "llm_usd": 0.098804,
+   "runs": 146,
+   "llm_calls": 18,
+   "input_tokens": 31504,
+   "output_tokens": 20214,
+   "llm_usd": 0.099433,
    "infra_usd": 0
   }
  },
@@ -14918,52 +14927,52 @@
   }
  ],
  "account": {
-  "equity": 100580.98,
+  "equity": 100579.88,
   "cash": 46501.44,
-  "positions_value": 54078.86,
+  "positions_value": 54078.44,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-17T17:17:06.266Z"
+  "updated_at": "2026-12-17T17:21:11.754Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 329.22,
-   "value": 4938.3,
-   "pnl": 70.5,
-   "pnl_pct": 1.45,
+   "price": 329,
+   "value": 4935,
+   "pnl": 67.2,
+   "pnl_pct": 1.38,
    "pct_of_portfolio": 4.91
   },
   {
    "symbol": "ALL",
    "qty": 17,
    "avg_entry": 246.23,
-   "price": 251.5725,
-   "value": 4276.7325,
-   "pnl": 90.8225,
-   "pnl_pct": 2.17,
+   "price": 251.48,
+   "value": 4275.16,
+   "pnl": 89.25,
+   "pnl_pct": 2.13,
    "pct_of_portfolio": 4.25
   },
   {
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 448.7,
-   "value": 4038.3,
-   "pnl": 106.83,
-   "pnl_pct": 2.72,
-   "pct_of_portfolio": 4.01
+   "price": 448.91,
+   "value": 4040.19,
+   "pnl": 108.72,
+   "pnl_pct": 2.77,
+   "pct_of_portfolio": 4.02
   },
   {
    "symbol": "BA",
    "qty": 34,
    "avg_entry": 152.52,
-   "price": 152.8,
-   "value": 5195.2,
-   "pnl": 9.52,
-   "pnl_pct": 0.18,
-   "pct_of_portfolio": 5.17
+   "price": 152.485,
+   "value": 5184.49,
+   "pnl": -1.19,
+   "pnl_pct": -0.02,
+   "pct_of_portfolio": 5.15
   },
   {
    "symbol": "CRTO",
@@ -14979,70 +14988,70 @@
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 270.28,
-   "value": 3783.92,
-   "pnl": 6.72,
-   "pnl_pct": 0.18,
-   "pct_of_portfolio": 3.76
+   "price": 270.53,
+   "value": 3787.42,
+   "pnl": 10.22,
+   "pnl_pct": 0.27,
+   "pct_of_portfolio": 3.77
   },
   {
    "symbol": "FLG",
    "qty": 463,
    "avg_entry": 9.21,
-   "price": 9.435,
-   "value": 4368.405,
-   "pnl": 104.175,
-   "pnl_pct": 2.44,
-   "pct_of_portfolio": 4.34
+   "price": 9.46,
+   "value": 4379.98,
+   "pnl": 115.75,
+   "pnl_pct": 2.71,
+   "pct_of_portfolio": 4.35
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 76.71,
-   "value": 4449.18,
-   "pnl": -0.58,
-   "pnl_pct": -0.01,
+   "price": 76.7,
+   "value": 4448.6,
+   "pnl": -1.16,
+   "pnl_pct": -0.03,
    "pct_of_portfolio": 4.42
   },
   {
    "symbol": "GILD",
    "qty": 28,
    "avg_entry": 155.54,
-   "price": 154.86,
-   "value": 4336.08,
-   "pnl": -19.04,
-   "pnl_pct": -0.44,
+   "price": 154.93,
+   "value": 4338.04,
+   "pnl": -17.08,
+   "pnl_pct": -0.39,
    "pct_of_portfolio": 4.31
   },
   {
    "symbol": "HAL",
    "qty": 152,
    "avg_entry": 28.311053,
-   "price": 28.6,
-   "value": 4347.2,
-   "pnl": 43.919944,
-   "pnl_pct": 1.02,
+   "price": 28.57,
+   "value": 4342.64,
+   "pnl": 39.359944,
+   "pnl_pct": 0.92,
    "pct_of_portfolio": 4.32
   },
   {
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 838.31,
-   "value": 4191.55,
-   "pnl": 46.85,
-   "pnl_pct": 1.13,
+   "price": 838.0445,
+   "value": 4190.2225,
+   "pnl": 45.5225,
+   "pnl_pct": 1.1,
    "pct_of_portfolio": 4.17
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 33.38,
-   "value": 4506.3,
-   "pnl": -40.5,
-   "pnl_pct": -0.89,
+   "price": 33.4,
+   "value": 4509,
+   "pnl": -37.8,
+   "pnl_pct": -0.83,
    "pct_of_portfolio": 4.48
   }
  ],
@@ -15050,7 +15059,7 @@
   "is_open": true,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-17T16:00:00-05:00",
-  "checked_at": "2026-12-17T17:17:06.266Z"
+  "checked_at": "2026-12-17T17:21:11.754Z"
  },
  "calendar": [
   "2026-12-02",
@@ -15094,34 +15103,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-17T17:17:02.736Z"
+   "count": 1,
+   "checked_at": "2026-12-17T17:21:09.115Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T17:17:02.747Z"
+   "checked_at": "2026-12-17T17:21:09.131Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T17:17:02.743Z"
+   "checked_at": "2026-12-17T17:21:09.197Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T17:17:02.908Z"
+   "checked_at": "2026-12-17T17:21:09.269Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T17:17:05.712Z"
+   "checked_at": "2026-12-17T17:21:09.194Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 322,
-  "last_tick": "2026-12-17T17:17:01.463Z",
+  "ticks": 323,
+  "last_tick": "2026-12-17T17:21:08.031Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -15130,7 +15139,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-17T17:17:06.268Z",
+ "updated_at": "2026-12-17T17:21:11.757Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
