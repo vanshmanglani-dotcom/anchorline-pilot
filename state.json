@@ -973,10 +973,10 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 326.33,
-   "unrealized": 27.15,
-   "unrealized_pct": 0.558,
-   "pct_of_portfolio": 4.89,
+   "last_price": 326.53,
+   "unrealized": 30.15,
+   "unrealized_pct": 0.619,
+   "pct_of_portfolio": 4.9,
    "sessions_held": 1
   },
   {
@@ -1264,9 +1264,9 @@
    "entry_date": "2026-12-16",
    "cost": 4237.24,
    "qty_bought": 74,
-   "last_price": 58.5412,
-   "unrealized": 94.81,
-   "unrealized_pct": 2.238,
+   "last_price": 58.54,
+   "unrealized": 94.72,
+   "unrealized_pct": 2.235,
    "pct_of_portfolio": 4.33,
    "sessions_held": 1
   }
@@ -9669,7 +9669,7 @@
  },
  "costs": {
   "2026-12-16": {
-   "runs": 140,
+   "runs": 141,
    "llm_calls": 29,
    "input_tokens": 48403,
    "output_tokens": 41328,
@@ -9692,22 +9692,22 @@
   }
  ],
  "account": {
-  "equity": 100017.45,
+  "equity": 100020.36,
   "cash": 68200.29,
-  "positions_value": 31817.16,
+  "positions_value": 31820.07,
   "last_equity": 100000,
-  "updated_at": "2026-12-17T01:24:36.532Z"
+  "updated_at": "2026-12-17T01:31:42.357Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 326.33,
-   "value": 4894.95,
-   "pnl": 27.15,
-   "pnl_pct": 0.56,
-   "pct_of_portfolio": 4.89
+   "price": 326.53,
+   "value": 4897.95,
+   "pnl": 30.15,
+   "pnl_pct": 0.62,
+   "pct_of_portfolio": 4.9
   },
   {
    "symbol": "APP",
@@ -9763,9 +9763,9 @@
    "symbol": "UBER",
    "qty": 74,
    "avg_entry": 57.26,
-   "price": 58.5412,
-   "value": 4332.0488,
-   "pnl": 94.8088,
+   "price": 58.54,
+   "value": 4331.96,
+   "pnl": 94.72,
    "pnl_pct": 2.24,
    "pct_of_portfolio": 4.33
   }
@@ -9774,7 +9774,7 @@
   "is_open": false,
   "next_open": "2026-12-17T09:30:00-05:00",
   "next_close": "2026-12-17T16:00:00-05:00",
-  "checked_at": "2026-12-17T01:24:36.532Z"
+  "checked_at": "2026-12-17T01:31:42.357Z"
  },
  "calendar": [
   "2026-12-02",
@@ -9833,8 +9833,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 140,
-  "last_tick": "2026-12-17T01:24:34.983Z",
+  "ticks": 141,
+  "last_tick": "2026-12-17T01:31:41.421Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -9843,7 +9843,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-17T01:24:36.533Z",
+ "updated_at": "2026-12-17T01:31:42.358Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
