@@ -2181,7 +2181,7 @@
    "last_price": 75.9228,
    "unrealized": -46.24,
    "unrealized_pct": -1.039,
-   "pct_of_portfolio": 4.38,
+   "pct_of_portfolio": 4.39,
    "sessions_held": 1
   },
   {
@@ -2232,7 +2232,7 @@
    "last_price": 251.97,
    "unrealized": 97.58,
    "unrealized_pct": 2.331,
-   "pct_of_portfolio": 4.26,
+   "pct_of_portfolio": 4.27,
    "sessions_held": 1
   },
   {
@@ -2375,9 +2375,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 152.27,
-   "unrealized": -8.5,
-   "unrealized_pct": -0.164,
+   "last_price": 152.1,
+   "unrealized": -14.28,
+   "unrealized_pct": -0.275,
    "pct_of_portfolio": 5.15,
    "sessions_held": 1
   },
@@ -2426,10 +2426,10 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 794.63,
-   "unrealized": -171.55,
-   "unrealized_pct": -4.139,
-   "pct_of_portfolio": 3.95,
+   "last_price": 784.4818,
+   "unrealized": -222.29,
+   "unrealized_pct": -5.363,
+   "pct_of_portfolio": 3.91,
    "sessions_held": 1
   }
  ],
@@ -17011,7 +17011,7 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 234,
+   "runs": 235,
    "llm_calls": 35,
    "input_tokens": 54950,
    "output_tokens": 33137,
@@ -17045,11 +17045,11 @@
   }
  ],
  "account": {
-  "equity": 100462.3,
+  "equity": 100405.78,
   "cash": 69838.17,
-  "positions_value": 30624.13,
+  "positions_value": 30567.61,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-17T23:34:06.876Z"
+  "updated_at": "2026-12-17T23:41:12.400Z"
  },
  "positions": [
   {
@@ -17060,16 +17060,16 @@
    "value": 4283.49,
    "pnl": 97.58,
    "pnl_pct": 2.33,
-   "pct_of_portfolio": 4.26
+   "pct_of_portfolio": 4.27
   },
   {
    "symbol": "BA",
    "qty": 34,
    "avg_entry": 152.52,
-   "price": 152.27,
-   "value": 5177.18,
-   "pnl": -8.5,
-   "pnl_pct": -0.16,
+   "price": 152.1,
+   "value": 5171.4,
+   "pnl": -14.28,
+   "pnl_pct": -0.27,
    "pct_of_portfolio": 5.15
   },
   {
@@ -17090,7 +17090,7 @@
    "value": 4403.5224,
    "pnl": -46.2376,
    "pnl_pct": -1.04,
-   "pct_of_portfolio": 4.38
+   "pct_of_portfolio": 4.39
   },
   {
    "symbol": "HAL",
@@ -17106,11 +17106,11 @@
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 794.63,
-   "value": 3973.15,
-   "pnl": -171.55,
-   "pnl_pct": -4.14,
-   "pct_of_portfolio": 3.95
+   "price": 784.4818,
+   "value": 3922.409,
+   "pnl": -222.291,
+   "pnl_pct": -5.36,
+   "pct_of_portfolio": 3.91
   },
   {
    "symbol": "TDS",
@@ -17127,7 +17127,7 @@
   "is_open": false,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-17T23:34:06.876Z"
+  "checked_at": "2026-12-17T23:41:12.400Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17202,8 +17202,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 411,
-  "last_tick": "2026-12-17T23:34:05.076Z",
+  "ticks": 412,
+  "last_tick": "2026-12-17T23:41:11.413Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17212,7 +17212,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-17T23:34:06.878Z",
+ "updated_at": "2026-12-17T23:41:12.402Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
