@@ -2426,10 +2426,10 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 800.22,
-   "unrealized": -143.6,
-   "unrealized_pct": -3.465,
-   "pct_of_portfolio": 3.98,
+   "last_price": 793,
+   "unrealized": -179.7,
+   "unrealized_pct": -4.336,
+   "pct_of_portfolio": 3.95,
    "sessions_held": 1
   }
  ],
@@ -10395,14 +10395,6 @@
     "t": "2026-12-15T23:24:10.000Z"
    }
   ],
-  "FFAI": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by FARADAY FUTURE INTELLIGENT ELECTRIC INC.: 3.03 Material Modifications to Rights of Security Holders; 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; 5.07 Submission of Matters to a Vote of Security Holders",
-    "url": "https://www.sec.gov/Archives/edgar/data/1805521/000121390026129816/0001213900-26-129816-index.htm",
-    "t": "2026-12-15T23:17:51.000Z"
-   }
-  ],
   "MTN": [
    {
     "source": "sec_edgar_8k",
@@ -17043,7 +17035,7 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 230,
+   "runs": 231,
    "llm_calls": 35,
    "input_tokens": 54950,
    "output_tokens": 33137,
@@ -17077,11 +17069,11 @@
   }
  ],
  "account": {
-  "equity": 100494.13,
+  "equity": 100458.03,
   "cash": 69838.17,
-  "positions_value": 30655.96,
+  "positions_value": 30619.86,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-17T23:12:13.093Z"
+  "updated_at": "2026-12-17T23:19:17.281Z"
  },
  "positions": [
   {
@@ -17138,11 +17130,11 @@
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 800.22,
-   "value": 4001.1,
-   "pnl": -143.6,
-   "pnl_pct": -3.46,
-   "pct_of_portfolio": 3.98
+   "price": 793,
+   "value": 3965,
+   "pnl": -179.7,
+   "pnl_pct": -4.34,
+   "pct_of_portfolio": 3.95
   },
   {
    "symbol": "TDS",
@@ -17159,7 +17151,7 @@
   "is_open": false,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-17T23:12:13.093Z"
+  "checked_at": "2026-12-17T23:19:17.281Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17234,8 +17226,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 407,
-  "last_tick": "2026-12-17T23:12:12.018Z",
+  "ticks": 408,
+  "last_tick": "2026-12-17T23:19:14.658Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17244,7 +17236,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-17T23:12:13.095Z",
+ "updated_at": "2026-12-17T23:19:17.284Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
