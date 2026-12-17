@@ -1302,6 +1302,30 @@
    "pnl": 0,
    "muted": false,
    "history": []
+  },
+  "pub:mlq.ai": {
+   "label": "mlq.ai",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
+  },
+  "pub:markets.businessinsider.com": {
+   "label": "markets.businessinsider.com",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
   }
  },
  "trades": [
@@ -1404,9 +1428,9 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 329.26,
-   "unrealized": 71.1,
-   "unrealized_pct": 1.461,
+   "last_price": 329.565,
+   "unrealized": 75.68,
+   "unrealized_pct": 1.555,
    "pct_of_portfolio": 4.91,
    "sessions_held": 2
   },
@@ -1448,10 +1472,10 @@
    "entry_date": "2026-12-16",
    "cost": 4355.12,
    "qty_bought": 28,
-   "last_price": 154.23,
-   "unrealized": -36.68,
-   "unrealized_pct": -0.842,
-   "pct_of_portfolio": 4.29,
+   "last_price": 154.43,
+   "unrealized": -31.08,
+   "unrealized_pct": -0.714,
+   "pct_of_portfolio": 4.3,
    "sessions_held": 2
   },
   {
@@ -1499,10 +1523,10 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 444.9,
-   "unrealized": 72.63,
-   "unrealized_pct": 1.847,
-   "pct_of_portfolio": 3.98,
+   "last_price": 445.72,
+   "unrealized": 80.01,
+   "unrealized_pct": 2.035,
+   "pct_of_portfolio": 3.99,
    "sessions_held": 2
   },
   {
@@ -1550,9 +1574,9 @@
    "entry_date": "2026-12-16",
    "cost": 5623.2,
    "qty_bought": 213,
-   "last_price": 26.5,
-   "unrealized": 21.3,
-   "unrealized_pct": 0.379,
+   "last_price": 26.505,
+   "unrealized": 22.37,
+   "unrealized_pct": 0.398,
    "pct_of_portfolio": 5.61,
    "sessions_held": 2
   },
@@ -1661,10 +1685,10 @@
    "entry_date": "2026-12-16",
    "cost": 4264.23,
    "qty_bought": 463,
-   "last_price": 9.475,
-   "unrealized": 122.69,
-   "unrealized_pct": 2.877,
-   "pct_of_portfolio": 4.36,
+   "last_price": 9.445,
+   "unrealized": 108.8,
+   "unrealized_pct": 2.552,
+   "pct_of_portfolio": 4.35,
    "sessions_held": 2
   },
   {
@@ -1820,9 +1844,9 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 33.49,
-   "unrealized": -25.65,
-   "unrealized_pct": -0.564,
+   "last_price": 33.55,
+   "unrealized": -17.55,
+   "unrealized_pct": -0.386,
    "pct_of_portfolio": 4.5,
    "sessions_held": 1
   },
@@ -1871,9 +1895,9 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 76.72,
-   "unrealized": 0,
-   "unrealized_pct": 0,
+   "last_price": 76.74,
+   "unrealized": 1.16,
+   "unrealized_pct": 0.026,
    "pct_of_portfolio": 4.43,
    "sessions_held": 1
   },
@@ -1922,9 +1946,9 @@
    "entry_date": "2026-12-17",
    "cost": 4185.91,
    "qty_bought": 17,
-   "last_price": 252.19,
-   "unrealized": 101.32,
-   "unrealized_pct": 2.421,
+   "last_price": 252.25,
+   "unrealized": 102.34,
+   "unrealized_pct": 2.445,
    "pct_of_portfolio": 4.26,
    "sessions_held": 1
   },
@@ -1966,9 +1990,9 @@
    "entry_date": "2026-12-17",
    "cost": 4303.29,
    "qty_bought": 152,
-   "last_price": 28.59,
-   "unrealized": 42.39,
-   "unrealized_pct": 0.985,
+   "last_price": 28.565,
+   "unrealized": 38.59,
+   "unrealized_pct": 0.897,
    "pct_of_portfolio": 4.32,
    "sessions_held": 1
   },
@@ -2017,9 +2041,9 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 270.68,
-   "unrealized": 12.32,
-   "unrealized_pct": 0.326,
+   "last_price": 270.76,
+   "unrealized": 13.44,
+   "unrealized_pct": 0.356,
    "pct_of_portfolio": 3.77,
    "sessions_held": 1
   },
@@ -2068,10 +2092,10 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 152.4,
-   "unrealized": -4.08,
-   "unrealized_pct": -0.079,
-   "pct_of_portfolio": 5.15,
+   "last_price": 152.69,
+   "unrealized": 5.78,
+   "unrealized_pct": 0.111,
+   "pct_of_portfolio": 5.16,
    "sessions_held": 1
   },
   {
@@ -2119,137 +2143,14 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 837.85,
-   "unrealized": 44.55,
-   "unrealized_pct": 1.075,
+   "last_price": 838.535,
+   "unrealized": 47.97,
+   "unrealized_pct": 1.158,
    "pct_of_portfolio": 4.17,
    "sessions_held": 1
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-16T16:36:14.893Z",
-   "symbol": "SFER",
-   "headline": "Citi Revises Salvatore Ferragamo Estimates and Target Price",
-   "source": "pub:milanofinanza.it",
-   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-s-ferragamo-3-5-citi-abbassa-stime-e-tp-202612161012029651",
-   "published_at": "2026-12-16T16:32:04Z",
-   "action": "skip",
-   "bucket": "negative news (long-only pilot)",
-   "reason": "Routine price target cut by Citi."
-  },
-  {
-   "t": "2026-12-16T16:36:14.893Z",
-   "symbol": "NAPA",
-   "headline": "SEB Initiates Coverage on Napatech with Buy Rating",
-   "source": "pub:avanza.se",
-   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_22cf2548-c9b1-4e36-950c-3e119e1312f2",
-   "published_at": "2026-12-16T16:32:03Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Standard coverage initiation on non-US listed small cap."
-  },
-  {
-   "t": "2026-12-16T16:36:14.893Z",
-   "symbol": "RCS",
-   "headline": "RCS Sport Launches Regional Roadshow for Giro d'Italia",
-   "source": "pub:endurance.biz",
-   "url": "https://endurance.biz/2026/industry-news/rcs-sport-launches-giro-ditalia-regional-roadshow-in-venice-ahead-of-2027-edition/",
-   "published_at": "2026-12-16T16:32:03Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine promotional marketing roadshow announcement."
-  },
-  {
-   "t": "2026-12-16T16:36:14.893Z",
-   "symbol": "MLP",
-   "headline": "MLP SE Announces Share Buyback Program",
-   "source": "pub:finanzen.ch",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-cms-mlp-se-veroeffentlichung-einer-kapitalmarktinformation-1036843966",
-   "published_at": "2026-12-16T16:32:00Z",
-   "action": "skip",
-   "bucket": "conviction too low",
-   "score": 0.525,
-   "reason": "Score 0.525 is below the bar of 0.55 (event strength 0.5, source trust 0.55). Small €2.8 million buyback program is relatively immaterial in size."
-  },
-  {
-   "t": "2026-12-16T16:36:14.893Z",
-   "symbol": "ATO",
-   "headline": "Atos Extends Data Center Services Contract with Weidmüller",
-   "source": "globenewswire",
-   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422413/0/en/atos-and-weidm%C3%BCller-extend-data-center-services-contract-for-another-five-years.html",
-   "published_at": "2026-12-16T16:31:59Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine five-year contract extension with an existing customer is standard business and unlikely to move the stock."
-  },
-  {
-   "t": "2026-12-16T16:36:14.893Z",
-   "symbol": "LIGHT",
-   "headline": "Pull Logic and IDEA Announce ProjectNexus Beta for the Electrical Industry",
-   "source": "pub:einpresswire.com",
-   "url": "https://www.einpresswire.com/article/962969556/pull-logic-and-idea-announce-projectnexus-beta-for-the-electrical-industry",
-   "published_at": "2026-12-16T16:31:59Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Participation in an industry beta pilot is routine operational testing with no near-term financial impact."
-  },
-  {
-   "t": "2026-12-16T16:36:14.894Z",
-   "symbol": "LT",
-   "headline": "Passing of Chairman Emeritus Anil Manibhai Naik",
-   "source": "pub:varindia.com",
-   "url": "https://www.varindia.com/news/a-m-naik-india-loses-an-industrial-legend-but-his-legacy-lives-on",
-   "published_at": "2026-12-16T16:31:56Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "The passing of a retired Chairman Emeritus carries sentimental weight but has no immediate operational impact."
-  },
-  {
-   "t": "2026-12-16T16:36:14.894Z",
-   "symbol": "LT",
-   "headline": "NVIDIA Acquires Stake in L&T's LTN Compute",
-   "source": "pub:varindia.com",
-   "url": "https://www.varindia.com/news/NVIDIA-Bets-on-India%E2%80%99s-AI-Infrastructure",
-   "published_at": "2026-12-16T16:31:56Z",
-   "action": "skip",
-   "bucket": "conviction too low",
-   "score": 0.399,
-   "reason": "Score 0.399 is below the bar of 0.55 (event strength 0.38, source trust 0.55). A $26 million investment by Nvidia into a subsidiary is financially immaterial to a conglomerate of L&T's scale."
-  },
-  {
-   "t": "2026-12-16T16:36:14.894Z",
-   "symbol": "QDT",
-   "headline": "Quadient Named a Leader in 2026 IDC MarketScape for AI-Enabled Accounts Payable Automation Software",
-   "source": "globenewswire",
-   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422353/0/en/quadient-named-a-leader-in-2026-idc-marketscape-for-ai-enabled-accounts-payable-automation-software-for-the-midmarket.html",
-   "published_at": "2026-12-16T16:31:55Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Industry analyst recognition is a routine marketing release and does not drive near-term stock valuation."
-  },
-  {
-   "t": "2026-12-16T16:36:14.894Z",
-   "symbol": "TIV",
-   "headline": "Tivoli A/S Announces Financial Calendar for 2027",
-   "source": "globenewswire",
-   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422361/0/en/financial-calender-2027.html",
-   "published_at": "2026-12-16T16:31:55Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Release of a financial reporting calendar is a non-material administrative notice."
-  },
-  {
-   "t": "2026-12-16T16:36:14.894Z",
-   "symbol": "BIOG",
-   "headline": "Biogena Good Vibes AG: Executive Share Purchase",
-   "source": "pub:finanznachrichten.de",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70387742-pta-dd-biogena-good-vibes-ag-mitteilung-ueber-eigengeschaefte-von-fuehrungskraeften-gemaess-artikel-19-mar-015.htm",
-   "published_at": "2026-12-16T16:31:54Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Small routine insider purchase of 10,000 shares does not signal a major catalyst."
-  },
   {
    "t": "2026-12-16T16:36:14.894Z",
    "symbol": "NVCR",
@@ -6547,6 +6448,127 @@
    "action": "skip",
    "bucket": "no clear catalyst",
    "reason": "Commercial partnership announcement without immediate, measurable material financial impact."
+  },
+  {
+   "t": "2026-12-17T18:03:23.882Z",
+   "symbol": "AAL",
+   "headline": "Grangex Executes Definitive Restructuring Agreements with Anglo American",
+   "source": "pub:avanza.se",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_d3eb7e41-7aa2-4d36-b5b8-5f8f44f027e0",
+   "published_at": "2026-12-17T18:02:25Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Minor restructuring update involving Grangex is not materially impactful for American Airlines (or Anglo American)."
+  },
+  {
+   "t": "2026-12-17T18:03:23.882Z",
+   "symbol": "CFR",
+   "headline": "Richemont High-End Segment Shows Growth in November Swiss Watch Export Data",
+   "source": "pub:milanofinanza.it",
+   "url": "https://www.milanofinanza.it/fashion/gli-stati-uniti-trainano-l-export-dell-orologeria-svizzera-16-202612171146549730",
+   "published_at": "2026-12-17T18:02:02Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Macro Swiss watch export data already reflected in price moves and represents routine industry reporting."
+  },
+  {
+   "t": "2026-12-17T18:03:23.882Z",
+   "symbol": "ITH",
+   "headline": "Ithaca Energy Announces Share Issuance for Employee Benefit Trust",
+   "source": "pub:investegate.co.uk",
+   "url": "https://www.investegate.co.uk/announcement/rns/ithaca-energy--ith/issue-of-shares-to-ebt-and-total-voting-rights/9931662",
+   "published_at": "2026-12-17T18:01:54Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine share issuance for an employee benefit trust is non-material."
+  },
+  {
+   "t": "2026-12-17T18:03:23.882Z",
+   "symbol": "PSO",
+   "headline": "Pearson Ventures Participates in $35 Million Series B Funding for Kira",
+   "source": "pub:mlq.ai",
+   "url": "https://mlq.ai/news/andrew-ng-chaired-kira-raises-35m-series-b-for-its-ai-school-platform/",
+   "published_at": "2026-12-17T18:01:51Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Participating in a small $35 million Series B round is immaterial for a company of Pearson's scale."
+  },
+  {
+   "t": "2026-12-17T18:03:23.882Z",
+   "symbol": "RMV",
+   "headline": "Rightmove plc Receives Notification of Major Holdings",
+   "source": "pub:finanznachrichten.de",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70416981-rightmove-plc-holding-s-in-company-008.htm",
+   "published_at": "2026-12-17T18:01:47Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine regulatory TR-1 shareholding notification is not tradeable."
+  },
+  {
+   "t": "2026-12-17T18:03:23.882Z",
+   "symbol": "EMG",
+   "headline": "Man Group plc Form 8.3 Disclosure regarding RHI Magnesita N.V.",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423411/0/en/man-group-plc-form-8-3-rhi-magnesita-n-v.html",
+   "published_at": "2026-12-17T18:01:47Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine UK Takeover Code Form 8.3 disclosure has no directional trading impact."
+  },
+  {
+   "t": "2026-12-17T18:03:23.882Z",
+   "symbol": "MAB",
+   "headline": "Mitchells & Butlers Files 2026 Annual Report and Notice of 2027 AGM",
+   "source": "pub:investegate.co.uk",
+   "url": "https://www.investegate.co.uk/announcement/rns/mitchells-butlers--mab/annual-report-2026/9931647",
+   "published_at": "2026-12-17T18:01:41Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Filing of annual report and AGM notice is standard compliance paperwork."
+  },
+  {
+   "t": "2026-12-17T18:03:23.882Z",
+   "symbol": "VOD",
+   "headline": "Vodafone Greece Outlines 2027 Strategic Investment Plans",
+   "source": "pub:euro2day.gr",
+   "url": "https://www.euro2day.gr/news/enterprises/article/2385328/vodafone-exagora-sto-ict-oloklhronetai-to-due-dili.html",
+   "published_at": "2026-12-17T18:01:37Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "High-level multi-year regional strategic plans lack immediate material financial catalyst."
+  },
+  {
+   "t": "2026-12-17T18:03:23.882Z",
+   "symbol": "SNY",
+   "headline": "EUROAPI and Sanofi Sign Six-Year API Supply Agreement",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423909/0/en/euroapi-signs-a-six-year-agreement-with-sanofi-for-the-supply-of-apis-sanofi-and-epic-bpifrance-extend-their-shareholding-lock-up-commitments.html",
+   "published_at": "2026-12-17T18:01:35Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Commercial supply agreement with former subsidiary EUROAPI is routine business operations for Sanofi."
+  },
+  {
+   "t": "2026-12-17T18:03:23.882Z",
+   "symbol": "INF",
+   "headline": "Technomic Inc. Announces Leadership Transition",
+   "source": "pub:einpresswire.com",
+   "url": "https://www.einpresswire.com/article/962540960/technomic-marks-joe-pawlak-s-retirement-and-names-david-henkes-managing-principal",
+   "published_at": "2026-12-17T18:01:30Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Leadership change at a minor subsidiary level is immaterial for Informa."
+  },
+  {
+   "t": "2026-12-17T18:03:23.883Z",
+   "symbol": "ROP",
+   "headline": "AbbVie Joins Bio-Hermes-002 Alzheimer's Study Alongside Roche",
+   "source": "pub:markets.businessinsider.com",
+   "url": "https://markets.businessinsider.com/news-release/2026/12/17/3423573/0/en/global-alzheimer-s-platform-foundation-welcomes-abbvie-to-bio-hermes-002-expanding-biomarker-study-partnership-o88fsc",
+   "published_at": "2026-12-17T18:01:22Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Joining an observational consortium study is a non-material research update (and ticker ROP does not match AbbVie or Roche)."
   }
  ],
  "seen": {
@@ -7595,7 +7617,19 @@
   "bz:146691360": 1797528834113,
   "bz:146691359": 1797528834113,
   "bz:146691358": 1797528834113,
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423949/0/en/townsquare-and-eagle-communications-partner-to-bring-digital-advertising-solutions-to-rural-communities.html": 1797528834113
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423949/0/en/townsquare-and-eagle-communications-partner-to-bring-digital-advertising-solutions-to-rural-communities.html": 1797528834113,
+  "bz:146736001": 1797530597699,
+  "bz:146736000": 1797530597699,
+  "bz:146735999": 1797530597699,
+  "bz:146734550": 1797530597699,
+  "bz:146734549": 1797530597699,
+  "bz:146734548": 1797530597699,
+  "bz:146734547": 1797530597699,
+  "bz:146734546": 1797530597699,
+  "bz:146734545": 1797530597699,
+  "bz:146734544": 1797530597699,
+  "bz:146734543": 1797530597699,
+  "bz:146734542": 1797530597699
  },
  "recent": {
   "CFFI": [
@@ -9056,6 +9090,12 @@
     "headline": "American Airlines Increases Frequent Flyer Status Requirements",
     "url": "https://www.marketscreener.com/news/american-airlines-raises-frequent-flyer-status-requirements-ce7850dcd88eff2d",
     "t": "2026-12-16T19:02:56Z"
+   },
+   {
+    "source": "pub:avanza.se",
+    "headline": "Grangex Executes Definitive Restructuring Agreements with Anglo American",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_d3eb7e41-7aa2-4d36-b5b8-5f8f44f027e0",
+    "t": "2026-12-17T18:02:25Z"
    }
   ],
   "BA": [
@@ -10976,6 +11016,12 @@
     "headline": "Man Group PLC Discloses Interest in Vesuvius plc",
     "url": "https://pluang.com/en/news-feed/man-group-ungkap-penjualan-saham-vesuvius-dalam-tawaran-akuisisi",
     "t": "2026-12-16T18:02:02Z"
+   },
+   {
+    "source": "globenewswire",
+    "headline": "Man Group plc Form 8.3 Disclosure regarding RHI Magnesita N.V.",
+    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423411/0/en/man-group-plc-form-8-3-rhi-magnesita-n-v.html",
+    "t": "2026-12-17T18:01:47Z"
    }
   ],
   "PSO": [
@@ -10984,6 +11030,12 @@
     "headline": "Pearson Hosts Roundtable on AI in Education",
     "url": "https://natlawreview.com/press-releases/qadt-aljamat-alkhlyjyt-yhddwn-5-awlwyat-ltahyl-alkhryjyn-lsr-aldhka-alastnay",
     "t": "2026-12-16T18:01:58Z"
+   },
+   {
+    "source": "pub:mlq.ai",
+    "headline": "Pearson Ventures Participates in $35 Million Series B Funding for Kira",
+    "url": "https://mlq.ai/news/andrew-ng-chaired-kira-raises-35m-series-b-for-its-ai-school-platform/",
+    "t": "2026-12-17T18:01:51Z"
    }
   ],
   "INF": [
@@ -10992,6 +11044,12 @@
     "headline": "Technomic, an Informa Company, Launches Ignite AI MCP",
     "url": "https://www.einpresswire.com/article/962532433/technomic-launches-ignite-ai-mcp-to-bring-foodservice-data-into-the-ai-tools-teams-already-use",
     "t": "2026-12-16T18:01:55Z"
+   },
+   {
+    "source": "pub:einpresswire.com",
+    "headline": "Technomic Inc. Announces Leadership Transition",
+    "url": "https://www.einpresswire.com/article/962540960/technomic-marks-joe-pawlak-s-retirement-and-names-david-henkes-managing-principal",
+    "t": "2026-12-17T18:01:30Z"
    }
   ],
   "KRX": [
@@ -15037,11 +15095,75 @@
     "url": "https://www.globenewswire.com/news-release/2026/12/17/3423949/0/en/townsquare-and-eagle-communications-partner-to-bring-digital-advertising-solutions-to-rural-communities.html",
     "t": "2026-12-17T17:30:00.000Z"
    }
+  ],
+  "WTW": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Jefferies & Co. Adjusts Willis Towers Watson Price Target to $436",
+    "url": "https://www.marketscreener.com/news/jefferies-co-adjusts-willis-towers-watson-price-target-to-436-from-401-ce7850ddd88df126",
+    "t": "2026-12-17T18:02:16Z"
+   }
+  ],
+  "CFR": [
+   {
+    "source": "pub:milanofinanza.it",
+    "headline": "Richemont High-End Segment Shows Growth in November Swiss Watch Export Data",
+    "url": "https://www.milanofinanza.it/fashion/gli-stati-uniti-trainano-l-export-dell-orologeria-svizzera-16-202612171146549730",
+    "t": "2026-12-17T18:02:02Z"
+   }
+  ],
+  "ITH": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "Ithaca Energy Announces Share Issuance for Employee Benefit Trust",
+    "url": "https://www.investegate.co.uk/announcement/rns/ithaca-energy--ith/issue-of-shares-to-ebt-and-total-voting-rights/9931662",
+    "t": "2026-12-17T18:01:54Z"
+   }
+  ],
+  "RMV": [
+   {
+    "source": "pub:finanznachrichten.de",
+    "headline": "Rightmove plc Receives Notification of Major Holdings",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70416981-rightmove-plc-holding-s-in-company-008.htm",
+    "t": "2026-12-17T18:01:47Z"
+   }
+  ],
+  "MAB": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "Mitchells & Butlers Files 2026 Annual Report and Notice of 2027 AGM",
+    "url": "https://www.investegate.co.uk/announcement/rns/mitchells-butlers--mab/annual-report-2026/9931647",
+    "t": "2026-12-17T18:01:41Z"
+   }
+  ],
+  "VOD": [
+   {
+    "source": "pub:euro2day.gr",
+    "headline": "Vodafone Greece Outlines 2027 Strategic Investment Plans",
+    "url": "https://www.euro2day.gr/news/enterprises/article/2385328/vodafone-exagora-sto-ict-oloklhronetai-to-due-dili.html",
+    "t": "2026-12-17T18:01:37Z"
+   }
+  ],
+  "SNY": [
+   {
+    "source": "globenewswire",
+    "headline": "EUROAPI and Sanofi Sign Six-Year API Supply Agreement",
+    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423909/0/en/euroapi-signs-a-six-year-agreement-with-sanofi-for-the-supply-of-apis-sanofi-and-epic-bpifrance-extend-their-shareholding-lock-up-commitments.html",
+    "t": "2026-12-17T18:01:35Z"
+   }
+  ],
+  "ROP": [
+   {
+    "source": "pub:markets.businessinsider.com",
+    "headline": "AbbVie Joins Bio-Hermes-002 Alzheimer's Study Alongside Roche",
+    "url": "https://markets.businessinsider.com/news-release/2026/12/17/3423573/0/en/global-alzheimer-s-platform-foundation-welcomes-abbvie-to-bio-hermes-002-expanding-biomarker-study-partnership-o88fsc",
+    "t": "2026-12-17T18:01:22Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1307,
-  "news_since": "2026-12-17T17:59:04.929Z"
+  "news_since": "2026-12-17T18:03:24.095Z"
  },
  "days": {
   "2026-12-16": {
@@ -15066,13 +15188,13 @@
    "notes": []
   },
   "2026-12-17": {
-   "news_read": 477,
-   "screened": 316,
+   "news_read": 489,
+   "screened": 328,
    "entered": 8,
    "exited": 3,
    "skipped": {
-    "news link may not open for readers": 101,
-    "no clear catalyst": 171,
+    "news link may not open for readers": 102,
+    "no clear catalyst": 182,
     "conviction too low": 14,
     "negative news (long-only pilot)": 6,
     "not a company event": 26,
@@ -15094,11 +15216,11 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 157,
-   "llm_calls": 19,
-   "input_tokens": 33771,
-   "output_tokens": 22129,
-   "llm_usd": 0.108315,
+   "runs": 158,
+   "llm_calls": 20,
+   "input_tokens": 35244,
+   "output_tokens": 22889,
+   "llm_usd": 0.11227,
    "infra_usd": 0
   }
  },
@@ -15128,131 +15250,131 @@
   }
  ],
  "account": {
-  "equity": 100558.5,
+  "equity": 100584.11,
   "cash": 46501.44,
-  "positions_value": 54057.06,
+  "positions_value": 54082.67,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-17T17:59:05.040Z"
+  "updated_at": "2026-12-17T18:03:24.302Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 329.26,
-   "value": 4938.9,
-   "pnl": 71.1,
-   "pnl_pct": 1.46,
+   "price": 329.565,
+   "value": 4943.475,
+   "pnl": 75.675,
+   "pnl_pct": 1.56,
    "pct_of_portfolio": 4.91
   },
   {
    "symbol": "ALL",
    "qty": 17,
    "avg_entry": 246.23,
-   "price": 252.19,
-   "value": 4287.23,
-   "pnl": 101.32,
-   "pnl_pct": 2.42,
+   "price": 252.25,
+   "value": 4288.25,
+   "pnl": 102.34,
+   "pnl_pct": 2.44,
    "pct_of_portfolio": 4.26
   },
   {
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 444.9,
-   "value": 4004.1,
-   "pnl": 72.63,
-   "pnl_pct": 1.85,
-   "pct_of_portfolio": 3.98
+   "price": 445.72,
+   "value": 4011.48,
+   "pnl": 80.01,
+   "pnl_pct": 2.04,
+   "pct_of_portfolio": 3.99
   },
   {
    "symbol": "BA",
    "qty": 34,
    "avg_entry": 152.52,
-   "price": 152.4,
-   "value": 5181.6,
-   "pnl": -4.08,
-   "pnl_pct": -0.08,
-   "pct_of_portfolio": 5.15
+   "price": 152.69,
+   "value": 5191.46,
+   "pnl": 5.78,
+   "pnl_pct": 0.11,
+   "pct_of_portfolio": 5.16
   },
   {
    "symbol": "CRTO",
    "qty": 213,
    "avg_entry": 26.4,
-   "price": 26.5,
-   "value": 5644.5,
-   "pnl": 21.3,
-   "pnl_pct": 0.38,
+   "price": 26.505,
+   "value": 5645.565,
+   "pnl": 22.365,
+   "pnl_pct": 0.4,
    "pct_of_portfolio": 5.61
   },
   {
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 270.68,
-   "value": 3789.52,
-   "pnl": 12.32,
-   "pnl_pct": 0.33,
+   "price": 270.76,
+   "value": 3790.64,
+   "pnl": 13.44,
+   "pnl_pct": 0.36,
    "pct_of_portfolio": 3.77
   },
   {
    "symbol": "FLG",
    "qty": 463,
    "avg_entry": 9.21,
-   "price": 9.475,
-   "value": 4386.925,
-   "pnl": 122.695,
-   "pnl_pct": 2.88,
-   "pct_of_portfolio": 4.36
+   "price": 9.445,
+   "value": 4373.035,
+   "pnl": 108.805,
+   "pnl_pct": 2.55,
+   "pct_of_portfolio": 4.35
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 76.72,
-   "value": 4449.76,
-   "pnl": 0,
-   "pnl_pct": 0,
+   "price": 76.74,
+   "value": 4450.92,
+   "pnl": 1.16,
+   "pnl_pct": 0.03,
    "pct_of_portfolio": 4.43
   },
   {
    "symbol": "GILD",
    "qty": 28,
    "avg_entry": 155.54,
-   "price": 154.23,
-   "value": 4318.44,
-   "pnl": -36.68,
-   "pnl_pct": -0.84,
-   "pct_of_portfolio": 4.29
+   "price": 154.43,
+   "value": 4324.04,
+   "pnl": -31.08,
+   "pnl_pct": -0.71,
+   "pct_of_portfolio": 4.3
   },
   {
    "symbol": "HAL",
    "qty": 152,
    "avg_entry": 28.311053,
-   "price": 28.59,
-   "value": 4345.68,
-   "pnl": 42.399944,
-   "pnl_pct": 0.99,
+   "price": 28.565,
+   "value": 4341.88,
+   "pnl": 38.599944,
+   "pnl_pct": 0.9,
    "pct_of_portfolio": 4.32
   },
   {
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 837.85,
-   "value": 4189.25,
-   "pnl": 44.55,
-   "pnl_pct": 1.08,
+   "price": 838.535,
+   "value": 4192.675,
+   "pnl": 47.975,
+   "pnl_pct": 1.16,
    "pct_of_portfolio": 4.17
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 33.49,
-   "value": 4521.15,
-   "pnl": -25.65,
-   "pnl_pct": -0.56,
+   "price": 33.55,
+   "value": 4529.25,
+   "pnl": -17.55,
+   "pnl_pct": -0.39,
    "pct_of_portfolio": 4.5
   }
  ],
@@ -15260,7 +15382,7 @@
   "is_open": true,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-17T16:00:00-05:00",
-  "checked_at": "2026-12-17T17:59:05.040Z"
+  "checked_at": "2026-12-17T18:03:24.302Z"
  },
  "calendar": [
   "2026-12-02",
@@ -15305,33 +15427,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T17:59:04.258Z"
+   "checked_at": "2026-12-17T18:03:07.908Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T17:59:04.260Z"
+   "checked_at": "2026-12-17T18:03:08.026Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T17:59:04.443Z"
+   "checked_at": "2026-12-17T18:03:08.017Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-17T17:59:04.432Z"
+   "count": 12,
+   "checked_at": "2026-12-17T18:03:08.083Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T17:59:04.604Z"
+   "checked_at": "2026-12-17T18:03:17.699Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 334,
-  "last_tick": "2026-12-17T17:59:03.232Z",
+  "ticks": 335,
+  "last_tick": "2026-12-17T18:03:06.846Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -15340,7 +15462,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-17T17:59:05.041Z",
+ "updated_at": "2026-12-17T18:03:24.303Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
