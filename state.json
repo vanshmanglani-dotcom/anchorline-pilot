@@ -1176,10 +1176,10 @@
    "entry_date": "2026-12-16",
    "cost": 4378.57,
    "qty_bought": 497,
-   "last_price": 9.05,
-   "unrealized": 119.28,
-   "unrealized_pct": 2.724,
-   "pct_of_portfolio": 4.49,
+   "last_price": 9.04,
+   "unrealized": 114.31,
+   "unrealized_pct": 2.611,
+   "pct_of_portfolio": 4.48,
    "sessions_held": 2
   },
   {
@@ -9677,7 +9677,7 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 52,
+   "runs": 53,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -9700,11 +9700,11 @@
   }
  ],
  "account": {
-  "equity": 100207.65,
+  "equity": 100202.68,
   "cash": 68200.17,
-  "positions_value": 32007.48,
+  "positions_value": 32002.51,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-17T09:57:39.346Z"
+  "updated_at": "2026-12-17T09:58:01.269Z"
  },
  "positions": [
   {
@@ -9761,11 +9761,11 @@
    "symbol": "QBTS",
    "qty": 497,
    "avg_entry": 8.81,
-   "price": 9.05,
-   "value": 4497.85,
-   "pnl": 119.28,
-   "pnl_pct": 2.72,
-   "pct_of_portfolio": 4.49
+   "price": 9.04,
+   "value": 4492.88,
+   "pnl": 114.31,
+   "pnl_pct": 2.61,
+   "pct_of_portfolio": 4.48
   },
   {
    "symbol": "UBER",
@@ -9782,7 +9782,7 @@
   "is_open": false,
   "next_open": "2026-12-17T09:30:00-05:00",
   "next_close": "2026-12-17T16:00:00-05:00",
-  "checked_at": "2026-12-17T09:57:39.346Z"
+  "checked_at": "2026-12-17T09:58:01.269Z"
  },
  "calendar": [
   "2026-12-02",
@@ -9841,8 +9841,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 229,
-  "last_tick": "2026-12-17T09:57:38.332Z",
+  "ticks": 230,
+  "last_tick": "2026-12-17T09:57:59.889Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -9851,7 +9851,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-17T09:57:39.347Z",
+ "updated_at": "2026-12-17T09:58:01.271Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
