@@ -124,13 +124,23 @@
    "label": "PR Newswire company press releases",
    "kind": "press_release",
    "initial_trust": 0.5,
-   "trust": 0.5,
-   "trades": 0,
-   "wins": 0,
+   "trust": 0.617,
+   "trades": 1,
+   "wins": 1,
    "losses": 0,
-   "pnl": 0,
+   "pnl": 180.56,
    "muted": false,
-   "history": []
+   "history": [
+    {
+     "t": "2026-12-17T14:53:39.312Z",
+     "trade_id": "tr_mxqi62lf7nsm",
+     "symbol": "UBER",
+     "pnl_pct": 4.261,
+     "before": 0.5,
+     "after": 0.617,
+     "role": "lead"
+    }
+   ]
   },
   "sec_edgar_8k": {
    "label": "SEC EDGAR 8-K filings",
@@ -1122,9 +1132,9 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 326.9253,
-   "unrealized": 36.08,
-   "unrealized_pct": 0.741,
+   "last_price": 326.8,
+   "unrealized": 34.2,
+   "unrealized_pct": 0.703,
    "pct_of_portfolio": 4.88,
    "sessions_held": 2
   },
@@ -1166,10 +1176,10 @@
    "entry_date": "2026-12-16",
    "cost": 4355.12,
    "qty_bought": 28,
-   "last_price": 154.43,
-   "unrealized": -31.08,
-   "unrealized_pct": -0.714,
-   "pct_of_portfolio": 4.3,
+   "last_price": 153.875,
+   "unrealized": -46.62,
+   "unrealized_pct": -1.07,
+   "pct_of_portfolio": 4.29,
    "sessions_held": 2
   },
   {
@@ -1217,10 +1227,10 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 450.795,
-   "unrealized": 125.69,
-   "unrealized_pct": 3.197,
-   "pct_of_portfolio": 4.04,
+   "last_price": 446.15,
+   "unrealized": 83.88,
+   "unrealized_pct": 2.134,
+   "pct_of_portfolio": 4,
    "sessions_held": 2
   },
   {
@@ -1268,10 +1278,10 @@
    "entry_date": "2026-12-16",
    "cost": 5623.2,
    "qty_bought": 213,
-   "last_price": 26.585,
-   "unrealized": 39.41,
-   "unrealized_pct": 0.701,
-   "pct_of_portfolio": 5.63,
+   "last_price": 26.565,
+   "unrealized": 35.15,
+   "unrealized_pct": 0.625,
+   "pct_of_portfolio": 5.64,
    "sessions_held": 2
   },
   {
@@ -1379,16 +1389,16 @@
    "entry_date": "2026-12-16",
    "cost": 4264.23,
    "qty_bought": 463,
-   "last_price": 9.28,
-   "unrealized": 32.41,
-   "unrealized_pct": 0.76,
+   "last_price": 9.26,
+   "unrealized": 23.15,
+   "unrealized_pct": 0.543,
    "pct_of_portfolio": 4.27,
    "sessions_held": 2
   },
   {
    "id": "tr_mxqi62lf7nsm",
    "symbol": "UBER",
-   "status": "open",
+   "status": "closed",
    "news": {
     "id": "bz:145817403",
     "source": "prnewswire",
@@ -1423,11 +1433,21 @@
    "entry_date": "2026-12-16",
    "cost": 4237.24,
    "qty_bought": 74,
-   "last_price": 59.53,
-   "unrealized": 167.98,
-   "unrealized_pct": 3.964,
-   "pct_of_portfolio": 4.38,
-   "sessions_held": 2
+   "last_price": 59.71,
+   "unrealized": 181.3,
+   "unrealized_pct": 4.279,
+   "pct_of_portfolio": 4.4,
+   "sessions_held": 2,
+   "exit_order_id": "b126c442-f421-4199-89c7-91dd5dd8b5fb",
+   "exit_submitted_at": "2026-12-17T14:53:37.294Z",
+   "exit_reason": "take-profit",
+   "exit_detail": "Up 4.28%, past the 4% target, so the gain was banked.",
+   "exit_price": 59.7,
+   "exit_time": "2026-12-17T14:53:37.85888726Z",
+   "pnl": 180.56,
+   "pnl_pct": 4.261,
+   "held_sessions": 2,
+   "learned": true
   },
   {
    "id": "tr_mxrnxhfee5xm",
@@ -1474,10 +1494,10 @@
    "entry_date": "2026-12-17",
    "cost": 4899.21,
    "qty_bought": 455,
-   "last_price": 10.785,
-   "unrealized": 7.96,
-   "unrealized_pct": 0.163,
-   "pct_of_portfolio": 4.88,
+   "last_price": 10.585,
+   "unrealized": -83.04,
+   "unrealized_pct": -1.695,
+   "pct_of_portfolio": 4.8,
    "sessions_held": 1
   },
   {
@@ -1518,10 +1538,10 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 33.81,
-   "unrealized": 17.55,
-   "unrealized_pct": 0.386,
-   "pct_of_portfolio": 4.54,
+   "last_price": 33.98,
+   "unrealized": 40.5,
+   "unrealized_pct": 0.891,
+   "pct_of_portfolio": 4.57,
    "sessions_held": 1
   },
   {
@@ -1569,10 +1589,10 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 76.82,
-   "unrealized": 5.8,
-   "unrealized_pct": 0.13,
-   "pct_of_portfolio": 4.43,
+   "last_price": 76.76,
+   "unrealized": 2.32,
+   "unrealized_pct": 0.052,
+   "pct_of_portfolio": 4.44,
    "sessions_held": 1
   },
   {
@@ -1620,10 +1640,10 @@
    "entry_date": "2026-12-17",
    "cost": 4185.91,
    "qty_bought": 17,
-   "last_price": 247.555,
-   "unrealized": 22.53,
-   "unrealized_pct": 0.538,
-   "pct_of_portfolio": 4.19,
+   "last_price": 246.94,
+   "unrealized": 12.07,
+   "unrealized_pct": 0.288,
+   "pct_of_portfolio": 4.18,
    "sessions_held": 1
   },
   {
@@ -1664,10 +1684,10 @@
    "entry_date": "2026-12-17",
    "cost": 4303.29,
    "qty_bought": 152,
-   "last_price": 28.415,
-   "unrealized": 15.79,
-   "unrealized_pct": 0.367,
-   "pct_of_portfolio": 4.3,
+   "last_price": 28.32,
+   "unrealized": 1.35,
+   "unrealized_pct": 0.031,
+   "pct_of_portfolio": 4.29,
    "sessions_held": 1
   },
   {
@@ -1715,9 +1735,9 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 268.81,
-   "unrealized": -13.86,
-   "unrealized_pct": -0.367,
+   "last_price": 267.88,
+   "unrealized": -26.88,
+   "unrealized_pct": -0.712,
    "pct_of_portfolio": 3.74,
    "sessions_held": 1
   }
@@ -6783,7 +6803,8 @@
   "prnewswire:https://www.prnewswire.com/news-releases/intc-shareholder-action-reminder-faruqi--faruqi-llp-reminds-intel-nasdaq-intc-investors-of-securities-class-action-lawsuit-deadline-on-january-12-2027-302969610.html": 1797518454480,
   "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-138146": 1797518727792,
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423672/0/en/claritev-names-healthcare-benefits-veteran-dallas-scrip-chief-operating-officer.html": 1797518727792,
-  "prnewswire:https://www.prnewswire.com/news-releases/ptlo-shareholder-action-reminder-faruqi--faruqi-llp-reminds-portillos-nasdaq-ptlo-investors-of-securities-class-action-lawsuit-deadline-on-january-11-2027-302969979.html": 1797518974094
+  "prnewswire:https://www.prnewswire.com/news-releases/ptlo-shareholder-action-reminder-faruqi--faruqi-llp-reminds-portillos-nasdaq-ptlo-investors-of-securities-class-action-lawsuit-deadline-on-january-11-2027-302969979.html": 1797518974094,
+  "prnewswire:https://www.prnewswire.com/news-releases/gof-shareholder-action-reminder-faruqi--faruqi-llp-reminds-guggenheim-strategic-opportunities-fund-nyse-gof-investors-of-securities-class-action-lawsuit-deadline-on-january-25-2027-302970276.html": 1797519217275
  },
  "recent": {
   "CFFI": [
@@ -12815,11 +12836,19 @@
     "url": "https://www.prnewswire.com/news-releases/ptlo-shareholder-action-reminder-faruqi--faruqi-llp-reminds-portillos-nasdaq-ptlo-investors-of-securities-class-action-lawsuit-deadline-on-january-11-2027-302969979.html",
     "t": "2026-12-17T14:49:00.000Z"
    }
+  ],
+  "GOF": [
+   {
+    "source": "prnewswire",
+    "headline": "GOF SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Guggenheim Strategic Opportunities Fund (NYSE: GOF) Investors of Securities Class Action Lawsuit Deadline on January 25, 2027",
+    "url": "https://www.prnewswire.com/news-releases/gof-shareholder-action-reminder-faruqi--faruqi-llp-reminds-guggenheim-strategic-opportunities-fund-nyse-gof-investors-of-securities-class-action-lawsuit-deadline-on-january-25-2027-302970276.html",
+    "t": "2026-12-17T14:50:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1304,
-  "news_since": "2026-12-17T14:49:34.113Z"
+  "news_since": "2026-12-17T14:53:39.341Z"
  },
  "days": {
   "2026-12-16": {
@@ -12844,16 +12873,16 @@
    "notes": []
   },
   "2026-12-17": {
-   "news_read": 254,
+   "news_read": 255,
    "screened": 151,
    "entered": 6,
-   "exited": 1,
+   "exited": 2,
    "skipped": {
     "news link may not open for readers": 77,
     "no clear catalyst": 56,
     "conviction too low": 6,
     "negative news (long-only pilot)": 2,
-    "not a company event": 4,
+    "not a company event": 5,
     "spread too wide": 2,
     "price outside range": 1,
     "too thinly traded": 1
@@ -12871,7 +12900,7 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 105,
+   "runs": 106,
    "llm_calls": 5,
    "input_tokens": 13031,
    "output_tokens": 8747,
@@ -12905,139 +12934,129 @@
   }
  ],
  "account": {
-  "equity": 100517.65,
-  "cash": 46650.17,
-  "positions_value": 53867.48,
+  "equity": 100348.04,
+  "cash": 51067.97,
+  "positions_value": 49280.07,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-17T14:49:34.130Z"
+  "updated_at": "2026-12-17T14:53:39.364Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 326.9253,
-   "value": 4903.8795,
-   "pnl": 36.0795,
-   "pnl_pct": 0.74,
+   "price": 326.8,
+   "value": 4902,
+   "pnl": 34.2,
+   "pnl_pct": 0.7,
    "pct_of_portfolio": 4.88
   },
   {
    "symbol": "ALL",
    "qty": 17,
    "avg_entry": 246.23,
-   "price": 247.555,
-   "value": 4208.435,
-   "pnl": 22.525,
-   "pnl_pct": 0.54,
-   "pct_of_portfolio": 4.19
+   "price": 246.94,
+   "value": 4197.98,
+   "pnl": 12.07,
+   "pnl_pct": 0.29,
+   "pct_of_portfolio": 4.18
   },
   {
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 450.795,
-   "value": 4057.155,
-   "pnl": 125.685,
-   "pnl_pct": 3.2,
-   "pct_of_portfolio": 4.04
+   "price": 446.15,
+   "value": 4015.35,
+   "pnl": 83.88,
+   "pnl_pct": 2.13,
+   "pct_of_portfolio": 4
   },
   {
    "symbol": "CRTO",
    "qty": 213,
    "avg_entry": 26.4,
-   "price": 26.585,
-   "value": 5662.605,
-   "pnl": 39.405,
-   "pnl_pct": 0.7,
-   "pct_of_portfolio": 5.63
+   "price": 26.565,
+   "value": 5658.345,
+   "pnl": 35.145,
+   "pnl_pct": 0.63,
+   "pct_of_portfolio": 5.64
   },
   {
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 268.81,
-   "value": 3763.34,
-   "pnl": -13.86,
-   "pnl_pct": -0.37,
+   "price": 267.88,
+   "value": 3750.32,
+   "pnl": -26.88,
+   "pnl_pct": -0.71,
    "pct_of_portfolio": 3.74
   },
   {
    "symbol": "FLG",
    "qty": 463,
    "avg_entry": 9.21,
-   "price": 9.28,
-   "value": 4296.64,
-   "pnl": 32.41,
-   "pnl_pct": 0.76,
+   "price": 9.26,
+   "value": 4287.38,
+   "pnl": 23.15,
+   "pnl_pct": 0.54,
    "pct_of_portfolio": 4.27
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 76.82,
-   "value": 4455.56,
-   "pnl": 5.8,
-   "pnl_pct": 0.13,
-   "pct_of_portfolio": 4.43
+   "price": 76.76,
+   "value": 4452.08,
+   "pnl": 2.32,
+   "pnl_pct": 0.05,
+   "pct_of_portfolio": 4.44
   },
   {
    "symbol": "GILD",
    "qty": 28,
    "avg_entry": 155.54,
-   "price": 154.43,
-   "value": 4324.04,
-   "pnl": -31.08,
-   "pnl_pct": -0.71,
-   "pct_of_portfolio": 4.3
+   "price": 153.875,
+   "value": 4308.5,
+   "pnl": -46.62,
+   "pnl_pct": -1.07,
+   "pct_of_portfolio": 4.29
   },
   {
    "symbol": "HAL",
    "qty": 152,
    "avg_entry": 28.311053,
-   "price": 28.415,
-   "value": 4319.08,
-   "pnl": 15.799944,
-   "pnl_pct": 0.37,
-   "pct_of_portfolio": 4.3
+   "price": 28.32,
+   "value": 4304.64,
+   "pnl": 1.359944,
+   "pnl_pct": 0.03,
+   "pct_of_portfolio": 4.29
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 33.81,
-   "value": 4564.35,
-   "pnl": 17.55,
-   "pnl_pct": 0.39,
-   "pct_of_portfolio": 4.54
-  },
-  {
-   "symbol": "UBER",
-   "qty": 74,
-   "avg_entry": 57.26,
-   "price": 59.53,
-   "value": 4405.22,
-   "pnl": 167.98,
-   "pnl_pct": 3.96,
-   "pct_of_portfolio": 4.38
+   "price": 33.98,
+   "value": 4587.3,
+   "pnl": 40.5,
+   "pnl_pct": 0.89,
+   "pct_of_portfolio": 4.57
   },
   {
    "symbol": "WULF",
    "qty": 455,
    "avg_entry": 10.767495,
-   "price": 10.785,
-   "value": 4907.175,
-   "pnl": 7.964775,
-   "pnl_pct": 0.16,
-   "pct_of_portfolio": 4.88
+   "price": 10.585,
+   "value": 4816.175,
+   "pnl": -83.035225,
+   "pnl_pct": -1.69,
+   "pct_of_portfolio": 4.8
   }
  ],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-17T16:00:00-05:00",
-  "checked_at": "2026-12-17T14:49:34.130Z"
+  "checked_at": "2026-12-17T14:53:39.364Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13070,34 +13089,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-17T14:49:33.794Z"
+   "count": 2,
+   "checked_at": "2026-12-17T14:53:37.013Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T14:49:33.823Z"
+   "checked_at": "2026-12-17T14:53:37.053Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T14:49:33.779Z"
+   "checked_at": "2026-12-17T14:53:37.035Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T14:49:34.094Z"
+   "checked_at": "2026-12-17T14:53:37.007Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-17T14:49:33.891Z"
+   "count": 0,
+   "checked_at": "2026-12-17T14:53:37.275Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 282,
-  "last_tick": "2026-12-17T14:49:32.130Z",
+  "ticks": 283,
+  "last_tick": "2026-12-17T14:53:35.750Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -13106,7 +13125,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-17T14:49:34.132Z",
+ "updated_at": "2026-12-17T14:53:39.367Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
