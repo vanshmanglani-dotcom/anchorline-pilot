@@ -1132,9 +1132,9 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 327.06,
-   "unrealized": 38.1,
-   "unrealized_pct": 0.783,
+   "last_price": 327.02,
+   "unrealized": 37.5,
+   "unrealized_pct": 0.77,
    "pct_of_portfolio": 4.89,
    "sessions_held": 2
   },
@@ -1227,10 +1227,10 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 436.92,
-   "unrealized": 0.81,
-   "unrealized_pct": 0.021,
-   "pct_of_portfolio": 3.92,
+   "last_price": 438.095,
+   "unrealized": 11.39,
+   "unrealized_pct": 0.29,
+   "pct_of_portfolio": 3.93,
    "sessions_held": 2
   },
   {
@@ -1278,9 +1278,9 @@
    "entry_date": "2026-12-16",
    "cost": 5623.2,
    "qty_bought": 213,
-   "last_price": 26.58,
-   "unrealized": 38.34,
-   "unrealized_pct": 0.682,
+   "last_price": 26.5668,
+   "unrealized": 35.53,
+   "unrealized_pct": 0.632,
    "pct_of_portfolio": 5.64,
    "sessions_held": 2
   },
@@ -1389,9 +1389,9 @@
    "entry_date": "2026-12-16",
    "cost": 4264.23,
    "qty_bought": 463,
-   "last_price": 9.235,
-   "unrealized": 11.57,
-   "unrealized_pct": 0.271,
+   "last_price": 9.23,
+   "unrealized": 9.26,
+   "unrealized_pct": 0.217,
    "pct_of_portfolio": 4.26,
    "sessions_held": 2
   },
@@ -1494,10 +1494,10 @@
    "entry_date": "2026-12-17",
    "cost": 4899.21,
    "qty_bought": 455,
-   "last_price": 10.63,
-   "unrealized": -62.56,
-   "unrealized_pct": -1.277,
-   "pct_of_portfolio": 4.82,
+   "last_price": 10.655,
+   "unrealized": -51.19,
+   "unrealized_pct": -1.045,
+   "pct_of_portfolio": 4.83,
    "sessions_held": 1
   },
   {
@@ -1538,10 +1538,10 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 33.93,
-   "unrealized": 33.75,
-   "unrealized_pct": 0.742,
-   "pct_of_portfolio": 4.57,
+   "last_price": 33.9,
+   "unrealized": 29.7,
+   "unrealized_pct": 0.653,
+   "pct_of_portfolio": 4.56,
    "sessions_held": 1
   },
   {
@@ -1589,9 +1589,9 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 76.76,
-   "unrealized": 2.32,
-   "unrealized_pct": 0.052,
+   "last_price": 76.8,
+   "unrealized": 4.64,
+   "unrealized_pct": 0.104,
    "pct_of_portfolio": 4.44,
    "sessions_held": 1
   },
@@ -1640,9 +1640,9 @@
    "entry_date": "2026-12-17",
    "cost": 4185.91,
    "qty_bought": 17,
-   "last_price": 247.895,
-   "unrealized": 28.31,
-   "unrealized_pct": 0.676,
+   "last_price": 248.15,
+   "unrealized": 32.64,
+   "unrealized_pct": 0.78,
    "pct_of_portfolio": 4.2,
    "sessions_held": 1
   },
@@ -1684,10 +1684,10 @@
    "entry_date": "2026-12-17",
    "cost": 4303.29,
    "qty_bought": 152,
-   "last_price": 28.29,
-   "unrealized": -3.21,
-   "unrealized_pct": -0.075,
-   "pct_of_portfolio": 4.29,
+   "last_price": 28.255,
+   "unrealized": -8.53,
+   "unrealized_pct": -0.198,
+   "pct_of_portfolio": 4.28,
    "sessions_held": 1
   },
   {
@@ -1735,10 +1735,10 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 268.11,
-   "unrealized": -23.66,
-   "unrealized_pct": -0.626,
-   "pct_of_portfolio": 3.74,
+   "last_price": 268.99,
+   "unrealized": -11.34,
+   "unrealized_pct": -0.3,
+   "pct_of_portfolio": 3.75,
    "sessions_held": 1
   }
  ],
@@ -5978,6 +5978,28 @@
    "action": "skip",
    "bucket": "no clear catalyst",
    "reason": "Routine COO transition and retirement is generally not a material market-moving catalyst over a 1-2 day trading horizon."
+  },
+  {
+   "t": "2026-12-17T15:05:54.658Z",
+   "symbol": "HSBC",
+   "headline": "HSBC Holdings plc Announces Share Repurchase and Cancellation",
+   "source": "pub:moomoo.com",
+   "url": "https://www.moomoo.com/ja/news/post/1007889826/hsbc-holdings-00005-hk-repurchased-980000-shares-on-december-16",
+   "published_at": "2026-12-17T15:01:42Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine daily execution update of an ongoing share repurchase program does not represent a new material catalyst."
+  },
+  {
+   "t": "2026-12-17T15:05:54.658Z",
+   "symbol": "PSEC",
+   "headline": "Prospect Capital Corporation Announces Pricing of $25 Million Institutional Offering of 8.95% Unsecured Notes due 2031",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423709/0/en/prospect-capital-corporation-announces-pricing-of-25-million-institutional-offering-of-8-95-unsecured-notes-due-2031.html",
+   "published_at": "2026-12-17T15:01:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A modest $25 million unsecured notes add-on offering is routine debt financing for a BDC and unlikely to move the stock significantly."
   }
  ],
  "seen": {
@@ -6815,7 +6837,14 @@
   "prnewswire:https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-the-boeing-company-of-class-action-lawsuit-and-upcoming-deadlines---ba-302970310.html": 1797519706113,
   "prnewswire:https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-kinross-gold-corporation-of-class-action-lawsuit-and-upcoming-deadlines--kgc-302970537.html": 1797519706113,
   "prnewswire:https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-mntn-inc-of-class-action-lawsuit-and-upcoming-deadlines--mntn-302970304.html": 1797519706113,
-  "prnewswire:https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-ford-motor-company---f-302970335.html": 1797519706113
+  "prnewswire:https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-ford-motor-company---f-302970335.html": 1797519706113,
+  "bz:146495023": 1797519952534,
+  "bz:146492506": 1797519952535,
+  "bz:146492505": 1797519952535,
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423709/0/en/prospect-capital-corporation-announces-pricing-of-25-million-institutional-offering-of-8-95-unsecured-notes-due-2031.html": 1797519952535,
+  "prnewswire:https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-tripcom-group-limited-of-class-action-lawsuit-and-upcoming-deadlines--tcom-302970301.html": 1797519952535,
+  "prnewswire:https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-lululemon-athletica-inc-and-certain-officers--lulu-302970509.html": 1797519952535,
+  "prnewswire:https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-srx-global-inc-fka-srx-health-solutions-inc-fund-and-certain-officers--srxh-302964349.html": 1797519952535
  },
  "recent": {
   "CFFI": [
@@ -8202,6 +8231,12 @@
     "headline": "Consumer Class Action Lawsuit Filed Against Lululemon USA Inc. Regarding Tariff Refunds",
     "url": "https://www.prnewswire.com/news-releases/mantese-honigman-pc-lululemon-received-227-8-million-back-in-tariff-refunds-its-shoppers-are-still-waiting-302968799.html",
     "t": "2026-12-16T14:32:05Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "Pomerantz Law Firm Announces the Filing of a Class Action Against lululemon athletica inc. and Certain Officers - LULU",
+    "url": "https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-lululemon-athletica-inc-and-certain-officers--lulu-302970509.html",
+    "t": "2026-12-17T15:00:00.000Z"
    }
   ],
   "AAL": [
@@ -9244,6 +9279,12 @@
     "headline": "HSBC Holdings plc Reports Recent Share Repurchase Activity",
     "url": "https://www.moomoo.com/news/post/1007762374/hsbc-holdings-00005-hk-repurchases-800000-shares-in-london",
     "t": "2026-12-16T16:31:40Z"
+   },
+   {
+    "source": "pub:moomoo.com",
+    "headline": "HSBC Holdings plc Announces Share Repurchase and Cancellation",
+    "url": "https://www.moomoo.com/ja/news/post/1007889826/hsbc-holdings-00005-hk-repurchased-980000-shares-on-december-16",
+    "t": "2026-12-17T15:01:42Z"
    }
   ],
   "IPS": [
@@ -11304,6 +11345,12 @@
     "headline": "SRXH Investors Have Opportunity to Lead SRX Global Inc. f/k/a SRx Health Solutions, Inc. Securities Lawsuit",
     "url": "https://www.prnewswire.com/news-releases/srxh-investors-have-opportunity-to-lead-srx-global-inc-fka-srx-health-solutions-inc-securities-lawsuit-302969666.html",
     "t": "2026-12-16T20:51:00.000Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "Pomerantz Law Firm Announces the Filing of a Class Action Against SRX Global Inc. f/k/a SRx Health Solutions, Inc. Fund and Certain Officers - SRXH",
+    "url": "https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-srx-global-inc-fka-srx-health-solutions-inc-fund-and-certain-officers--srxh-302964349.html",
+    "t": "2026-12-17T15:00:00.000Z"
    }
   ],
   "XYL": [
@@ -12939,11 +12986,27 @@
     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-ford-motor-company---f-302970335.html",
     "t": "2026-12-17T15:00:00.000Z"
    }
+  ],
+  "PSEC": [
+   {
+    "source": "globenewswire",
+    "headline": "Prospect Capital Corporation Announces Pricing of $25 Million Institutional Offering of 8.95% Unsecured Notes due 2031",
+    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423709/0/en/prospect-capital-corporation-announces-pricing-of-25-million-institutional-offering-of-8-95-unsecured-notes-due-2031.html",
+    "t": "2026-12-17T15:01:00.000Z"
+   }
+  ],
+  "TCOM": [
+   {
+    "source": "prnewswire",
+    "headline": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Trip.com Group Limited of Class Action Lawsuit and Upcoming Deadlines - TCOM",
+    "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-tripcom-group-limited-of-class-action-lawsuit-and-upcoming-deadlines--tcom-302970301.html",
+    "t": "2026-12-17T15:00:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1304,
-  "news_since": "2026-12-17T15:01:46.192Z"
+  "news_since": "2026-12-17T15:05:54.736Z"
  },
  "days": {
   "2026-12-16": {
@@ -12968,16 +13031,16 @@
    "notes": []
   },
   "2026-12-17": {
-   "news_read": 266,
-   "screened": 151,
+   "news_read": 273,
+   "screened": 153,
    "entered": 6,
    "exited": 2,
    "skipped": {
     "news link may not open for readers": 77,
-    "no clear catalyst": 56,
+    "no clear catalyst": 58,
     "conviction too low": 6,
     "negative news (long-only pilot)": 2,
-    "not a company event": 16,
+    "not a company event": 19,
     "spread too wide": 2,
     "price outside range": 1,
     "too thinly traded": 1
@@ -12995,11 +13058,11 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 108,
-   "llm_calls": 5,
-   "input_tokens": 13031,
-   "output_tokens": 8747,
-   "llm_usd": 0.042575,
+   "runs": 109,
+   "llm_calls": 6,
+   "input_tokens": 13603,
+   "output_tokens": 8892,
+   "llm_usd": 0.043548,
    "infra_usd": 0
   }
  },
@@ -13029,81 +13092,81 @@
   }
  ],
  "account": {
-  "equity": 100302.69,
+  "equity": 100328.52,
   "cash": 51067.97,
-  "positions_value": 49234.72,
+  "positions_value": 49260.55,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-17T15:01:46.372Z"
+  "updated_at": "2026-12-17T15:05:54.801Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 327.06,
-   "value": 4905.9,
-   "pnl": 38.1,
-   "pnl_pct": 0.78,
+   "price": 327.02,
+   "value": 4905.3,
+   "pnl": 37.5,
+   "pnl_pct": 0.77,
    "pct_of_portfolio": 4.89
   },
   {
    "symbol": "ALL",
    "qty": 17,
    "avg_entry": 246.23,
-   "price": 247.895,
-   "value": 4214.215,
-   "pnl": 28.305,
-   "pnl_pct": 0.68,
+   "price": 248.15,
+   "value": 4218.55,
+   "pnl": 32.64,
+   "pnl_pct": 0.78,
    "pct_of_portfolio": 4.2
   },
   {
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 436.92,
-   "value": 3932.28,
-   "pnl": 0.81,
-   "pnl_pct": 0.02,
-   "pct_of_portfolio": 3.92
+   "price": 438.095,
+   "value": 3942.855,
+   "pnl": 11.385,
+   "pnl_pct": 0.29,
+   "pct_of_portfolio": 3.93
   },
   {
    "symbol": "CRTO",
    "qty": 213,
    "avg_entry": 26.4,
-   "price": 26.58,
-   "value": 5661.54,
-   "pnl": 38.34,
-   "pnl_pct": 0.68,
+   "price": 26.5668,
+   "value": 5658.7284,
+   "pnl": 35.5284,
+   "pnl_pct": 0.63,
    "pct_of_portfolio": 5.64
   },
   {
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 268.11,
-   "value": 3753.54,
-   "pnl": -23.66,
-   "pnl_pct": -0.63,
-   "pct_of_portfolio": 3.74
+   "price": 268.99,
+   "value": 3765.86,
+   "pnl": -11.34,
+   "pnl_pct": -0.3,
+   "pct_of_portfolio": 3.75
   },
   {
    "symbol": "FLG",
    "qty": 463,
    "avg_entry": 9.21,
-   "price": 9.235,
-   "value": 4275.805,
-   "pnl": 11.575,
-   "pnl_pct": 0.27,
+   "price": 9.23,
+   "value": 4273.49,
+   "pnl": 9.26,
+   "pnl_pct": 0.22,
    "pct_of_portfolio": 4.26
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 76.76,
-   "value": 4452.08,
-   "pnl": 2.32,
-   "pnl_pct": 0.05,
+   "price": 76.8,
+   "value": 4454.4,
+   "pnl": 4.64,
+   "pnl_pct": 0.1,
    "pct_of_portfolio": 4.44
   },
   {
@@ -13120,38 +13183,38 @@
    "symbol": "HAL",
    "qty": 152,
    "avg_entry": 28.311053,
-   "price": 28.29,
-   "value": 4300.08,
-   "pnl": -3.200056,
-   "pnl_pct": -0.07,
-   "pct_of_portfolio": 4.29
+   "price": 28.255,
+   "value": 4294.76,
+   "pnl": -8.520056,
+   "pnl_pct": -0.2,
+   "pct_of_portfolio": 4.28
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 33.93,
-   "value": 4580.55,
-   "pnl": 33.75,
-   "pnl_pct": 0.74,
-   "pct_of_portfolio": 4.57
+   "price": 33.9,
+   "value": 4576.5,
+   "pnl": 29.7,
+   "pnl_pct": 0.65,
+   "pct_of_portfolio": 4.56
   },
   {
    "symbol": "WULF",
    "qty": 455,
    "avg_entry": 10.767495,
-   "price": 10.63,
-   "value": 4836.65,
-   "pnl": -62.560225,
-   "pnl_pct": -1.28,
-   "pct_of_portfolio": 4.82
+   "price": 10.655,
+   "value": 4848.025,
+   "pnl": -51.185225,
+   "pnl_pct": -1.04,
+   "pct_of_portfolio": 4.83
   }
  ],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-17T16:00:00-05:00",
-  "checked_at": "2026-12-17T15:01:46.372Z"
+  "checked_at": "2026-12-17T15:05:54.801Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13184,34 +13247,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 10,
-   "checked_at": "2026-12-17T15:01:45.550Z"
+   "count": 4,
+   "checked_at": "2026-12-17T15:05:49.490Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T15:01:45.570Z"
+   "checked_at": "2026-12-17T15:05:49.524Z"
   },
   "globenewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-17T15:01:45.585Z"
+   "count": 1,
+   "checked_at": "2026-12-17T15:05:49.550Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-17T15:01:45.536Z"
+   "count": 3,
+   "checked_at": "2026-12-17T15:05:49.475Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T15:01:46.113Z"
+   "checked_at": "2026-12-17T15:05:52.534Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 285,
-  "last_tick": "2026-12-17T15:01:44.267Z",
+  "ticks": 286,
+  "last_tick": "2026-12-17T15:05:48.144Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -13220,7 +13283,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-17T15:01:46.374Z",
+ "updated_at": "2026-12-17T15:05:54.803Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
