@@ -2127,10 +2127,10 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 33.84,
-   "unrealized": 21.6,
-   "unrealized_pct": 0.475,
-   "pct_of_portfolio": 4.54,
+   "last_price": 34,
+   "unrealized": 43.2,
+   "unrealized_pct": 0.95,
+   "pct_of_portfolio": 4.56,
    "sessions_held": 1
   },
   {
@@ -2178,10 +2178,10 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 76.37,
-   "unrealized": -20.3,
-   "unrealized_pct": -0.456,
-   "pct_of_portfolio": 4.4,
+   "last_price": 76.54,
+   "unrealized": -10.44,
+   "unrealized_pct": -0.235,
+   "pct_of_portfolio": 4.41,
    "sessions_held": 1
   },
   {
@@ -2229,9 +2229,9 @@
    "entry_date": "2026-12-17",
    "cost": 4185.91,
    "qty_bought": 17,
-   "last_price": 251.915,
-   "unrealized": 96.65,
-   "unrealized_pct": 2.309,
+   "last_price": 252.15,
+   "unrealized": 100.64,
+   "unrealized_pct": 2.404,
    "pct_of_portfolio": 4.26,
    "sessions_held": 1
   },
@@ -2273,9 +2273,9 @@
    "entry_date": "2026-12-17",
    "cost": 4303.29,
    "qty_bought": 152,
-   "last_price": 28.53,
-   "unrealized": 33.27,
-   "unrealized_pct": 0.773,
+   "last_price": 28.525,
+   "unrealized": 32.51,
+   "unrealized_pct": 0.756,
    "pct_of_portfolio": 4.31,
    "sessions_held": 1
   },
@@ -2324,9 +2324,9 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 271.135,
-   "unrealized": 18.69,
-   "unrealized_pct": 0.495,
+   "last_price": 271.22,
+   "unrealized": 19.88,
+   "unrealized_pct": 0.526,
    "pct_of_portfolio": 3.77,
    "sessions_held": 1
   },
@@ -2375,10 +2375,10 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 152.085,
-   "unrealized": -14.79,
-   "unrealized_pct": -0.285,
-   "pct_of_portfolio": 5.14,
+   "last_price": 152.34,
+   "unrealized": -6.12,
+   "unrealized_pct": -0.118,
+   "pct_of_portfolio": 5.15,
    "sessions_held": 1
   },
   {
@@ -2426,10 +2426,10 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 841.12,
-   "unrealized": 60.9,
-   "unrealized_pct": 1.469,
-   "pct_of_portfolio": 4.18,
+   "last_price": 837.915,
+   "unrealized": 44.87,
+   "unrealized_pct": 1.083,
+   "pct_of_portfolio": 4.16,
    "sessions_held": 1
   }
  ],
@@ -8115,7 +8115,9 @@
   "prnewswire:https://www.prnewswire.com/news-releases/fervo-energy-company-nasdaq-frvo-securities-class-action-hagens-berman-alerts-frvo-ipo-investors-of-jan-19-2027-lead-plaintiff-deadline-following-q3-2026-losses-and-technology-disclosures-302971120.html": 1797540130025,
   "sec:urn:tag:sec.gov,2008:accession-number=0001140361-26-048556": 1797540144581,
   "prnewswire:https://www.prnewswire.com/news-releases/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-on-new-reporting-regarding-extended-payment-terms-amid-securities-class-action-and-regulatory-scrutiny-302971130.html": 1797540392911,
-  "prnewswire:https://www.prnewswire.com/news-releases/intel-intc-faces-expanded-class-period-in-pending-securities-lawsuit-302971122.html": 1797540392911
+  "prnewswire:https://www.prnewswire.com/news-releases/intel-intc-faces-expanded-class-period-in-pending-securities-lawsuit-302971122.html": 1797540392911,
+  "prnewswire:https://www.prnewswire.com/news-releases/nvda-deadline-nvda-investors-have-opportunity-to-lead-nvidia-corporation-securities-fraud-lawsuit-302971004.html": 1797540640990,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-501217": 1797540640990
  },
  "recent": {
   "CFFI": [
@@ -14062,6 +14064,12 @@
     "headline": "NVDA ALERT: Hagens Berman Updates NVIDIA Corporation (NASDAQ: NVDA) Investors on New Reporting Regarding Extended Payment Terms Amid Securities Class Action and Regulatory Scrutiny",
     "url": "https://www.prnewswire.com/news-releases/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-on-new-reporting-regarding-extended-payment-terms-amid-securities-class-action-and-regulatory-scrutiny-302971130.html",
     "t": "2026-12-17T20:43:00.000Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "NVDA Deadline: NVDA Investors Have Opportunity to Lead NVIDIA Corporation Securities Fraud Lawsuit",
+    "url": "https://www.prnewswire.com/news-releases/nvda-deadline-nvda-investors-have-opportunity-to-lead-nvidia-corporation-securities-fraud-lawsuit-302971004.html",
+    "t": "2026-12-17T20:48:00.000Z"
    }
   ],
   "CBOE": [
@@ -16130,6 +16138,12 @@
     "headline": "BCB Bancorp, Inc. Announces Appointment of Former U.S. Secretary of Commerce Wilbur L. Ross to Board of Directors and Further Board Changes",
     "url": "https://www.globenewswire.com/news-release/2026/12/17/3423994/34673/en/bcb-bancorp-inc-announces-appointment-of-former-u-s-secretary-of-commerce-wilbur-l-ross-to-board-of-directors-and-further-board-changes.html",
     "t": "2026-12-17T18:59:00.000Z"
+   },
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by BCB BANCORP INC: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1228454/000119312526501217/0001193125-26-501217-index.htm",
+    "t": "2026-12-17T20:46:38.000Z"
    }
   ],
   "IBAC": [
@@ -17027,7 +17041,7 @@
  },
  "cursors": {
   "mail_last_uid": 1308,
-  "news_since": "2026-12-17T20:46:34.472Z"
+  "news_since": "2026-12-17T20:50:41.129Z"
  },
  "days": {
   "2026-12-16": {
@@ -17052,7 +17066,7 @@
    "notes": []
   },
   "2026-12-17": {
-   "news_read": 685,
+   "news_read": 687,
    "screened": 505,
    "entered": 8,
    "exited": 8,
@@ -17061,7 +17075,7 @@
     "no clear catalyst": 291,
     "conviction too low": 24,
     "negative news (long-only pilot)": 13,
-    "not a company event": 33,
+    "not a company event": 34,
     "spread too wide": 4,
     "price outside range": 1,
     "too thinly traded": 2,
@@ -17081,7 +17095,7 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 203,
+   "runs": 204,
    "llm_calls": 34,
    "input_tokens": 54482,
    "output_tokens": 33054,
@@ -17115,89 +17129,89 @@
   }
  ],
  "account": {
-  "equity": 100627.53,
+  "equity": 100656.51,
   "cash": 69838.17,
-  "positions_value": 30789.36,
+  "positions_value": 30817.89,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-17T20:46:34.523Z"
+  "updated_at": "2026-12-17T20:50:41.222Z"
  },
  "positions": [
   {
    "symbol": "ALL",
    "qty": 17,
    "avg_entry": 246.23,
-   "price": 251.915,
-   "value": 4282.555,
-   "pnl": 96.645,
-   "pnl_pct": 2.31,
+   "price": 252.15,
+   "value": 4286.55,
+   "pnl": 100.64,
+   "pnl_pct": 2.4,
    "pct_of_portfolio": 4.26
   },
   {
    "symbol": "BA",
    "qty": 34,
    "avg_entry": 152.52,
-   "price": 152.085,
-   "value": 5170.89,
-   "pnl": -14.79,
-   "pnl_pct": -0.29,
-   "pct_of_portfolio": 5.14
+   "price": 152.34,
+   "value": 5179.56,
+   "pnl": -6.12,
+   "pnl_pct": -0.12,
+   "pct_of_portfolio": 5.15
   },
   {
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 271.135,
-   "value": 3795.89,
-   "pnl": 18.69,
-   "pnl_pct": 0.5,
+   "price": 271.22,
+   "value": 3797.08,
+   "pnl": 19.88,
+   "pnl_pct": 0.53,
    "pct_of_portfolio": 3.77
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 76.37,
-   "value": 4429.46,
-   "pnl": -20.3,
-   "pnl_pct": -0.46,
-   "pct_of_portfolio": 4.4
+   "price": 76.54,
+   "value": 4439.32,
+   "pnl": -10.44,
+   "pnl_pct": -0.23,
+   "pct_of_portfolio": 4.41
   },
   {
    "symbol": "HAL",
    "qty": 152,
    "avg_entry": 28.311053,
-   "price": 28.53,
-   "value": 4336.56,
-   "pnl": 33.279944,
-   "pnl_pct": 0.77,
+   "price": 28.525,
+   "value": 4335.8,
+   "pnl": 32.519944,
+   "pnl_pct": 0.76,
    "pct_of_portfolio": 4.31
   },
   {
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 841.12,
-   "value": 4205.6,
-   "pnl": 60.9,
-   "pnl_pct": 1.47,
-   "pct_of_portfolio": 4.18
+   "price": 837.915,
+   "value": 4189.575,
+   "pnl": 44.875,
+   "pnl_pct": 1.08,
+   "pct_of_portfolio": 4.16
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 33.84,
-   "value": 4568.4,
-   "pnl": 21.6,
-   "pnl_pct": 0.48,
-   "pct_of_portfolio": 4.54
+   "price": 34,
+   "value": 4590,
+   "pnl": 43.2,
+   "pnl_pct": 0.95,
+   "pct_of_portfolio": 4.56
   }
  ],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-17T16:00:00-05:00",
-  "checked_at": "2026-12-17T20:46:34.523Z"
+  "checked_at": "2026-12-17T20:50:41.222Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17246,34 +17260,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 2,
-   "checked_at": "2026-12-17T20:46:29.020Z"
+   "count": 1,
+   "checked_at": "2026-12-17T20:50:37.641Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T20:46:29.059Z"
+   "checked_at": "2026-12-17T20:50:37.716Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T20:46:29.114Z"
+   "checked_at": "2026-12-17T20:50:37.582Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T20:46:29.012Z"
+   "checked_at": "2026-12-17T20:50:37.676Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-17T20:46:32.911Z"
+   "checked_at": "2026-12-17T20:50:40.990Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 380,
-  "last_tick": "2026-12-17T20:46:27.668Z",
+  "ticks": 381,
+  "last_tick": "2026-12-17T20:50:36.123Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17282,7 +17296,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-17T20:46:34.526Z",
+ "updated_at": "2026-12-17T20:50:41.224Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
