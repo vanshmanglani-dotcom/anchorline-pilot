@@ -2273,10 +2273,10 @@
    "entry_date": "2026-12-17",
    "cost": 4303.29,
    "qty_bought": 152,
-   "last_price": 28.45,
-   "unrealized": 21.11,
-   "unrealized_pct": 0.491,
-   "pct_of_portfolio": 4.3,
+   "last_price": 28.69,
+   "unrealized": 57.59,
+   "unrealized_pct": 1.338,
+   "pct_of_portfolio": 4.34,
    "sessions_held": 1
   },
   {
@@ -2375,9 +2375,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 152.3005,
-   "unrealized": -7.46,
-   "unrealized_pct": -0.144,
+   "last_price": 152.25,
+   "unrealized": -9.18,
+   "unrealized_pct": -0.177,
    "pct_of_portfolio": 5.15,
    "sessions_held": 1
   },
@@ -2426,10 +2426,10 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 803.495,
-   "unrealized": -127.23,
-   "unrealized_pct": -3.07,
-   "pct_of_portfolio": 4,
+   "last_price": 800.22,
+   "unrealized": -143.6,
+   "unrealized_pct": -3.465,
+   "pct_of_portfolio": 3.98,
    "sessions_held": 1
   }
  ],
@@ -10403,14 +10403,6 @@
     "t": "2026-12-15T23:17:51.000Z"
    }
   ],
-  "PFSA": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Profusa, Inc.: 5.07 Submission of Matters to a Vote of Security Holders",
-    "url": "https://www.sec.gov/Archives/edgar/data/1859807/000121390026129813/0001213900-26-129813-index.htm",
-    "t": "2026-12-15T23:09:08.000Z"
-   }
-  ],
   "MTN": [
    {
     "source": "sec_edgar_8k",
@@ -16995,7 +16987,7 @@
   ]
  },
  "cursors": {
-  "mail_last_uid": 1311,
+  "mail_last_uid": 1312,
   "news_since": "2026-12-17T20:58:56.296Z"
  },
  "days": {
@@ -17051,7 +17043,7 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 229,
+   "runs": 230,
    "llm_calls": 35,
    "input_tokens": 54950,
    "output_tokens": 33137,
@@ -17085,11 +17077,11 @@
   }
  ],
  "account": {
-  "equity": 100475.74,
+  "equity": 100494.13,
   "cash": 69838.17,
-  "positions_value": 30637.57,
+  "positions_value": 30655.96,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-17T23:05:06.745Z"
+  "updated_at": "2026-12-17T23:12:13.093Z"
  },
  "positions": [
   {
@@ -17106,10 +17098,10 @@
    "symbol": "BA",
    "qty": 34,
    "avg_entry": 152.52,
-   "price": 152.3005,
-   "value": 5178.217,
-   "pnl": -7.463,
-   "pnl_pct": -0.14,
+   "price": 152.25,
+   "value": 5176.5,
+   "pnl": -9.18,
+   "pnl_pct": -0.18,
    "pct_of_portfolio": 5.15
   },
   {
@@ -17136,21 +17128,21 @@
    "symbol": "HAL",
    "qty": 152,
    "avg_entry": 28.311053,
-   "price": 28.45,
-   "value": 4324.4,
-   "pnl": 21.119944,
-   "pnl_pct": 0.49,
-   "pct_of_portfolio": 4.3
+   "price": 28.69,
+   "value": 4360.88,
+   "pnl": 57.599944,
+   "pnl_pct": 1.34,
+   "pct_of_portfolio": 4.34
   },
   {
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 803.495,
-   "value": 4017.475,
-   "pnl": -127.225,
-   "pnl_pct": -3.07,
-   "pct_of_portfolio": 4
+   "price": 800.22,
+   "value": 4001.1,
+   "pnl": -143.6,
+   "pnl_pct": -3.46,
+   "pct_of_portfolio": 3.98
   },
   {
    "symbol": "TDS",
@@ -17167,7 +17159,7 @@
   "is_open": false,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-17T23:05:06.745Z"
+  "checked_at": "2026-12-17T23:12:13.093Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17242,8 +17234,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 406,
-  "last_tick": "2026-12-17T23:05:05.029Z",
+  "ticks": 407,
+  "last_tick": "2026-12-17T23:12:12.018Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17252,7 +17244,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-17T23:05:06.747Z",
+ "updated_at": "2026-12-17T23:12:13.095Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
@@ -17372,6 +17364,6 @@
   }
  ],
  "email_counts": {
-  "ignored": 26
+  "ignored": 27
  }
 }
