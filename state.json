@@ -1584,9 +1584,9 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 328.74,
-   "unrealized": 63.3,
-   "unrealized_pct": 1.3,
+   "last_price": 328.65,
+   "unrealized": 61.95,
+   "unrealized_pct": 1.273,
    "pct_of_portfolio": 4.91,
    "sessions_held": 2
   },
@@ -1628,9 +1628,9 @@
    "entry_date": "2026-12-16",
    "cost": 4355.12,
    "qty_bought": 28,
-   "last_price": 153.585,
-   "unrealized": -54.74,
-   "unrealized_pct": -1.257,
+   "last_price": 153.47,
+   "unrealized": -57.96,
+   "unrealized_pct": -1.331,
    "pct_of_portfolio": 4.28,
    "sessions_held": 2
   },
@@ -1679,9 +1679,9 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 445.3,
-   "unrealized": 76.23,
-   "unrealized_pct": 1.939,
+   "last_price": 445.37,
+   "unrealized": 76.86,
+   "unrealized_pct": 1.955,
    "pct_of_portfolio": 3.99,
    "sessions_held": 2
   },
@@ -1730,9 +1730,9 @@
    "entry_date": "2026-12-16",
    "cost": 5623.2,
    "qty_bought": 213,
-   "last_price": 26.505,
-   "unrealized": 22.37,
-   "unrealized_pct": 0.398,
+   "last_price": 26.5,
+   "unrealized": 21.3,
+   "unrealized_pct": 0.379,
    "pct_of_portfolio": 5.62,
    "sessions_held": 2
   },
@@ -1841,10 +1841,10 @@
    "entry_date": "2026-12-16",
    "cost": 4264.23,
    "qty_bought": 463,
-   "last_price": 9.475,
-   "unrealized": 122.69,
-   "unrealized_pct": 2.877,
-   "pct_of_portfolio": 4.37,
+   "last_price": 9.465,
+   "unrealized": 118.06,
+   "unrealized_pct": 2.769,
+   "pct_of_portfolio": 4.36,
    "sessions_held": 2
   },
   {
@@ -2000,9 +2000,9 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 33.33,
-   "unrealized": -47.25,
-   "unrealized_pct": -1.039,
+   "last_price": 33.31,
+   "unrealized": -49.95,
+   "unrealized_pct": -1.099,
    "pct_of_portfolio": 4.48,
    "sessions_held": 1
   },
@@ -2051,9 +2051,9 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 76.47,
-   "unrealized": -14.5,
-   "unrealized_pct": -0.326,
+   "last_price": 76.44,
+   "unrealized": -16.24,
+   "unrealized_pct": -0.365,
    "pct_of_portfolio": 4.41,
    "sessions_held": 1
   },
@@ -2102,9 +2102,9 @@
    "entry_date": "2026-12-17",
    "cost": 4185.91,
    "qty_bought": 17,
-   "last_price": 252.4575,
-   "unrealized": 105.87,
-   "unrealized_pct": 2.529,
+   "last_price": 252.47,
+   "unrealized": 106.08,
+   "unrealized_pct": 2.534,
    "pct_of_portfolio": 4.27,
    "sessions_held": 1
   },
@@ -2146,9 +2146,9 @@
    "entry_date": "2026-12-17",
    "cost": 4303.29,
    "qty_bought": 152,
-   "last_price": 28.535,
-   "unrealized": 34.03,
-   "unrealized_pct": 0.791,
+   "last_price": 28.54,
+   "unrealized": 34.79,
+   "unrealized_pct": 0.809,
    "pct_of_portfolio": 4.32,
    "sessions_held": 1
   },
@@ -2197,9 +2197,9 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 270.21,
-   "unrealized": 5.74,
-   "unrealized_pct": 0.152,
+   "last_price": 270.17,
+   "unrealized": 5.18,
+   "unrealized_pct": 0.137,
    "pct_of_portfolio": 3.77,
    "sessions_held": 1
   },
@@ -2248,10 +2248,10 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 152.175,
-   "unrealized": -11.73,
-   "unrealized_pct": -0.226,
-   "pct_of_portfolio": 5.15,
+   "last_price": 151.965,
+   "unrealized": -18.87,
+   "unrealized_pct": -0.364,
+   "pct_of_portfolio": 5.14,
    "sessions_held": 1
   },
   {
@@ -2299,36 +2299,14 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 834.69,
-   "unrealized": 28.75,
-   "unrealized_pct": 0.694,
-   "pct_of_portfolio": 4.15,
+   "last_price": 835.41,
+   "unrealized": 32.35,
+   "unrealized_pct": 0.781,
+   "pct_of_portfolio": 4.16,
    "sessions_held": 1
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-16T19:07:43.678Z",
-   "symbol": "CWK",
-   "headline": "Cushman & Wakefield Appoints New Executive Vice Chairs for Capital Markets",
-   "source": "pub:businesswire.com",
-   "url": "https://www.businesswire.com/newsroom/industry/construction-property/commercial-real-estate",
-   "published_at": "2026-12-16T19:03:01Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine regional broker hiring does not trigger short-term price moves."
-  },
-  {
-   "t": "2026-12-16T19:07:43.678Z",
-   "symbol": "CUBI",
-   "headline": "Customers Bank Provides Venture Debt Facility to SuperDial",
-   "source": "globenewswire",
-   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422624/0/en/superdial-raises-38-5m-to-scale-its-ai-platform-for-healthcare-revenue-cycle-teams.html",
-   "published_at": "2026-12-16T19:03:01Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Providing venture debt is ordinary course banking activity."
-  },
   {
    "t": "2026-12-16T19:07:43.678Z",
    "symbol": "WSC",
@@ -6732,6 +6710,28 @@
    "action": "skip",
    "bucket": "daily or portfolio limit reached",
    "reason": "Limit reached (8 new positions a day, 14 open at once)."
+  },
+  {
+   "t": "2026-12-17T19:35:35.753Z",
+   "symbol": "YSWY",
+   "headline": "Yesway Opens New Allsup's Store in Lorenzo, Texas",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/yesway-opens-new-allsups-store-in-lorenzo-texas-302971177.html",
+   "published_at": "2026-12-17T19:31:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A single store opening is routine business operations and not material enough to move the stock."
+  },
+  {
+   "t": "2026-12-17T19:35:35.753Z",
+   "symbol": "MTN",
+   "headline": "Vail Resorts Board of Directors Issues Update on its 2026 Annual Shareholder Meeting Vote",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/vail-resorts-board-of-directors-issues-update-on-its-2026-annual-shareholder-meeting-vote-302971168.html",
+   "published_at": "2026-12-17T19:30:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Procedural updates regarding an annual shareholder meeting vote are generally routine corporate governance with limited short-term stock price impact."
   }
  ],
  "seen": {
@@ -7952,7 +7952,10 @@
   "bz:146821615": 1797534344316,
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423995/189/en/northrop-grumman-announces-date-for-fourth-quarter-and-full-year-2026-financial-results-and-webcast.html": 1797534344316,
   "bz:146828003": 1797534637695,
-  "sec:urn:tag:sec.gov,2008:accession-number=0000715072-26-000095": 1797534883695
+  "sec:urn:tag:sec.gov,2008:accession-number=0000715072-26-000095": 1797534883695,
+  "sec:urn:tag:sec.gov,2008:accession-number=0000812011-26-000186": 1797536133525,
+  "prnewswire:https://www.prnewswire.com/news-releases/yesway-opens-new-allsups-store-in-lorenzo-texas-302971177.html": 1797536133525,
+  "prnewswire:https://www.prnewswire.com/news-releases/vail-resorts-board-of-directors-issues-update-on-its-2026-annual-shareholder-meeting-vote-302971168.html": 1797536133525
  },
  "recent": {
   "CFFI": [
@@ -10265,6 +10268,18 @@
     "headline": "8-K filed by VAIL RESORTS INC: 5.07 Submission of Matters to a Vote of Security Holders; 9.01 Financial Statements and Exhibits",
     "url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000183/0000812011-26-000183-index.htm",
     "t": "2026-12-15T22:28:41.000Z"
+   },
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by VAIL RESORTS INC: 5.07 Submission of Matters to a Vote of Security Holders; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000186/0000812011-26-000186-index.htm",
+    "t": "2026-12-17T19:33:56.000Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "Vail Resorts Board of Directors Issues Update on its 2026 Annual Shareholder Meeting Vote",
+    "url": "https://www.prnewswire.com/news-releases/vail-resorts-board-of-directors-issues-update-on-its-2026-annual-shareholder-meeting-vote-302971168.html",
+    "t": "2026-12-17T19:30:00.000Z"
    }
   ],
   "ORBS": [
@@ -16616,11 +16631,19 @@
     "url": "https://www.globenewswire.com/news-release/2026/12/17/3423573/0/en/global-alzheimer-s-platform-foundation-welcomes-abbvie-to-bio-hermes-002-expanding-biomarker-study-partnership.html",
     "t": "2026-12-17T19:01:34Z"
    }
+  ],
+  "YSWY": [
+   {
+    "source": "prnewswire",
+    "headline": "Yesway Opens New Allsup's Store in Lorenzo, Texas",
+    "url": "https://www.prnewswire.com/news-releases/yesway-opens-new-allsups-store-in-lorenzo-texas-302971177.html",
+    "t": "2026-12-17T19:31:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1308,
-  "news_since": "2026-12-17T19:31:29.448Z"
+  "news_since": "2026-12-17T19:35:35.869Z"
  },
  "days": {
   "2026-12-16": {
@@ -16645,13 +16668,13 @@
    "notes": []
   },
   "2026-12-17": {
-   "news_read": 649,
-   "screened": 480,
+   "news_read": 652,
+   "screened": 482,
    "entered": 8,
    "exited": 3,
    "skipped": {
     "news link may not open for readers": 129,
-    "no clear catalyst": 277,
+    "no clear catalyst": 279,
     "conviction too low": 22,
     "negative news (long-only pilot)": 11,
     "not a company event": 29,
@@ -16674,11 +16697,11 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 182,
-   "llm_calls": 28,
-   "input_tokens": 49684,
-   "output_tokens": 30880,
-   "llm_usd": 0.153067,
+   "runs": 183,
+   "llm_calls": 29,
+   "input_tokens": 50286,
+   "output_tokens": 31018,
+   "llm_usd": 0.154036,
    "infra_usd": 0
   }
  },
@@ -16708,30 +16731,30 @@
   }
  ],
  "account": {
-  "equity": 100467.29,
+  "equity": 100450.16,
   "cash": 46501.44,
-  "positions_value": 53965.92,
+  "positions_value": 53948.72,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-17T19:31:29.579Z"
+  "updated_at": "2026-12-17T19:35:36.223Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 328.74,
-   "value": 4931.1,
-   "pnl": 63.3,
-   "pnl_pct": 1.3,
+   "price": 328.65,
+   "value": 4929.75,
+   "pnl": 61.95,
+   "pnl_pct": 1.27,
    "pct_of_portfolio": 4.91
   },
   {
    "symbol": "ALL",
    "qty": 17,
    "avg_entry": 246.23,
-   "price": 252.4575,
-   "value": 4291.7775,
-   "pnl": 105.8675,
+   "price": 252.47,
+   "value": 4291.99,
+   "pnl": 106.08,
    "pnl_pct": 2.53,
    "pct_of_portfolio": 4.27
   },
@@ -16739,100 +16762,100 @@
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 445.3,
-   "value": 4007.7,
-   "pnl": 76.23,
-   "pnl_pct": 1.94,
+   "price": 445.37,
+   "value": 4008.33,
+   "pnl": 76.86,
+   "pnl_pct": 1.96,
    "pct_of_portfolio": 3.99
   },
   {
    "symbol": "BA",
    "qty": 34,
    "avg_entry": 152.52,
-   "price": 152.175,
-   "value": 5173.95,
-   "pnl": -11.73,
-   "pnl_pct": -0.23,
-   "pct_of_portfolio": 5.15
+   "price": 151.965,
+   "value": 5166.81,
+   "pnl": -18.87,
+   "pnl_pct": -0.36,
+   "pct_of_portfolio": 5.14
   },
   {
    "symbol": "CRTO",
    "qty": 213,
    "avg_entry": 26.4,
-   "price": 26.505,
-   "value": 5645.565,
-   "pnl": 22.365,
-   "pnl_pct": 0.4,
+   "price": 26.5,
+   "value": 5644.5,
+   "pnl": 21.3,
+   "pnl_pct": 0.38,
    "pct_of_portfolio": 5.62
   },
   {
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 270.21,
-   "value": 3782.94,
-   "pnl": 5.74,
-   "pnl_pct": 0.15,
+   "price": 270.17,
+   "value": 3782.38,
+   "pnl": 5.18,
+   "pnl_pct": 0.14,
    "pct_of_portfolio": 3.77
   },
   {
    "symbol": "FLG",
    "qty": 463,
    "avg_entry": 9.21,
-   "price": 9.475,
-   "value": 4386.925,
-   "pnl": 122.695,
-   "pnl_pct": 2.88,
-   "pct_of_portfolio": 4.37
+   "price": 9.465,
+   "value": 4382.295,
+   "pnl": 118.065,
+   "pnl_pct": 2.77,
+   "pct_of_portfolio": 4.36
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 76.47,
-   "value": 4435.26,
-   "pnl": -14.5,
-   "pnl_pct": -0.33,
+   "price": 76.44,
+   "value": 4433.52,
+   "pnl": -16.24,
+   "pnl_pct": -0.36,
    "pct_of_portfolio": 4.41
   },
   {
    "symbol": "GILD",
    "qty": 28,
    "avg_entry": 155.54,
-   "price": 153.585,
-   "value": 4300.38,
-   "pnl": -54.74,
-   "pnl_pct": -1.26,
+   "price": 153.47,
+   "value": 4297.16,
+   "pnl": -57.96,
+   "pnl_pct": -1.33,
    "pct_of_portfolio": 4.28
   },
   {
    "symbol": "HAL",
    "qty": 152,
    "avg_entry": 28.311053,
-   "price": 28.535,
-   "value": 4337.32,
-   "pnl": 34.039944,
-   "pnl_pct": 0.79,
+   "price": 28.54,
+   "value": 4338.08,
+   "pnl": 34.799944,
+   "pnl_pct": 0.81,
    "pct_of_portfolio": 4.32
   },
   {
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 834.69,
-   "value": 4173.45,
-   "pnl": 28.75,
-   "pnl_pct": 0.69,
-   "pct_of_portfolio": 4.15
+   "price": 835.41,
+   "value": 4177.05,
+   "pnl": 32.35,
+   "pnl_pct": 0.78,
+   "pct_of_portfolio": 4.16
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 33.33,
-   "value": 4499.55,
-   "pnl": -47.25,
-   "pnl_pct": -1.04,
+   "price": 33.31,
+   "value": 4496.85,
+   "pnl": -49.95,
+   "pnl_pct": -1.1,
    "pct_of_portfolio": 4.48
   }
  ],
@@ -16840,7 +16863,7 @@
   "is_open": true,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-17T16:00:00-05:00",
-  "checked_at": "2026-12-17T19:31:29.579Z"
+  "checked_at": "2026-12-17T19:35:36.223Z"
  },
  "calendar": [
   "2026-12-02",
@@ -16884,34 +16907,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-17T19:31:28.534Z"
+   "count": 2,
+   "checked_at": "2026-12-17T19:35:33.016Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T19:31:28.626Z"
+   "checked_at": "2026-12-17T19:35:33.083Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T19:31:28.645Z"
+   "checked_at": "2026-12-17T19:35:32.994Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T19:31:28.642Z"
+   "checked_at": "2026-12-17T19:35:33.299Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-17T19:31:29.089Z"
+   "count": 1,
+   "checked_at": "2026-12-17T19:35:33.525Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 359,
-  "last_tick": "2026-12-17T19:31:24.533Z",
+  "ticks": 360,
+  "last_tick": "2026-12-17T19:35:31.385Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -16920,7 +16943,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-17T19:31:29.582Z",
+ "updated_at": "2026-12-17T19:35:36.226Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
