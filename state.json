@@ -973,9 +973,9 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 327.95,
-   "unrealized": 51.45,
-   "unrealized_pct": 1.057,
+   "last_price": 327.65,
+   "unrealized": 46.95,
+   "unrealized_pct": 0.965,
    "pct_of_portfolio": 4.9,
    "sessions_held": 2
   },
@@ -1068,9 +1068,9 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 454.26,
-   "unrealized": 156.87,
-   "unrealized_pct": 3.99,
+   "last_price": 453.8,
+   "unrealized": 152.73,
+   "unrealized_pct": 3.885,
    "pct_of_portfolio": 4.07,
    "sessions_held": 2
   },
@@ -1119,10 +1119,10 @@
    "entry_date": "2026-12-16",
    "cost": 5623.2,
    "qty_bought": 213,
-   "last_price": 26.65,
-   "unrealized": 53.25,
-   "unrealized_pct": 0.947,
-   "pct_of_portfolio": 5.66,
+   "last_price": 26.42,
+   "unrealized": 4.26,
+   "unrealized_pct": 0.076,
+   "pct_of_portfolio": 5.61,
    "sessions_held": 2
   },
   {
@@ -1176,9 +1176,9 @@
    "entry_date": "2026-12-16",
    "cost": 4378.57,
    "qty_bought": 497,
-   "last_price": 9,
-   "unrealized": 94.43,
-   "unrealized_pct": 2.157,
+   "last_price": 9.0019,
+   "unrealized": 95.37,
+   "unrealized_pct": 2.178,
    "pct_of_portfolio": 4.46,
    "sessions_held": 2
   },
@@ -1264,9 +1264,9 @@
    "entry_date": "2026-12-16",
    "cost": 4237.24,
    "qty_bought": 74,
-   "last_price": 58.66,
-   "unrealized": 103.6,
-   "unrealized_pct": 2.445,
+   "last_price": 58.6974,
+   "unrealized": 106.37,
+   "unrealized_pct": 2.51,
    "pct_of_portfolio": 4.33,
    "sessions_held": 2
   }
@@ -9677,7 +9677,7 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 93,
+   "runs": 94,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -9711,42 +9711,42 @@
   }
  ],
  "account": {
-  "equity": 100341.8,
+  "equity": 100287.88,
   "cash": 68200.17,
-  "positions_value": 32141.63,
+  "positions_value": 32087.71,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-17T13:46:02.510Z"
+  "updated_at": "2026-12-17T13:53:06.923Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 327.95,
-   "value": 4919.25,
-   "pnl": 51.45,
-   "pnl_pct": 1.06,
+   "price": 327.65,
+   "value": 4914.75,
+   "pnl": 46.95,
+   "pnl_pct": 0.97,
    "pct_of_portfolio": 4.9
   },
   {
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 454.26,
-   "value": 4088.34,
-   "pnl": 156.87,
-   "pnl_pct": 3.99,
+   "price": 453.8,
+   "value": 4084.2,
+   "pnl": 152.73,
+   "pnl_pct": 3.89,
    "pct_of_portfolio": 4.07
   },
   {
    "symbol": "CRTO",
    "qty": 213,
    "avg_entry": 26.4,
-   "price": 26.65,
-   "value": 5676.45,
-   "pnl": 53.25,
-   "pnl_pct": 0.95,
-   "pct_of_portfolio": 5.66
+   "price": 26.42,
+   "value": 5627.46,
+   "pnl": 4.26,
+   "pnl_pct": 0.08,
+   "pct_of_portfolio": 5.61
   },
   {
    "symbol": "FLG",
@@ -9772,20 +9772,20 @@
    "symbol": "QBTS",
    "qty": 497,
    "avg_entry": 8.81,
-   "price": 9,
-   "value": 4473,
-   "pnl": 94.43,
-   "pnl_pct": 2.16,
+   "price": 9.0019,
+   "value": 4473.9443,
+   "pnl": 95.3743,
+   "pnl_pct": 2.18,
    "pct_of_portfolio": 4.46
   },
   {
    "symbol": "UBER",
    "qty": 74,
    "avg_entry": 57.26,
-   "price": 58.66,
-   "value": 4340.84,
-   "pnl": 103.6,
-   "pnl_pct": 2.44,
+   "price": 58.6974,
+   "value": 4343.6076,
+   "pnl": 106.3676,
+   "pnl_pct": 2.51,
    "pct_of_portfolio": 4.33
   }
  ],
@@ -9793,7 +9793,7 @@
   "is_open": false,
   "next_open": "2026-12-17T09:30:00-05:00",
   "next_close": "2026-12-17T16:00:00-05:00",
-  "checked_at": "2026-12-17T13:46:02.510Z"
+  "checked_at": "2026-12-17T13:53:06.923Z"
  },
  "calendar": [
   "2026-12-02",
@@ -9852,8 +9852,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 270,
-  "last_tick": "2026-12-17T13:46:01.343Z",
+  "ticks": 271,
+  "last_tick": "2026-12-17T13:53:05.765Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -9862,7 +9862,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-17T13:46:02.512Z",
+ "updated_at": "2026-12-17T13:53:06.924Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
