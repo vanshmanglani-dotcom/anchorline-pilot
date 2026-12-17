@@ -2127,9 +2127,9 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 34,
-   "unrealized": 43.2,
-   "unrealized_pct": 0.95,
+   "last_price": 33.99,
+   "unrealized": 41.85,
+   "unrealized_pct": 0.92,
    "pct_of_portfolio": 4.56,
    "sessions_held": 1
   },
@@ -2178,10 +2178,10 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 76.54,
-   "unrealized": -10.44,
-   "unrealized_pct": -0.235,
-   "pct_of_portfolio": 4.41,
+   "last_price": 76.7,
+   "unrealized": -1.16,
+   "unrealized_pct": -0.026,
+   "pct_of_portfolio": 4.42,
    "sessions_held": 1
   },
   {
@@ -2229,9 +2229,9 @@
    "entry_date": "2026-12-17",
    "cost": 4185.91,
    "qty_bought": 17,
-   "last_price": 252.15,
-   "unrealized": 100.64,
-   "unrealized_pct": 2.404,
+   "last_price": 252.08,
+   "unrealized": 99.45,
+   "unrealized_pct": 2.376,
    "pct_of_portfolio": 4.26,
    "sessions_held": 1
   },
@@ -2273,9 +2273,9 @@
    "entry_date": "2026-12-17",
    "cost": 4303.29,
    "qty_bought": 152,
-   "last_price": 28.525,
-   "unrealized": 32.51,
-   "unrealized_pct": 0.756,
+   "last_price": 28.535,
+   "unrealized": 34.03,
+   "unrealized_pct": 0.791,
    "pct_of_portfolio": 4.31,
    "sessions_held": 1
   },
@@ -2324,9 +2324,9 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 271.22,
-   "unrealized": 19.88,
-   "unrealized_pct": 0.526,
+   "last_price": 270.77,
+   "unrealized": 13.58,
+   "unrealized_pct": 0.36,
    "pct_of_portfolio": 3.77,
    "sessions_held": 1
   },
@@ -2375,10 +2375,10 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 152.34,
-   "unrealized": -6.12,
-   "unrealized_pct": -0.118,
-   "pct_of_portfolio": 5.15,
+   "last_price": 152.255,
+   "unrealized": -9.01,
+   "unrealized_pct": -0.174,
+   "pct_of_portfolio": 5.14,
    "sessions_held": 1
   },
   {
@@ -2426,25 +2426,14 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 837.915,
-   "unrealized": 44.87,
-   "unrealized_pct": 1.083,
-   "pct_of_portfolio": 4.16,
+   "last_price": 842.44,
+   "unrealized": 67.5,
+   "unrealized_pct": 1.629,
+   "pct_of_portfolio": 4.18,
    "sessions_held": 1
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-16T19:07:43.680Z",
-   "symbol": "TTD",
-   "headline": "DoubleVerify Launches Podcast Brand Suitability Controls with The Trade Desk",
-   "source": "globenewswire",
-   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422619/0/en/dv-ushers-in-greater-cross-platform-brand-suitability-precision-and-control-across-podcasts-on-adswizz-audacy-and-spotify.html",
-   "published_at": "2026-12-16T19:02:42Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Product integration with DoubleVerify is standard partner expansion and unlikely to move the stock significantly."
-  },
   {
    "t": "2026-12-16T19:07:43.680Z",
    "symbol": "MWH",
@@ -6859,6 +6848,17 @@
    "action": "skip",
    "bucket": "no clear catalyst",
    "reason": "This is a routine law firm announcement soliciting plaintiffs for a securities class action, which is not a tradeable catalyst."
+  },
+  {
+   "t": "2026-12-17T20:54:52.393Z",
+   "symbol": "WABC",
+   "headline": "Westamerica Bancorporation Announces Stock Repurchase Plan",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3424029/8413/en/westamerica-bancorporation-announces-stock-repurchase-plan.html",
+   "action": "skip",
+   "bucket": "too close to the close",
+   "score": 0.77,
+   "reason": "Too close to the close to open a new position."
   }
  ],
  "seen": {
@@ -8117,7 +8117,8 @@
   "prnewswire:https://www.prnewswire.com/news-releases/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-on-new-reporting-regarding-extended-payment-terms-amid-securities-class-action-and-regulatory-scrutiny-302971130.html": 1797540392911,
   "prnewswire:https://www.prnewswire.com/news-releases/intel-intc-faces-expanded-class-period-in-pending-securities-lawsuit-302971122.html": 1797540392911,
   "prnewswire:https://www.prnewswire.com/news-releases/nvda-deadline-nvda-investors-have-opportunity-to-lead-nvidia-corporation-securities-fraud-lawsuit-302971004.html": 1797540640990,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-501217": 1797540640990
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-501217": 1797540640990,
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3424029/8413/en/westamerica-bancorporation-announces-stock-repurchase-plan.html": 1797540889470
  },
  "recent": {
   "CFFI": [
@@ -17037,11 +17038,19 @@
     "url": "https://www.sec.gov/Archives/edgar/data/8177/000114036126048556/0001140361-26-048556-index.htm",
     "t": "2026-12-17T20:41:57.000Z"
    }
+  ],
+  "WABC": [
+   {
+    "source": "globenewswire",
+    "headline": "Westamerica Bancorporation Announces Stock Repurchase Plan",
+    "url": "https://www.globenewswire.com/news-release/2026/12/17/3424029/8413/en/westamerica-bancorporation-announces-stock-repurchase-plan.html",
+    "t": "2026-12-17T20:51:00.000Z"
+   }
   ]
  },
  "cursors": {
-  "mail_last_uid": 1308,
-  "news_since": "2026-12-17T20:50:41.129Z"
+  "mail_last_uid": 1309,
+  "news_since": "2026-12-17T20:54:52.393Z"
  },
  "days": {
   "2026-12-16": {
@@ -17066,8 +17075,8 @@
    "notes": []
   },
   "2026-12-17": {
-   "news_read": 687,
-   "screened": 505,
+   "news_read": 688,
+   "screened": 506,
    "entered": 8,
    "exited": 8,
    "skipped": {
@@ -17080,7 +17089,8 @@
     "price outside range": 1,
     "too thinly traded": 2,
     "daily or portfolio limit reached": 25,
-    "stronger candidates available": 1
+    "stronger candidates available": 1,
+    "too close to the close": 1
    },
    "notes": []
   }
@@ -17095,11 +17105,11 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 204,
-   "llm_calls": 34,
-   "input_tokens": 54482,
-   "output_tokens": 33054,
-   "llm_usd": 0.164818,
+   "runs": 205,
+   "llm_calls": 35,
+   "input_tokens": 54950,
+   "output_tokens": 33137,
+   "llm_usd": 0.16548,
    "infra_usd": 0
   }
  },
@@ -17129,81 +17139,81 @@
   }
  ],
  "account": {
-  "equity": 100656.51,
+  "equity": 100677.75,
   "cash": 69838.17,
-  "positions_value": 30817.89,
+  "positions_value": 30839.58,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-17T20:50:41.222Z"
+  "updated_at": "2026-12-17T20:54:52.443Z"
  },
  "positions": [
   {
    "symbol": "ALL",
    "qty": 17,
    "avg_entry": 246.23,
-   "price": 252.15,
-   "value": 4286.55,
-   "pnl": 100.64,
-   "pnl_pct": 2.4,
+   "price": 252.08,
+   "value": 4285.36,
+   "pnl": 99.45,
+   "pnl_pct": 2.38,
    "pct_of_portfolio": 4.26
   },
   {
    "symbol": "BA",
    "qty": 34,
    "avg_entry": 152.52,
-   "price": 152.34,
-   "value": 5179.56,
-   "pnl": -6.12,
-   "pnl_pct": -0.12,
-   "pct_of_portfolio": 5.15
+   "price": 152.255,
+   "value": 5176.67,
+   "pnl": -9.01,
+   "pnl_pct": -0.17,
+   "pct_of_portfolio": 5.14
   },
   {
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 271.22,
-   "value": 3797.08,
-   "pnl": 19.88,
-   "pnl_pct": 0.53,
+   "price": 270.77,
+   "value": 3790.78,
+   "pnl": 13.58,
+   "pnl_pct": 0.36,
    "pct_of_portfolio": 3.77
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 76.54,
-   "value": 4439.32,
-   "pnl": -10.44,
-   "pnl_pct": -0.23,
-   "pct_of_portfolio": 4.41
+   "price": 76.7,
+   "value": 4448.6,
+   "pnl": -1.16,
+   "pnl_pct": -0.03,
+   "pct_of_portfolio": 4.42
   },
   {
    "symbol": "HAL",
    "qty": 152,
    "avg_entry": 28.311053,
-   "price": 28.525,
-   "value": 4335.8,
-   "pnl": 32.519944,
-   "pnl_pct": 0.76,
+   "price": 28.535,
+   "value": 4337.32,
+   "pnl": 34.039944,
+   "pnl_pct": 0.79,
    "pct_of_portfolio": 4.31
   },
   {
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 837.915,
-   "value": 4189.575,
-   "pnl": 44.875,
-   "pnl_pct": 1.08,
-   "pct_of_portfolio": 4.16
+   "price": 842.44,
+   "value": 4212.2,
+   "pnl": 67.5,
+   "pnl_pct": 1.63,
+   "pct_of_portfolio": 4.18
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 34,
-   "value": 4590,
-   "pnl": 43.2,
-   "pnl_pct": 0.95,
+   "price": 33.99,
+   "value": 4588.65,
+   "pnl": 41.85,
+   "pnl_pct": 0.92,
    "pct_of_portfolio": 4.56
   }
  ],
@@ -17211,7 +17221,7 @@
   "is_open": true,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-17T16:00:00-05:00",
-  "checked_at": "2026-12-17T20:50:41.222Z"
+  "checked_at": "2026-12-17T20:54:52.443Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17261,33 +17271,33 @@
   "prnewswire": {
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-17T20:50:37.641Z"
+   "checked_at": "2026-12-17T20:54:44.056Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T20:50:37.716Z"
+   "checked_at": "2026-12-17T20:54:44.155Z"
   },
   "globenewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-17T20:50:37.582Z"
+   "count": 1,
+   "checked_at": "2026-12-17T20:54:44.248Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T20:50:37.676Z"
+   "checked_at": "2026-12-17T20:54:44.049Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-17T20:50:40.990Z"
+   "count": 0,
+   "checked_at": "2026-12-17T20:54:49.470Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 381,
-  "last_tick": "2026-12-17T20:50:36.123Z",
+  "ticks": 382,
+  "last_tick": "2026-12-17T20:54:42.813Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17296,7 +17306,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-17T20:50:41.224Z",
+ "updated_at": "2026-12-17T20:54:52.446Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
@@ -17416,6 +17426,6 @@
   }
  ],
  "email_counts": {
-  "ignored": 23
+  "ignored": 24
  }
 }
