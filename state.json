@@ -1030,6 +1030,54 @@
    "pnl": 0,
    "muted": false,
    "history": []
+  },
+  "pub:middlegeorgiaceo.com": {
+   "label": "middlegeorgiaceo.com",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
+  },
+  "pub:baystreet.ca": {
+   "label": "baystreet.ca",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
+  },
+  "pub:investingnews.com": {
+   "label": "investingnews.com",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
+  },
+  "pub:investors.micron.com": {
+   "label": "investors.micron.com",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
   }
  },
  "trades": [
@@ -1132,10 +1180,10 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 326.705,
-   "unrealized": 32.78,
-   "unrealized_pct": 0.673,
-   "pct_of_portfolio": 4.88,
+   "last_price": 327.125,
+   "unrealized": 39.08,
+   "unrealized_pct": 0.803,
+   "pct_of_portfolio": 4.89,
    "sessions_held": 2
   },
   {
@@ -1176,10 +1224,10 @@
    "entry_date": "2026-12-16",
    "cost": 4355.12,
    "qty_bought": 28,
-   "last_price": 153.81,
-   "unrealized": -48.44,
-   "unrealized_pct": -1.112,
-   "pct_of_portfolio": 4.29,
+   "last_price": 153.42,
+   "unrealized": -59.36,
+   "unrealized_pct": -1.363,
+   "pct_of_portfolio": 4.28,
    "sessions_held": 2
   },
   {
@@ -1227,9 +1275,9 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 444.8,
-   "unrealized": 71.73,
-   "unrealized_pct": 1.825,
+   "last_price": 445.225,
+   "unrealized": 75.56,
+   "unrealized_pct": 1.922,
    "pct_of_portfolio": 3.99,
    "sessions_held": 2
   },
@@ -1389,9 +1437,9 @@
    "entry_date": "2026-12-16",
    "cost": 4264.23,
    "qty_bought": 463,
-   "last_price": 9.355,
-   "unrealized": 67.13,
-   "unrealized_pct": 1.574,
+   "last_price": 9.36,
+   "unrealized": 69.45,
+   "unrealized_pct": 1.629,
    "pct_of_portfolio": 4.32,
    "sessions_held": 2
   },
@@ -1538,9 +1586,9 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 33.3797,
-   "unrealized": -40.54,
-   "unrealized_pct": -0.892,
+   "last_price": 33.345,
+   "unrealized": -45.23,
+   "unrealized_pct": -0.995,
    "pct_of_portfolio": 4.49,
    "sessions_held": 1
   },
@@ -1589,9 +1637,9 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 77,
-   "unrealized": 16.24,
-   "unrealized_pct": 0.365,
+   "last_price": 77.045,
+   "unrealized": 18.85,
+   "unrealized_pct": 0.424,
    "pct_of_portfolio": 4.45,
    "sessions_held": 1
   },
@@ -1640,9 +1688,9 @@
    "entry_date": "2026-12-17",
    "cost": 4185.91,
    "qty_bought": 17,
-   "last_price": 250.29,
-   "unrealized": 69.02,
-   "unrealized_pct": 1.649,
+   "last_price": 250.295,
+   "unrealized": 69.1,
+   "unrealized_pct": 1.651,
    "pct_of_portfolio": 4.24,
    "sessions_held": 1
   },
@@ -1684,9 +1732,9 @@
    "entry_date": "2026-12-17",
    "cost": 4303.29,
    "qty_bought": 152,
-   "last_price": 28.4169,
-   "unrealized": 16.08,
-   "unrealized_pct": 0.374,
+   "last_price": 28.41,
+   "unrealized": 15.03,
+   "unrealized_pct": 0.349,
    "pct_of_portfolio": 4.3,
    "sessions_held": 1
   },
@@ -1735,245 +1783,116 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 267.895,
-   "unrealized": -26.67,
-   "unrealized_pct": -0.706,
-   "pct_of_portfolio": 3.74,
+   "last_price": 268.6,
+   "unrealized": -16.8,
+   "unrealized_pct": -0.445,
+   "pct_of_portfolio": 3.75,
+   "sessions_held": 1
+  },
+  {
+   "id": "tr_mxrr2oudebzb",
+   "symbol": "BA",
+   "status": "open",
+   "news": {
+    "id": "bz:146568467",
+    "source": "prnewswire",
+    "source_label": "PR Newswire company press releases",
+    "headline": "UPS Orders 20 Boeing 777 and 777-8 Freighters",
+    "summary": "UPS has placed an order for 20 Boeing 777 and 777-8 freighters to expand its global cargo fleet.",
+    "url": "https://www.prnewswire.com/news-releases/ups-orders-20-boeing-777-and-777-8-freighters-302970891.html",
+    "published_at": "2026-12-17T16:01:54Z"
+   },
+   "corroboration": [
+    {
+     "source": "pub:marketscreener.com",
+     "source_label": "marketscreener.com",
+     "headline": "Morgan Stanley Adjusts Boeing Price Target to $185",
+     "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-boeing-to-185-from-195-keeps-equalweight-rating-ce7850dcd888f127"
+    }
+   ],
+   "event_type": "aircraft order",
+   "thesis": "A firm order of 20 777 freighters from UPS provides valuable backlog expansion for Boeing's commercial division.",
+   "judged_by": "Gemini",
+   "conviction": 0.7,
+   "trust_at_entry": 0.617,
+   "score": 0.862,
+   "checks": {
+    "day_change_pct": 1.33,
+    "spread_pct": 0.35,
+    "size_pct": 5.17,
+    "cap_pct": 10,
+    "cash_floor_pct": 10
+   },
+   "reason": "Bought 34 BA shares at $152.52 (about 5.17% of the portfolio). News event: \"UPS Orders 20 Boeing 777 and 777-8 Freighters\" from PR Newswire company press releases, published 17 Dec, 09:31 pm IST. Why: A firm order of 20 777 freighters from UPS provides valuable backlog expansion for Boeing's commercial division. Also seen in: marketscreener.com. Checks passed: stock was +1.33% on the day, so the market was confirming the news without having run away; score 0.862 against a bar of 0.55 (event strength 0.7, source trust 0.617); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.",
+   "qty": 34,
+   "est_cost": 5184.66,
+   "entry_submitted_at": "2026-12-17T16:04:49.093Z",
+   "trims": [],
+   "entry_order_id": "afe58324-73c4-49ce-bc95-272e6cfbfedf",
+   "entry_price": 152.52,
+   "entry_time": "2026-12-17T16:04:50.457756262Z",
+   "entry_date": "2026-12-17",
+   "cost": 5185.68,
+   "qty_bought": 34,
+   "last_price": 152.49,
+   "unrealized": -1.02,
+   "unrealized_pct": -0.02,
+   "pct_of_portfolio": 5.17,
+   "sessions_held": 1
+  },
+  {
+   "id": "tr_mxrr2p1i0ee1",
+   "symbol": "MU",
+   "status": "open",
+   "news": {
+    "id": "bz:146568460",
+    "source": "pub:investors.micron.com",
+    "source_label": "investors.micron.com",
+    "headline": "Micron Announces $25 Billion Investment in New York Advanced Packaging Facility",
+    "summary": "Micron Technology plans to invest $25 billion in Marcy, New York, to build its first U.S. advanced packaging site for high-bandwidth memory (HBM) products.",
+    "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx",
+    "published_at": "2026-12-17T16:01:46Z"
+   },
+   "corroboration": [
+    {
+     "source": "globenewswire",
+     "source_label": "GlobeNewswire company press releases",
+     "headline": "Micron Commits $90 Million to Accelerate Boise Roadway Projects",
+     "url": "https://www.globenewswire.com/news-release/2026/12/16/3422938/14450/en/micron-commits-90-million-to-accelerate-lake-hazel-road-extension-and-orchard-street-realignment-projects-in-boise.html"
+    }
+   ],
+   "event_type": "capital investment",
+   "thesis": "A massive $25 billion commitment to build domestic HBM packaging solidifies Micron's AI memory leadership narrative.",
+   "judged_by": "Gemini",
+   "conviction": 0.7,
+   "trust_at_entry": 0.45,
+   "score": 0.745,
+   "checks": {
+    "day_change_pct": 3.46,
+    "spread_pct": 0.31,
+    "size_pct": 4.13,
+    "cap_pct": 10,
+    "cash_floor_pct": 10
+   },
+   "reason": "Bought 5 MU shares at $828.94 (about 4.13% of the portfolio). News event: \"Micron Announces $25 Billion Investment in New York Advanced Packaging Facility\" from investors.micron.com, published 17 Dec, 09:31 pm IST. Why: A massive $25 billion commitment to build domestic HBM packaging solidifies Micron's AI memory leadership narrative. Also seen in: GlobeNewswire company press releases. Checks passed: stock was +3.46% on the day, so the market was confirming the news without having run away; score 0.745 against a bar of 0.55 (event strength 0.7, source trust 0.45); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.",
+   "qty": 5,
+   "est_cost": 4143.8,
+   "entry_submitted_at": "2026-12-17T16:04:49.350Z",
+   "trims": [],
+   "entry_order_id": "bf473a36-7331-4f2e-9262-52de0a5a2326",
+   "entry_price": 828.94,
+   "entry_time": "2026-12-17T16:04:50.746021817Z",
+   "entry_date": "2026-12-17",
+   "cost": 4144.7,
+   "qty_bought": 5,
+   "last_price": 828.52,
+   "unrealized": -2.1,
+   "unrealized_pct": -0.051,
+   "pct_of_portfolio": 4.13,
    "sessions_held": 1
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-16T16:27:24.125Z",
-   "symbol": "CAH",
-   "headline": "Baird Adjusts Price Target on Cardinal Health to $306 From $305",
-   "source": "pub:marketscreener.com",
-   "url": "https://www.marketscreener.com/news/baird-adjusts-price-target-on-cardinal-health-to-306-from-305-ce7850dcd88cf620",
-   "published_at": "2026-12-16T16:03:17Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "A nominal one-dollar price target adjustment is immaterial."
-  },
-  {
-   "t": "2026-12-16T16:27:24.125Z",
-   "symbol": "COR",
-   "headline": "Baird Adjusts Price Target on Cencora to $408 From $405",
-   "source": "pub:marketscreener.com",
-   "url": "https://www.marketscreener.com/news/baird-adjusts-price-target-on-cencora-to-408-from-405-ce7850dcd88cf622",
-   "published_at": "2026-12-16T16:02:32Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "A minor price target tweak without a rating upgrade is not a market-moving event."
-  },
-  {
-   "t": "2026-12-16T16:27:24.126Z",
-   "symbol": "ESLT",
-   "headline": "Morgan Stanley Maintains Elbit Systems Hold Rating and Raises Price Target",
-   "source": "pub:moomoo.com",
-   "url": "https://www.moomoo.com/news/post/1007776569/morgan-stanley-maintains-elbit-systems-esltus-with-hold-rating-raises",
-   "published_at": "2026-12-16T16:02:27Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "The analyst maintained a Hold rating, which limits the catalytic impact of the price target increase."
-  },
-  {
-   "t": "2026-12-16T16:27:24.126Z",
-   "symbol": "MCO",
-   "headline": "Moody's Ratings Upgrades First Horizon Corporation's Long-Term Issuer Rating",
-   "source": "pub:marketscreener.com",
-   "url": "https://www.marketscreener.com/news/first-horizon-s-long-term-issuer-rating-earns-moody-s-upgrade-ce7850dfde8eff27",
-   "published_at": "2026-12-16T16:02:21Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine credit rating action issued by Moody's on a third-party company has negligible impact on Moody's stock."
-  },
-  {
-   "t": "2026-12-16T16:27:24.126Z",
-   "symbol": "BMY",
-   "headline": "Jefferies Adjusts Price Target on Bristol-Myers Squibb to $80 From $77",
-   "source": "pub:marketscreener.com",
-   "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-bristol-myers-squibb-to-80-from-77-ce7850dcd88df027",
-   "published_at": "2026-12-16T16:02:19Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "A minor price target bump from $77 to $80 is not a significant catalyst for a large-cap pharma stock."
-  },
-  {
-   "t": "2026-12-16T16:27:24.126Z",
-   "symbol": "META",
-   "headline": "Meta Introduces Scroll Break Reminders and Algorithm Controls for Teens in the US",
-   "source": "pub:marketscreener.com",
-   "url": "https://www.marketscreener.com/news/meta-introduces-scroll-break-reminders-algorithm-controls-in-us-for-teens-using-instagram-facebook-ce7850dcd88cf52d",
-   "published_at": "2026-12-16T16:02:13Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine platform safety features do not materially affect Meta's financials or stock price."
-  },
-  {
-   "t": "2026-12-16T16:27:24.126Z",
-   "symbol": "ROST",
-   "headline": "Erste Group Downgrades Ross Stores, Inc. to Hold",
-   "source": "pub:streetinsider.com",
-   "url": "https://www.streetinsider.com/Analyst+Comments//27481027.html",
-   "published_at": "2026-12-16T16:02:12Z",
-   "action": "skip",
-   "bucket": "negative news (long-only pilot)",
-   "reason": "A downgrade to Hold by Erste Group is a minor negative sentiment headwind, but the pilot is long-only."
-  },
-  {
-   "t": "2026-12-16T16:27:24.126Z",
-   "symbol": "MCK",
-   "headline": "Baird Adjusts Price Target on McKesson to $1,228 From $1,225",
-   "source": "pub:marketscreener.com",
-   "url": "https://www.marketscreener.com/news/baird-adjusts-price-target-on-mckesson-to-1-228-from-1-225-ce7850dcd88cf524",
-   "published_at": "2026-12-16T16:02:09Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "A three-dollar price target change on a stock trading above $1,200 is negligible."
-  },
-  {
-   "t": "2026-12-16T16:27:24.126Z",
-   "symbol": "RCL",
-   "headline": "Royal Caribbean Group Announces New Celebrity Cruises 'Nirvana Series' Ship Class",
-   "source": "prnewswire",
-   "url": "https://www.prnewswire.com/news-releases/following-the-award-winning-edge-series-celebrity-cruises-unveils-nirvana-its-most-revolutionary-ship-class-yet-302969247.html",
-   "published_at": "2026-12-16T16:02:05Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Standard long-term fleet expansion and shipbuilding contract does not create an immediate short-term trading catalyst."
-  },
-  {
-   "t": "2026-12-16T16:27:24.126Z",
-   "symbol": "MFC",
-   "headline": "Manulife John Hancock Investments Launches Disciplined Value Mid Cap Select ETF",
-   "source": "prnewswire",
-   "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/banking-financial-services-list/",
-   "published_at": "2026-12-16T16:02:02Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine ETF product launch by an asset manager has no material impact on earnings."
-  },
-  {
-   "t": "2026-12-16T16:27:24.126Z",
-   "symbol": "SPGI",
-   "headline": "S&P Global Announces 27th Annual TPM Conference",
-   "source": "prnewswire",
-   "url": "https://www.prnewswire.com/news-releases/tpm-by-sp-global-to-convene-shipping-and-supply-chain-leaders-in-long-beach-february-28march-3-2027-302969380.html",
-   "published_at": "2026-12-16T16:02:01Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine announcement of an annual industry conference date is non-material."
-  },
-  {
-   "t": "2026-12-16T16:27:24.126Z",
-   "symbol": "USB",
-   "headline": "U.S. Bank Named Inaugural Winner of AI Enterprise Innovation Award",
-   "source": "globenewswire",
-   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422636/0/en/u-s-bank-named-inaugural-winner-of-quantum-metric-s-ai-enterprise-innovation-award.html",
-   "published_at": "2026-12-16T16:01:59Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Industry vendor awards are promotional press releases with no financial impact."
-  },
-  {
-   "t": "2026-12-16T16:27:24.126Z",
-   "symbol": "NFLX",
-   "headline": "ScribeUp Data Indicates Netflix Maintains Lowest Subscriber Churn Rate Among Major Streamers",
-   "source": "pub:morningstar.com",
-   "url": "https://www.morningstar.com/news/accesswire/1554293msn/scribeup-finds-more-than-1-in-3-streaming-subscribers-dropped-a-service-in-2026-netflix-had-the-lowest-drop-rate",
-   "published_at": "2026-12-16T16:01:58Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Third-party churn analysis is incremental commentary already largely reflected in expectations."
-  },
-  {
-   "t": "2026-12-16T16:27:24.126Z",
-   "symbol": "LMT",
-   "headline": "Leidos Advances Sensor Technology for Lockheed Martin's PrSM Program",
-   "source": "prnewswire",
-   "url": "https://www.prnewswire.com/news-releases/leidos-missile-sensor-advances-us-army-precision-strike-capabilities-302968409.html",
-   "published_at": "2026-12-16T16:01:57Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "A supplier's flight-test milestone on an ongoing missile program is normal course of business."
-  },
-  {
-   "t": "2026-12-16T16:27:24.126Z",
-   "symbol": "TMO",
-   "headline": "Surplus Solutions to Auction Manufacturing Assets from Thermo Fisher Scientific's Asheville, North Carolina, Facility",
-   "source": "pub:einpresswire.com",
-   "url": "https://www.einpresswire.com/article/962000742/surplus-solutions-to-auction-manufacturing-assets-from-thermo-fisher-scientific-s-asheville-north-carolina-facility",
-   "published_at": "2026-12-16T16:01:56Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Surplus asset auction notice for a single facility is immaterial for Thermo Fisher."
-  },
-  {
-   "t": "2026-12-16T16:27:24.126Z",
-   "symbol": "METSO",
-   "headline": "Metso Selected as Preferred Plant Supplier for Mayfair Gold's Fenn-Gib Project",
-   "source": "pub:newsfilecorp.com",
-   "url": "https://www.newsfilecorp.com/release/328903/Mayfair-Gold-Delivers-Q4-FennGib-Milestones-with-the-Selection-of-Plant-OEM-EPCM-Firm-and-Advancement-of-LongLead-Electrical-Procurement",
-   "published_at": "2026-12-16T16:01:55Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Preferred OEM selection without disclosed contract size is not a defined short-term mover."
-  },
-  {
-   "t": "2026-12-16T16:27:24.126Z",
-   "symbol": "CTAS",
-   "headline": "UniFirst Corporation Limits Financial Disclosure Ahead of Cintas Acquisition",
-   "source": "pub:quantisnow.com",
-   "url": "https://www.quantisnow.com/insight/unifirst-corporation-plans-to-announce-first-quarter-results-on-january-6830857",
-   "published_at": "2026-12-16T16:01:53Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Target company routine operational silence ahead of a closed deal is administrative."
-  },
-  {
-   "t": "2026-12-16T16:27:24.126Z",
-   "symbol": "COST",
-   "headline": "Like Air® Expands Drizzled Rice Cakes Variety Pack to Additional Costco Regions",
-   "source": "prnewswire",
-   "url": "https://www.prnewswire.com/news-releases/like-air-gears-up-for-januarys-better-for-you-season-with-light-flavorful-snacks-302969455.html",
-   "published_at": "2026-12-16T16:01:52Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Supplier product rollouts into Costco regions are minor promotional news for the supplier and negligible for Costco."
-  },
-  {
-   "t": "2026-12-16T16:27:24.126Z",
-   "symbol": "BAC",
-   "headline": "Bank of America Corporation Discloses Change in Vistry Group Holding",
-   "source": "pub:investegate.co.uk",
-   "url": "https://www.investegate.co.uk/announcement/rns/vistry-group--vty/holding-s-in-company/9928828",
-   "published_at": "2026-12-16T16:01:49Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Technical disclosure of minor holdings in an international stock is routine bank operations."
-  },
-  {
-   "t": "2026-12-16T16:27:24.126Z",
-   "symbol": "UPS",
-   "headline": "Bank of America Adjusts UPS Price Target",
-   "source": "pub:moomoo.com",
-   "url": "https://www.moomoo.com/ja/news/post/1007769493/bofa-securities-maintains-united-parcel-service-upsus-with-hold-rating",
-   "published_at": "2026-12-16T16:01:49Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "A $1 target increase alongside a maintained Neutral rating carries no trading signal."
-  },
-  {
-   "t": "2026-12-16T16:27:24.126Z",
-   "symbol": "CAMT",
-   "headline": "Cantor Fitzgerald Adjusts Camtek Price Target to $100",
-   "source": "pub:moomoo.com",
-   "url": "https://www.moomoo.com/ja/news/post/1007782918/cantor-fitzgerald-maintains-camtek-camtus-with-hold-rating-cuts-target",
-   "published_at": "2026-12-16T16:01:48Z",
-   "action": "skip",
-   "bucket": "negative news (long-only pilot)",
-   "reason": "A cut in price target while maintaining Neutral is slightly negative, not suitable for long-only trading."
-  },
   {
    "t": "2026-12-16T16:27:24.126Z",
    "symbol": "AXP",
@@ -6110,6 +6029,293 @@
    "action": "skip",
    "bucket": "spread too wide",
    "reason": "Bid-ask spread of 15.86% is too wide."
+  },
+  {
+   "t": "2026-12-17T16:04:48.917Z",
+   "symbol": "HIAB",
+   "headline": "Hiab Announces Proposals for 2027 Annual General Meeting",
+   "source": "pub:avanza.se",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F8_afc57406-9a2c-4dd9-af9a-e1abcfcfbe4e",
+   "published_at": "2026-12-17T16:03:03Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine corporate governance nomination board proposals do not impact near-term share price."
+  },
+  {
+   "t": "2026-12-17T16:04:48.918Z",
+   "symbol": "HIAB",
+   "headline": "Oshkosh Defense Selects Hiab for U.S. Army Program",
+   "source": "pub:avanza.se",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fuppgifter-volvo-cars-problem-med-ex60-storre-an-tidigare-kant-2026-12-17",
+   "published_at": "2026-12-17T16:03:03Z",
+   "action": "skip",
+   "bucket": "conviction too low",
+   "score": 0.494,
+   "reason": "Score 0.494 is below the bar of 0.55 (event strength 0.52, source trust 0.45). Selection by Oshkosh Defense for a military program is positive but details on contract size are limited."
+  },
+  {
+   "t": "2026-12-17T16:04:48.918Z",
+   "symbol": "CVS",
+   "headline": "CVS Pharmacy Launches Exclusive Disney x Blockbuster Collectibles",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/blockbuster-is-back-the-magic-of-disney-meets-the-nostalgia-of-blockbuster-in-new-vhs-inspired-collectibles-from-pmi-302970234.html",
+   "published_at": "2026-12-17T16:02:02Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A retail novelty merchandise launch is immaterial to CVS's broader financial performance."
+  },
+  {
+   "t": "2026-12-17T16:04:48.918Z",
+   "symbol": "GLXY",
+   "headline": "ERCOT Confirms Studied Load Classifications for Galaxy's Caspian and Selene Projects",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/ercot-confirms-studied-load-classifications-for-galaxys-caspian-and-selene-projects-302970977.html",
+   "published_at": "2026-12-17T16:02:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "ERCOT confirmation consistent with prior September status offers little new fundamental upside."
+  },
+  {
+   "t": "2026-12-17T16:04:48.919Z",
+   "symbol": "SCHW",
+   "headline": "Charles Schwab Reports Outage on Thinkorswim Desktop Platform",
+   "source": "pub:baystreet.ca",
+   "url": "https://www.baystreet.ca/stockstowatch/24630/US-Brokerage-Charles-Schwab-Hit-By-Outage",
+   "published_at": "2026-12-17T16:01:50Z",
+   "action": "skip",
+   "bucket": "negative news (long-only pilot)",
+   "reason": "A brief platform desktop outage has limited lasting financial impact and usually resolves quickly."
+  },
+  {
+   "t": "2026-12-17T16:04:48.919Z",
+   "symbol": "DAC",
+   "headline": "Danaos Corporation CFO Evangelos Chatzis Sells Shares",
+   "source": "pub:moomoo.com",
+   "url": "https://www.moomoo.com/news/post/1007888287/danaos-insider-sold-shares-worth-2336080-according-to-a-recent",
+   "published_at": "2026-12-17T16:01:47Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A small insider sale by the CFO is routine and not sufficiently large to signal distress."
+  },
+  {
+   "t": "2026-12-17T16:04:48.919Z",
+   "symbol": "TGT",
+   "headline": "MONCLOS Personal Care Brand Reports Strong Sales Debut at Target",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/monclos-makes-strong-us-debut-at-target-generating-210-000-in-sales-within-two-weeks-and-ranking-no-2-among-personal-care-bestsellers-302970573.html",
+   "published_at": "2026-12-17T16:01:46Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A small brand reporting $210k in sales has negligible materiality for Target."
+  },
+  {
+   "t": "2026-12-17T16:04:48.919Z",
+   "symbol": "SHOP",
+   "headline": "Piper Sandler Raises Shopify Price Target",
+   "source": "pub:moomoo.com",
+   "url": "https://www.moomoo.com/hans/news/flash/1007884949/shopify-inc-piper-sandler-raises-target-price-to-190-from",
+   "published_at": "2026-12-17T16:01:46Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A routine analyst price target hike is not a significant standalone catalyst."
+  },
+  {
+   "t": "2026-12-17T16:04:48.919Z",
+   "symbol": "CLBT",
+   "headline": "Cellebrite Launches Genesis On-Prem for Controlled Digital Investigations",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/br/comunicados-para-a-imprensa/cellebrite-amplia-o-alcance-de-sua-plataforma-de-ia-agentiva-com-o-genesis-em-versao-local-on-premises-302970772.html",
+   "published_at": "2026-12-17T16:01:44Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Limited availability launch of an on-prem deployment is routine product roadmap execution."
+  },
+  {
+   "t": "2026-12-17T16:04:48.919Z",
+   "symbol": "CL",
+   "headline": "hello® Launches New Hydroxyapatite & Whitening Fluoride-Free Toothpaste",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/hello-expands-portfolio-with-new-hydroxyapatite--whitening-fluoride-free-toothpaste-302970116.html",
+   "published_at": "2026-12-17T16:01:44Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine new toothpaste variant launch is not material for Colgate-Palmolive."
+  },
+  {
+   "t": "2026-12-17T16:04:48.919Z",
+   "symbol": "ADBE",
+   "headline": "Adobe Photoshop Named 2027 AI Image Editing Pick by Expert Consumers",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/best-ai-image-editor-for-marketing-and-social-content-2027-adobe-photoshop-recognised-for-ai-powered-editing-and-professional-creative-workflows-by-expert-consumers-302970339.html",
+   "published_at": "2026-12-17T16:01:44Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Inclusion in a consumer award ranking does not impact Adobe's near-term share price."
+  },
+  {
+   "t": "2026-12-17T16:04:48.919Z",
+   "symbol": "AXP",
+   "headline": "Mercantile Partners with American Express to Launch Business Credit Card for Michigan Legal Professionals",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/mercantile-partners-with-american-express-and-the-state-bar-of-michigan-launch-a-small-business-card-for-legal-professionals-302968966.html",
+   "published_at": "2026-12-17T16:01:43Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Niche partnership card launch with a state bar association is immaterial to American Express."
+  },
+  {
+   "t": "2026-12-17T16:04:48.919Z",
+   "symbol": "GFI",
+   "headline": "Benz Mining Corp. Acquires Balter Gold Project from Gold Fields Subsidiary",
+   "source": "pub:newsfilecorp.com",
+   "url": "https://www.newsfilecorp.com/release/329139/Benz-Announces-Balter-Gold-Project-Acquisition",
+   "published_at": "2026-12-17T16:01:42Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Divestment of an exploration-stage project is non-material for a major producer like Gold Fields."
+  },
+  {
+   "t": "2026-12-17T16:04:48.919Z",
+   "symbol": "META",
+   "headline": "Meta to Implement Monthly AI Token Budgets for Employees",
+   "source": "pub:moomoo.com",
+   "url": "https://www.moomoo.com/news/post/1007891099/market-chatter-meta-platforms-launches-ai-limits-for-employees-to",
+   "published_at": "2026-12-17T16:01:41Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Employee AI token caps are internal operational expense controls with negligible near-term earnings impact."
+  },
+  {
+   "t": "2026-12-17T16:04:48.919Z",
+   "symbol": "JPM",
+   "headline": "JPMorgan Chase Increases Stake in Vistry Group",
+   "source": "pub:investegate.co.uk",
+   "url": "https://www.investegate.co.uk/announcement/rns/vistry-group--vty/holding-s-in-company/9931182",
+   "published_at": "2026-12-17T16:01:39Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine regulatory stake disclosure for an asset management position is immaterial to JPMorgan Chase."
+  },
+  {
+   "t": "2026-12-17T16:04:48.919Z",
+   "symbol": "PSA",
+   "headline": "Public Storage Announces Multi-Year Partnership with Fluent, Inc.",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423560/0/en/fluent-partners-with-public-storage-to-turn-digital-customer-engagement-into-a-new-revenue-engine.html",
+   "published_at": "2026-12-17T16:01:38Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A standard digital marketing partnership with Fluent is routine and immaterial for a mega-cap REIT like Public Storage."
+  },
+  {
+   "t": "2026-12-17T16:04:48.919Z",
+   "symbol": "GE",
+   "headline": "General Electric Pension Trust Seeds JUSE ETF Launch",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/jp-morgan-asset-management-launches-jpmorgan-us-analyst-etf-juse-on-nasdaq-302970142.html",
+   "published_at": "2026-12-17T16:01:38Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Pension trust seed funding for an external ETF is ordinary portfolio rebalancing and does not impact GE Aerospace's core corporate performance."
+  },
+  {
+   "t": "2026-12-17T16:04:48.919Z",
+   "symbol": "AMZN",
+   "headline": "Amazon Opposes New York City Legislative Ordinance",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/r-e-p-e-a-t----teamsters-to-rally-at-new-york-city-hall-ahead-of-delivery-protection-act-vote-302970150.html",
+   "published_at": "2026-12-17T16:01:35Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine municipal lobbying against proposed local legislation is non-material for an enterprise of Amazon's scale."
+  },
+  {
+   "t": "2026-12-17T16:04:48.919Z",
+   "symbol": "HD",
+   "headline": "The Home Depot to Showcase Hubspace Smart Home and Outdoor Product Expansion",
+   "source": "pub:einnews.com",
+   "url": "https://www.einnews.com/pr_news/963021686/showstoppers-announces-4-power-session-briefings-before-press-event-at-ces-2027",
+   "published_at": "2026-12-17T16:01:35Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Showcasing existing smart home product line expansions at a media event is routine PR that will not move the stock."
+  },
+  {
+   "t": "2026-12-17T16:04:48.919Z",
+   "symbol": "KR",
+   "headline": "Kroger builds stronger communities across the U.S.",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/kroger-builds-stronger-communities-across-the-us-302970919.html",
+   "published_at": "2026-12-17T16:00:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine corporate social responsibility and standard multi-year capital investment announcements do not constitute short-term market-moving catalysts."
+  },
+  {
+   "t": "2026-12-17T16:04:49.227Z",
+   "symbol": "BA",
+   "headline": "UPS Orders 20 Boeing 777 and 777-8 Freighters",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/ups-orders-20-boeing-777-and-777-8-freighters-302970891.html",
+   "score": 0.862,
+   "action": "enter",
+   "trade_id": "tr_mxrr2oudebzb",
+   "reason": "A firm order of 20 777 freighters from UPS provides valuable backlog expansion for Boeing's commercial division."
+  },
+  {
+   "t": "2026-12-17T16:04:49.227Z",
+   "symbol": "RTX",
+   "headline": "RTX's Raytheon Awarded $1.9 Billion Contract for Patriot Systems in Germany",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/rtxs-raytheon-awarded-1-9-billion-contract-to-produce-truck-mounted-patriot-interceptor-configuration-for-germany-302970792.html",
+   "score": 0.86,
+   "action": "skip",
+   "bucket": "spread too wide",
+   "reason": "Bid-ask spread of 5.27% is too wide."
+  },
+  {
+   "t": "2026-12-17T16:04:49.449Z",
+   "symbol": "MU",
+   "headline": "Micron Announces $25 Billion Investment in New York Advanced Packaging Facility",
+   "source": "pub:investors.micron.com",
+   "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx",
+   "score": 0.745,
+   "action": "enter",
+   "trade_id": "tr_mxrr2p1i0ee1",
+   "reason": "A massive $25 billion commitment to build domestic HBM packaging solidifies Micron's AI memory leadership narrative."
+  },
+  {
+   "t": "2026-12-17T16:04:49.449Z",
+   "symbol": "IBKR",
+   "headline": "Interactive Brokers Launches Weekend Trading for US Stocks and ETFs",
+   "source": "pub:businesswire.com",
+   "url": "https://www.businesswire.com/newsroom",
+   "score": 0.688,
+   "action": "skip",
+   "bucket": "daily or portfolio limit reached",
+   "reason": "Limit reached (8 new positions a day, 14 open at once)."
+  },
+  {
+   "t": "2026-12-17T16:04:49.449Z",
+   "symbol": "KCR",
+   "headline": "Georgia Ports Authority Orders Four Electric Ship-to-Shore Cranes from Konecranes",
+   "source": "pub:middlegeorgiaceo.com",
+   "url": "https://middlegeorgiaceo.com/news/2026/12/georgia-ports-orders-four-more-ship-shore-cranes-ocean-terminal/",
+   "score": 0.641,
+   "action": "skip",
+   "bucket": "daily or portfolio limit reached",
+   "reason": "Limit reached (8 new positions a day, 14 open at once)."
+  },
+  {
+   "t": "2026-12-17T16:04:49.449Z",
+   "symbol": "NOW",
+   "headline": "EY Expands Use of ServiceNow AI Platform with EmployeeWorks",
+   "source": "pub:investingnews.com",
+   "url": "https://investingnews.com/ey-transforms-its-it-and-hr-experience-with-servicenow-employeeworks/",
+   "score": 0.57,
+   "action": "skip",
+   "bucket": "daily or portfolio limit reached",
+   "reason": "Limit reached (8 new positions a day, 14 open at once)."
   }
  ],
  "seen": {
@@ -6972,7 +7178,44 @@
   "bz:146530276": 1797521717401,
   "prnewswire:https://www.prnewswire.com/news-releases/nvda-shareholder-action-reminder-faruqi--faruqi-llp-reminds-nvidia-nasdaq-nvda-investors-of-securities-class-action-lawsuit-deadline-on-january-8-2027-302970388.html": 1797522475969,
   "prnewswire:https://www.prnewswire.com/news-releases/tenx-shareholder-action-reminder-faruqi--faruqi-llp-reminds-tenax-therapeutics-nasdaq-tenx-investors-of-securities-class-action-lawsuit-deadline-on-december-28-2026-302970503.html": 1797522727349,
-  "prnewswire:https://www.prnewswire.com/news-releases/ba-shareholder-action-reminder-faruqi--faruqi-llp-reminds-boeing-nyse-ba-investors-of-securities-class-action-lawsuit-deadline-on-february-2-2027-302970407.html": 1797523221774
+  "prnewswire:https://www.prnewswire.com/news-releases/ba-shareholder-action-reminder-faruqi--faruqi-llp-reminds-boeing-nyse-ba-investors-of-securities-class-action-lawsuit-deadline-on-february-2-2027-302970407.html": 1797523221774,
+  "bz:146571075": 1797523466230,
+  "bz:146571074": 1797523466230,
+  "bz:146569770": 1797523466230,
+  "bz:146569769": 1797523466230,
+  "bz:146569768": 1797523466230,
+  "bz:146569767": 1797523466230,
+  "bz:146569766": 1797523466230,
+  "bz:146569765": 1797523466230,
+  "bz:146569764": 1797523466230,
+  "bz:146569763": 1797523466230,
+  "bz:146569762": 1797523466230,
+  "bz:146569761": 1797523466230,
+  "prnewswire:https://www.prnewswire.com/news-releases/ercot-confirms-studied-load-classifications-for-galaxys-caspian-and-selene-projects-302970977.html": 1797523466230,
+  "bz:146569760": 1797523466230,
+  "bz:146568467": 1797523466230,
+  "bz:146568466": 1797523466230,
+  "bz:146568465": 1797523466230,
+  "bz:146568464": 1797523466230,
+  "bz:146568463": 1797523466230,
+  "bz:146568462": 1797523466230,
+  "bz:146568461": 1797523466230,
+  "bz:146568460": 1797523466230,
+  "bz:146568459": 1797523466230,
+  "bz:146568458": 1797523466230,
+  "bz:146568457": 1797523466230,
+  "bz:146568456": 1797523466230,
+  "bz:146568455": 1797523466230,
+  "bz:146568454": 1797523466230,
+  "bz:146568453": 1797523466230,
+  "bz:146568452": 1797523466230,
+  "bz:146568451": 1797523466230,
+  "bz:146568450": 1797523466230,
+  "bz:146568449": 1797523466230,
+  "bz:146568448": 1797523466230,
+  "prnewswire:https://www.prnewswire.com/news-releases/kroger-builds-stronger-communities-across-the-us-302970919.html": 1797523466230,
+  "fed:https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm": 1797523466230,
+  "fed:https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm": 1797523466230
  },
  "recent": {
   "CFFI": [
@@ -7037,6 +7280,12 @@
     "headline": "Meta Introduces Scroll Break Reminders and Algorithm Controls for Teens in the US",
     "url": "https://www.marketscreener.com/news/meta-introduces-scroll-break-reminders-algorithm-controls-in-us-for-teens-using-instagram-facebook-ce7850dcd88cf52d",
     "t": "2026-12-16T16:02:13Z"
+   },
+   {
+    "source": "pub:moomoo.com",
+    "headline": "Meta to Implement Monthly AI Token Budgets for Employees",
+    "url": "https://www.moomoo.com/news/post/1007891099/market-chatter-meta-platforms-launches-ai-limits-for-employees-to",
+    "t": "2026-12-17T16:01:41Z"
    }
   ],
   "ROST": [
@@ -7215,6 +7464,12 @@
     "headline": "Bank of America Adjusts UPS Price Target",
     "url": "https://www.moomoo.com/ja/news/post/1007769493/bofa-securities-maintains-united-parcel-service-upsus-with-hold-rating",
     "t": "2026-12-16T16:01:49Z"
+   },
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "UPS Orders 20 Boeing 777 Cargo Aircraft to Expand Global Fleet",
+    "url": "https://www.marketscreener.com/news/united-parcel-service-orders-20-boeing-777-freighters-to-expand-global-cargo-fleet-ce7850ddda89f125",
+    "t": "2026-12-17T16:02:00Z"
    }
   ],
   "CAMT": [
@@ -7237,6 +7492,12 @@
     "headline": "American Express and Fiserv Expand Global Strategic Partnership",
     "url": "https://www.barchart.com/press-releases/9310521/american-express-and-fiserv-expand-global-strategic-partnership-to-bring-increased-value-and-payments-capabilities-to-businesses",
     "t": "2026-12-16T19:01:59Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "Mercantile Partners with American Express to Launch Business Credit Card for Michigan Legal Professionals",
+    "url": "https://www.prnewswire.com/news-releases/mercantile-partners-with-american-express-and-the-state-bar-of-michigan-launch-a-small-business-card-for-legal-professionals-302968966.html",
+    "t": "2026-12-17T16:01:43Z"
    }
   ],
   "AMD": [
@@ -7253,6 +7514,12 @@
     "headline": "CVS Health Releases Report on Women's Cardiovascular Health",
     "url": "https://www.accessnewswire.com/newsroom/en/healthcare-and-pharmaceutical/cvs-health-beyond-the-heart-what-womens-health-can-reveal-about-cardi-1554449",
     "t": "2026-12-16T16:01:46Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "CVS Pharmacy Launches Exclusive Disney x Blockbuster Collectibles",
+    "url": "https://www.prnewswire.com/news-releases/blockbuster-is-back-the-magic-of-disney-meets-the-nostalgia-of-blockbuster-in-new-vhs-inspired-collectibles-from-pmi-302970234.html",
+    "t": "2026-12-17T16:02:02Z"
    }
   ],
   "GILD": [
@@ -7285,6 +7552,12 @@
     "headline": "Cellebrite Acquires Web Intelligence Firm Vetric",
     "url": "https://www.prnewswire.com/news-releases/cellebrite-acquires-leading-web-intelligence-firm-vetric-302969082.html",
     "t": "2026-12-16T16:01:41Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "Cellebrite Launches Genesis On-Prem for Controlled Digital Investigations",
+    "url": "https://www.prnewswire.com/br/comunicados-para-a-imprensa/cellebrite-amplia-o-alcance-de-sua-plataforma-de-ia-agentiva-com-o-genesis-em-versao-local-on-premises-302970772.html",
+    "t": "2026-12-17T16:01:44Z"
    }
   ],
   "AMZN": [
@@ -7299,6 +7572,12 @@
     "headline": "ButterflyMX Integrates with Amazon Key for Secure Property Access",
     "url": "https://www.morningstar.com/news/pr-newswire/20261216ny21698/butterflymx-announces-amazon-key-integration-available-now-to-streamline-entry-for-authorized-delivery-drivers-to-more-than-25000-eligible-buildings",
     "t": "2026-12-16T19:01:52Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "Amazon Opposes New York City Legislative Ordinance",
+    "url": "https://www.prnewswire.com/news-releases/r-e-p-e-a-t----teamsters-to-rally-at-new-york-city-hall-ahead-of-delivery-protection-act-vote-302970150.html",
+    "t": "2026-12-17T16:01:35Z"
    }
   ],
   "MSFT": [
@@ -7793,6 +8072,12 @@
     "headline": "Adobe Launches New Tools for Personal AI Agent Engagement",
     "url": "https://www.marketscreener.com/news/adobe-unveils-new-tools-to-help-brands-engage-personal-ai-agents-ce7850dcd88dfe22",
     "t": "2026-12-16T14:32:30Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "Adobe Photoshop Named 2027 AI Image Editing Pick by Expert Consumers",
+    "url": "https://www.prnewswire.com/news-releases/best-ai-image-editor-for-marketing-and-social-content-2027-adobe-photoshop-recognised-for-ai-powered-editing-and-professional-creative-workflows-by-expert-consumers-302970339.html",
+    "t": "2026-12-17T16:01:44Z"
    }
   ],
   "LH": [
@@ -8269,6 +8554,12 @@
     "headline": "JPMorgan Chase Updates Analyst Rating for EssilorLuxottica",
     "url": "https://www.finanzen.at/nachrichten/aktien/analyse-flash-jpmorgan-senkt-essilorluxottica-ziel-auf-280-euro-overweight-1036843404",
     "t": "2026-12-16T14:32:11Z"
+   },
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "JPMorgan Chase Increases Stake in Vistry Group",
+    "url": "https://www.investegate.co.uk/announcement/rns/vistry-group--vty/holding-s-in-company/9931182",
+    "t": "2026-12-17T16:01:39Z"
    }
   ],
   "DGX": [
@@ -8399,6 +8690,12 @@
     "headline": "BA SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Boeing (NYSE: BA) Investors of Securities Class Action Lawsuit Deadline on February 2, 2027",
     "url": "https://www.prnewswire.com/news-releases/ba-shareholder-action-reminder-faruqi--faruqi-llp-reminds-boeing-nyse-ba-investors-of-securities-class-action-lawsuit-deadline-on-february-2-2027-302970407.html",
     "t": "2026-12-17T15:58:00.000Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "UPS Orders 20 Boeing 777 and 777-8 Freighters",
+    "url": "https://www.prnewswire.com/news-releases/ups-orders-20-boeing-777-and-777-8-freighters-302970891.html",
+    "t": "2026-12-17T16:01:54Z"
    }
   ],
   "HLI": [
@@ -8449,6 +8746,12 @@
     "headline": "CN Files Notice of Dispute in Negotiations with Canadian Track Workers' Union",
     "url": "https://www.trains.com/pro/freight/",
     "t": "2026-12-16T14:31:58Z"
+   },
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "RBC Projects 2027 Volume Growth for Canadian National Railway Driven by Energy Sector",
+    "url": "https://www.marketscreener.com/news/canadian-national-railway-s-2027-volumes-to-be-driven-by-energy-sector-momentum-rbc-says-ce7850ddda8bf420",
+    "t": "2026-12-17T16:02:14Z"
    }
   ],
   "GYRE": [
@@ -10299,6 +10602,12 @@
     "headline": "Micron Commits $90 Million to Accelerate Boise Roadway Projects",
     "url": "https://www.globenewswire.com/news-release/2026/12/16/3422938/14450/en/micron-commits-90-million-to-accelerate-lake-hazel-road-extension-and-orchard-street-realignment-projects-in-boise.html",
     "t": "2026-12-16T19:01:56Z"
+   },
+   {
+    "source": "pub:investors.micron.com",
+    "headline": "Micron Announces $25 Billion Investment in New York Advanced Packaging Facility",
+    "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx",
+    "t": "2026-12-17T16:01:46Z"
    }
   ],
   "SPG": [
@@ -10307,6 +10616,12 @@
     "headline": "Simon Property Group Preferred Series J Ex-Dividend Date",
     "url": "https://www.moomoo.com/hans/news/post/1007703277/simon-property-group-inc-8-375-prf-ser-j-usd50",
     "t": "2026-12-16T19:01:54Z"
+   },
+   {
+    "source": "pub:de.marketscreener.com",
+    "headline": "Mizuho Securities Adjusts Price Target on Simon Property Group",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/simon-property-group-inc-mizuho-securities-bleibt-neutral-ce7850ddd88bff26",
+    "t": "2026-12-17T16:02:06Z"
    }
   ],
   "AVGO": [
@@ -10571,6 +10886,12 @@
     "headline": "Galaxy Digital's Texas Data Center Campus Receives 1.63 GW Base Load Confirmation",
     "url": "https://www.marketscreener.com/news/galaxy-s-texas-data-center-campus-gets-1-63-gw-base-load-confirmation-ce7850dddb89f320",
     "t": "2026-12-17T14:33:05Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "ERCOT Confirms Studied Load Classifications for Galaxy's Caspian and Selene Projects",
+    "url": "https://www.prnewswire.com/news-releases/ercot-confirms-studied-load-classifications-for-galaxys-caspian-and-selene-projects-302970977.html",
+    "t": "2026-12-17T16:02:00.000Z"
    }
   ],
   "KN": [
@@ -11267,6 +11588,12 @@
     "headline": "OpenAI and Shopify Discussing AI Agent Checkout Confirmation Mechanism",
     "url": "https://www.moomoo.com/hans/news/post/1007806594/openai-reports-that-more-websites-are-allowing-chatgpt-agents-access",
     "t": "2026-12-16T19:02:00Z"
+   },
+   {
+    "source": "pub:moomoo.com",
+    "headline": "Piper Sandler Raises Shopify Price Target",
+    "url": "https://www.moomoo.com/hans/news/flash/1007884949/shopify-inc-piper-sandler-raises-target-price-to-190-from",
+    "t": "2026-12-17T16:01:46Z"
    }
   ],
   "SIE": [
@@ -11345,6 +11672,12 @@
     "headline": "Analyst CJ Muse Adjusts Lam Research Price Target",
     "url": "https://www.moomoo.com/hans/news/post/1007789070/cantor-fitzgerald-maintains-lam-research-lrcxus-with-buy-rating-cuts",
     "t": "2026-12-16T20:01:36Z"
+   },
+   {
+    "source": "pub:de.marketscreener.com",
+    "headline": "Susquehanna Adjusts Lam Research Price Target to $435 From $475",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/lam-research-corporation-susquehanna-gibt-eine-kauf-bewertung-ab-ce7850ddd88bf126",
+    "t": "2026-12-17T16:02:15Z"
    }
   ],
   "MA": [
@@ -12569,6 +12902,12 @@
     "headline": "8-K filed by SYNOPSYS INC: 8.01 Other Events",
     "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526500401/0001193125-26-500401-index.htm",
     "t": "2026-12-17T13:30:06.000Z"
+   },
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Synopsys Authorizes New $2.5 Billion Share Repurchase Program",
+    "url": "https://www.marketscreener.com/news/synopsys-tops-up-share-buyback-capacity-to-up-to-2-50-billion-ce7850dddb8bf42d",
+    "t": "2026-12-17T16:02:30Z"
    }
   ],
   "TNYA": [
@@ -13250,11 +13589,159 @@
     "url": "https://www.marketscreener.com/news/airbus-wins-german-army-contract-for-space-based-missile-detection-satellites-ce7850dddb8ef025",
     "t": "2026-12-17T15:31:36Z"
    }
+  ],
+  "HIAB": [
+   {
+    "source": "pub:avanza.se",
+    "headline": "Hiab Announces Proposals for 2027 Annual General Meeting",
+    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F8_afc57406-9a2c-4dd9-af9a-e1abcfcfbe4e",
+    "t": "2026-12-17T16:03:03Z"
+   },
+   {
+    "source": "pub:avanza.se",
+    "headline": "Oshkosh Defense Selects Hiab for U.S. Army Program",
+    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fuppgifter-volvo-cars-problem-med-ex60-storre-an-tidigare-kant-2026-12-17",
+    "t": "2026-12-17T16:03:03Z"
+   }
+  ],
+  "SYK": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Baird Adjusts Price Target on Stryker to $341 From $334",
+    "url": "https://www.marketscreener.com/news/baird-adjusts-price-target-on-stryker-to-341-from-334-ce7850ddd881f023",
+    "t": "2026-12-17T16:02:25Z"
+   }
+  ],
+  "CRM": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Morgan Stanley Adjusts Salesforce Price Target",
+    "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-salesforce-to-185-from-235-ce7850ddd88eff20",
+    "t": "2026-12-17T16:02:19Z"
+   }
+  ],
+  "AME": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "BNP Paribas Adjusts AMETEK Price Target to $280 From $290",
+    "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-ametek-price-target-to-280-from-290-ce7850ddd88df723",
+    "t": "2026-12-17T16:02:18Z"
+   }
+  ],
+  "KCR": [
+   {
+    "source": "pub:middlegeorgiaceo.com",
+    "headline": "Georgia Ports Authority Orders Four Electric Ship-to-Shore Cranes from Konecranes",
+    "url": "https://middlegeorgiaceo.com/news/2026/12/georgia-ports-orders-four-more-ship-shore-cranes-ocean-terminal/",
+    "t": "2026-12-17T16:02:14Z"
+   },
+   {
+    "source": "pub:avanza.se",
+    "headline": "Port of Virginia Orders Two All-Electric Konecranes Gottwald Mobile Harbor Cranes",
+    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F8_959a026e-c9c8-4b26-85e1-32b99af16d37",
+    "t": "2026-12-17T16:02:14Z"
+   }
+  ],
+  "SCHW": [
+   {
+    "source": "pub:baystreet.ca",
+    "headline": "Charles Schwab Reports Outage on Thinkorswim Desktop Platform",
+    "url": "https://www.baystreet.ca/stockstowatch/24630/US-Brokerage-Charles-Schwab-Hit-By-Outage",
+    "t": "2026-12-17T16:01:50Z"
+   }
+  ],
+  "NOW": [
+   {
+    "source": "pub:investingnews.com",
+    "headline": "EY Expands Use of ServiceNow AI Platform with EmployeeWorks",
+    "url": "https://investingnews.com/ey-transforms-its-it-and-hr-experience-with-servicenow-employeeworks/",
+    "t": "2026-12-17T16:01:47Z"
+   }
+  ],
+  "DAC": [
+   {
+    "source": "pub:moomoo.com",
+    "headline": "Danaos Corporation CFO Evangelos Chatzis Sells Shares",
+    "url": "https://www.moomoo.com/news/post/1007888287/danaos-insider-sold-shares-worth-2336080-according-to-a-recent",
+    "t": "2026-12-17T16:01:47Z"
+   }
+  ],
+  "IBKR": [
+   {
+    "source": "pub:businesswire.com",
+    "headline": "Interactive Brokers Launches Weekend Trading for US Stocks and ETFs",
+    "url": "https://www.businesswire.com/newsroom",
+    "t": "2026-12-17T16:01:46Z"
+   }
+  ],
+  "TGT": [
+   {
+    "source": "prnewswire",
+    "headline": "MONCLOS Personal Care Brand Reports Strong Sales Debut at Target",
+    "url": "https://www.prnewswire.com/news-releases/monclos-makes-strong-us-debut-at-target-generating-210-000-in-sales-within-two-weeks-and-ranking-no-2-among-personal-care-bestsellers-302970573.html",
+    "t": "2026-12-17T16:01:46Z"
+   }
+  ],
+  "CL": [
+   {
+    "source": "prnewswire",
+    "headline": "hello® Launches New Hydroxyapatite & Whitening Fluoride-Free Toothpaste",
+    "url": "https://www.prnewswire.com/news-releases/hello-expands-portfolio-with-new-hydroxyapatite--whitening-fluoride-free-toothpaste-302970116.html",
+    "t": "2026-12-17T16:01:44Z"
+   }
+  ],
+  "GFI": [
+   {
+    "source": "pub:newsfilecorp.com",
+    "headline": "Benz Mining Corp. Acquires Balter Gold Project from Gold Fields Subsidiary",
+    "url": "https://www.newsfilecorp.com/release/329139/Benz-Announces-Balter-Gold-Project-Acquisition",
+    "t": "2026-12-17T16:01:42Z"
+   }
+  ],
+  "RTX": [
+   {
+    "source": "prnewswire",
+    "headline": "RTX's Raytheon Awarded $1.9 Billion Contract for Patriot Systems in Germany",
+    "url": "https://www.prnewswire.com/news-releases/rtxs-raytheon-awarded-1-9-billion-contract-to-produce-truck-mounted-patriot-interceptor-configuration-for-germany-302970792.html",
+    "t": "2026-12-17T16:01:42Z"
+   }
+  ],
+  "PSA": [
+   {
+    "source": "globenewswire",
+    "headline": "Public Storage Announces Multi-Year Partnership with Fluent, Inc.",
+    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423560/0/en/fluent-partners-with-public-storage-to-turn-digital-customer-engagement-into-a-new-revenue-engine.html",
+    "t": "2026-12-17T16:01:38Z"
+   }
+  ],
+  "GE": [
+   {
+    "source": "prnewswire",
+    "headline": "General Electric Pension Trust Seeds JUSE ETF Launch",
+    "url": "https://www.prnewswire.com/news-releases/jp-morgan-asset-management-launches-jpmorgan-us-analyst-etf-juse-on-nasdaq-302970142.html",
+    "t": "2026-12-17T16:01:38Z"
+   }
+  ],
+  "HD": [
+   {
+    "source": "pub:einnews.com",
+    "headline": "The Home Depot to Showcase Hubspace Smart Home and Outdoor Product Expansion",
+    "url": "https://www.einnews.com/pr_news/963021686/showstoppers-announces-4-power-session-briefings-before-press-event-at-ces-2027",
+    "t": "2026-12-17T16:01:35Z"
+   }
+  ],
+  "KR": [
+   {
+    "source": "prnewswire",
+    "headline": "Kroger builds stronger communities across the U.S.",
+    "url": "https://www.prnewswire.com/news-releases/kroger-builds-stronger-communities-across-the-us-302970919.html",
+    "t": "2026-12-17T16:00:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1306,
-  "news_since": "2026-12-17T16:00:22.071Z"
+  "news_since": "2026-12-17T16:04:52.017Z"
  },
  "days": {
   "2026-12-16": {
@@ -13279,19 +13766,20 @@
    "notes": []
   },
   "2026-12-17": {
-   "news_read": 291,
-   "screened": 165,
-   "entered": 6,
+   "news_read": 328,
+   "screened": 200,
+   "entered": 8,
    "exited": 2,
    "skipped": {
-    "news link may not open for readers": 79,
-    "no clear catalyst": 66,
-    "conviction too low": 6,
-    "negative news (long-only pilot)": 2,
+    "news link may not open for readers": 87,
+    "no clear catalyst": 84,
+    "conviction too low": 7,
+    "negative news (long-only pilot)": 3,
     "not a company event": 23,
-    "spread too wide": 3,
+    "spread too wide": 4,
     "price outside range": 1,
-    "too thinly traded": 2
+    "too thinly traded": 2,
+    "daily or portfolio limit reached": 3
    },
    "notes": []
   }
@@ -13306,11 +13794,11 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 124,
-   "llm_calls": 7,
-   "input_tokens": 15075,
-   "output_tokens": 9696,
-   "llm_usd": 0.047667,
+   "runs": 125,
+   "llm_calls": 9,
+   "input_tokens": 19027,
+   "output_tokens": 13180,
+   "llm_usd": 0.063697,
    "infra_usd": 0
   }
  },
@@ -13340,30 +13828,30 @@
   }
  ],
  "account": {
-  "equity": 100349.06,
-  "cash": 51067.97,
-  "positions_value": 49283.37,
+  "equity": 100356.57,
+  "cash": 41737.59,
+  "positions_value": 58618.98,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-17T16:00:22.898Z"
+  "updated_at": "2026-12-17T16:04:52.090Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 326.705,
-   "value": 4900.575,
-   "pnl": 32.775,
-   "pnl_pct": 0.67,
-   "pct_of_portfolio": 4.88
+   "price": 327.125,
+   "value": 4906.875,
+   "pnl": 39.075,
+   "pnl_pct": 0.8,
+   "pct_of_portfolio": 4.89
   },
   {
    "symbol": "ALL",
    "qty": 17,
    "avg_entry": 246.23,
-   "price": 250.29,
-   "value": 4254.93,
-   "pnl": 69.02,
+   "price": 250.295,
+   "value": 4255.015,
+   "pnl": 69.105,
    "pnl_pct": 1.65,
    "pct_of_portfolio": 4.24
   },
@@ -13371,11 +13859,21 @@
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 444.8,
-   "value": 4003.2,
-   "pnl": 71.73,
-   "pnl_pct": 1.83,
+   "price": 445.225,
+   "value": 4007.025,
+   "pnl": 75.555,
+   "pnl_pct": 1.92,
    "pct_of_portfolio": 3.99
+  },
+  {
+   "symbol": "BA",
+   "qty": 34,
+   "avg_entry": 152.52,
+   "price": 152.49,
+   "value": 5184.66,
+   "pnl": -1.02,
+   "pnl_pct": -0.02,
+   "pct_of_portfolio": 5.17
   },
   {
    "symbol": "CRTO",
@@ -13391,60 +13889,70 @@
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 267.895,
-   "value": 3750.53,
-   "pnl": -26.67,
-   "pnl_pct": -0.71,
-   "pct_of_portfolio": 3.74
+   "price": 268.6,
+   "value": 3760.4,
+   "pnl": -16.8,
+   "pnl_pct": -0.44,
+   "pct_of_portfolio": 3.75
   },
   {
    "symbol": "FLG",
    "qty": 463,
    "avg_entry": 9.21,
-   "price": 9.355,
-   "value": 4331.365,
-   "pnl": 67.135,
-   "pnl_pct": 1.57,
+   "price": 9.36,
+   "value": 4333.68,
+   "pnl": 69.45,
+   "pnl_pct": 1.63,
    "pct_of_portfolio": 4.32
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 77,
-   "value": 4466,
-   "pnl": 16.24,
-   "pnl_pct": 0.37,
+   "price": 77.045,
+   "value": 4468.61,
+   "pnl": 18.85,
+   "pnl_pct": 0.42,
    "pct_of_portfolio": 4.45
   },
   {
    "symbol": "GILD",
    "qty": 28,
    "avg_entry": 155.54,
-   "price": 153.81,
-   "value": 4306.68,
-   "pnl": -48.44,
-   "pnl_pct": -1.11,
-   "pct_of_portfolio": 4.29
+   "price": 153.42,
+   "value": 4295.76,
+   "pnl": -59.36,
+   "pnl_pct": -1.36,
+   "pct_of_portfolio": 4.28
   },
   {
    "symbol": "HAL",
    "qty": 152,
    "avg_entry": 28.311053,
-   "price": 28.4169,
-   "value": 4319.3688,
-   "pnl": 16.088744,
-   "pnl_pct": 0.37,
+   "price": 28.41,
+   "value": 4318.32,
+   "pnl": 15.039944,
+   "pnl_pct": 0.35,
    "pct_of_portfolio": 4.3
+  },
+  {
+   "symbol": "MU",
+   "qty": 5,
+   "avg_entry": 828.94,
+   "price": 828.52,
+   "value": 4142.6,
+   "pnl": -2.1,
+   "pnl_pct": -0.05,
+   "pct_of_portfolio": 4.13
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 33.3797,
-   "value": 4506.2595,
-   "pnl": -40.5405,
-   "pnl_pct": -0.89,
+   "price": 33.345,
+   "value": 4501.575,
+   "pnl": -45.225,
+   "pnl_pct": -1,
    "pct_of_portfolio": 4.49
   },
   {
@@ -13462,7 +13970,7 @@
   "is_open": true,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-17T16:00:00-05:00",
-  "checked_at": "2026-12-17T16:00:22.898Z"
+  "checked_at": "2026-12-17T16:04:52.090Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13490,39 +13998,50 @@
   "2027-01-05"
  ],
  "macro": {
-  "items": []
+  "items": [
+   {
+    "t": "2026-12-17T16:00:00.000Z",
+    "headline": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm"
+   },
+   {
+    "t": "2026-12-17T16:00:00.000Z",
+    "headline": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm"
+   }
+  ]
  },
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-17T16:00:18.697Z"
+   "count": 2,
+   "checked_at": "2026-12-17T16:04:25.795Z"
   },
   "federal_reserve": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-17T16:00:18.848Z"
+   "count": 2,
+   "checked_at": "2026-12-17T16:04:25.870Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T16:00:18.687Z"
+   "checked_at": "2026-12-17T16:04:25.882Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-17T16:00:18.890Z"
+   "count": 33,
+   "checked_at": "2026-12-17T16:04:25.818Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T16:00:21.774Z"
+   "checked_at": "2026-12-17T16:04:26.230Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 301,
-  "last_tick": "2026-12-17T16:00:14.345Z",
+  "ticks": 302,
+  "last_tick": "2026-12-17T16:04:24.549Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -13531,7 +14050,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-17T16:00:22.900Z",
+ "updated_at": "2026-12-17T16:04:52.094Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
