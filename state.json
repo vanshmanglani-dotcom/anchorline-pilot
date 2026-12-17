@@ -2130,7 +2130,7 @@
    "last_price": 34.31,
    "unrealized": 85.05,
    "unrealized_pct": 1.871,
-   "pct_of_portfolio": 4.6,
+   "pct_of_portfolio": 4.61,
    "sessions_held": 1
   },
   {
@@ -2178,10 +2178,10 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 77.22,
-   "unrealized": 29,
-   "unrealized_pct": 0.652,
-   "pct_of_portfolio": 4.45,
+   "last_price": 75.9228,
+   "unrealized": -46.24,
+   "unrealized_pct": -1.039,
+   "pct_of_portfolio": 4.38,
    "sessions_held": 1
   },
   {
@@ -2276,7 +2276,7 @@
    "last_price": 28.68,
    "unrealized": 56.07,
    "unrealized_pct": 1.303,
-   "pct_of_portfolio": 4.33,
+   "pct_of_portfolio": 4.34,
    "sessions_held": 1
   },
   {
@@ -2375,9 +2375,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 152.5442,
-   "unrealized": 0.82,
-   "unrealized_pct": 0.016,
+   "last_price": 152.28,
+   "unrealized": -8.16,
+   "unrealized_pct": -0.157,
    "pct_of_portfolio": 5.15,
    "sessions_held": 1
   },
@@ -2426,9 +2426,9 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 808.31,
-   "unrealized": -103.15,
-   "unrealized_pct": -2.489,
+   "last_price": 808.409,
+   "unrealized": -102.66,
+   "unrealized_pct": -2.477,
    "pct_of_portfolio": 4.02,
    "sessions_held": 1
   }
@@ -10435,14 +10435,6 @@
     "t": "2026-12-15T22:36:26.000Z"
    }
   ],
-  "BRZE": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Braze, Inc.: 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/1676238/000095010326019315/0000950103-26-019315-index.htm",
-    "t": "2026-12-15T22:30:54.000Z"
-   }
-  ],
   "MTN": [
    {
     "source": "sec_edgar_8k",
@@ -17083,7 +17075,7 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 222,
+   "runs": 223,
    "llm_calls": 35,
    "input_tokens": 54950,
    "output_tokens": 33137,
@@ -17117,11 +17109,11 @@
   }
  ],
  "account": {
-  "equity": 100618.3,
+  "equity": 100534.58,
   "cash": 69838.17,
-  "positions_value": 30780.13,
+  "positions_value": 30696.41,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-17T22:28:54.438Z"
+  "updated_at": "2026-12-17T22:35:57.903Z"
  },
  "positions": [
   {
@@ -17138,10 +17130,10 @@
    "symbol": "BA",
    "qty": 34,
    "avg_entry": 152.52,
-   "price": 152.5442,
-   "value": 5186.5028,
-   "pnl": 0.8228,
-   "pnl_pct": 0.02,
+   "price": 152.28,
+   "value": 5177.52,
+   "pnl": -8.16,
+   "pnl_pct": -0.16,
    "pct_of_portfolio": 5.15
   },
   {
@@ -17158,11 +17150,11 @@
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 77.22,
-   "value": 4478.76,
-   "pnl": 29,
-   "pnl_pct": 0.65,
-   "pct_of_portfolio": 4.45
+   "price": 75.9228,
+   "value": 4403.5224,
+   "pnl": -46.2376,
+   "pnl_pct": -1.04,
+   "pct_of_portfolio": 4.38
   },
   {
    "symbol": "HAL",
@@ -17172,16 +17164,16 @@
    "value": 4359.36,
    "pnl": 56.079944,
    "pnl_pct": 1.3,
-   "pct_of_portfolio": 4.33
+   "pct_of_portfolio": 4.34
   },
   {
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 808.31,
-   "value": 4041.55,
-   "pnl": -103.15,
-   "pnl_pct": -2.49,
+   "price": 808.409,
+   "value": 4042.045,
+   "pnl": -102.655,
+   "pnl_pct": -2.48,
    "pct_of_portfolio": 4.02
   },
   {
@@ -17192,14 +17184,14 @@
    "value": 4631.85,
    "pnl": 85.05,
    "pnl_pct": 1.87,
-   "pct_of_portfolio": 4.6
+   "pct_of_portfolio": 4.61
   }
  ],
  "clock": {
   "is_open": false,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-17T22:28:54.438Z"
+  "checked_at": "2026-12-17T22:35:57.903Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17274,8 +17266,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 399,
-  "last_tick": "2026-12-17T22:28:52.936Z",
+  "ticks": 400,
+  "last_tick": "2026-12-17T22:35:56.262Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17284,7 +17276,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-17T22:28:54.442Z",
+ "updated_at": "2026-12-17T22:35:57.906Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
