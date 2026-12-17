@@ -2127,9 +2127,9 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 33.82,
-   "unrealized": 18.9,
-   "unrealized_pct": 0.416,
+   "last_price": 33.84,
+   "unrealized": 21.6,
+   "unrealized_pct": 0.475,
    "pct_of_portfolio": 4.54,
    "sessions_held": 1
   },
@@ -2178,9 +2178,9 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 76.48,
-   "unrealized": -13.92,
-   "unrealized_pct": -0.313,
+   "last_price": 76.5,
+   "unrealized": -12.76,
+   "unrealized_pct": -0.287,
    "pct_of_portfolio": 4.41,
    "sessions_held": 1
   },
@@ -2229,9 +2229,9 @@
    "entry_date": "2026-12-17",
    "cost": 4185.91,
    "qty_bought": 17,
-   "last_price": 252.14,
-   "unrealized": 100.47,
-   "unrealized_pct": 2.4,
+   "last_price": 252.18,
+   "unrealized": 101.15,
+   "unrealized_pct": 2.416,
    "pct_of_portfolio": 4.26,
    "sessions_held": 1
   },
@@ -2273,9 +2273,9 @@
    "entry_date": "2026-12-17",
    "cost": 4303.29,
    "qty_bought": 152,
-   "last_price": 28.545,
-   "unrealized": 35.55,
-   "unrealized_pct": 0.826,
+   "last_price": 28.555,
+   "unrealized": 37.07,
+   "unrealized_pct": 0.861,
    "pct_of_portfolio": 4.31,
    "sessions_held": 1
   },
@@ -2375,9 +2375,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 152.67,
-   "unrealized": 5.1,
-   "unrealized_pct": 0.098,
+   "last_price": 152.6581,
+   "unrealized": 4.7,
+   "unrealized_pct": 0.091,
    "pct_of_portfolio": 5.16,
    "sessions_held": 1
   },
@@ -2426,9 +2426,9 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 841.86,
-   "unrealized": 64.6,
-   "unrealized_pct": 1.559,
+   "last_price": 841.95,
+   "unrealized": 65.05,
+   "unrealized_pct": 1.569,
    "pct_of_portfolio": 4.18,
    "sessions_held": 1
   }
@@ -8112,7 +8112,8 @@
   "prnewswire:https://www.prnewswire.com/news-releases/servicenow-now-faces-securities-class-action-amid-surprise-crpo-sequential-growth-slowdown-42-billion-market-value-erased-302971128.html": 1797539863711,
   "prnewswire:https://www.prnewswire.com/news-releases/iva-investigation-alert-hagens-berman-investigates-inventiva-sa-nasdaq-iva-following-disclosure-that-phase-3-nativ3-liver-histology-reads-cannot-be-reliably-interpreted-302971113.html": 1797539863711,
   "prnewswire:https://www.prnewswire.com/news-releases/frhc-investigation-hagens-berman-examines-freedom-holding-corp-nasdaq-frhc-after-4-billion-sec-fraud-charges-and-governance-scrutiny-around-fide-leadership-302971108.html": 1797539863711,
-  "prnewswire:https://www.prnewswire.com/news-releases/fervo-energy-company-nasdaq-frvo-securities-class-action-hagens-berman-alerts-frvo-ipo-investors-of-jan-19-2027-lead-plaintiff-deadline-following-q3-2026-losses-and-technology-disclosures-302971120.html": 1797540130025
+  "prnewswire:https://www.prnewswire.com/news-releases/fervo-energy-company-nasdaq-frvo-securities-class-action-hagens-berman-alerts-frvo-ipo-investors-of-jan-19-2027-lead-plaintiff-deadline-following-q3-2026-losses-and-technology-disclosures-302971120.html": 1797540130025,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001140361-26-048556": 1797540144581
  },
  "recent": {
   "CFFI": [
@@ -17000,11 +17001,19 @@
     "url": "https://www.prnewswire.com/news-releases/frhc-investigation-hagens-berman-examines-freedom-holding-corp-nasdaq-frhc-after-4-billion-sec-fraud-charges-and-governance-scrutiny-around-fide-leadership-302971108.html",
     "t": "2026-12-17T20:33:00.000Z"
    }
+  ],
+  "AAME": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by ATLANTIC AMERICAN CORP: 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/8177/000114036126048556/0001140361-26-048556-index.htm",
+    "t": "2026-12-17T20:41:57.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1308,
-  "news_since": "2026-12-17T20:42:10.272Z"
+  "news_since": "2026-12-17T20:42:24.603Z"
  },
  "days": {
   "2026-12-16": {
@@ -17029,7 +17038,7 @@
    "notes": []
   },
   "2026-12-17": {
-   "news_read": 682,
+   "news_read": 683,
    "screened": 504,
    "entered": 8,
    "exited": 8,
@@ -17058,7 +17067,7 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 201,
+   "runs": 202,
    "llm_calls": 33,
    "input_tokens": 54037,
    "output_tokens": 32981,
@@ -17092,31 +17101,31 @@
   }
  ],
  "account": {
-  "equity": 100660.48,
+  "equity": 100666.59,
   "cash": 69838.17,
-  "positions_value": 30822.31,
+  "positions_value": 30828.42,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-17T20:42:10.539Z"
+  "updated_at": "2026-12-17T20:42:24.624Z"
  },
  "positions": [
   {
    "symbol": "ALL",
    "qty": 17,
    "avg_entry": 246.23,
-   "price": 252.14,
-   "value": 4286.38,
-   "pnl": 100.47,
-   "pnl_pct": 2.4,
+   "price": 252.18,
+   "value": 4287.06,
+   "pnl": 101.15,
+   "pnl_pct": 2.42,
    "pct_of_portfolio": 4.26
   },
   {
    "symbol": "BA",
    "qty": 34,
    "avg_entry": 152.52,
-   "price": 152.67,
-   "value": 5190.78,
-   "pnl": 5.1,
-   "pnl_pct": 0.1,
+   "price": 152.6581,
+   "value": 5190.3754,
+   "pnl": 4.6954,
+   "pnl_pct": 0.09,
    "pct_of_portfolio": 5.16
   },
   {
@@ -17133,40 +17142,40 @@
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 76.48,
-   "value": 4435.84,
-   "pnl": -13.92,
-   "pnl_pct": -0.31,
+   "price": 76.5,
+   "value": 4437,
+   "pnl": -12.76,
+   "pnl_pct": -0.29,
    "pct_of_portfolio": 4.41
   },
   {
    "symbol": "HAL",
    "qty": 152,
    "avg_entry": 28.311053,
-   "price": 28.545,
-   "value": 4338.84,
-   "pnl": 35.559944,
-   "pnl_pct": 0.83,
+   "price": 28.555,
+   "value": 4340.36,
+   "pnl": 37.079944,
+   "pnl_pct": 0.86,
    "pct_of_portfolio": 4.31
   },
   {
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 841.86,
-   "value": 4209.3,
-   "pnl": 64.6,
-   "pnl_pct": 1.56,
+   "price": 841.95,
+   "value": 4209.75,
+   "pnl": 65.05,
+   "pnl_pct": 1.57,
    "pct_of_portfolio": 4.18
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 33.82,
-   "value": 4565.7,
-   "pnl": 18.9,
-   "pnl_pct": 0.42,
+   "price": 33.84,
+   "value": 4568.4,
+   "pnl": 21.6,
+   "pnl_pct": 0.48,
    "pct_of_portfolio": 4.54
   }
  ],
@@ -17174,7 +17183,7 @@
   "is_open": true,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-17T16:00:00-05:00",
-  "checked_at": "2026-12-17T20:42:10.539Z"
+  "checked_at": "2026-12-17T20:42:24.624Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17223,34 +17232,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 3,
-   "checked_at": "2026-12-17T20:42:00.631Z"
+   "count": 0,
+   "checked_at": "2026-12-17T20:42:24.309Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T20:42:00.661Z"
+   "checked_at": "2026-12-17T20:42:24.334Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T20:42:00.738Z"
+   "checked_at": "2026-12-17T20:42:24.315Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T20:42:00.801Z"
+   "checked_at": "2026-12-17T20:42:24.266Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-17T20:42:10.025Z"
+   "count": 1,
+   "checked_at": "2026-12-17T20:42:24.581Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 378,
-  "last_tick": "2026-12-17T20:41:59.064Z",
+  "ticks": 379,
+  "last_tick": "2026-12-17T20:42:22.856Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17259,7 +17268,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-17T20:42:10.541Z",
+ "updated_at": "2026-12-17T20:42:24.626Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
