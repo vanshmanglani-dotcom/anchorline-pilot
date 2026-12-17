@@ -235,13 +235,23 @@
    "label": "marketscreener.com",
    "kind": "publisher",
    "initial_trust": 0.45,
-   "trust": 0.45,
-   "trades": 0,
+   "trust": 0.397,
+   "trades": 1,
    "wins": 0,
-   "losses": 0,
-   "pnl": 0,
+   "losses": 1,
+   "pnl": -67.68,
    "muted": false,
-   "history": []
+   "history": [
+    {
+     "t": "2026-12-17T16:13:32.168Z",
+     "trade_id": "tr_mxrnxhfee5xm",
+     "symbol": "WULF",
+     "pnl_pct": -2.763,
+     "before": 0.45,
+     "after": 0.397,
+     "role": "corroborating"
+    }
+   ]
   },
   "pub:barchart.com": {
    "label": "barchart.com",
@@ -939,13 +949,23 @@
    "label": "stockanalysis.com",
    "kind": "publisher",
    "initial_trust": 0.45,
-   "trust": 0.45,
-   "trades": 0,
+   "trust": 0.344,
+   "trades": 1,
    "wins": 0,
-   "losses": 0,
-   "pnl": 0,
+   "losses": 1,
+   "pnl": -135.36,
    "muted": false,
-   "history": []
+   "history": [
+    {
+     "t": "2026-12-17T16:13:32.168Z",
+     "trade_id": "tr_mxrnxhfee5xm",
+     "symbol": "WULF",
+     "pnl_pct": -2.763,
+     "before": 0.45,
+     "after": 0.344,
+     "role": "lead"
+    }
+   ]
   },
   "pub:gjsentinel.com": {
    "label": "gjsentinel.com",
@@ -1180,9 +1200,9 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 327.75,
-   "unrealized": 48.45,
-   "unrealized_pct": 0.995,
+   "last_price": 327.98,
+   "unrealized": 51.9,
+   "unrealized_pct": 1.066,
    "pct_of_portfolio": 4.9,
    "sessions_held": 2
   },
@@ -1224,10 +1244,10 @@
    "entry_date": "2026-12-16",
    "cost": 4355.12,
    "qty_bought": 28,
-   "last_price": 153.4,
-   "unrealized": -59.92,
-   "unrealized_pct": -1.376,
-   "pct_of_portfolio": 4.28,
+   "last_price": 153.15,
+   "unrealized": -66.92,
+   "unrealized_pct": -1.537,
+   "pct_of_portfolio": 4.27,
    "sessions_held": 2
   },
   {
@@ -1275,9 +1295,9 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 446.31,
-   "unrealized": 85.32,
-   "unrealized_pct": 2.17,
+   "last_price": 445.99,
+   "unrealized": 82.44,
+   "unrealized_pct": 2.097,
    "pct_of_portfolio": 4,
    "sessions_held": 2
   },
@@ -1437,10 +1457,10 @@
    "entry_date": "2026-12-16",
    "cost": 4264.23,
    "qty_bought": 463,
-   "last_price": 9.38,
-   "unrealized": 78.71,
-   "unrealized_pct": 1.846,
-   "pct_of_portfolio": 4.33,
+   "last_price": 9.365,
+   "unrealized": 71.76,
+   "unrealized_pct": 1.683,
+   "pct_of_portfolio": 4.32,
    "sessions_held": 2
   },
   {
@@ -1500,7 +1520,7 @@
   {
    "id": "tr_mxrnxhfee5xm",
    "symbol": "WULF",
-   "status": "open",
+   "status": "closed",
    "news": {
     "id": "bz:146456041",
     "source": "pub:stockanalysis.com",
@@ -1542,11 +1562,21 @@
    "entry_date": "2026-12-17",
    "cost": 4899.21,
    "qty_bought": 455,
-   "last_price": 10.5,
-   "unrealized": -121.71,
-   "unrealized_pct": -2.484,
-   "pct_of_portfolio": 4.76,
-   "sessions_held": 1
+   "last_price": 10.475,
+   "unrealized": -133.09,
+   "unrealized_pct": -2.717,
+   "pct_of_portfolio": 4.75,
+   "sessions_held": 1,
+   "exit_order_id": "498c7e94-49d3-44dc-9b21-7724031c817d",
+   "exit_submitted_at": "2026-12-17T16:13:30.088Z",
+   "exit_reason": "stop-loss",
+   "exit_detail": "Down -2.72% from the purchase price, beyond the 2.5% stop-loss. The news did not play out, so the loss was cut.",
+   "exit_price": 10.47,
+   "exit_time": "2026-12-17T16:13:30.941388208Z",
+   "pnl": -135.36,
+   "pnl_pct": -2.763,
+   "held_sessions": 1,
+   "learned": true
   },
   {
    "id": "tr_mxrnxhg5vtep",
@@ -1637,9 +1667,9 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 77,
-   "unrealized": 16.24,
-   "unrealized_pct": 0.365,
+   "last_price": 76.97,
+   "unrealized": 14.5,
+   "unrealized_pct": 0.326,
    "pct_of_portfolio": 4.45,
    "sessions_held": 1
   },
@@ -1688,9 +1718,9 @@
    "entry_date": "2026-12-17",
    "cost": 4185.91,
    "qty_bought": 17,
-   "last_price": 250.14,
-   "unrealized": 66.47,
-   "unrealized_pct": 1.588,
+   "last_price": 250.31,
+   "unrealized": 69.36,
+   "unrealized_pct": 1.657,
    "pct_of_portfolio": 4.24,
    "sessions_held": 1
   },
@@ -1783,10 +1813,10 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 267.98,
-   "unrealized": -25.48,
-   "unrealized_pct": -0.675,
-   "pct_of_portfolio": 3.74,
+   "last_price": 268.55,
+   "unrealized": -17.5,
+   "unrealized_pct": -0.463,
+   "pct_of_portfolio": 3.75,
    "sessions_held": 1
   },
   {
@@ -1834,9 +1864,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 152.62,
-   "unrealized": 3.4,
-   "unrealized_pct": 0.066,
+   "last_price": 152.57,
+   "unrealized": 1.7,
+   "unrealized_pct": 0.033,
    "pct_of_portfolio": 5.17,
    "sessions_held": 1
   },
@@ -1885,25 +1915,14 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 827.955,
-   "unrealized": -4.93,
-   "unrealized_pct": -0.119,
-   "pct_of_portfolio": 4.12,
+   "last_price": 829.97,
+   "unrealized": 5.15,
+   "unrealized_pct": 0.124,
+   "pct_of_portfolio": 4.14,
    "sessions_held": 1
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-16T16:27:24.126Z",
-   "symbol": "AXP",
-   "headline": "American Express Cobalt Card Recognized as Best Card for Overall Value by Borrowell",
-   "source": "prnewswire",
-   "url": "https://www.newswire.ca/news-releases/borrowell-announces-its-first-annual-credit-card-awards-naming-the-18-best-credit-cards-in-canada-for-2027-824249064.html",
-   "published_at": "2026-12-16T16:01:47Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Promotional recognition for a credit card product provides no immediate stock impact."
-  },
   {
    "t": "2026-12-16T16:27:24.126Z",
    "symbol": "AMD",
@@ -6316,6 +6335,17 @@
    "action": "skip",
    "bucket": "daily or portfolio limit reached",
    "reason": "Limit reached (8 new positions a day, 14 open at once)."
+  },
+  {
+   "t": "2026-12-17T16:13:29.983Z",
+   "symbol": "IMTE",
+   "headline": "Integrated Media Technology Limited Announcement - Share Consolidation every 6 for 1",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/integrated-media-technology-limited-announcement---share-consolidation-every-6-for-1-302970989.html",
+   "published_at": "2026-12-17T16:12:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A 1-for-6 reverse stock split is a routine structural corporate action with no fundamental change in value and typically does not provide a reliable tradeable catalyst for a long-only strategy."
   }
  ],
  "seen": {
@@ -7216,7 +7246,9 @@
   "prnewswire:https://www.prnewswire.com/news-releases/kroger-builds-stronger-communities-across-the-us-302970919.html": 1797523466230,
   "fed:https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm": 1797523466230,
   "fed:https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm": 1797523466230,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001683168-26-009606": 1797523765416
+  "sec:urn:tag:sec.gov,2008:accession-number=0001683168-26-009606": 1797523765416,
+  "prnewswire:https://www.prnewswire.com/news-releases/tcom-shareholder-action-reminder-faruqi--faruqi-llp-reminds-tripcom-group-limited-nasdaq-tcom-investors-of-securities-class-action-lawsuit-deadline-on-january-25-2027-302970404.html": 1797524008463,
+  "prnewswire:https://www.prnewswire.com/news-releases/integrated-media-technology-limited-announcement---share-consolidation-every-6-for-1-302970989.html": 1797524008464
  },
  "recent": {
   "CFFI": [
@@ -13487,6 +13519,12 @@
     "headline": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Trip.com Group Limited of Class Action Lawsuit and Upcoming Deadlines - TCOM",
     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-tripcom-group-limited-of-class-action-lawsuit-and-upcoming-deadlines--tcom-302970301.html",
     "t": "2026-12-17T15:00:00.000Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "TCOM SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Trip.com Group Limited (NASDAQ: TCOM) Investors of Securities Class Action Lawsuit Deadline on January 25, 2027",
+    "url": "https://www.prnewswire.com/news-releases/tcom-shareholder-action-reminder-faruqi--faruqi-llp-reminds-tripcom-group-limited-nasdaq-tcom-investors-of-securities-class-action-lawsuit-deadline-on-january-25-2027-302970404.html",
+    "t": "2026-12-17T16:12:00.000Z"
    }
   ],
   "MNTK": [
@@ -13746,11 +13784,19 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1434601/000168316826009606/0001683168-26-009606-index.htm",
     "t": "2026-12-17T16:09:00.000Z"
    }
+  ],
+  "IMTE": [
+   {
+    "source": "prnewswire",
+    "headline": "Integrated Media Technology Limited Announcement - Share Consolidation every 6 for 1",
+    "url": "https://www.prnewswire.com/news-releases/integrated-media-technology-limited-announcement---share-consolidation-every-6-for-1-302970989.html",
+    "t": "2026-12-17T16:12:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1306,
-  "news_since": "2026-12-17T16:09:25.493Z"
+  "news_since": "2026-12-17T16:13:32.370Z"
  },
  "days": {
   "2026-12-16": {
@@ -13775,16 +13821,16 @@
    "notes": []
   },
   "2026-12-17": {
-   "news_read": 329,
-   "screened": 200,
+   "news_read": 331,
+   "screened": 201,
    "entered": 8,
-   "exited": 2,
+   "exited": 3,
    "skipped": {
     "news link may not open for readers": 87,
-    "no clear catalyst": 84,
+    "no clear catalyst": 85,
     "conviction too low": 7,
     "negative news (long-only pilot)": 3,
-    "not a company event": 23,
+    "not a company event": 24,
     "spread too wide": 4,
     "price outside range": 1,
     "too thinly traded": 2,
@@ -13803,11 +13849,11 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 127,
-   "llm_calls": 9,
-   "input_tokens": 19027,
-   "output_tokens": 13180,
-   "llm_usd": 0.063697,
+   "runs": 128,
+   "llm_calls": 10,
+   "input_tokens": 19490,
+   "output_tokens": 13269,
+   "llm_usd": 0.064378,
    "infra_usd": 0
   }
  },
@@ -13837,51 +13883,51 @@
   }
  ],
  "account": {
-  "equity": 100362.83,
-  "cash": 41737.59,
-  "positions_value": 58625.23,
+  "equity": 100353.31,
+  "cash": 46501.44,
+  "positions_value": 53851.87,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-17T16:09:25.572Z"
+  "updated_at": "2026-12-17T16:13:32.442Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 327.75,
-   "value": 4916.25,
-   "pnl": 48.45,
-   "pnl_pct": 1,
+   "price": 327.98,
+   "value": 4919.7,
+   "pnl": 51.9,
+   "pnl_pct": 1.07,
    "pct_of_portfolio": 4.9
   },
   {
    "symbol": "ALL",
    "qty": 17,
    "avg_entry": 246.23,
-   "price": 250.14,
-   "value": 4252.38,
-   "pnl": 66.47,
-   "pnl_pct": 1.59,
+   "price": 250.31,
+   "value": 4255.27,
+   "pnl": 69.36,
+   "pnl_pct": 1.66,
    "pct_of_portfolio": 4.24
   },
   {
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 446.31,
-   "value": 4016.79,
-   "pnl": 85.32,
-   "pnl_pct": 2.17,
+   "price": 445.99,
+   "value": 4013.91,
+   "pnl": 82.44,
+   "pnl_pct": 2.1,
    "pct_of_portfolio": 4
   },
   {
    "symbol": "BA",
    "qty": 34,
    "avg_entry": 152.52,
-   "price": 152.62,
-   "value": 5189.08,
-   "pnl": 3.4,
-   "pnl_pct": 0.07,
+   "price": 152.57,
+   "value": 5187.38,
+   "pnl": 1.7,
+   "pnl_pct": 0.03,
    "pct_of_portfolio": 5.17
   },
   {
@@ -13898,41 +13944,41 @@
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 267.98,
-   "value": 3751.72,
-   "pnl": -25.48,
-   "pnl_pct": -0.67,
-   "pct_of_portfolio": 3.74
+   "price": 268.55,
+   "value": 3759.7,
+   "pnl": -17.5,
+   "pnl_pct": -0.46,
+   "pct_of_portfolio": 3.75
   },
   {
    "symbol": "FLG",
    "qty": 463,
    "avg_entry": 9.21,
-   "price": 9.38,
-   "value": 4342.94,
-   "pnl": 78.71,
-   "pnl_pct": 1.85,
-   "pct_of_portfolio": 4.33
+   "price": 9.365,
+   "value": 4335.995,
+   "pnl": 71.765,
+   "pnl_pct": 1.68,
+   "pct_of_portfolio": 4.32
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 77,
-   "value": 4466,
-   "pnl": 16.24,
-   "pnl_pct": 0.37,
+   "price": 76.97,
+   "value": 4464.26,
+   "pnl": 14.5,
+   "pnl_pct": 0.33,
    "pct_of_portfolio": 4.45
   },
   {
    "symbol": "GILD",
    "qty": 28,
    "avg_entry": 155.54,
-   "price": 153.4,
-   "value": 4295.2,
-   "pnl": -59.92,
-   "pnl_pct": -1.38,
-   "pct_of_portfolio": 4.28
+   "price": 153.15,
+   "value": 4288.2,
+   "pnl": -66.92,
+   "pnl_pct": -1.54,
+   "pct_of_portfolio": 4.27
   },
   {
    "symbol": "HAL",
@@ -13948,11 +13994,11 @@
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 827.955,
-   "value": 4139.775,
-   "pnl": -4.925,
-   "pnl_pct": -0.12,
-   "pct_of_portfolio": 4.12
+   "price": 829.97,
+   "value": 4149.85,
+   "pnl": 5.15,
+   "pnl_pct": 0.12,
+   "pct_of_portfolio": 4.14
   },
   {
    "symbol": "TDS",
@@ -13963,23 +14009,13 @@
    "pnl": -37.8,
    "pnl_pct": -0.83,
    "pct_of_portfolio": 4.49
-  },
-  {
-   "symbol": "WULF",
-   "qty": 455,
-   "avg_entry": 10.767495,
-   "price": 10.5,
-   "value": 4777.5,
-   "pnl": -121.710225,
-   "pnl_pct": -2.48,
-   "pct_of_portfolio": 4.76
   }
  ],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-17T16:00:00-05:00",
-  "checked_at": "2026-12-17T16:09:25.572Z"
+  "checked_at": "2026-12-17T16:13:32.442Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14023,34 +14059,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-17T16:09:25.068Z"
+   "count": 2,
+   "checked_at": "2026-12-17T16:13:28.293Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T16:09:25.070Z"
+   "checked_at": "2026-12-17T16:13:28.305Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T16:09:25.149Z"
+   "checked_at": "2026-12-17T16:13:28.353Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 4,
-   "checked_at": "2026-12-17T16:09:25.239Z"
+   "count": 0,
+   "checked_at": "2026-12-17T16:13:28.419Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-17T16:09:25.416Z"
+   "checked_at": "2026-12-17T16:13:28.463Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 304,
-  "last_tick": "2026-12-17T16:09:24.023Z",
+  "ticks": 305,
+  "last_tick": "2026-12-17T16:13:27.246Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14059,7 +14095,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-17T16:09:25.574Z",
+ "updated_at": "2026-12-17T16:13:32.444Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
