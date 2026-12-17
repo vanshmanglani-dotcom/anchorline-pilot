@@ -973,10 +973,10 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 328.3,
-   "unrealized": 56.7,
-   "unrealized_pct": 1.165,
-   "pct_of_portfolio": 4.9,
+   "last_price": 328.44,
+   "unrealized": 58.8,
+   "unrealized_pct": 1.208,
+   "pct_of_portfolio": 4.91,
    "sessions_held": 2
   },
   {
@@ -1020,7 +1020,7 @@
    "last_price": 155.8125,
    "unrealized": 7.63,
    "unrealized_pct": 0.175,
-   "pct_of_portfolio": 4.35,
+   "pct_of_portfolio": 4.34,
    "sessions_held": 2
   },
   {
@@ -1068,9 +1068,9 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 453.8,
-   "unrealized": 152.73,
-   "unrealized_pct": 3.885,
+   "last_price": 454,
+   "unrealized": 154.53,
+   "unrealized_pct": 3.931,
    "pct_of_portfolio": 4.07,
    "sessions_held": 2
   },
@@ -1176,10 +1176,10 @@
    "entry_date": "2026-12-16",
    "cost": 4378.57,
    "qty_bought": 497,
-   "last_price": 9.09,
-   "unrealized": 139.16,
-   "unrealized_pct": 3.178,
-   "pct_of_portfolio": 4.5,
+   "last_price": 9.111,
+   "unrealized": 149.6,
+   "unrealized_pct": 3.417,
+   "pct_of_portfolio": 4.51,
    "sessions_held": 2
   },
   {
@@ -1264,9 +1264,9 @@
    "entry_date": "2026-12-16",
    "cost": 4237.24,
    "qty_bought": 74,
-   "last_price": 58.88,
-   "unrealized": 119.88,
-   "unrealized_pct": 2.829,
+   "last_price": 58.84,
+   "unrealized": 116.92,
+   "unrealized_pct": 2.759,
    "pct_of_portfolio": 4.34,
    "sessions_held": 2
   }
@@ -9677,7 +9677,7 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 84,
+   "runs": 85,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -9697,34 +9697,45 @@
    "sent_at": "2026-12-16T16:27:29.191Z",
    "message_id": "<214f5d07-329b-180e-b54d-c9104704b0ef@pg27.mesaschool.co>",
    "to": "squad_1@pg27.mesaschool.co"
+  },
+  {
+   "date": "2026-12-17",
+   "subject": "Daily report | Anchorline news-driven pilot | Thursday, 17 December 2026",
+   "file": "reports/2026-12-17.txt",
+   "quiet": false,
+   "final": false,
+   "late": false,
+   "sent_at": "2026-12-17T13:03:13.199Z",
+   "message_id": "<ba149b72-b35f-a0dc-6134-c6561c5fabb6@pg27.mesaschool.co>",
+   "to": "squad_1@pg27.mesaschool.co"
   }
  ],
  "account": {
-  "equity": 100403.54,
+  "equity": 100414.92,
   "cash": 68200.17,
-  "positions_value": 32203.37,
+  "positions_value": 32214.75,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-17T12:56:08.579Z"
+  "updated_at": "2026-12-17T13:03:11.940Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 328.3,
-   "value": 4924.5,
-   "pnl": 56.7,
-   "pnl_pct": 1.17,
-   "pct_of_portfolio": 4.9
+   "price": 328.44,
+   "value": 4926.6,
+   "pnl": 58.8,
+   "pnl_pct": 1.21,
+   "pct_of_portfolio": 4.91
   },
   {
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 453.8,
-   "value": 4084.2,
-   "pnl": 152.73,
-   "pnl_pct": 3.89,
+   "price": 454,
+   "value": 4086,
+   "pnl": 154.53,
+   "pnl_pct": 3.93,
    "pct_of_portfolio": 4.07
   },
   {
@@ -9755,26 +9766,26 @@
    "value": 4362.75,
    "pnl": 7.63,
    "pnl_pct": 0.18,
-   "pct_of_portfolio": 4.35
+   "pct_of_portfolio": 4.34
   },
   {
    "symbol": "QBTS",
    "qty": 497,
    "avg_entry": 8.81,
-   "price": 9.09,
-   "value": 4517.73,
-   "pnl": 139.16,
-   "pnl_pct": 3.18,
-   "pct_of_portfolio": 4.5
+   "price": 9.111,
+   "value": 4528.167,
+   "pnl": 149.597,
+   "pnl_pct": 3.42,
+   "pct_of_portfolio": 4.51
   },
   {
    "symbol": "UBER",
    "qty": 74,
    "avg_entry": 57.26,
-   "price": 58.88,
-   "value": 4357.12,
-   "pnl": 119.88,
-   "pnl_pct": 2.83,
+   "price": 58.84,
+   "value": 4354.16,
+   "pnl": 116.92,
+   "pnl_pct": 2.76,
    "pct_of_portfolio": 4.34
   }
  ],
@@ -9782,7 +9793,7 @@
   "is_open": false,
   "next_open": "2026-12-17T09:30:00-05:00",
   "next_close": "2026-12-17T16:00:00-05:00",
-  "checked_at": "2026-12-17T12:56:08.579Z"
+  "checked_at": "2026-12-17T13:03:11.940Z"
  },
  "calendar": [
   "2026-12-02",
@@ -9841,8 +9852,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 261,
-  "last_tick": "2026-12-17T12:56:07.328Z",
+  "ticks": 262,
+  "last_tick": "2026-12-17T13:03:10.426Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -9851,7 +9862,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-17T12:56:08.581Z",
+ "updated_at": "2026-12-17T13:03:13.200Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",

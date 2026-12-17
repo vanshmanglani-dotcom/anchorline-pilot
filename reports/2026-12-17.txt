@@ -1,0 +1,47 @@
+Subject: Daily report | Anchorline news-driven pilot | Thursday, 17 December 2026
+Saved: 2026-12-17T13:03:11.948Z
+
+Karthik,
+This is the automated report ahead of the US market open on Thursday, 17 December 2026. It covers everything since 16 Dec, 09:57 pm IST.
+
+PORTFOLIO
+Value $100,414.92 (+0.41% since the $100,000 start). Cash $68,200.17. 7 open positions.
+Completed trades: 1 of the 20 the committee needs (0 gained, 1 lost; realised result -$142.08).
+
+BOUGHT (4)
+- CRTO: Bought 213 CRTO shares at $26.40 (about 5.62% of the portfolio). News event: "AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share" from barchart.com, published 16 Dec, 10:02 pm IST. Why: AppLovin's binding all-cash buyout offer at $27.50 per share represents a clear, high-impact acquisition catalyst likely to cause the stock to trade up toward the offer price immediately. Also seen in: SEC EDGAR 8-K filings. Checks passed: stock was +5.31% on the day, so the market was confirming the news without having run away; score 1.057 against a bar of 0.55 (event strength 0.93, source trust 0.55); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.
+  news link: https://www.barchart.com/press-releases/9309089/applovin-submits-binding-offer-to-acquire-criteo-for-27-50-per-share-in-cash-to-accelerate-growth-of-consumer-advertising-business
+  supporting link: https://www.sec.gov/Archives/edgar/data/1576427/000119312526498526/0001193125-26-498526-index.htm
+- QBTS: Bought 497 QBTS shares at $8.81 (about 4.37% of the portfolio). News event: "QuantumCT Enters into $15M Purchase Agreement for a D-Wave Gate-Model Quantum Computer" from barchart.com, published 17 Dec, 12:32 am IST. Why: A $15 million system sale represents a major commercial milestone and meaningful revenue for a small-cap quantum computing company. Also seen in: Business Wire (company press releases); SEC EDGAR 8-K filings. Checks passed: stock was +0.63% on the day, so the market was confirming the news without having run away; score 0.735 against a bar of 0.55 (event strength 0.69, source trust 0.45); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.
+  news link: https://www.barchart.com/press-releases/9307258/quantumct-enters-into-15m-purchase-agreement-for-a-d-wave-gate-model-quantum-computer
+  supporting link: https://www.businesswire.com/newsroom/industry/technology/semiconductor
+  supporting link: https://www.sec.gov/Archives/edgar/data/1907982/000190798226000196/0001907982-26-000196-index.htm
+- FLG: Bought 463 FLG shares at $9.21 (about 4.25% of the portfolio). News event: "Liberty 77 Capital Discloses $50.1 Million Share Purchase in Flagstar Bank" from finviz.com, published 17 Dec, 12:32 am IST. Why: A significant $50M open-market purchase by an affiliate of prominent director Steven Mnuchin provides a strong positive confidence signal. Checks passed: stock was +0.38% on the day, so the market was confirming the news without having run away; score 0.617 against a bar of 0.55 (event strength 0.65, source trust 0.45); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.
+  news link: https://finviz.com/news/434217/why-is-flagstar-bank-stock-climbing-today
+- UBER: Bought 74 UBER shares at $57.26 (about 4.23% of the portfolio). News event: "Rivian Achieves Second Milestone in Autonomous Vehicle Partnership with Uber" from PR Newswire company press releases, published 17 Dec, 12:32 am IST. Why: Progressing autonomous vehicle milestones triggers further strategic collaboration, though immediate financial impact remains moderate. Checks passed: stock was -0.67% on the day, so the market was confirming the news without having run away; score 0.58 against a bar of 0.55 (event strength 0.58, source trust 0.5); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.
+  news link: https://www.prnewswire.com/news-releases/driverless-rideshare-evs-under-50-000-and-a-plants-second-life-headline-a-busy-auto-week-302969708.html
+
+SOLD (1)
+- ABM: sold 96 shares, the last at $51.39 (bought at $52.87). Result -$142.08 (-2.80%). Reason for selling: stop-loss. Down -2.65% from the purchase price, beyond the 2.5% stop-loss. The news did not play out, so the loss was cut. Original reason for buying: "ABM Industries Reports Q4 Financial Results, Initiates FY2027 Guidance and Increases Dividend".
+  news link: https://www.finanzen.ch/nachrichten/aktien/abm-industries-sees-growth-in-fy27;-boosts-dividend-11percent-update-1036843937
+
+WHAT HAPPENED TO EARLIER TRADES
+- AAPL (still held, trading day 2): bought at $324.52, now $328.44, +1.21% ($58.80). Bought on: "Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory".
+  news link: https://stockhouse.com/news/newswire/2026/12/16/micron-and-apple-sign-deals-for-modem-memory-made-virginia
+- GILD (still held, trading day 2): bought at $155.54, now $155.81, +0.18% ($7.63). Bought on: "Gilead Sciences Completes Negotiations with pCPA for HEPCLUDEX® in Canada".
+  news link: https://www.newswire.ca/news-releases/gilead-concludes-pan-canadian-negotiations-for-hepcludex-r-bulevirtide-advancing-public-access-for-canadians-with-hepatitis-delta-815847956.html
+- APP (still held, trading day 2): bought at $436.83, now $454.00, +3.93% ($154.53). Bought on: "Mizuho Initiates Coverage on AppLovin With Outperform Rating".
+  news link: https://www.marketscreener.com/news/mizuho-initiates-applovin-at-outperform-with-550-price-target-ce7850dfd08ef122
+
+WHAT THE SYSTEM HAS LEARNED ABOUT ITS SOURCES
+- SEC EDGAR 8-K filings: trust 0.7 at the start, 0.647 now, after 1 closed trade (0 gained, 1 lost).
+- finanzen.ch: trust 0.4 at the start, 0.294 now, after 1 closed trade (0 gained, 1 lost).
+
+PILOT CONDITIONS IN FORCE
+No single stock above 10% of the portfolio. Sell within 3 trading days. Keep at least 10% in cash. At most 8 new positions a day.
+No change to the conditions was received since the last report.
+
+RUNNING COST
+Latest day: $0 (0 AI calls, 85 system runs). Total so far: $0.1913. Hosting and scheduling run on free tiers.
+
+Sent automatically by the Anchorline pilot system. Paper trading only; no real money is involved.
