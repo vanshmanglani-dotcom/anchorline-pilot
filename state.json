@@ -973,9 +973,9 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 328.46,
-   "unrealized": 59.1,
-   "unrealized_pct": 1.214,
+   "last_price": 328.26,
+   "unrealized": 56.1,
+   "unrealized_pct": 1.152,
    "pct_of_portfolio": 4.91,
    "sessions_held": 2
   },
@@ -9677,7 +9677,7 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 20,
+   "runs": 21,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -9700,21 +9700,21 @@
   }
  ],
  "account": {
-  "equity": 100260.25,
+  "equity": 100257.25,
   "cash": 68200.29,
-  "positions_value": 32059.96,
+  "positions_value": 32056.96,
   "last_equity": 100000,
-  "updated_at": "2026-12-17T06:52:26.299Z"
+  "updated_at": "2026-12-17T06:59:29.928Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 328.46,
-   "value": 4926.9,
-   "pnl": 59.1,
-   "pnl_pct": 1.21,
+   "price": 328.26,
+   "value": 4923.9,
+   "pnl": 56.1,
+   "pnl_pct": 1.15,
    "pct_of_portfolio": 4.91
   },
   {
@@ -9782,7 +9782,7 @@
   "is_open": false,
   "next_open": "2026-12-17T09:30:00-05:00",
   "next_close": "2026-12-17T16:00:00-05:00",
-  "checked_at": "2026-12-17T06:52:26.299Z"
+  "checked_at": "2026-12-17T06:59:29.928Z"
  },
  "calendar": [
   "2026-12-02",
@@ -9841,8 +9841,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 197,
-  "last_tick": "2026-12-17T06:52:24.719Z",
+  "ticks": 198,
+  "last_tick": "2026-12-17T06:59:28.441Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -9851,7 +9851,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-17T06:52:26.301Z",
+ "updated_at": "2026-12-17T06:59:29.931Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
