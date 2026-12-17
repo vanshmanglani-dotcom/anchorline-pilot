@@ -1200,10 +1200,10 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 328.195,
-   "unrealized": 55.13,
-   "unrealized_pct": 1.132,
-   "pct_of_portfolio": 4.91,
+   "last_price": 327.9,
+   "unrealized": 50.7,
+   "unrealized_pct": 1.042,
+   "pct_of_portfolio": 4.9,
    "sessions_held": 2
   },
   {
@@ -1244,10 +1244,10 @@
    "entry_date": "2026-12-16",
    "cost": 4355.12,
    "qty_bought": 28,
-   "last_price": 153.2,
-   "unrealized": -65.52,
-   "unrealized_pct": -1.504,
-   "pct_of_portfolio": 4.27,
+   "last_price": 153.28,
+   "unrealized": -63.28,
+   "unrealized_pct": -1.453,
+   "pct_of_portfolio": 4.28,
    "sessions_held": 2
   },
   {
@@ -1295,10 +1295,10 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 445.79,
-   "unrealized": 80.64,
-   "unrealized_pct": 2.051,
-   "pct_of_portfolio": 4,
+   "last_price": 447.235,
+   "unrealized": 93.65,
+   "unrealized_pct": 2.382,
+   "pct_of_portfolio": 4.01,
    "sessions_held": 2
   },
   {
@@ -1346,9 +1346,9 @@
    "entry_date": "2026-12-16",
    "cost": 5623.2,
    "qty_bought": 213,
-   "last_price": 26.52,
-   "unrealized": 25.56,
-   "unrealized_pct": 0.455,
+   "last_price": 26.515,
+   "unrealized": 24.5,
+   "unrealized_pct": 0.436,
    "pct_of_portfolio": 5.63,
    "sessions_held": 2
   },
@@ -1457,9 +1457,9 @@
    "entry_date": "2026-12-16",
    "cost": 4264.23,
    "qty_bought": 463,
-   "last_price": 9.365,
-   "unrealized": 71.76,
-   "unrealized_pct": 1.683,
+   "last_price": 9.375,
+   "unrealized": 76.39,
+   "unrealized_pct": 1.792,
    "pct_of_portfolio": 4.32,
    "sessions_held": 2
   },
@@ -1616,9 +1616,9 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 33.38,
-   "unrealized": -40.5,
-   "unrealized_pct": -0.891,
+   "last_price": 33.41,
+   "unrealized": -36.45,
+   "unrealized_pct": -0.802,
    "pct_of_portfolio": 4.49,
    "sessions_held": 1
   },
@@ -1667,9 +1667,9 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 77,
-   "unrealized": 16.24,
-   "unrealized_pct": 0.365,
+   "last_price": 77.02,
+   "unrealized": 17.4,
+   "unrealized_pct": 0.391,
    "pct_of_portfolio": 4.45,
    "sessions_held": 1
   },
@@ -1718,9 +1718,9 @@
    "entry_date": "2026-12-17",
    "cost": 4185.91,
    "qty_bought": 17,
-   "last_price": 250.77,
-   "unrealized": 77.18,
-   "unrealized_pct": 1.844,
+   "last_price": 251.1,
+   "unrealized": 82.79,
+   "unrealized_pct": 1.978,
    "pct_of_portfolio": 4.25,
    "sessions_held": 1
   },
@@ -1762,9 +1762,9 @@
    "entry_date": "2026-12-17",
    "cost": 4303.29,
    "qty_bought": 152,
-   "last_price": 28.435,
-   "unrealized": 18.83,
-   "unrealized_pct": 0.438,
+   "last_price": 28.46,
+   "unrealized": 22.63,
+   "unrealized_pct": 0.526,
    "pct_of_portfolio": 4.31,
    "sessions_held": 1
   },
@@ -1813,9 +1813,9 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 268.5,
-   "unrealized": -18.2,
-   "unrealized_pct": -0.482,
+   "last_price": 268.5575,
+   "unrealized": -17.4,
+   "unrealized_pct": -0.461,
    "pct_of_portfolio": 3.75,
    "sessions_held": 1
   },
@@ -1864,9 +1864,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 152.105,
-   "unrealized": -14.11,
-   "unrealized_pct": -0.272,
+   "last_price": 152.195,
+   "unrealized": -11.05,
+   "unrealized_pct": -0.213,
    "pct_of_portfolio": 5.15,
    "sessions_held": 1
   },
@@ -1915,25 +1915,14 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 829.355,
-   "unrealized": 2.07,
-   "unrealized_pct": 0.05,
-   "pct_of_portfolio": 4.13,
+   "last_price": 831.5881,
+   "unrealized": 13.24,
+   "unrealized_pct": 0.319,
+   "pct_of_portfolio": 4.14,
    "sessions_held": 1
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-16T16:27:24.126Z",
-   "symbol": "CVS",
-   "headline": "CVS Health Releases Report on Women's Cardiovascular Health",
-   "source": "pub:accessnewswire.com",
-   "url": "https://www.accessnewswire.com/newsroom/en/healthcare-and-pharmaceutical/cvs-health-beyond-the-heart-what-womens-health-can-reveal-about-cardi-1554449",
-   "published_at": "2026-12-16T16:01:46Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Corporate health reports and whitepapers have zero financial impact."
-  },
   {
    "t": "2026-12-16T16:27:24.126Z",
    "symbol": "DIS",
@@ -6346,6 +6335,17 @@
    "action": "skip",
    "bucket": "no clear catalyst",
    "reason": "This is a routine marketing and advertising activation announcement for a movie release, which is not material enough to drive meaningful stock movement."
+  },
+  {
+   "t": "2026-12-17T16:21:48.666Z",
+   "symbol": "STLA",
+   "headline": "Stellantis Comments on Market Rumors",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423839/0/en/stellantis-comments-on-market-rumors.html",
+   "published_at": "2026-12-17T16:18:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "The snippet cuts off the company's actual statement regarding market speculation on a capital increase and supplier payment deferrals, making the immediate directional impact unclear without the full clarification."
   }
  ],
  "seen": {
@@ -7249,7 +7249,8 @@
   "sec:urn:tag:sec.gov,2008:accession-number=0001683168-26-009606": 1797523765416,
   "prnewswire:https://www.prnewswire.com/news-releases/tcom-shareholder-action-reminder-faruqi--faruqi-llp-reminds-tripcom-group-limited-nasdaq-tcom-investors-of-securities-class-action-lawsuit-deadline-on-january-25-2027-302970404.html": 1797524008463,
   "prnewswire:https://www.prnewswire.com/news-releases/integrated-media-technology-limited-announcement---share-consolidation-every-6-for-1-302970989.html": 1797524008464,
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423830/0/en/sony-pictures-jumanji-open-world-takes-over-steal-a-brainrot-on-roblox-and-steal-the-brainrot-on-fortnite-ahead-of-christmas-day-release.html": 1797524258965
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423830/0/en/sony-pictures-jumanji-open-world-takes-over-steal-a-brainrot-on-roblox-and-steal-the-brainrot-on-fortnite-ahead-of-christmas-day-release.html": 1797524258965,
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423839/0/en/stellantis-comments-on-market-rumors.html": 1797524506549
  },
  "recent": {
   "CFFI": [
@@ -9942,6 +9943,12 @@
     "headline": "Stellantis Delays Payments to Suppliers",
     "url": "https://www.marketscreener.com/news/stellantis-said-to-delay-payments-to-several-suppliers-ce7850dcdb8cfe22",
     "t": "2026-12-16T17:03:51Z"
+   },
+   {
+    "source": "globenewswire",
+    "headline": "Stellantis Comments on Market Rumors",
+    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423839/0/en/stellantis-comments-on-market-rumors.html",
+    "t": "2026-12-17T16:18:00.000Z"
    }
   ],
   "AF": [
@@ -13805,7 +13812,7 @@
  },
  "cursors": {
   "mail_last_uid": 1306,
-  "news_since": "2026-12-17T16:17:41.166Z"
+  "news_since": "2026-12-17T16:21:48.931Z"
  },
  "days": {
   "2026-12-16": {
@@ -13830,13 +13837,13 @@
    "notes": []
   },
   "2026-12-17": {
-   "news_read": 332,
-   "screened": 202,
+   "news_read": 333,
+   "screened": 203,
    "entered": 8,
    "exited": 3,
    "skipped": {
     "news link may not open for readers": 87,
-    "no clear catalyst": 86,
+    "no clear catalyst": 87,
     "conviction too low": 7,
     "negative news (long-only pilot)": 3,
     "not a company event": 24,
@@ -13858,11 +13865,11 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 129,
-   "llm_calls": 11,
-   "input_tokens": 19972,
-   "output_tokens": 13343,
-   "llm_usd": 0.065017,
+   "runs": 130,
+   "llm_calls": 12,
+   "input_tokens": 20434,
+   "output_tokens": 13428,
+   "llm_usd": 0.065682,
    "infra_usd": 0
   }
  },
@@ -13892,131 +13899,131 @@
   }
  ],
  "account": {
-  "equity": 100345.31,
+  "equity": 100389.72,
   "cash": 46501.44,
-  "positions_value": 53844.25,
+  "positions_value": 53888.28,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-17T16:17:41.377Z"
+  "updated_at": "2026-12-17T16:21:49.140Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 328.195,
-   "value": 4922.925,
-   "pnl": 55.125,
-   "pnl_pct": 1.13,
-   "pct_of_portfolio": 4.91
+   "price": 327.9,
+   "value": 4918.5,
+   "pnl": 50.7,
+   "pnl_pct": 1.04,
+   "pct_of_portfolio": 4.9
   },
   {
    "symbol": "ALL",
    "qty": 17,
    "avg_entry": 246.23,
-   "price": 250.77,
-   "value": 4263.09,
-   "pnl": 77.18,
-   "pnl_pct": 1.84,
+   "price": 251.1,
+   "value": 4268.7,
+   "pnl": 82.79,
+   "pnl_pct": 1.98,
    "pct_of_portfolio": 4.25
   },
   {
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 445.79,
-   "value": 4012.11,
-   "pnl": 80.64,
-   "pnl_pct": 2.05,
-   "pct_of_portfolio": 4
+   "price": 447.235,
+   "value": 4025.115,
+   "pnl": 93.645,
+   "pnl_pct": 2.38,
+   "pct_of_portfolio": 4.01
   },
   {
    "symbol": "BA",
    "qty": 34,
    "avg_entry": 152.52,
-   "price": 152.105,
-   "value": 5171.57,
-   "pnl": -14.11,
-   "pnl_pct": -0.27,
+   "price": 152.195,
+   "value": 5174.63,
+   "pnl": -11.05,
+   "pnl_pct": -0.21,
    "pct_of_portfolio": 5.15
   },
   {
    "symbol": "CRTO",
    "qty": 213,
    "avg_entry": 26.4,
-   "price": 26.52,
-   "value": 5648.76,
-   "pnl": 25.56,
-   "pnl_pct": 0.46,
+   "price": 26.515,
+   "value": 5647.695,
+   "pnl": 24.495,
+   "pnl_pct": 0.44,
    "pct_of_portfolio": 5.63
   },
   {
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 268.5,
-   "value": 3759,
-   "pnl": -18.2,
-   "pnl_pct": -0.48,
+   "price": 268.5575,
+   "value": 3759.805,
+   "pnl": -17.395,
+   "pnl_pct": -0.46,
    "pct_of_portfolio": 3.75
   },
   {
    "symbol": "FLG",
    "qty": 463,
    "avg_entry": 9.21,
-   "price": 9.365,
-   "value": 4335.995,
-   "pnl": 71.765,
-   "pnl_pct": 1.68,
+   "price": 9.375,
+   "value": 4340.625,
+   "pnl": 76.395,
+   "pnl_pct": 1.79,
    "pct_of_portfolio": 4.32
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 77,
-   "value": 4466,
-   "pnl": 16.24,
-   "pnl_pct": 0.37,
+   "price": 77.02,
+   "value": 4467.16,
+   "pnl": 17.4,
+   "pnl_pct": 0.39,
    "pct_of_portfolio": 4.45
   },
   {
    "symbol": "GILD",
    "qty": 28,
    "avg_entry": 155.54,
-   "price": 153.2,
-   "value": 4289.6,
-   "pnl": -65.52,
-   "pnl_pct": -1.5,
-   "pct_of_portfolio": 4.27
+   "price": 153.28,
+   "value": 4291.84,
+   "pnl": -63.28,
+   "pnl_pct": -1.45,
+   "pct_of_portfolio": 4.28
   },
   {
    "symbol": "HAL",
    "qty": 152,
    "avg_entry": 28.311053,
-   "price": 28.435,
-   "value": 4322.12,
-   "pnl": 18.839944,
-   "pnl_pct": 0.44,
+   "price": 28.46,
+   "value": 4325.92,
+   "pnl": 22.639944,
+   "pnl_pct": 0.53,
    "pct_of_portfolio": 4.31
   },
   {
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 829.355,
-   "value": 4146.775,
-   "pnl": 2.075,
-   "pnl_pct": 0.05,
-   "pct_of_portfolio": 4.13
+   "price": 831.5881,
+   "value": 4157.9405,
+   "pnl": 13.2405,
+   "pnl_pct": 0.32,
+   "pct_of_portfolio": 4.14
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 33.38,
-   "value": 4506.3,
-   "pnl": -40.5,
-   "pnl_pct": -0.89,
+   "price": 33.41,
+   "value": 4510.35,
+   "pnl": -36.45,
+   "pnl_pct": -0.8,
    "pct_of_portfolio": 4.49
   }
  ],
@@ -14024,7 +14031,7 @@
   "is_open": true,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-17T16:00:00-05:00",
-  "checked_at": "2026-12-17T16:17:41.377Z"
+  "checked_at": "2026-12-17T16:21:49.140Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14068,34 +14075,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 2,
-   "checked_at": "2026-12-17T16:17:35.044Z"
+   "count": 0,
+   "checked_at": "2026-12-17T16:21:44.448Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T16:17:35.060Z"
+   "checked_at": "2026-12-17T16:21:44.372Z"
   },
   "globenewswire": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-17T16:17:35.065Z"
+   "count": 2,
+   "checked_at": "2026-12-17T16:21:44.365Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T16:17:35.216Z"
+   "checked_at": "2026-12-17T16:21:44.535Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T16:17:38.965Z"
+   "checked_at": "2026-12-17T16:21:46.548Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 306,
-  "last_tick": "2026-12-17T16:17:34.024Z",
+  "ticks": 307,
+  "last_tick": "2026-12-17T16:21:43.300Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14104,7 +14111,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-17T16:17:41.379Z",
+ "updated_at": "2026-12-17T16:21:49.142Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
