@@ -1428,9 +1428,9 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 329.795,
-   "unrealized": 79.13,
-   "unrealized_pct": 1.625,
+   "last_price": 329.875,
+   "unrealized": 80.33,
+   "unrealized_pct": 1.65,
    "pct_of_portfolio": 4.92,
    "sessions_held": 2
   },
@@ -1472,9 +1472,9 @@
    "entry_date": "2026-12-16",
    "cost": 4355.12,
    "qty_bought": 28,
-   "last_price": 154.405,
-   "unrealized": -31.78,
-   "unrealized_pct": -0.73,
+   "last_price": 154.45,
+   "unrealized": -30.52,
+   "unrealized_pct": -0.701,
    "pct_of_portfolio": 4.3,
    "sessions_held": 2
   },
@@ -1523,10 +1523,10 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 445.87,
-   "unrealized": 81.36,
-   "unrealized_pct": 2.069,
-   "pct_of_portfolio": 3.99,
+   "last_price": 446.985,
+   "unrealized": 91.4,
+   "unrealized_pct": 2.325,
+   "pct_of_portfolio": 4,
    "sessions_held": 2
   },
   {
@@ -1574,10 +1574,10 @@
    "entry_date": "2026-12-16",
    "cost": 5623.2,
    "qty_bought": 213,
-   "last_price": 26.5199,
-   "unrealized": 25.54,
-   "unrealized_pct": 0.454,
-   "pct_of_portfolio": 5.62,
+   "last_price": 26.515,
+   "unrealized": 24.5,
+   "unrealized_pct": 0.436,
+   "pct_of_portfolio": 5.61,
    "sessions_held": 2
   },
   {
@@ -1685,10 +1685,10 @@
    "entry_date": "2026-12-16",
    "cost": 4264.23,
    "qty_bought": 463,
-   "last_price": 9.455,
-   "unrealized": 113.43,
-   "unrealized_pct": 2.66,
-   "pct_of_portfolio": 4.35,
+   "last_price": 9.465,
+   "unrealized": 118.06,
+   "unrealized_pct": 2.769,
+   "pct_of_portfolio": 4.36,
    "sessions_held": 2
   },
   {
@@ -1844,9 +1844,9 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 33.4,
-   "unrealized": -37.8,
-   "unrealized_pct": -0.831,
+   "last_price": 33.375,
+   "unrealized": -41.17,
+   "unrealized_pct": -0.906,
    "pct_of_portfolio": 4.48,
    "sessions_held": 1
   },
@@ -1895,9 +1895,9 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 76.81,
-   "unrealized": 5.22,
-   "unrealized_pct": 0.117,
+   "last_price": 76.82,
+   "unrealized": 5.8,
+   "unrealized_pct": 0.13,
    "pct_of_portfolio": 4.43,
    "sessions_held": 1
   },
@@ -1946,9 +1946,9 @@
    "entry_date": "2026-12-17",
    "cost": 4185.91,
    "qty_bought": 17,
-   "last_price": 251.9,
-   "unrealized": 96.39,
-   "unrealized_pct": 2.303,
+   "last_price": 252.175,
+   "unrealized": 101.07,
+   "unrealized_pct": 2.414,
    "pct_of_portfolio": 4.26,
    "sessions_held": 1
   },
@@ -2041,9 +2041,9 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 270.63,
-   "unrealized": 11.62,
-   "unrealized_pct": 0.308,
+   "last_price": 270.705,
+   "unrealized": 12.67,
+   "unrealized_pct": 0.335,
    "pct_of_portfolio": 3.77,
    "sessions_held": 1
   },
@@ -2092,10 +2092,10 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 153.23,
-   "unrealized": 24.14,
-   "unrealized_pct": 0.466,
-   "pct_of_portfolio": 5.18,
+   "last_price": 153.09,
+   "unrealized": 19.38,
+   "unrealized_pct": 0.374,
+   "pct_of_portfolio": 5.17,
    "sessions_held": 1
   },
   {
@@ -2143,25 +2143,14 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 836.83,
-   "unrealized": 39.45,
-   "unrealized_pct": 0.952,
+   "last_price": 836.5143,
+   "unrealized": 37.87,
+   "unrealized_pct": 0.914,
    "pct_of_portfolio": 4.16,
    "sessions_held": 1
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-16T16:36:14.894Z",
-   "symbol": "STM",
-   "headline": "Stabilus SE Announces Annual General Meeting for February 2027",
-   "source": "pub:finanzen.ch",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-hv-stabilus-se-bekanntmachung-der-einberufung-zur-hauptversammlung-am-03-02-2027-in-koblenz-mit-dem-ziel-der-europaweiten-verbreitung-gemass-%C2%A7121-aktg-1036844051",
-   "published_at": "2026-12-16T16:31:50Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "A standard annual general meeting convocation notice is routine and non-actionable."
-  },
   {
    "t": "2026-12-16T16:36:14.894Z",
    "symbol": "STAN",
@@ -6570,6 +6559,17 @@
    "bucket": "conviction too low",
    "score": 0.52,
    "reason": "Score 0.52 is below the bar of 0.55 (event strength 0.52, source trust 0.5). Securing full financing for the remaining capital expenditures of its newbuilding megayacht removes funding risk and overhang."
+  },
+  {
+   "t": "2026-12-17T18:19:50.767Z",
+   "symbol": "CLBT",
+   "headline": "Cellebrite étend la portée de sa plateforme d'IA agentique avec Genesis On-Premises",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/cellebrite-etend-la-portee-de-sa-plateforme-dia-agentique-avec-genesis-on-premises-302971121.html",
+   "published_at": "2026-12-17T18:16:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "The launch of an on-premises version of its agentic AI platform is an incremental product update and unlikely to drive significant short-term stock movement."
   }
  ],
  "seen": {
@@ -7632,7 +7632,8 @@
   "bz:146734543": 1797530597699,
   "bz:146734542": 1797530597699,
   "prnewswire:https://www.prnewswire.com/news-releases/nuscale-power-corporation-smr-class-action-lawsuit-seeks-recovery-for-investors-january-11-2027-deadline--contact-kessler-topaz-meltzer--check-llp-302970954.html": 1797531343296,
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423977/0/en/rubico-inc-announces-agreed-terms-for-eur-28-0-million-financing-of-its-newbuilding-megayacht-fully-funding-the-yacht-s-remaining-capital-expenditures.html": 1797531343296
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423977/0/en/rubico-inc-announces-agreed-terms-for-eur-28-0-million-financing-of-its-newbuilding-megayacht-fully-funding-the-yacht-s-remaining-capital-expenditures.html": 1797531343296,
+  "prnewswire:https://www.prnewswire.com/news-releases/cellebrite-etend-la-portee-de-sa-plateforme-dia-agentique-avec-genesis-on-premises-302971121.html": 1797531589527
  },
  "recent": {
   "CFFI": [
@@ -7975,6 +7976,12 @@
     "headline": "Cellebrite Launches Genesis On-Prem for Controlled Digital Investigations",
     "url": "https://www.prnewswire.com/br/comunicados-para-a-imprensa/cellebrite-amplia-o-alcance-de-sua-plataforma-de-ia-agentiva-com-o-genesis-em-versao-local-on-premises-302970772.html",
     "t": "2026-12-17T16:01:44Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "Cellebrite étend la portée de sa plateforme d'IA agentique avec Genesis On-Premises",
+    "url": "https://www.prnewswire.com/news-releases/cellebrite-etend-la-portee-de-sa-plateforme-dia-agentique-avec-genesis-on-premises-302971121.html",
+    "t": "2026-12-17T18:16:00.000Z"
    }
   ],
   "AMZN": [
@@ -15178,7 +15185,7 @@
  },
  "cursors": {
   "mail_last_uid": 1307,
-  "news_since": "2026-12-17T18:15:46.062Z"
+  "news_since": "2026-12-17T18:19:50.848Z"
  },
  "days": {
   "2026-12-16": {
@@ -15203,13 +15210,13 @@
    "notes": []
   },
   "2026-12-17": {
-   "news_read": 491,
-   "screened": 329,
+   "news_read": 492,
+   "screened": 330,
    "entered": 8,
    "exited": 3,
    "skipped": {
     "news link may not open for readers": 102,
-    "no clear catalyst": 182,
+    "no clear catalyst": 183,
     "conviction too low": 15,
     "negative news (long-only pilot)": 6,
     "not a company event": 27,
@@ -15231,11 +15238,11 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 161,
-   "llm_calls": 21,
-   "input_tokens": 35725,
-   "output_tokens": 22961,
-   "llm_usd": 0.112901,
+   "runs": 162,
+   "llm_calls": 22,
+   "input_tokens": 36190,
+   "output_tokens": 23041,
+   "llm_usd": 0.11355,
    "infra_usd": 0
   }
  },
@@ -15265,101 +15272,101 @@
   }
  ],
  "account": {
-  "equity": 100581.96,
+  "equity": 100594.56,
   "cash": 46501.44,
-  "positions_value": 54080.45,
+  "positions_value": 54093.12,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-17T18:15:46.272Z"
+  "updated_at": "2026-12-17T18:19:50.926Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 329.795,
-   "value": 4946.925,
-   "pnl": 79.125,
-   "pnl_pct": 1.63,
+   "price": 329.875,
+   "value": 4948.125,
+   "pnl": 80.325,
+   "pnl_pct": 1.65,
    "pct_of_portfolio": 4.92
   },
   {
    "symbol": "ALL",
    "qty": 17,
    "avg_entry": 246.23,
-   "price": 251.9,
-   "value": 4282.3,
-   "pnl": 96.39,
-   "pnl_pct": 2.3,
+   "price": 252.175,
+   "value": 4286.975,
+   "pnl": 101.065,
+   "pnl_pct": 2.41,
    "pct_of_portfolio": 4.26
   },
   {
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 445.87,
-   "value": 4012.83,
-   "pnl": 81.36,
-   "pnl_pct": 2.07,
-   "pct_of_portfolio": 3.99
+   "price": 446.985,
+   "value": 4022.865,
+   "pnl": 91.395,
+   "pnl_pct": 2.33,
+   "pct_of_portfolio": 4
   },
   {
    "symbol": "BA",
    "qty": 34,
    "avg_entry": 152.52,
-   "price": 153.23,
-   "value": 5209.82,
-   "pnl": 24.14,
-   "pnl_pct": 0.47,
-   "pct_of_portfolio": 5.18
+   "price": 153.09,
+   "value": 5205.06,
+   "pnl": 19.38,
+   "pnl_pct": 0.37,
+   "pct_of_portfolio": 5.17
   },
   {
    "symbol": "CRTO",
    "qty": 213,
    "avg_entry": 26.4,
-   "price": 26.5199,
-   "value": 5648.7387,
-   "pnl": 25.5387,
-   "pnl_pct": 0.45,
-   "pct_of_portfolio": 5.62
+   "price": 26.515,
+   "value": 5647.695,
+   "pnl": 24.495,
+   "pnl_pct": 0.44,
+   "pct_of_portfolio": 5.61
   },
   {
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 270.63,
-   "value": 3788.82,
-   "pnl": 11.62,
-   "pnl_pct": 0.31,
+   "price": 270.705,
+   "value": 3789.87,
+   "pnl": 12.67,
+   "pnl_pct": 0.34,
    "pct_of_portfolio": 3.77
   },
   {
    "symbol": "FLG",
    "qty": 463,
    "avg_entry": 9.21,
-   "price": 9.455,
-   "value": 4377.665,
-   "pnl": 113.435,
-   "pnl_pct": 2.66,
-   "pct_of_portfolio": 4.35
+   "price": 9.465,
+   "value": 4382.295,
+   "pnl": 118.065,
+   "pnl_pct": 2.77,
+   "pct_of_portfolio": 4.36
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 76.81,
-   "value": 4454.98,
-   "pnl": 5.22,
-   "pnl_pct": 0.12,
+   "price": 76.82,
+   "value": 4455.56,
+   "pnl": 5.8,
+   "pnl_pct": 0.13,
    "pct_of_portfolio": 4.43
   },
   {
    "symbol": "GILD",
    "qty": 28,
    "avg_entry": 155.54,
-   "price": 154.405,
-   "value": 4323.34,
-   "pnl": -31.78,
-   "pnl_pct": -0.73,
+   "price": 154.45,
+   "value": 4324.6,
+   "pnl": -30.52,
+   "pnl_pct": -0.7,
    "pct_of_portfolio": 4.3
   },
   {
@@ -15376,20 +15383,20 @@
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 836.83,
-   "value": 4184.15,
-   "pnl": 39.45,
-   "pnl_pct": 0.95,
+   "price": 836.5143,
+   "value": 4182.5715,
+   "pnl": 37.8715,
+   "pnl_pct": 0.91,
    "pct_of_portfolio": 4.16
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 33.4,
-   "value": 4509,
-   "pnl": -37.8,
-   "pnl_pct": -0.83,
+   "price": 33.375,
+   "value": 4505.625,
+   "pnl": -41.175,
+   "pnl_pct": -0.91,
    "pct_of_portfolio": 4.48
   }
  ],
@@ -15397,7 +15404,7 @@
   "is_open": true,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-17T16:00:00-05:00",
-  "checked_at": "2026-12-17T18:15:46.272Z"
+  "checked_at": "2026-12-17T18:19:50.926Z"
  },
  "calendar": [
   "2026-12-02",
@@ -15441,34 +15448,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-17T18:15:34.409Z"
+   "count": 2,
+   "checked_at": "2026-12-17T18:19:49.094Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T18:15:34.455Z"
+   "checked_at": "2026-12-17T18:19:49.150Z"
   },
   "globenewswire": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-17T18:15:34.422Z"
+   "count": 0,
+   "checked_at": "2026-12-17T18:19:49.223Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T18:15:34.565Z"
+   "checked_at": "2026-12-17T18:19:49.242Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T18:15:43.295Z"
+   "checked_at": "2026-12-17T18:19:49.527Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 338,
-  "last_tick": "2026-12-17T18:15:33.219Z",
+  "ticks": 339,
+  "last_tick": "2026-12-17T18:19:48.055Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -15477,7 +15484,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-17T18:15:46.274Z",
+ "updated_at": "2026-12-17T18:19:50.928Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
