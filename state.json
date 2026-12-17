@@ -1200,10 +1200,10 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 327.98,
-   "unrealized": 51.9,
-   "unrealized_pct": 1.066,
-   "pct_of_portfolio": 4.9,
+   "last_price": 328.195,
+   "unrealized": 55.13,
+   "unrealized_pct": 1.132,
+   "pct_of_portfolio": 4.91,
    "sessions_held": 2
   },
   {
@@ -1244,9 +1244,9 @@
    "entry_date": "2026-12-16",
    "cost": 4355.12,
    "qty_bought": 28,
-   "last_price": 153.15,
-   "unrealized": -66.92,
-   "unrealized_pct": -1.537,
+   "last_price": 153.2,
+   "unrealized": -65.52,
+   "unrealized_pct": -1.504,
    "pct_of_portfolio": 4.27,
    "sessions_held": 2
   },
@@ -1295,9 +1295,9 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 445.99,
-   "unrealized": 82.44,
-   "unrealized_pct": 2.097,
+   "last_price": 445.79,
+   "unrealized": 80.64,
+   "unrealized_pct": 2.051,
    "pct_of_portfolio": 4,
    "sessions_held": 2
   },
@@ -1616,9 +1616,9 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 33.4,
-   "unrealized": -37.8,
-   "unrealized_pct": -0.831,
+   "last_price": 33.38,
+   "unrealized": -40.5,
+   "unrealized_pct": -0.891,
    "pct_of_portfolio": 4.49,
    "sessions_held": 1
   },
@@ -1667,9 +1667,9 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 76.97,
-   "unrealized": 14.5,
-   "unrealized_pct": 0.326,
+   "last_price": 77,
+   "unrealized": 16.24,
+   "unrealized_pct": 0.365,
    "pct_of_portfolio": 4.45,
    "sessions_held": 1
   },
@@ -1718,10 +1718,10 @@
    "entry_date": "2026-12-17",
    "cost": 4185.91,
    "qty_bought": 17,
-   "last_price": 250.31,
-   "unrealized": 69.36,
-   "unrealized_pct": 1.657,
-   "pct_of_portfolio": 4.24,
+   "last_price": 250.77,
+   "unrealized": 77.18,
+   "unrealized_pct": 1.844,
+   "pct_of_portfolio": 4.25,
    "sessions_held": 1
   },
   {
@@ -1762,10 +1762,10 @@
    "entry_date": "2026-12-17",
    "cost": 4303.29,
    "qty_bought": 152,
-   "last_price": 28.42,
-   "unrealized": 16.55,
-   "unrealized_pct": 0.385,
-   "pct_of_portfolio": 4.3,
+   "last_price": 28.435,
+   "unrealized": 18.83,
+   "unrealized_pct": 0.438,
+   "pct_of_portfolio": 4.31,
    "sessions_held": 1
   },
   {
@@ -1813,9 +1813,9 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 268.55,
-   "unrealized": -17.5,
-   "unrealized_pct": -0.463,
+   "last_price": 268.5,
+   "unrealized": -18.2,
+   "unrealized_pct": -0.482,
    "pct_of_portfolio": 3.75,
    "sessions_held": 1
   },
@@ -1864,10 +1864,10 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 152.57,
-   "unrealized": 1.7,
-   "unrealized_pct": 0.033,
-   "pct_of_portfolio": 5.17,
+   "last_price": 152.105,
+   "unrealized": -14.11,
+   "unrealized_pct": -0.272,
+   "pct_of_portfolio": 5.15,
    "sessions_held": 1
   },
   {
@@ -1915,25 +1915,14 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 829.97,
-   "unrealized": 5.15,
-   "unrealized_pct": 0.124,
-   "pct_of_portfolio": 4.14,
+   "last_price": 829.355,
+   "unrealized": 2.07,
+   "unrealized_pct": 0.05,
+   "pct_of_portfolio": 4.13,
    "sessions_held": 1
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-16T16:27:24.126Z",
-   "symbol": "AMD",
-   "headline": "Deloitte and AMD Announce Strategic Relationship",
-   "source": "pub:marketscreener.com",
-   "url": "https://www.marketscreener.com/news/deloitte-llp-announces-strategic-relationship-with-advanced-micro-devices-inc-to-accelerate-enterp-ce7850dcdb8cf323",
-   "published_at": "2026-12-16T16:01:47Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Broad enterprise consulting partnership lacks specific revenue commitments to move the stock."
-  },
   {
    "t": "2026-12-16T16:27:24.126Z",
    "symbol": "CVS",
@@ -6346,6 +6335,17 @@
    "action": "skip",
    "bucket": "no clear catalyst",
    "reason": "A 1-for-6 reverse stock split is a routine structural corporate action with no fundamental change in value and typically does not provide a reliable tradeable catalyst for a long-only strategy."
+  },
+  {
+   "t": "2026-12-17T16:17:40.960Z",
+   "symbol": "SUPA",
+   "headline": "Sony Pictures' Jumanji: Open World Takes Over Steal a Brainrot on Roblox and Steal the Brainrot on Fortnite Ahead of Christmas Day Release",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423830/0/en/sony-pictures-jumanji-open-world-takes-over-steal-a-brainrot-on-roblox-and-steal-the-brainrot-on-fortnite-ahead-of-christmas-day-release.html",
+   "published_at": "2026-12-17T16:15:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "This is a routine marketing and advertising activation announcement for a movie release, which is not material enough to drive meaningful stock movement."
   }
  ],
  "seen": {
@@ -7248,7 +7248,8 @@
   "fed:https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm": 1797523466230,
   "sec:urn:tag:sec.gov,2008:accession-number=0001683168-26-009606": 1797523765416,
   "prnewswire:https://www.prnewswire.com/news-releases/tcom-shareholder-action-reminder-faruqi--faruqi-llp-reminds-tripcom-group-limited-nasdaq-tcom-investors-of-securities-class-action-lawsuit-deadline-on-january-25-2027-302970404.html": 1797524008463,
-  "prnewswire:https://www.prnewswire.com/news-releases/integrated-media-technology-limited-announcement---share-consolidation-every-6-for-1-302970989.html": 1797524008464
+  "prnewswire:https://www.prnewswire.com/news-releases/integrated-media-technology-limited-announcement---share-consolidation-every-6-for-1-302970989.html": 1797524008464,
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423830/0/en/sony-pictures-jumanji-open-world-takes-over-steal-a-brainrot-on-roblox-and-steal-the-brainrot-on-fortnite-ahead-of-christmas-day-release.html": 1797524258965
  },
  "recent": {
   "CFFI": [
@@ -13792,11 +13793,19 @@
     "url": "https://www.prnewswire.com/news-releases/integrated-media-technology-limited-announcement---share-consolidation-every-6-for-1-302970989.html",
     "t": "2026-12-17T16:12:00.000Z"
    }
+  ],
+  "SUPA": [
+   {
+    "source": "globenewswire",
+    "headline": "Sony Pictures' Jumanji: Open World Takes Over Steal a Brainrot on Roblox and Steal the Brainrot on Fortnite Ahead of Christmas Day Release",
+    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423830/0/en/sony-pictures-jumanji-open-world-takes-over-steal-a-brainrot-on-roblox-and-steal-the-brainrot-on-fortnite-ahead-of-christmas-day-release.html",
+    "t": "2026-12-17T16:15:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1306,
-  "news_since": "2026-12-17T16:13:32.370Z"
+  "news_since": "2026-12-17T16:17:41.166Z"
  },
  "days": {
   "2026-12-16": {
@@ -13821,13 +13830,13 @@
    "notes": []
   },
   "2026-12-17": {
-   "news_read": 331,
-   "screened": 201,
+   "news_read": 332,
+   "screened": 202,
    "entered": 8,
    "exited": 3,
    "skipped": {
     "news link may not open for readers": 87,
-    "no clear catalyst": 85,
+    "no clear catalyst": 86,
     "conviction too low": 7,
     "negative news (long-only pilot)": 3,
     "not a company event": 24,
@@ -13849,11 +13858,11 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 128,
-   "llm_calls": 10,
-   "input_tokens": 19490,
-   "output_tokens": 13269,
-   "llm_usd": 0.064378,
+   "runs": 129,
+   "llm_calls": 11,
+   "input_tokens": 19972,
+   "output_tokens": 13343,
+   "llm_usd": 0.065017,
    "infra_usd": 0
   }
  },
@@ -13883,52 +13892,52 @@
   }
  ],
  "account": {
-  "equity": 100353.31,
+  "equity": 100345.31,
   "cash": 46501.44,
-  "positions_value": 53851.87,
+  "positions_value": 53844.25,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-17T16:13:32.442Z"
+  "updated_at": "2026-12-17T16:17:41.377Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 327.98,
-   "value": 4919.7,
-   "pnl": 51.9,
-   "pnl_pct": 1.07,
-   "pct_of_portfolio": 4.9
+   "price": 328.195,
+   "value": 4922.925,
+   "pnl": 55.125,
+   "pnl_pct": 1.13,
+   "pct_of_portfolio": 4.91
   },
   {
    "symbol": "ALL",
    "qty": 17,
    "avg_entry": 246.23,
-   "price": 250.31,
-   "value": 4255.27,
-   "pnl": 69.36,
-   "pnl_pct": 1.66,
-   "pct_of_portfolio": 4.24
+   "price": 250.77,
+   "value": 4263.09,
+   "pnl": 77.18,
+   "pnl_pct": 1.84,
+   "pct_of_portfolio": 4.25
   },
   {
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 445.99,
-   "value": 4013.91,
-   "pnl": 82.44,
-   "pnl_pct": 2.1,
+   "price": 445.79,
+   "value": 4012.11,
+   "pnl": 80.64,
+   "pnl_pct": 2.05,
    "pct_of_portfolio": 4
   },
   {
    "symbol": "BA",
    "qty": 34,
    "avg_entry": 152.52,
-   "price": 152.57,
-   "value": 5187.38,
-   "pnl": 1.7,
-   "pnl_pct": 0.03,
-   "pct_of_portfolio": 5.17
+   "price": 152.105,
+   "value": 5171.57,
+   "pnl": -14.11,
+   "pnl_pct": -0.27,
+   "pct_of_portfolio": 5.15
   },
   {
    "symbol": "CRTO",
@@ -13944,10 +13953,10 @@
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 268.55,
-   "value": 3759.7,
-   "pnl": -17.5,
-   "pnl_pct": -0.46,
+   "price": 268.5,
+   "value": 3759,
+   "pnl": -18.2,
+   "pnl_pct": -0.48,
    "pct_of_portfolio": 3.75
   },
   {
@@ -13964,50 +13973,50 @@
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 76.97,
-   "value": 4464.26,
-   "pnl": 14.5,
-   "pnl_pct": 0.33,
+   "price": 77,
+   "value": 4466,
+   "pnl": 16.24,
+   "pnl_pct": 0.37,
    "pct_of_portfolio": 4.45
   },
   {
    "symbol": "GILD",
    "qty": 28,
    "avg_entry": 155.54,
-   "price": 153.15,
-   "value": 4288.2,
-   "pnl": -66.92,
-   "pnl_pct": -1.54,
+   "price": 153.2,
+   "value": 4289.6,
+   "pnl": -65.52,
+   "pnl_pct": -1.5,
    "pct_of_portfolio": 4.27
   },
   {
    "symbol": "HAL",
    "qty": 152,
    "avg_entry": 28.311053,
-   "price": 28.42,
-   "value": 4319.84,
-   "pnl": 16.559944,
-   "pnl_pct": 0.39,
-   "pct_of_portfolio": 4.3
+   "price": 28.435,
+   "value": 4322.12,
+   "pnl": 18.839944,
+   "pnl_pct": 0.44,
+   "pct_of_portfolio": 4.31
   },
   {
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 829.97,
-   "value": 4149.85,
-   "pnl": 5.15,
-   "pnl_pct": 0.12,
-   "pct_of_portfolio": 4.14
+   "price": 829.355,
+   "value": 4146.775,
+   "pnl": 2.075,
+   "pnl_pct": 0.05,
+   "pct_of_portfolio": 4.13
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 33.4,
-   "value": 4509,
-   "pnl": -37.8,
-   "pnl_pct": -0.83,
+   "price": 33.38,
+   "value": 4506.3,
+   "pnl": -40.5,
+   "pnl_pct": -0.89,
    "pct_of_portfolio": 4.49
   }
  ],
@@ -14015,7 +14024,7 @@
   "is_open": true,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-17T16:00:00-05:00",
-  "checked_at": "2026-12-17T16:13:32.442Z"
+  "checked_at": "2026-12-17T16:17:41.377Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14060,33 +14069,33 @@
   "prnewswire": {
    "ok": true,
    "count": 2,
-   "checked_at": "2026-12-17T16:13:28.293Z"
+   "checked_at": "2026-12-17T16:17:35.044Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T16:13:28.305Z"
+   "checked_at": "2026-12-17T16:17:35.060Z"
   },
   "globenewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-17T16:13:28.353Z"
+   "count": 1,
+   "checked_at": "2026-12-17T16:17:35.065Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T16:13:28.419Z"
+   "checked_at": "2026-12-17T16:17:35.216Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-17T16:13:28.463Z"
+   "count": 0,
+   "checked_at": "2026-12-17T16:17:38.965Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 305,
-  "last_tick": "2026-12-17T16:13:27.246Z",
+  "ticks": 306,
+  "last_tick": "2026-12-17T16:17:34.024Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14095,7 +14104,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-17T16:13:32.444Z",
+ "updated_at": "2026-12-17T16:17:41.379Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
