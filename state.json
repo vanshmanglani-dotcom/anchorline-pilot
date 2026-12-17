@@ -124,11 +124,11 @@
    "label": "PR Newswire company press releases",
    "kind": "press_release",
    "initial_trust": 0.5,
-   "trust": 0.617,
-   "trades": 1,
+   "trust": 0.591,
+   "trades": 2,
    "wins": 1,
-   "losses": 0,
-   "pnl": 180.56,
+   "losses": 1,
+   "pnl": 161.24,
    "muted": false,
    "history": [
     {
@@ -139,6 +139,15 @@
      "before": 0.5,
      "after": 0.617,
      "role": "lead"
+    },
+    {
+     "t": "2026-12-17T20:37:50.698Z",
+     "trade_id": "tr_mxqcfw9mp7s7",
+     "symbol": "GILD",
+     "pnl_pct": -0.444,
+     "before": 0.617,
+     "after": 0.591,
+     "role": "lead"
     }
    ]
   },
@@ -146,11 +155,11 @@
    "label": "SEC EDGAR 8-K filings",
    "kind": "regulator_filing",
    "initial_trust": 0.7,
-   "trust": 0.706,
-   "trades": 2,
-   "wins": 1,
+   "trust": 0.767,
+   "trades": 4,
+   "wins": 3,
    "losses": 1,
-   "pnl": 45.76,
+   "pnl": 104.71,
    "muted": false,
    "history": [
     {
@@ -169,6 +178,24 @@
      "pnl_pct": 5.335,
      "before": 0.647,
      "after": 0.706,
+     "role": "corroborating"
+    },
+    {
+     "t": "2026-12-17T20:37:52.921Z",
+     "trade_id": "tr_mxqcfwdmr00o",
+     "symbol": "APP",
+     "pnl_pct": 2.511,
+     "before": 0.706,
+     "after": 0.757,
+     "role": "corroborating"
+    },
+    {
+     "t": "2026-12-17T20:37:55.094Z",
+     "trade_id": "tr_mxqcr9izqine",
+     "symbol": "CRTO",
+     "pnl_pct": 0.341,
+     "before": 0.757,
+     "after": 0.767,
      "role": "corroborating"
     }
    ]
@@ -235,11 +262,11 @@
    "label": "marketscreener.com",
    "kind": "publisher",
    "initial_trust": 0.45,
-   "trust": 0.397,
-   "trades": 1,
-   "wins": 0,
+   "trust": 0.499,
+   "trades": 2,
+   "wins": 1,
    "losses": 1,
-   "pnl": -67.68,
+   "pnl": 31.04,
    "muted": false,
    "history": [
     {
@@ -250,6 +277,15 @@
      "before": 0.45,
      "after": 0.397,
      "role": "corroborating"
+    },
+    {
+     "t": "2026-12-17T20:37:52.921Z",
+     "trade_id": "tr_mxqcfwdmr00o",
+     "symbol": "APP",
+     "pnl_pct": 2.511,
+     "before": 0.397,
+     "after": 0.499,
+     "role": "lead"
     }
    ]
   },
@@ -257,11 +293,11 @@
    "label": "barchart.com",
    "kind": "publisher",
    "initial_trust": 0.45,
-   "trust": 0.569,
-   "trades": 1,
-   "wins": 1,
+   "trust": 0.589,
+   "trades": 2,
+   "wins": 2,
    "losses": 0,
-   "pnl": 233.59,
+   "pnl": 252.76,
    "muted": false,
    "history": [
     {
@@ -271,6 +307,15 @@
      "pnl_pct": 5.335,
      "before": 0.45,
      "after": 0.569,
+     "role": "lead"
+    },
+    {
+     "t": "2026-12-17T20:37:55.094Z",
+     "trade_id": "tr_mxqcr9izqine",
+     "symbol": "CRTO",
+     "pnl_pct": 0.341,
+     "before": 0.569,
+     "after": 0.589,
      "role": "lead"
     }
    ]
@@ -1561,7 +1606,7 @@
   {
    "id": "tr_mxqcfw6468ti",
    "symbol": "AAPL",
-   "status": "open",
+   "status": "closing",
    "news": {
     "id": "bz:145610623",
     "source": "pub:stockhouse.com",
@@ -1596,16 +1641,20 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 328.78,
-   "unrealized": 63.9,
-   "unrealized_pct": 1.313,
-   "pct_of_portfolio": 4.9,
-   "sessions_held": 2
+   "last_price": 328.36,
+   "unrealized": 57.6,
+   "unrealized_pct": 1.183,
+   "pct_of_portfolio": 4.89,
+   "sessions_held": 2,
+   "exit_order_id": "5ac4bd92-5c7d-4dd6-8d36-19641cda6613",
+   "exit_submitted_at": "2026-12-17T20:37:46.354Z",
+   "exit_reason": "planned exit",
+   "exit_detail": "News effects fade quickly, so the plan was to sell by the close of trading day 2. Result at exit: 1.18%."
   },
   {
    "id": "tr_mxqcfw9mp7s7",
    "symbol": "GILD",
-   "status": "open",
+   "status": "closed",
    "news": {
     "id": "bz:145610629",
     "source": "prnewswire",
@@ -1640,16 +1689,26 @@
    "entry_date": "2026-12-16",
    "cost": 4355.12,
    "qty_bought": 28,
-   "last_price": 154.775,
-   "unrealized": -21.42,
-   "unrealized_pct": -0.492,
-   "pct_of_portfolio": 4.3,
-   "sessions_held": 2
+   "last_price": 154.86,
+   "unrealized": -19.04,
+   "unrealized_pct": -0.437,
+   "pct_of_portfolio": 4.31,
+   "sessions_held": 2,
+   "exit_order_id": "12771f2e-8600-43ac-893d-1521d62a80b1",
+   "exit_submitted_at": "2026-12-17T20:37:48.628Z",
+   "exit_reason": "planned exit",
+   "exit_detail": "News effects fade quickly, so the plan was to sell by the close of trading day 2. Result at exit: -0.44%.",
+   "exit_price": 154.85,
+   "exit_time": "2026-12-17T20:37:49.224196052Z",
+   "pnl": -19.32,
+   "pnl_pct": -0.444,
+   "held_sessions": 2,
+   "learned": true
   },
   {
    "id": "tr_mxqcfwdmr00o",
    "symbol": "APP",
-   "status": "open",
+   "status": "closed",
    "news": {
     "id": "bz:145521951",
     "source": "pub:marketscreener.com",
@@ -1691,16 +1750,26 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 448.08,
-   "unrealized": 101.25,
-   "unrealized_pct": 2.575,
+   "last_price": 448.35,
+   "unrealized": 103.68,
+   "unrealized_pct": 2.637,
    "pct_of_portfolio": 4.01,
-   "sessions_held": 2
+   "sessions_held": 2,
+   "exit_order_id": "875252cb-0c5d-4598-9e13-01b2cabc307d",
+   "exit_submitted_at": "2026-12-17T20:37:50.847Z",
+   "exit_reason": "planned exit",
+   "exit_detail": "News effects fade quickly, so the plan was to sell by the close of trading day 2. Result at exit: 2.64%.",
+   "exit_price": 447.7989,
+   "exit_time": "2026-12-17T20:37:51.761382332Z",
+   "pnl": 98.72,
+   "pnl_pct": 2.511,
+   "held_sessions": 2,
+   "learned": true
   },
   {
    "id": "tr_mxqcr9izqine",
    "symbol": "CRTO",
-   "status": "open",
+   "status": "closed",
    "news": {
     "id": "bz:145642848",
     "source": "pub:barchart.com",
@@ -1746,7 +1815,17 @@
    "unrealized": 21.3,
    "unrealized_pct": 0.379,
    "pct_of_portfolio": 5.61,
-   "sessions_held": 2
+   "sessions_held": 2,
+   "exit_order_id": "313a0f56-75ea-4508-b2f0-72a5fc330da1",
+   "exit_submitted_at": "2026-12-17T20:37:53.022Z",
+   "exit_reason": "planned exit",
+   "exit_detail": "News effects fade quickly, so the plan was to sell by the close of trading day 2. Result at exit: 0.38%.",
+   "exit_price": 26.49,
+   "exit_time": "2026-12-17T20:37:54.625148205Z",
+   "pnl": 19.17,
+   "pnl_pct": 0.341,
+   "held_sessions": 2,
+   "learned": true
   },
   {
    "id": "tr_mxqi62dmse8c",
@@ -1818,7 +1897,7 @@
   {
    "id": "tr_mxqi62g65l25",
    "symbol": "FLG",
-   "status": "open",
+   "status": "closing",
    "news": {
     "id": "bz:145817491",
     "source": "pub:finviz.com",
@@ -1853,11 +1932,15 @@
    "entry_date": "2026-12-16",
    "cost": 4264.23,
    "qty_bought": 463,
-   "last_price": 9.535,
-   "unrealized": 150.47,
-   "unrealized_pct": 3.529,
+   "last_price": 9.515,
+   "unrealized": 141.21,
+   "unrealized_pct": 3.312,
    "pct_of_portfolio": 4.38,
-   "sessions_held": 2
+   "sessions_held": 2,
+   "exit_order_id": "9f1379f4-18cf-4388-9745-578f04889698",
+   "exit_submitted_at": "2026-12-17T20:37:55.164Z",
+   "exit_reason": "planned exit",
+   "exit_detail": "News effects fade quickly, so the plan was to sell by the close of trading day 2. Result at exit: 3.31%."
   },
   {
    "id": "tr_mxqi62lf7nsm",
@@ -2012,10 +2095,10 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 33.71,
-   "unrealized": 4.05,
-   "unrealized_pct": 0.089,
-   "pct_of_portfolio": 4.52,
+   "last_price": 33.81,
+   "unrealized": 17.55,
+   "unrealized_pct": 0.386,
+   "pct_of_portfolio": 4.53,
    "sessions_held": 1
   },
   {
@@ -2063,9 +2146,9 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 76.41,
-   "unrealized": -17.98,
-   "unrealized_pct": -0.404,
+   "last_price": 76.44,
+   "unrealized": -16.24,
+   "unrealized_pct": -0.365,
    "pct_of_portfolio": 4.4,
    "sessions_held": 1
   },
@@ -2114,9 +2197,9 @@
    "entry_date": "2026-12-17",
    "cost": 4185.91,
    "qty_bought": 17,
-   "last_price": 252.3,
-   "unrealized": 103.19,
-   "unrealized_pct": 2.465,
+   "last_price": 252.15,
+   "unrealized": 100.64,
+   "unrealized_pct": 2.404,
    "pct_of_portfolio": 4.26,
    "sessions_held": 1
   },
@@ -2158,9 +2241,9 @@
    "entry_date": "2026-12-17",
    "cost": 4303.29,
    "qty_bought": 152,
-   "last_price": 28.625,
-   "unrealized": 47.71,
-   "unrealized_pct": 1.109,
+   "last_price": 28.59,
+   "unrealized": 42.39,
+   "unrealized_pct": 0.985,
    "pct_of_portfolio": 4.32,
    "sessions_held": 1
   },
@@ -2209,9 +2292,9 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 270.82,
-   "unrealized": 14.28,
-   "unrealized_pct": 0.378,
+   "last_price": 270.99,
+   "unrealized": 16.66,
+   "unrealized_pct": 0.441,
    "pct_of_portfolio": 3.77,
    "sessions_held": 1
   },
@@ -2260,9 +2343,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 152.75,
-   "unrealized": 7.82,
-   "unrealized_pct": 0.151,
+   "last_price": 152.725,
+   "unrealized": 6.97,
+   "unrealized_pct": 0.134,
    "pct_of_portfolio": 5.16,
    "sessions_held": 1
   },
@@ -2311,37 +2394,14 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 844.485,
-   "unrealized": 77.72,
-   "unrealized_pct": 1.875,
+   "last_price": 844.11,
+   "unrealized": 75.85,
+   "unrealized_pct": 1.83,
    "pct_of_portfolio": 4.19,
    "sessions_held": 1
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-16T19:07:43.680Z",
-   "symbol": "H",
-   "headline": "Park Hyatt Riviera Maya Opens as Brand's First All-Inclusive Resort",
-   "source": "pub:caribbeannewsdigital.com",
-   "url": "https://www.caribbeannewsdigital.com/prnewswire?rkey=20261216ES21864&filter=10706",
-   "published_at": "2026-12-16T19:02:45Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Opening a single resort is routine operational business for a major hotel chain."
-  },
-  {
-   "t": "2026-12-16T19:07:43.680Z",
-   "symbol": "CLF",
-   "headline": "Cleveland-Cliffs CFO Purchases Shares",
-   "source": "pub:moomoo.com",
-   "url": "https://www.moomoo.com/hans/news/post/1007795025/cleveland-cliffs-insider-bought-shares-worth-510875-according-to-a",
-   "published_at": "2026-12-16T19:02:45Z",
-   "action": "skip",
-   "bucket": "conviction too low",
-   "score": 0.456,
-   "reason": "Score 0.456 is below the bar of 0.55 (event strength 0.48, source trust 0.45). A modest $500k insider purchase by the CFO is a positive signal but generally not a large enough catalyst to move a multi-billion dollar company significantly over two days."
-  },
   {
    "t": "2026-12-16T19:07:43.680Z",
    "symbol": "AXSM",
@@ -6745,6 +6805,28 @@
    "action": "skip",
    "bucket": "negative news (long-only pilot)",
    "reason": "Press releases from plaintiff law firms announcing investigations are routine non-events for short-term trading."
+  },
+  {
+   "t": "2026-12-17T20:37:46.284Z",
+   "symbol": "IVA",
+   "headline": "IVA INVESTIGATION ALERT: Hagens Berman Investigates Inventiva S.A. (NASDAQ: IVA) Following Disclosure That Phase 3 NATiV3 Liver Histology Reads Cannot Be Reliably Interpreted",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/iva-investigation-alert-hagens-berman-investigates-inventiva-sa-nasdaq-iva-following-disclosure-that-phase-3-nativ3-liver-histology-reads-cannot-be-reliably-interpreted-302971113.html",
+   "published_at": "2026-12-17T20:35:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Law firm shareholder investigation notices are routine ambulance-chasing releases and not actionable catalysts."
+  },
+  {
+   "t": "2026-12-17T20:37:46.284Z",
+   "symbol": "FRHC",
+   "headline": "FRHC Investigation: Hagens Berman Examines Freedom Holding Corp. (NASDAQ: FRHC) After $4 Billion SEC Fraud Charges and Governance Scrutiny Around FIDE Leadership",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/frhc-investigation-hagens-berman-examines-freedom-holding-corp-nasdaq-frhc-after-4-billion-sec-fraud-charges-and-governance-scrutiny-around-fide-leadership-302971108.html",
+   "published_at": "2026-12-17T20:33:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "This is a law firm investigation notice regarding previously disclosed SEC charges, which does not constitute a new material catalyst."
   }
  ],
  "seen": {
@@ -7994,7 +8076,10 @@
   "bz:146966199": 1797539616703,
   "prnewswire:https://www.prnewswire.com/news-releases/t1-energy-nyse-te-accounting--sec-scrutiny-hagens-berman-examines-section-45x-tax-credit-disclosures-and-receivables-302971089.html": 1797539616703,
   "prnewswire:https://www.prnewswire.com/news-releases/medline-inc-nasdaq-mdln-securities-class-action-hagens-berman-alerts-investors-in-mdln-stock-fraud-lawsuit-ahead-of-january-25-2027-lead-plaintiff-deadline-302971115.html": 1797539616703,
-  "fed:https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm": 1797539616703
+  "fed:https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm": 1797539616703,
+  "prnewswire:https://www.prnewswire.com/news-releases/servicenow-now-faces-securities-class-action-amid-surprise-crpo-sequential-growth-slowdown-42-billion-market-value-erased-302971128.html": 1797539863711,
+  "prnewswire:https://www.prnewswire.com/news-releases/iva-investigation-alert-hagens-berman-investigates-inventiva-sa-nasdaq-iva-following-disclosure-that-phase-3-nativ3-liver-histology-reads-cannot-be-reliably-interpreted-302971113.html": 1797539863711,
+  "prnewswire:https://www.prnewswire.com/news-releases/frhc-investigation-hagens-berman-examines-freedom-holding-corp-nasdaq-frhc-after-4-billion-sec-fraud-charges-and-governance-scrutiny-around-fide-leadership-302971108.html": 1797539863711
  },
  "recent": {
   "CFFI": [
@@ -14731,6 +14816,12 @@
     "headline": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Inventiva S.A. - IVA",
     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-inventiva-sa---iva-302970296.html",
     "t": "2026-12-17T15:00:00.000Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "IVA INVESTIGATION ALERT: Hagens Berman Investigates Inventiva S.A. (NASDAQ: IVA) Following Disclosure That Phase 3 NATiV3 Liver Histology Reads Cannot Be Reliably Interpreted",
+    "url": "https://www.prnewswire.com/news-releases/iva-investigation-alert-hagens-berman-investigates-inventiva-sa-nasdaq-iva-following-disclosure-that-phase-3-nativ3-liver-histology-reads-cannot-be-reliably-interpreted-302971113.html",
+    "t": "2026-12-17T20:35:00.000Z"
    }
   ],
   "SMR": [
@@ -14993,6 +15084,12 @@
     "headline": "EY Expands Use of ServiceNow AI Platform with EmployeeWorks",
     "url": "https://investingnews.com/ey-transforms-its-it-and-hr-experience-with-servicenow-employeeworks/",
     "t": "2026-12-17T16:01:47Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "ServiceNow (NOW) Faces Securities Class Action Amid Surprise cRPO Sequential Growth Slowdown, $42 Billion Market Value Erased",
+    "url": "https://www.prnewswire.com/news-releases/servicenow-now-faces-securities-class-action-amid-surprise-crpo-sequential-growth-slowdown-42-billion-market-value-erased-302971128.html",
+    "t": "2026-12-17T20:36:00.000Z"
    }
   ],
   "DAC": [
@@ -16856,11 +16953,19 @@
     "url": "https://www.prnewswire.com/news-releases/t1-energy-nyse-te-accounting--sec-scrutiny-hagens-berman-examines-section-45x-tax-credit-disclosures-and-receivables-302971089.html",
     "t": "2026-12-17T20:31:00.000Z"
    }
+  ],
+  "FRHC": [
+   {
+    "source": "prnewswire",
+    "headline": "FRHC Investigation: Hagens Berman Examines Freedom Holding Corp. (NASDAQ: FRHC) After $4 Billion SEC Fraud Charges and Governance Scrutiny Around FIDE Leadership",
+    "url": "https://www.prnewswire.com/news-releases/frhc-investigation-hagens-berman-examines-freedom-holding-corp-nasdaq-frhc-after-4-billion-sec-fraud-charges-and-governance-scrutiny-around-fide-leadership-302971108.html",
+    "t": "2026-12-17T20:33:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1308,
-  "news_since": "2026-12-17T20:33:40.636Z"
+  "news_since": "2026-12-17T20:37:57.305Z"
  },
  "days": {
   "2026-12-16": {
@@ -16885,16 +16990,16 @@
    "notes": []
   },
   "2026-12-17": {
-   "news_read": 678,
-   "screened": 502,
+   "news_read": 681,
+   "screened": 504,
    "entered": 8,
-   "exited": 3,
+   "exited": 6,
    "skipped": {
     "news link may not open for readers": 134,
-    "no clear catalyst": 288,
+    "no clear catalyst": 290,
     "conviction too low": 24,
     "negative news (long-only pilot)": 13,
-    "not a company event": 30,
+    "not a company event": 31,
     "spread too wide": 4,
     "price outside range": 1,
     "too thinly traded": 2,
@@ -16914,11 +17019,11 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 199,
-   "llm_calls": 32,
-   "input_tokens": 53418,
-   "output_tokens": 32848,
-   "llm_usd": 0.163247,
+   "runs": 200,
+   "llm_calls": 33,
+   "input_tokens": 54037,
+   "output_tokens": 32981,
+   "llm_usd": 0.16421,
    "infra_usd": 0
   }
  },
@@ -16948,139 +17053,99 @@
   }
  ],
  "account": {
-  "equity": 100688.9,
-  "cash": 46501.44,
-  "positions_value": 54187.46,
+  "equity": 100676.59,
+  "cash": 67441.65,
+  "positions_value": 33234.94,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-17T20:33:40.838Z"
+  "updated_at": "2026-12-17T20:37:57.375Z"
  },
  "positions": [
-  {
-   "symbol": "AAPL",
-   "qty": 15,
-   "avg_entry": 324.52,
-   "price": 328.78,
-   "value": 4931.7,
-   "pnl": 63.9,
-   "pnl_pct": 1.31,
-   "pct_of_portfolio": 4.9
-  },
   {
    "symbol": "ALL",
    "qty": 17,
    "avg_entry": 246.23,
-   "price": 252.3,
-   "value": 4289.1,
-   "pnl": 103.19,
-   "pnl_pct": 2.47,
+   "price": 252.15,
+   "value": 4286.55,
+   "pnl": 100.64,
+   "pnl_pct": 2.4,
    "pct_of_portfolio": 4.26
-  },
-  {
-   "symbol": "APP",
-   "qty": 9,
-   "avg_entry": 436.83,
-   "price": 448.08,
-   "value": 4032.72,
-   "pnl": 101.25,
-   "pnl_pct": 2.58,
-   "pct_of_portfolio": 4.01
   },
   {
    "symbol": "BA",
    "qty": 34,
    "avg_entry": 152.52,
-   "price": 152.75,
-   "value": 5193.5,
-   "pnl": 7.82,
-   "pnl_pct": 0.15,
+   "price": 152.725,
+   "value": 5192.65,
+   "pnl": 6.97,
+   "pnl_pct": 0.13,
    "pct_of_portfolio": 5.16
-  },
-  {
-   "symbol": "CRTO",
-   "qty": 213,
-   "avg_entry": 26.4,
-   "price": 26.5,
-   "value": 5644.5,
-   "pnl": 21.3,
-   "pnl_pct": 0.38,
-   "pct_of_portfolio": 5.61
   },
   {
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 270.82,
-   "value": 3791.48,
-   "pnl": 14.28,
-   "pnl_pct": 0.38,
+   "price": 270.99,
+   "value": 3793.86,
+   "pnl": 16.66,
+   "pnl_pct": 0.44,
    "pct_of_portfolio": 3.77
   },
   {
    "symbol": "FLG",
-   "qty": 463,
+   "qty": 252,
    "avg_entry": 9.21,
-   "price": 9.535,
-   "value": 4414.705,
-   "pnl": 150.475,
-   "pnl_pct": 3.53,
-   "pct_of_portfolio": 4.38
+   "price": 9.515,
+   "value": 2397.78,
+   "pnl": 76.86,
+   "pnl_pct": 3.31,
+   "pct_of_portfolio": 2.38
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 76.41,
-   "value": 4431.78,
-   "pnl": -17.98,
-   "pnl_pct": -0.4,
+   "price": 76.44,
+   "value": 4433.52,
+   "pnl": -16.24,
+   "pnl_pct": -0.36,
    "pct_of_portfolio": 4.4
-  },
-  {
-   "symbol": "GILD",
-   "qty": 28,
-   "avg_entry": 155.54,
-   "price": 154.775,
-   "value": 4333.7,
-   "pnl": -21.42,
-   "pnl_pct": -0.49,
-   "pct_of_portfolio": 4.3
   },
   {
    "symbol": "HAL",
    "qty": 152,
    "avg_entry": 28.311053,
-   "price": 28.625,
-   "value": 4351,
-   "pnl": 47.719944,
-   "pnl_pct": 1.11,
+   "price": 28.59,
+   "value": 4345.68,
+   "pnl": 42.399944,
+   "pnl_pct": 0.99,
    "pct_of_portfolio": 4.32
   },
   {
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 844.485,
-   "value": 4222.425,
-   "pnl": 77.725,
-   "pnl_pct": 1.88,
+   "price": 844.11,
+   "value": 4220.55,
+   "pnl": 75.85,
+   "pnl_pct": 1.83,
    "pct_of_portfolio": 4.19
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 33.71,
-   "value": 4550.85,
-   "pnl": 4.05,
-   "pnl_pct": 0.09,
-   "pct_of_portfolio": 4.52
+   "price": 33.81,
+   "value": 4564.35,
+   "pnl": 17.55,
+   "pnl_pct": 0.39,
+   "pct_of_portfolio": 4.53
   }
  ],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-17T16:00:00-05:00",
-  "checked_at": "2026-12-17T20:33:40.838Z"
+  "checked_at": "2026-12-17T20:37:57.376Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17129,34 +17194,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 2,
-   "checked_at": "2026-12-17T20:33:36.129Z"
+   "count": 4,
+   "checked_at": "2026-12-17T20:37:43.447Z"
   },
   "federal_reserve": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-17T20:33:36.146Z"
+   "count": 0,
+   "checked_at": "2026-12-17T20:37:43.454Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T20:33:36.177Z"
+   "checked_at": "2026-12-17T20:37:43.559Z"
   },
   "benzinga": {
    "ok": true,
    "count": 5,
-   "checked_at": "2026-12-17T20:33:36.304Z"
+   "checked_at": "2026-12-17T20:37:43.616Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T20:33:36.702Z"
+   "checked_at": "2026-12-17T20:37:43.711Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 376,
-  "last_tick": "2026-12-17T20:33:35.151Z",
+  "ticks": 377,
+  "last_tick": "2026-12-17T20:37:42.423Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17165,7 +17230,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-17T20:33:40.840Z",
+ "updated_at": "2026-12-17T20:37:57.380Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
