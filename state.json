@@ -1596,9 +1596,9 @@
    "entry_date": "2026-12-16",
    "cost": 4867.8,
    "qty_bought": 15,
-   "last_price": 328.99,
-   "unrealized": 67.05,
-   "unrealized_pct": 1.377,
+   "last_price": 328.78,
+   "unrealized": 63.9,
+   "unrealized_pct": 1.313,
    "pct_of_portfolio": 4.9,
    "sessions_held": 2
   },
@@ -1640,9 +1640,9 @@
    "entry_date": "2026-12-16",
    "cost": 4355.12,
    "qty_bought": 28,
-   "last_price": 154.79,
-   "unrealized": -21,
-   "unrealized_pct": -0.482,
+   "last_price": 154.775,
+   "unrealized": -21.42,
+   "unrealized_pct": -0.492,
    "pct_of_portfolio": 4.3,
    "sessions_held": 2
   },
@@ -1691,9 +1691,9 @@
    "entry_date": "2026-12-16",
    "cost": 3931.47,
    "qty_bought": 9,
-   "last_price": 448.62,
-   "unrealized": 106.11,
-   "unrealized_pct": 2.699,
+   "last_price": 448.08,
+   "unrealized": 101.25,
+   "unrealized_pct": 2.575,
    "pct_of_portfolio": 4.01,
    "sessions_held": 2
   },
@@ -1745,7 +1745,7 @@
    "last_price": 26.5,
    "unrealized": 21.3,
    "unrealized_pct": 0.379,
-   "pct_of_portfolio": 5.6,
+   "pct_of_portfolio": 5.61,
    "sessions_held": 2
   },
   {
@@ -1853,10 +1853,10 @@
    "entry_date": "2026-12-16",
    "cost": 4264.23,
    "qty_bought": 463,
-   "last_price": 9.515,
-   "unrealized": 141.21,
-   "unrealized_pct": 3.312,
-   "pct_of_portfolio": 4.37,
+   "last_price": 9.535,
+   "unrealized": 150.47,
+   "unrealized_pct": 3.529,
+   "pct_of_portfolio": 4.38,
    "sessions_held": 2
   },
   {
@@ -2012,9 +2012,9 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 33.76,
-   "unrealized": 10.8,
-   "unrealized_pct": 0.238,
+   "last_price": 33.71,
+   "unrealized": 4.05,
+   "unrealized_pct": 0.089,
    "pct_of_portfolio": 4.52,
    "sessions_held": 1
   },
@@ -2063,10 +2063,10 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 76.545,
-   "unrealized": -10.15,
-   "unrealized_pct": -0.228,
-   "pct_of_portfolio": 4.41,
+   "last_price": 76.41,
+   "unrealized": -17.98,
+   "unrealized_pct": -0.404,
+   "pct_of_portfolio": 4.4,
    "sessions_held": 1
   },
   {
@@ -2114,9 +2114,9 @@
    "entry_date": "2026-12-17",
    "cost": 4185.91,
    "qty_bought": 17,
-   "last_price": 252.525,
-   "unrealized": 107.02,
-   "unrealized_pct": 2.557,
+   "last_price": 252.3,
+   "unrealized": 103.19,
+   "unrealized_pct": 2.465,
    "pct_of_portfolio": 4.26,
    "sessions_held": 1
   },
@@ -2158,9 +2158,9 @@
    "entry_date": "2026-12-17",
    "cost": 4303.29,
    "qty_bought": 152,
-   "last_price": 28.635,
-   "unrealized": 49.23,
-   "unrealized_pct": 1.144,
+   "last_price": 28.625,
+   "unrealized": 47.71,
+   "unrealized_pct": 1.109,
    "pct_of_portfolio": 4.32,
    "sessions_held": 1
   },
@@ -2209,10 +2209,10 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 270.575,
-   "unrealized": 10.85,
-   "unrealized_pct": 0.287,
-   "pct_of_portfolio": 3.76,
+   "last_price": 270.82,
+   "unrealized": 14.28,
+   "unrealized_pct": 0.378,
+   "pct_of_portfolio": 3.77,
    "sessions_held": 1
   },
   {
@@ -2260,9 +2260,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 152.97,
-   "unrealized": 15.3,
-   "unrealized_pct": 0.295,
+   "last_price": 152.75,
+   "unrealized": 7.82,
+   "unrealized_pct": 0.151,
    "pct_of_portfolio": 5.16,
    "sessions_held": 1
   },
@@ -2311,58 +2311,14 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 848.28,
-   "unrealized": 96.7,
-   "unrealized_pct": 2.333,
-   "pct_of_portfolio": 4.21,
+   "last_price": 844.485,
+   "unrealized": 77.72,
+   "unrealized_pct": 1.875,
+   "pct_of_portfolio": 4.19,
    "sessions_held": 1
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-16T19:07:43.679Z",
-   "symbol": "ROAD",
-   "headline": "Construction Partners, Inc. Partners with Wyre AI for Preconstruction Technology",
-   "source": "pub:natlawreview.com",
-   "url": "https://natlawreview.com/press-releases/cppi-selects-wyre-ai-power-preconstruction-scoping-and-design-quality",
-   "published_at": "2026-12-16T19:02:53Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Software partnership for internal workflows is routine and immaterial for near-term stock performance."
-  },
-  {
-   "t": "2026-12-16T19:07:43.679Z",
-   "symbol": "PL",
-   "headline": "Morgan Stanley Maintains Hold Rating on Planet Labs",
-   "source": "pub:moomoo.com",
-   "url": "https://www.moomoo.com/hans/news/post/1007776640/morgan-stanley-maintains-planet-labs-plus-with-hold-rating-cuts",
-   "published_at": "2026-12-16T19:02:52Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Maintaining a Hold rating with a price target adjustment is not a catalyst for material price moves."
-  },
-  {
-   "t": "2026-12-16T19:07:43.680Z",
-   "symbol": "KOD",
-   "headline": "Kodiak Sciences Announces Proposed Public Offering of Common Stock",
-   "source": "pub:avanza.se",
-   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F39_767e3e24-55a9-4983-9985-3cf8871c5824",
-   "published_at": "2026-12-16T19:02:50Z",
-   "action": "skip",
-   "bucket": "negative news (long-only pilot)",
-   "reason": "A proposed public offering of common stock causes share dilution and typically depresses the stock price in the near term."
-  },
-  {
-   "t": "2026-12-16T19:07:43.680Z",
-   "symbol": "MDB",
-   "headline": "Mizuho Securities Adjusts MongoDB Price Target to $400",
-   "source": "pub:moomoo.com",
-   "url": "https://www.moomoo.com/th/options/MDB261218C420000-US/news?chain_id=Name1K9-3FXPhg.1lhe7ig&global_content=%7B%22promote_id%22%3A%22%22,%22sub_promote_id%22%3A28,%22subpromote_id%22%3A%22%22,%22f%22%3A%22www.moomoo.com%2Fth%2Fcommunity%2Fprofile%2Fsb-research-70529145%22%7D",
-   "published_at": "2026-12-16T19:02:49Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Price target cut while maintaining Buy rating represents routine analyst adjustments."
-  },
   {
    "t": "2026-12-16T19:07:43.680Z",
    "symbol": "H",
@@ -6743,6 +6699,52 @@
    "action": "skip",
    "bucket": "daily or portfolio limit reached",
    "reason": "Limit reached (8 new positions a day, 14 open at once)."
+  },
+  {
+   "t": "2026-12-17T20:33:40.428Z",
+   "symbol": "SGML",
+   "headline": "Sigma Lithium Upgrades Mining Fleet with SANY to Support 2027 Production Ramp-Up",
+   "source": "pub:newsfilecorp.com",
+   "url": "https://www.newsfilecorp.com/release/329154/Sigma-Lithium-Upgrades-Mining-Fleet-with-SANY-to-Support-2027-Production-RampUp",
+   "published_at": "2026-12-17T20:31:44Z",
+   "action": "skip",
+   "bucket": "conviction too low",
+   "score": 0.418,
+   "reason": "Score 0.418 is below the bar of 0.55 (event strength 0.44, source trust 0.45). Routine operational equipment upgrades for a distant ramp-up target do not constitute a high-impact catalyst for short-term stock movement."
+  },
+  {
+   "t": "2026-12-17T20:33:40.428Z",
+   "symbol": "IMC",
+   "headline": "IMC Rare Earths Ltd Reports Positive Preliminary Column Leach Results for Itarantim Project",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423440/0/en/imc-rare-earths-advances-isr-development-pathway-at-itarantim-with-up-to-82-1-rare-earth-recovery-and-transformational-magnet-rare-earth-recovery-results.html",
+   "published_at": "2026-12-17T20:31:34Z",
+   "action": "skip",
+   "bucket": "conviction too low",
+   "score": 0.46,
+   "reason": "Score 0.46 is below the bar of 0.55 (event strength 0.46, source trust 0.5). Preliminary metallurgical test results for an early-stage project generally lack sufficient short-term market impact for major moves."
+  },
+  {
+   "t": "2026-12-17T20:33:40.428Z",
+   "symbol": "NU",
+   "headline": "PointFive Names Nubank as a Global Enterprise Customer",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/pointfive-named-a-pioneer-in-the-2026-gartner-emerging-market-quadrant-for-ai-finops-tools-302970759.html",
+   "published_at": "2026-12-17T20:31:17Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Being named as a customer by a third-party vendor is routine and immaterial to Nubank's valuation."
+  },
+  {
+   "t": "2026-12-17T20:33:40.428Z",
+   "symbol": "TE",
+   "headline": "T1 Energy (NYSE: TE) Accounting & SEC Scrutiny: Hagens Berman Examines Section 45X Tax Credit Disclosures and Receivables",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/t1-energy-nyse-te-accounting--sec-scrutiny-hagens-berman-examines-section-45x-tax-credit-disclosures-and-receivables-302971089.html",
+   "published_at": "2026-12-17T20:31:00.000Z",
+   "action": "skip",
+   "bucket": "negative news (long-only pilot)",
+   "reason": "Press releases from plaintiff law firms announcing investigations are routine non-events for short-term trading."
   }
  ],
  "seen": {
@@ -7984,7 +7986,15 @@
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3424017/33011/en/plumas-bancorp-announces-stock-repurchase-program-extension.html": 1797537868734,
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3424018/7716/en/donegal-group-inc-announces-quarterly-dividend.html": 1797537868734,
   "prnewswire:https://www.prnewswire.com/news-releases/candel-therapeutics-cadl-investors-face-deeper-losses-after-fda-deems-planned-prostate-cancer-filing-insufficient-302971116.html": 1797539124579,
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3424025/0/en/tokenized-auto-loans-reach-wall-street-figure-and-agora-data-issue-industry-s-first-securitization-of-on-chain-auto-loans.html": 1797539124579
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3424025/0/en/tokenized-auto-loans-reach-wall-street-figure-and-agora-data-issue-industry-s-first-securitization-of-on-chain-auto-loans.html": 1797539124579,
+  "bz:146967820": 1797539616702,
+  "bz:146967819": 1797539616702,
+  "bz:146966201": 1797539616702,
+  "bz:146966200": 1797539616703,
+  "bz:146966199": 1797539616703,
+  "prnewswire:https://www.prnewswire.com/news-releases/t1-energy-nyse-te-accounting--sec-scrutiny-hagens-berman-examines-section-45x-tax-credit-disclosures-and-receivables-302971089.html": 1797539616703,
+  "prnewswire:https://www.prnewswire.com/news-releases/medline-inc-nasdaq-mdln-securities-class-action-hagens-berman-alerts-investors-in-mdln-stock-fraud-lawsuit-ahead-of-january-25-2027-lead-plaintiff-deadline-302971115.html": 1797539616703,
+  "fed:https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm": 1797539616703
  },
  "recent": {
   "CFFI": [
@@ -14707,6 +14717,12 @@
     "headline": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Medline Inc. of Class Action Lawsuit and Upcoming Deadlines - MDLN",
     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-medline-inc-of-class-action-lawsuit-and-upcoming-deadlines--mdln-302970314.html",
     "t": "2026-12-17T15:00:00.000Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "Medline Inc. (NASDAQ: MDLN) Securities Class Action: Hagens Berman Alerts Investors in $MDLN Stock Fraud Lawsuit Ahead of January 25, 2027 Lead Plaintiff Deadline.",
+    "url": "https://www.prnewswire.com/news-releases/medline-inc-nasdaq-mdln-securities-class-action-hagens-berman-alerts-investors-in-mdln-stock-fraud-lawsuit-ahead-of-january-25-2027-lead-plaintiff-deadline-302971115.html",
+    "t": "2026-12-17T20:30:00.000Z"
    }
   ],
   "IVA": [
@@ -16792,11 +16808,59 @@
     "url": "https://www.globenewswire.com/news-release/2026/12/17/3424025/0/en/tokenized-auto-loans-reach-wall-street-figure-and-agora-data-issue-industry-s-first-securitization-of-on-chain-auto-loans.html",
     "t": "2026-12-17T20:23:00.000Z"
    }
+  ],
+  "BBAR": [
+   {
+    "source": "pub:de.marketscreener.com",
+    "headline": "UBS Maintains Neutral Rating on Banco BBVA Argentina, Lowers Price Target",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/banco-bbva-argentina-s-a-ubs-empfehlung-weiterhin-neutral-ce7850dddb8ef623",
+    "t": "2026-12-17T20:32:43Z"
+   }
+  ],
+  "SUPV": [
+   {
+    "source": "pub:de.marketscreener.com",
+    "headline": "UBS Maintains Neutral Rating on Grupo Supervielle",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/grupo-supervielle-s-a-ubs-bleibt-neutral-ce7850dddb8ef722",
+    "t": "2026-12-17T20:32:32Z"
+   }
+  ],
+  "SGML": [
+   {
+    "source": "pub:newsfilecorp.com",
+    "headline": "Sigma Lithium Upgrades Mining Fleet with SANY to Support 2027 Production Ramp-Up",
+    "url": "https://www.newsfilecorp.com/release/329154/Sigma-Lithium-Upgrades-Mining-Fleet-with-SANY-to-Support-2027-Production-RampUp",
+    "t": "2026-12-17T20:31:44Z"
+   }
+  ],
+  "IMC": [
+   {
+    "source": "globenewswire",
+    "headline": "IMC Rare Earths Ltd Reports Positive Preliminary Column Leach Results for Itarantim Project",
+    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423440/0/en/imc-rare-earths-advances-isr-development-pathway-at-itarantim-with-up-to-82-1-rare-earth-recovery-and-transformational-magnet-rare-earth-recovery-results.html",
+    "t": "2026-12-17T20:31:34Z"
+   }
+  ],
+  "NU": [
+   {
+    "source": "prnewswire",
+    "headline": "PointFive Names Nubank as a Global Enterprise Customer",
+    "url": "https://www.prnewswire.com/news-releases/pointfive-named-a-pioneer-in-the-2026-gartner-emerging-market-quadrant-for-ai-finops-tools-302970759.html",
+    "t": "2026-12-17T20:31:17Z"
+   }
+  ],
+  "TE": [
+   {
+    "source": "prnewswire",
+    "headline": "T1 Energy (NYSE: TE) Accounting & SEC Scrutiny: Hagens Berman Examines Section 45X Tax Credit Disclosures and Receivables",
+    "url": "https://www.prnewswire.com/news-releases/t1-energy-nyse-te-accounting--sec-scrutiny-hagens-berman-examines-section-45x-tax-credit-disclosures-and-receivables-302971089.html",
+    "t": "2026-12-17T20:31:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1308,
-  "news_since": "2026-12-17T20:29:32.399Z"
+  "news_since": "2026-12-17T20:33:40.636Z"
  },
  "days": {
   "2026-12-16": {
@@ -16821,16 +16885,16 @@
    "notes": []
   },
   "2026-12-17": {
-   "news_read": 670,
-   "screened": 496,
+   "news_read": 678,
+   "screened": 502,
    "entered": 8,
    "exited": 3,
    "skipped": {
-    "news link may not open for readers": 132,
-    "no clear catalyst": 287,
-    "conviction too low": 22,
-    "negative news (long-only pilot)": 12,
-    "not a company event": 29,
+    "news link may not open for readers": 134,
+    "no clear catalyst": 288,
+    "conviction too low": 24,
+    "negative news (long-only pilot)": 13,
+    "not a company event": 30,
     "spread too wide": 4,
     "price outside range": 1,
     "too thinly traded": 2,
@@ -16850,11 +16914,11 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 198,
-   "llm_calls": 31,
-   "input_tokens": 52465,
-   "output_tokens": 32430,
-   "llm_usd": 0.160965,
+   "runs": 199,
+   "llm_calls": 32,
+   "input_tokens": 53418,
+   "output_tokens": 32848,
+   "llm_usd": 0.163247,
    "infra_usd": 0
   }
  },
@@ -16884,51 +16948,51 @@
   }
  ],
  "account": {
-  "equity": 100731.02,
+  "equity": 100688.9,
   "cash": 46501.44,
-  "positions_value": 54229.58,
+  "positions_value": 54187.46,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-17T20:29:32.489Z"
+  "updated_at": "2026-12-17T20:33:40.838Z"
  },
  "positions": [
   {
    "symbol": "AAPL",
    "qty": 15,
    "avg_entry": 324.52,
-   "price": 328.99,
-   "value": 4934.85,
-   "pnl": 67.05,
-   "pnl_pct": 1.38,
+   "price": 328.78,
+   "value": 4931.7,
+   "pnl": 63.9,
+   "pnl_pct": 1.31,
    "pct_of_portfolio": 4.9
   },
   {
    "symbol": "ALL",
    "qty": 17,
    "avg_entry": 246.23,
-   "price": 252.525,
-   "value": 4292.925,
-   "pnl": 107.015,
-   "pnl_pct": 2.56,
+   "price": 252.3,
+   "value": 4289.1,
+   "pnl": 103.19,
+   "pnl_pct": 2.47,
    "pct_of_portfolio": 4.26
   },
   {
    "symbol": "APP",
    "qty": 9,
    "avg_entry": 436.83,
-   "price": 448.62,
-   "value": 4037.58,
-   "pnl": 106.11,
-   "pnl_pct": 2.7,
+   "price": 448.08,
+   "value": 4032.72,
+   "pnl": 101.25,
+   "pnl_pct": 2.58,
    "pct_of_portfolio": 4.01
   },
   {
    "symbol": "BA",
    "qty": 34,
    "avg_entry": 152.52,
-   "price": 152.97,
-   "value": 5200.98,
-   "pnl": 15.3,
-   "pnl_pct": 0.3,
+   "price": 152.75,
+   "value": 5193.5,
+   "pnl": 7.82,
+   "pnl_pct": 0.15,
    "pct_of_portfolio": 5.16
   },
   {
@@ -16939,76 +17003,76 @@
    "value": 5644.5,
    "pnl": 21.3,
    "pnl_pct": 0.38,
-   "pct_of_portfolio": 5.6
+   "pct_of_portfolio": 5.61
   },
   {
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 270.575,
-   "value": 3788.05,
-   "pnl": 10.85,
-   "pnl_pct": 0.29,
-   "pct_of_portfolio": 3.76
+   "price": 270.82,
+   "value": 3791.48,
+   "pnl": 14.28,
+   "pnl_pct": 0.38,
+   "pct_of_portfolio": 3.77
   },
   {
    "symbol": "FLG",
    "qty": 463,
    "avg_entry": 9.21,
-   "price": 9.515,
-   "value": 4405.445,
-   "pnl": 141.215,
-   "pnl_pct": 3.31,
-   "pct_of_portfolio": 4.37
+   "price": 9.535,
+   "value": 4414.705,
+   "pnl": 150.475,
+   "pnl_pct": 3.53,
+   "pct_of_portfolio": 4.38
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 76.545,
-   "value": 4439.61,
-   "pnl": -10.15,
-   "pnl_pct": -0.23,
-   "pct_of_portfolio": 4.41
+   "price": 76.41,
+   "value": 4431.78,
+   "pnl": -17.98,
+   "pnl_pct": -0.4,
+   "pct_of_portfolio": 4.4
   },
   {
    "symbol": "GILD",
    "qty": 28,
    "avg_entry": 155.54,
-   "price": 154.79,
-   "value": 4334.12,
-   "pnl": -21,
-   "pnl_pct": -0.48,
+   "price": 154.775,
+   "value": 4333.7,
+   "pnl": -21.42,
+   "pnl_pct": -0.49,
    "pct_of_portfolio": 4.3
   },
   {
    "symbol": "HAL",
    "qty": 152,
    "avg_entry": 28.311053,
-   "price": 28.635,
-   "value": 4352.52,
-   "pnl": 49.239944,
-   "pnl_pct": 1.14,
+   "price": 28.625,
+   "value": 4351,
+   "pnl": 47.719944,
+   "pnl_pct": 1.11,
    "pct_of_portfolio": 4.32
   },
   {
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 848.28,
-   "value": 4241.4,
-   "pnl": 96.7,
-   "pnl_pct": 2.33,
-   "pct_of_portfolio": 4.21
+   "price": 844.485,
+   "value": 4222.425,
+   "pnl": 77.725,
+   "pnl_pct": 1.88,
+   "pct_of_portfolio": 4.19
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 33.76,
-   "value": 4557.6,
-   "pnl": 10.8,
-   "pnl_pct": 0.24,
+   "price": 33.71,
+   "value": 4550.85,
+   "pnl": 4.05,
+   "pnl_pct": 0.09,
    "pct_of_portfolio": 4.52
   }
  ],
@@ -17016,7 +17080,7 @@
   "is_open": true,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-17T16:00:00-05:00",
-  "checked_at": "2026-12-17T20:29:32.489Z"
+  "checked_at": "2026-12-17T20:33:40.838Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17054,40 +17118,45 @@
     "t": "2026-12-17T16:00:00.000Z",
     "headline": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm"
+   },
+   {
+    "t": "2026-12-17T20:30:00.000Z",
+    "headline": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
    }
   ]
  },
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-17T20:29:30.263Z"
+   "count": 2,
+   "checked_at": "2026-12-17T20:33:36.129Z"
   },
   "federal_reserve": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-17T20:29:30.391Z"
+   "count": 1,
+   "checked_at": "2026-12-17T20:33:36.146Z"
   },
   "globenewswire": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-17T20:29:30.305Z"
+   "count": 0,
+   "checked_at": "2026-12-17T20:33:36.177Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-17T20:29:30.429Z"
+   "count": 5,
+   "checked_at": "2026-12-17T20:33:36.304Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-17T20:29:32.323Z"
+   "checked_at": "2026-12-17T20:33:36.702Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 375,
-  "last_tick": "2026-12-17T20:29:29.028Z",
+  "ticks": 376,
+  "last_tick": "2026-12-17T20:33:35.151Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17096,7 +17165,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-17T20:29:32.491Z",
+ "updated_at": "2026-12-17T20:33:40.840Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
