@@ -1866,6 +1866,18 @@
    "pnl": 0,
    "muted": false,
    "history": []
+  },
+  "pub:tickernews.co": {
+   "label": "tickernews.co",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
   }
  },
  "trades": [
@@ -2434,10 +2446,10 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 34.15,
-   "unrealized": 63.45,
-   "unrealized_pct": 1.395,
-   "pct_of_portfolio": 4.55,
+   "last_price": 34.09,
+   "unrealized": 55.35,
+   "unrealized_pct": 1.217,
+   "pct_of_portfolio": 4.54,
    "sessions_held": 2
   },
   {
@@ -2485,9 +2497,9 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 78.76,
-   "unrealized": 118.32,
-   "unrealized_pct": 2.659,
+   "last_price": 78.66,
+   "unrealized": 112.52,
+   "unrealized_pct": 2.529,
    "pct_of_portfolio": 4.51,
    "sessions_held": 2
   },
@@ -2651,10 +2663,10 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 273.98,
-   "unrealized": 58.52,
-   "unrealized_pct": 1.549,
-   "pct_of_portfolio": 3.79,
+   "last_price": 273.39,
+   "unrealized": 50.26,
+   "unrealized_pct": 1.331,
+   "pct_of_portfolio": 3.78,
    "sessions_held": 2
   },
   {
@@ -2712,9 +2724,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 156.1301,
-   "unrealized": 93.86,
-   "unrealized_pct": 2.367,
+   "last_price": 156.135,
+   "unrealized": 93.99,
+   "unrealized_pct": 2.37,
    "pct_of_portfolio": 4.01,
    "sessions_held": 2
   },
@@ -2824,10 +2836,10 @@
    "entry_date": "2026-12-18",
    "cost": 4020.48,
    "qty_bought": 48,
-   "last_price": 85.27,
-   "unrealized": 72.48,
-   "unrealized_pct": 1.803,
-   "pct_of_portfolio": 4.04,
+   "last_price": 85.375,
+   "unrealized": 77.52,
+   "unrealized_pct": 1.928,
+   "pct_of_portfolio": 4.05,
    "sessions_held": 1
   },
   {
@@ -2935,9 +2947,9 @@
    "entry_date": "2026-12-18",
    "cost": 4029,
    "qty_bought": 316,
-   "last_price": 13.0811,
-   "unrealized": 104.63,
-   "unrealized_pct": 2.597,
+   "last_price": 13.085,
+   "unrealized": 105.86,
+   "unrealized_pct": 2.627,
    "pct_of_portfolio": 4.08,
    "sessions_held": 1
   },
@@ -2992,113 +3004,14 @@
    "entry_date": "2026-12-18",
    "cost": 3935.16,
    "qty_bought": 36,
-   "last_price": 109.18,
-   "unrealized": -4.68,
-   "unrealized_pct": -0.119,
+   "last_price": 109.065,
+   "unrealized": -8.82,
+   "unrealized_pct": -0.224,
    "pct_of_portfolio": 3.88,
    "sessions_held": 1
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-17T16:13:29.983Z",
-   "symbol": "IMTE",
-   "headline": "Integrated Media Technology Limited Announcement - Share Consolidation every 6 for 1",
-   "source": "prnewswire",
-   "url": "https://www.prnewswire.com/news-releases/integrated-media-technology-limited-announcement---share-consolidation-every-6-for-1-302970989.html",
-   "published_at": "2026-12-17T16:12:00.000Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "A 1-for-6 reverse stock split is a routine structural corporate action with no fundamental change in value and typically does not provide a reliable tradeable catalyst for a long-only strategy."
-  },
-  {
-   "t": "2026-12-17T16:17:40.960Z",
-   "symbol": "SUPA",
-   "headline": "Sony Pictures' Jumanji: Open World Takes Over Steal a Brainrot on Roblox and Steal the Brainrot on Fortnite Ahead of Christmas Day Release",
-   "source": "globenewswire",
-   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423830/0/en/sony-pictures-jumanji-open-world-takes-over-steal-a-brainrot-on-roblox-and-steal-the-brainrot-on-fortnite-ahead-of-christmas-day-release.html",
-   "published_at": "2026-12-17T16:15:00.000Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "This is a routine marketing and advertising activation announcement for a movie release, which is not material enough to drive meaningful stock movement."
-  },
-  {
-   "t": "2026-12-17T16:21:48.666Z",
-   "symbol": "STLA",
-   "headline": "Stellantis Comments on Market Rumors",
-   "source": "globenewswire",
-   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423839/0/en/stellantis-comments-on-market-rumors.html",
-   "published_at": "2026-12-17T16:18:00.000Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "The snippet cuts off the company's actual statement regarding market speculation on a capital increase and supplier payment deferrals, making the immediate directional impact unclear without the full clarification."
-  },
-  {
-   "t": "2026-12-17T16:35:15.964Z",
-   "symbol": "SOAG",
-   "headline": "Norne Securities Raises Price Target for SpareBank 1 Østfold Akershus",
-   "source": "pub:avanza.se",
-   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F1_6c356385-745b-40a8-9ccd-12b6113a90f2",
-   "published_at": "2026-12-17T16:32:59Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Minor price target change by an analyst is not a material catalyst."
-  },
-  {
-   "t": "2026-12-17T16:35:15.964Z",
-   "symbol": "ALSEM",
-   "headline": "SEMCO Technologies Announces Its 2027 Financial Calendar",
-   "source": "pub:fidelity.com",
-   "url": "https://www.fidelity.com/news/article/default/202612160700BIZWIRE_USPR_____20261216_BW233311",
-   "published_at": "2026-12-17T16:32:58Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine financial calendar announcement is not market moving."
-  },
-  {
-   "t": "2026-12-17T16:35:15.964Z",
-   "symbol": "ABG",
-   "headline": "ABG Sundal Collier Raises Price Target for Himalaya Shipping",
-   "source": "pub:avanza.se",
-   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_4a9398a1-e8e1-4778-b2d0-4748842eb1fc",
-   "published_at": "2026-12-17T16:32:52Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine price target increase with an unchanged hold rating is not a catalyst."
-  },
-  {
-   "t": "2026-12-17T16:35:15.964Z",
-   "symbol": "BSEL",
-   "headline": "Banca Sella Releases Research on Italian Financial Savings Habits",
-   "source": "pub:milanofinanza.it",
-   "url": "https://www.milanofinanza.it/news/il-rapporto-tra-italiani-e-risparmio-e-un-caos-solo-il-5-ha-calcolato-il-fabbisogno-per-la-pensione-202612171556401740",
-   "published_at": "2026-12-17T16:32:48Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Publication of a consumer research study is non-material marketing content."
-  },
-  {
-   "t": "2026-12-17T16:35:15.965Z",
-   "symbol": "JUVE",
-   "headline": "FIFA Announces Solidarity Payments for 2025 Club World Cup Participants",
-   "source": "pub:milanofinanza.it",
-   "url": "https://www.milanofinanza.it/news/mondiale-per-club-la-fifa-distribuisce-soldi-anche-a-chi-non-ha-giocato-coinvolte-17-squadre-202612171240441248",
-   "published_at": "2026-12-17T16:32:46Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Participation solidarity payment details do not constitute a material surprise event."
-  },
-  {
-   "t": "2026-12-17T16:35:15.965Z",
-   "symbol": "EQUI",
-   "headline": "Equita Capital SGR completes first closing of 'Equita Rilancio Small Cap Italia' fund",
-   "source": "pub:milanofinanza.it",
-   "url": "https://www.milanofinanza.it/news/equita-raccoglie-80-milioni-col-fondo-fnsi-e-investe-subito-nelle-pmi-di-piazza-affari-202612171549178582",
-   "published_at": "2026-12-17T16:32:45Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "A fund closing for an asset manager subsidiary is routine business activity."
-  },
   {
    "t": "2026-12-17T16:35:15.965Z",
    "symbol": "OVS",
@@ -7422,6 +7335,105 @@
    "action": "skip",
    "bucket": "spread too wide",
    "reason": "Bid-ask spread of 6.44% is too wide."
+  },
+  {
+   "t": "2026-12-18T17:34:27.645Z",
+   "symbol": "POLN",
+   "headline": "Pollen Street Reported as Potential Participant in BFF Bank Capital Increase",
+   "source": "pub:milanofinanza.it",
+   "url": "https://www.milanofinanza.it/news/bff-alla-firma-con-cerberus-cda-in-corso-per-il-via-libera-all-aumento-di-capitale-da-400-milioni-il-202612171838308747",
+   "published_at": "2026-12-18T17:32:25Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Speculation regarding participation in a capital increase for an external bank is preliminary and unlikely to significantly drive Pollen Street's stock."
+  },
+  {
+   "t": "2026-12-18T17:34:27.645Z",
+   "symbol": "YOU",
+   "headline": "YouGov Survey Reports on British Intentions for Veganuary 2027",
+   "source": "pub:tickernews.co",
+   "url": "https://tickernews.co/three-percent-of-britons-plan-vegan-diet-for-january-2027/",
+   "published_at": "2026-12-18T17:32:14Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine publication of consumer survey data has no financial impact on the company."
+  },
+  {
+   "t": "2026-12-18T17:34:27.645Z",
+   "symbol": "YOU",
+   "headline": "YouGov Releases Data on 2026 Black Friday and Cyber Monday Shopping",
+   "source": "pub:tickernews.co",
+   "url": "https://tickernews.co/black-friday-2026-shopping-trends-in-the-u-s/",
+   "published_at": "2026-12-18T17:32:14Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine publication of survey findings does not constitute a material financial catalyst for YouGov."
+  },
+  {
+   "t": "2026-12-18T17:34:27.645Z",
+   "symbol": "YOU",
+   "headline": "YouGov Publishes Third-Quarter 2026 Beer Favorability Rankings",
+   "source": "pub:wjno.iheart.com",
+   "url": "https://wjno.iheart.com/content/2026-12-18-corona-named-americas-favorite-beer-in-latest-national-poll/",
+   "published_at": "2026-12-18T17:32:14Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine release of market research rankings is non-material operational output for YouGov."
+  },
+  {
+   "t": "2026-12-18T17:34:27.645Z",
+   "symbol": "AMS",
+   "headline": "Form 8.5 (EPT/RI) Disclosure for Advanced Medical Solutions Group Plc",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424205/0/en/form-8-5-ept-ri-advanced-medical-solutions-group-plc.html",
+   "published_at": "2026-12-18T17:31:37Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine Form 8.5 takeover code disclosure regarding regular principal trading activity is not a market-moving event."
+  },
+  {
+   "t": "2026-12-18T17:34:27.645Z",
+   "symbol": "AZN",
+   "headline": "AstraZeneca Advances Clinical Evaluation of AZD6750",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424512/28124/en/2026-nonmelanoma-skin-cancer-drug-pipeline-and-clinical-trials-analysis-report-key-insights-into-cemiplimab-azd6750-and-rp1.html",
+   "published_at": "2026-12-18T17:31:29Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "An ongoing Phase 1/2 clinical study without reported breakthrough trial results is not an actionable short-term catalyst for a mega-cap pharma stock."
+  },
+  {
+   "t": "2026-12-18T17:34:27.645Z",
+   "symbol": "FSTA",
+   "headline": "Fuller, Smith & Turner P.L.C. Announces Director Share Purchase",
+   "source": "pub:finanznachrichten.de",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70427209-fuller-smith-turner-plc-director-pdmr-shareholding-015.htm",
+   "published_at": "2026-12-18T17:31:26Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "The purchase of just 32 shares by a director is negligible in size and immaterial."
+  },
+  {
+   "t": "2026-12-18T17:34:27.645Z",
+   "symbol": "JUP",
+   "headline": "Jupiter Fund Management CFO/COO Executes Options and Sells Shares",
+   "source": "pub:investegate.co.uk",
+   "url": "https://www.investegate.co.uk/announcement/rns/jupiter-fund-management--jup/director-pdmr-shareholding/9934443",
+   "published_at": "2026-12-18T17:31:20Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine exercise of nil-cost options followed by share disposal by an executive typically has minimal immediate stock impact."
+  },
+  {
+   "t": "2026-12-18T17:34:27.698Z",
+   "symbol": "GFRD",
+   "headline": "Railpen Selects Galliford Try for Smithfield Office Upgrade",
+   "source": "pub:finanznachrichten.de",
+   "url": "https://www.finanznachrichten.de/nachrichten/nachrichten-alle.htm",
+   "score": 0.592,
+   "action": "skip",
+   "bucket": "no reliable price",
+   "reason": "No recent price available for this stock."
   }
  ],
  "seen": {
@@ -9140,7 +9152,19 @@
   "prnewswire:https://www.prnewswire.com/news-releases/frvo-shareholder-notice-fervo-energy-company-investors-alerted-to-jan-19-2027-lead-plaintiff-deadline-in-securities-class-action-302971847.html": 1797613789955,
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424585/1924/en/toll-brothers-announces-final-opportunity-at-middletown-walk-in-middletown-new-jersey.html": 1797613789955,
   "prnewswire:https://www.prnewswire.com/news-releases/now-investor-alert-hagens-berman-urges-servicenow-inc-nyse-now-investors-with-substantial-losses-to-contact-firm-ahead-of-february-9-2027-lead-plaintiff-deadline-302971827.html": 1797614040451,
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424590/0/en/rocket-lab-launches-first-mission-under-record-266m-contract-with-u-s-space-force.html": 1797614283966
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424590/0/en/rocket-lab-launches-first-mission-under-record-266m-contract-with-u-s-space-force.html": 1797614283966,
+  "bz:147667723": 1797615260762,
+  "bz:147667722": 1797615260762,
+  "bz:147667721": 1797615260762,
+  "bz:147667720": 1797615260762,
+  "bz:147667719": 1797615260762,
+  "bz:147666615": 1797615260762,
+  "bz:147666614": 1797615260762,
+  "bz:147666613": 1797615260762,
+  "bz:147666612": 1797615260762,
+  "bz:147666611": 1797615260762,
+  "bz:147666610": 1797615260762,
+  "bz:147666609": 1797615260762
  },
  "recent": {
   "MCO": [
@@ -10351,29 +10375,7 @@
     "t": "2026-12-18T17:01:48Z"
    }
   ],
-  "TEL": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Barclays Downgrades TE Connectivity to Equalweight",
-    "url": "https://www.marketscreener.com/news/barclays-downgrades-te-connectivity-to-equalweight-price-target-is-242-ce7850dcda8bfe22",
-    "t": "2026-12-16T17:32:40Z"
-   }
-  ],
-  "CSHR": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "CoinShares Insider Executes Stock Sale",
-    "url": "https://www.marketscreener.com/news/coinshares-insider-sold-shares-worth-545-657-according-to-a-recent-sec-filing-ce7850dfde8ef125",
-    "t": "2026-12-16T17:32:29Z"
-   }
-  ],
   "BRSL": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Brightstar Lottery Insider Purchases $3.94 Million in Company Shares",
-    "url": "https://www.marketscreener.com/news/brightstar-lottery-insider-bought-shares-worth-3-943-800-according-to-a-recent-sec-filing-ce7850dfd08ff425",
-    "t": "2026-12-16T17:32:20Z"
-   },
    {
     "source": "prnewswire",
     "headline": "Brightstar Lottery Extends Contract with WestLotto to Upgrade Central System",
@@ -10381,147 +10383,23 @@
     "t": "2026-12-17T17:31:53Z"
    }
   ],
-  "CGL": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Phoenix Asset Management Reduces Stake in Castelnau Group",
-    "url": "https://www.marketscreener.com/news/phoenix-asset-management-to-trim-castelnau-group-stake-via-secondary-placing-ce7850dfdf8ff225",
-    "t": "2026-12-16T17:32:19Z"
-   }
-  ],
-  "CLVT": [
-   {
-    "source": "pub:finanzen.net",
-    "headline": "Clarivate Releases Annual 'Drugs to Watch' Report Identifying Potential Blockbuster Therapies",
-    "url": "https://www.finanzen.net/nachrichten/alle/clarivate_analytics?intpagenr=5",
-    "t": "2026-12-16T17:32:16Z"
-   }
-  ],
-  "STEM": [
-   {
-    "source": "pub:investegate.co.uk",
-    "headline": "SThree Appoints New Chief Legal & HR Officer and Company Secretary",
-    "url": "https://www.investegate.co.uk/announcement/rns/sthree--stem/change-of-company-secretary/9928596",
-    "t": "2026-12-16T17:32:10Z"
-   },
-   {
-    "source": "pub:shareprophets.com",
-    "headline": "SThree plc Issues FY26 Trading Update",
-    "url": "https://shareprophets.com/news/89789/sthree-stem-fy-net-fees-4-emphasises-some-improving-new-business-activity",
-    "t": "2026-12-16T17:32:10Z"
-   }
-  ],
-  "EVPL": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "RBC Capital Markets Adjusts Price Target for Everplay Group",
-    "url": "https://www.marketscreener.com/news/rbc-capital-markets-cuts-everplay-group-pt-keeps-at-outperform-ce7850dfd889f322",
-    "t": "2026-12-16T17:32:03Z"
-   }
-  ],
-  "FAN": [
-   {
-    "source": "pub:de.marketscreener.com",
-    "headline": "Barclays Reaffirms Buy Rating for Volution Group plc",
-    "url": "https://de.marketscreener.com/boerse-nachrichten/volution-group-plc-barclays-bekraeftigt-seine-kaufempfehlung-ce7850dcd888f726",
-    "t": "2026-12-16T17:32:03Z"
-   }
-  ],
   "GFRD": [
    {
-    "source": "pub:de.marketscreener.com",
-    "headline": "Galliford Try Awarded £95 Million London Residential Project",
-    "url": "https://de.marketscreener.com/boerse-nachrichten/galliford-try-erhaelt-auftrag-ueber-95-mio-gbp-fuer-wohnprojekt-in-london-ce7850dfde8ef62d",
-    "t": "2026-12-16T17:32:03Z"
-   }
-  ],
-  "CABP": [
-   {
-    "source": "globenewswire",
-    "headline": "Regulatory Dealing Disclosure: Form 8.5 (EPT/RI) for CAB Payments Holdings Plc",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422386/0/en/form-8-5-ept-ri-cab-payments-holdings-plc.html",
-    "t": "2026-12-16T17:32:01Z"
-   }
-  ],
-  "IPO": [
-   {
-    "source": "pub:voxmarkets.com",
-    "headline": "IP Group Provides Update on Anti-Obesity Drug Royalty Portfolio",
-    "url": "https://www.voxmarkets.com/articles/equity-development-ip-group-a-deep-dive-into-obesity-drug-royalties-from-pfizer",
-    "t": "2026-12-16T17:31:54Z"
-   }
-  ],
-  "VSVS": [
-   {
-    "source": "globenewswire",
-    "headline": "Man Group PLC Form 8.3 Disclosure Regarding Vesuvius Plc",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422579/0/en/man-group-plc-form-8-3-vesuvius-plc.html",
-    "t": "2026-12-16T17:31:52Z"
-   }
-  ],
-  "PRV": [
-   {
-    "source": "pub:shareprophets.com",
-    "headline": "Porvair Announces Strong Trading Update for Fiscal Year 2026",
-    "url": "https://shareprophets.com/news/89787/porvair-prv-fy-adjusted-operating-profit-is-expected-to-be-moderately-ahead-of-market-expectations-states-encouraging-progress",
-    "t": "2026-12-16T17:31:52Z"
-   }
-  ],
-  "SAG": [
-   {
-    "source": "pub:investegate.co.uk",
-    "headline": "Science Group Intensifies Pressure on AB Dynamics Board Ahead of AGM",
-    "url": "https://www.investegate.co.uk/announcement/rns/ab-dynamics--abdp/ab-dynamics-investment/9927923",
-    "t": "2026-12-16T17:31:49Z"
+    "source": "pub:finanznachrichten.de",
+    "headline": "Railpen Selects Galliford Try for Smithfield Office Upgrade",
+    "url": "https://www.finanznachrichten.de/nachrichten/nachrichten-alle.htm",
+    "t": "2026-12-18T17:31:48Z"
    }
   ],
   "FSTA": [
    {
     "source": "pub:finanznachrichten.de",
-    "headline": "Fuller, Smith & Turner PLC Grants Share Options to Executives",
-    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70404374-fuller-smith-turner-plc-director-pdmr-shareholding-015.htm",
-    "t": "2026-12-16T17:31:45Z"
-   }
-  ],
-  "NBS": [
-   {
-    "source": "pub:einpresswire.com",
-    "headline": "Nationwide Building Society's 1% Deposit Mortgage Strategy",
-    "url": "https://www.einpresswire.com/article/962922128/smaller-deposits-bigger-mortgages-and-longer-debts-who-really-benefits",
-    "t": "2026-12-16T17:31:44Z"
-   }
-  ],
-  "JDW": [
-   {
-    "source": "pub:investegate.co.uk",
-    "headline": "J D Wetherspoon Announces Cancellation of Shares and Resulting Change in Voting Rights",
-    "url": "https://www.investegate.co.uk/announcement/rns/wetherspoon-j-d---jdw/holding-s-in-company/9929192",
-    "t": "2026-12-16T17:31:43Z"
-   }
-  ],
-  "NET": [
-   {
-    "source": "pub:shareprophets.com",
-    "headline": "Netcall plc Reports First-Half FY27 Trading in Line with Expectations",
-    "url": "https://shareprophets.com/news/89790/netcall-net-current-growth-in-line-with-boards-expectations-confidence-in-continued-progress",
-    "t": "2026-12-16T17:31:40Z"
-   }
-  ],
-  "NWCL": [
-   {
-    "source": "globenewswire",
-    "headline": "newcleo Completes Assembly of PRECURSOR Reactor Prototype",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422532/0/en/newcleo-launches-world-s-most-powerful-advanced-reactor-demo-paving-the-way-for-commercialization.html",
-    "t": "2026-12-16T17:31:40Z"
+    "headline": "Fuller, Smith & Turner P.L.C. Announces Director Share Purchase",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70427209-fuller-smith-turner-plc-director-pdmr-shareholding-015.htm",
+    "t": "2026-12-18T17:31:26Z"
    }
   ],
   "SER": [
-   {
-    "source": "pub:investegate.co.uk",
-    "headline": "Serica Energy Completes Placing of 78.7 Million Shares",
-    "url": "https://www.investegate.co.uk/announcement/rns/serica-energy--ser/admission-of-placing-shares/9928594",
-    "t": "2026-12-16T17:31:38Z"
-   },
    {
     "source": "sec_edgar_8k",
     "headline": "8-K filed by Serina Therapeutics, Inc.: 8.01 Other Events",
@@ -10529,50 +10407,18 @@
     "t": "2026-12-17T23:27:23.000Z"
    }
   ],
-  "MPE": [
-   {
-    "source": "pub:investegate.co.uk",
-    "headline": "M.P. Evans Group PLC Grants Executive Share Options",
-    "url": "https://www.investegate.co.uk/announcement/rns/m-p-evans-group--mpe/director-pdmr-shareholding/9928559",
-    "t": "2026-12-16T17:31:36Z"
-   }
-  ],
-  "GAMA": [
-   {
-    "source": "pub:martechseries.com",
-    "headline": "Gamma Launches 'Brand Systems' and 'Skills' Tools for Enterprise Visual Communication",
-    "url": "https://martechseries.com/predictive-ai/ai-platforms-machine-learning/gamma-launches-new-suite-of-tools-to-keep-every-teams-visual-content-on-brand/",
-    "t": "2026-12-16T17:31:32Z"
-   }
-  ],
   "AMS": [
-   {
-    "source": "globenewswire",
-    "headline": "Advanced Medical Solutions Profiled in Global Chitosan-Based Hemostasis Market Report",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422729/28124/en/chitosan-based-hemostasis-products-market-forecast-to-grow-from-1-81-billion-2026-to-2-64-billion-by-2030-profiling-advanced-medical-solutions-bc3-technologies-axio-biosolutions-17.html",
-    "t": "2026-12-16T17:31:31Z"
-   },
    {
     "source": "globenewswire",
     "headline": "Form 8.3 Disclosure by CGWL Regarding Advanced Medical Solutions Group plc",
     "url": "https://www.globenewswire.com/news-release/2026/12/16/3422392/0/en/form-8-3-advanced-medical-solutions-group-plc-15-12-2026-cgwl.html",
     "t": "2026-12-17T17:31:53Z"
-   }
-  ],
-  "ARM": [
+   },
    {
-    "source": "pub:marketscreener.com",
-    "headline": "Arm and Anthropic Collaborate on AI-Integrated Robotics",
-    "url": "https://www.marketscreener.com/news/arm-and-anthropic-partner-to-bring-ai-to-physical-robots-ce7850dcda88f223",
-    "t": "2026-12-16T17:31:28Z"
-   }
-  ],
-  "GDWN": [
-   {
-    "source": "pub:investegate.co.uk",
-    "headline": "Goodwin PLC Reports Half-Year Results and Board Changes",
-    "url": "https://www.investegate.co.uk/announcement/rns/goodwin-plc--gdwn/half-year-financial-report/9927887",
-    "t": "2026-12-16T17:31:27Z"
+    "source": "globenewswire",
+    "headline": "Form 8.5 (EPT/RI) Disclosure for Advanced Medical Solutions Group Plc",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424205/0/en/form-8-5-ept-ri-advanced-medical-solutions-group-plc.html",
+    "t": "2026-12-18T17:31:37Z"
    }
   ],
   "PRSI": [
@@ -11679,6 +11525,12 @@
     "headline": "Morgan Stanley Adjusts Accenture Price Target to $233",
     "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-accenture-to-233-from-236-maintains-equalweight-rating-ce7850d2d880f72d",
     "t": "2026-12-18T15:01:57Z"
+   },
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Analysts Adjust Price Targets for Accenture Following Fiscal Q1 Results",
+    "url": "https://www.marketscreener.com/news/accenture-s-ai-cybersecurity-spending-may-crowd-out-other-services-spend-morgan-stanley-says-ce7850d2db81f724",
+    "t": "2026-12-18T17:31:56Z"
    }
   ],
   "CVX": [
@@ -15015,6 +14867,12 @@
     "headline": "Australian High Court Rules on Patent Term Extensions for Pharmaceutical Formulations",
     "url": "https://natlawreview.com/article/question-chemistry-astrazeneca-defends-its-patent-term-extension",
     "t": "2026-12-17T20:01:43Z"
+   },
+   {
+    "source": "globenewswire",
+    "headline": "AstraZeneca Advances Clinical Evaluation of AZD6750",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424512/28124/en/2026-nonmelanoma-skin-cancer-drug-pipeline-and-clinical-trials-analysis-report-key-insights-into-cemiplimab-azd6750-and-rp1.html",
+    "t": "2026-12-18T17:31:29Z"
    }
   ],
   "LNSX": [
@@ -18766,11 +18624,55 @@
     "url": "https://www.finanzen.ch/nachrichten/konjunktur/heineken-verkauft-eichhofareal-an-die-stadt-luzern-1036847226",
     "t": "2026-12-18T17:01:29Z"
    }
+  ],
+  "POLN": [
+   {
+    "source": "pub:milanofinanza.it",
+    "headline": "Pollen Street Reported as Potential Participant in BFF Bank Capital Increase",
+    "url": "https://www.milanofinanza.it/news/bff-alla-firma-con-cerberus-cda-in-corso-per-il-via-libera-all-aumento-di-capitale-da-400-milioni-il-202612171838308747",
+    "t": "2026-12-18T17:32:25Z"
+   }
+  ],
+  "CPRI": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Baird Downgrades Capri Holdings to Neutral",
+    "url": "https://www.marketscreener.com/news/baird-downgrades-capri-holdings-to-neutral-from-outperform-price-target-is-18-ce7850ddd08dfe26",
+    "t": "2026-12-18T17:32:15Z"
+   }
+  ],
+  "YOU": [
+   {
+    "source": "pub:tickernews.co",
+    "headline": "YouGov Survey Reports on British Intentions for Veganuary 2027",
+    "url": "https://tickernews.co/three-percent-of-britons-plan-vegan-diet-for-january-2027/",
+    "t": "2026-12-18T17:32:14Z"
+   },
+   {
+    "source": "pub:tickernews.co",
+    "headline": "YouGov Releases Data on 2026 Black Friday and Cyber Monday Shopping",
+    "url": "https://tickernews.co/black-friday-2026-shopping-trends-in-the-u-s/",
+    "t": "2026-12-18T17:32:14Z"
+   },
+   {
+    "source": "pub:wjno.iheart.com",
+    "headline": "YouGov Publishes Third-Quarter 2026 Beer Favorability Rankings",
+    "url": "https://wjno.iheart.com/content/2026-12-18-corona-named-americas-favorite-beer-in-latest-national-poll/",
+    "t": "2026-12-18T17:32:14Z"
+   }
+  ],
+  "JUP": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "Jupiter Fund Management CFO/COO Executes Options and Sells Shares",
+    "url": "https://www.investegate.co.uk/announcement/rns/jupiter-fund-management--jup/director-pdmr-shareholding/9934443",
+    "t": "2026-12-18T17:31:20Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1324,
-  "news_since": "2026-12-18T17:30:16.787Z"
+  "news_since": "2026-12-18T17:34:27.698Z"
  },
  "days": {
   "2026-12-16": {
@@ -18815,19 +18717,19 @@
    "notes": []
   },
   "2026-12-18": {
-   "news_read": 459,
-   "screened": 301,
+   "news_read": 471,
+   "screened": 312,
    "entered": 4,
    "exited": 4,
    "skipped": {
     "negative news (long-only pilot)": 14,
-    "no clear catalyst": 155,
-    "news link may not open for readers": 108,
+    "no clear catalyst": 163,
+    "news link may not open for readers": 110,
     "not a company event": 20,
     "spread too wide": 8,
     "conviction too low": 6,
     "too thinly traded": 2,
-    "no reliable price": 2,
+    "no reliable price": 3,
     "price outside range": 1
    },
    "notes": []
@@ -18851,11 +18753,11 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 148,
-   "llm_calls": 19,
-   "input_tokens": 32348,
-   "output_tokens": 19331,
-   "llm_usd": 0.096756,
+   "runs": 149,
+   "llm_calls": 20,
+   "input_tokens": 33689,
+   "output_tokens": 20081,
+   "llm_usd": 0.100574,
    "infra_usd": 0
   }
  },
@@ -18919,30 +18821,30 @@
   }
  ],
  "account": {
-  "equity": 101286.28,
+  "equity": 101266.38,
   "cash": 72055.78,
-  "positions_value": 29230.5,
+  "positions_value": 29210.6,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T17:30:17.456Z"
+  "updated_at": "2026-12-18T17:34:27.747Z"
  },
  "positions": [
   {
    "symbol": "AIR",
    "qty": 36,
    "avg_entry": 109.31,
-   "price": 109.18,
-   "value": 3930.48,
-   "pnl": -4.68,
-   "pnl_pct": -0.12,
+   "price": 109.065,
+   "value": 3926.34,
+   "pnl": -8.82,
+   "pnl_pct": -0.22,
    "pct_of_portfolio": 3.88
   },
   {
    "symbol": "BA",
    "qty": 26,
    "avg_entry": 152.52,
-   "price": 156.1301,
-   "value": 4059.3826,
-   "pnl": 93.8626,
+   "price": 156.135,
+   "value": 4059.51,
+   "pnl": 93.99,
    "pnl_pct": 2.37,
    "pct_of_portfolio": 4.01
   },
@@ -18950,58 +18852,58 @@
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 273.98,
-   "value": 3835.72,
-   "pnl": 58.52,
-   "pnl_pct": 1.55,
-   "pct_of_portfolio": 3.79
+   "price": 273.39,
+   "value": 3827.46,
+   "pnl": 50.26,
+   "pnl_pct": 1.33,
+   "pct_of_portfolio": 3.78
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 78.76,
-   "value": 4568.08,
-   "pnl": 118.32,
-   "pnl_pct": 2.66,
+   "price": 78.66,
+   "value": 4562.28,
+   "pnl": 112.52,
+   "pnl_pct": 2.53,
    "pct_of_portfolio": 4.51
   },
   {
    "symbol": "GM",
    "qty": 48,
    "avg_entry": 83.76,
-   "price": 85.27,
-   "value": 4092.96,
-   "pnl": 72.48,
-   "pnl_pct": 1.8,
-   "pct_of_portfolio": 4.04
+   "price": 85.375,
+   "value": 4098,
+   "pnl": 77.52,
+   "pnl_pct": 1.93,
+   "pct_of_portfolio": 4.05
   },
   {
    "symbol": "SOFI",
    "qty": 316,
    "avg_entry": 12.75,
-   "price": 13.0811,
-   "value": 4133.6276,
-   "pnl": 104.6276,
-   "pnl_pct": 2.6,
+   "price": 13.085,
+   "value": 4134.86,
+   "pnl": 105.86,
+   "pnl_pct": 2.63,
    "pct_of_portfolio": 4.08
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 34.15,
-   "value": 4610.25,
-   "pnl": 63.45,
-   "pnl_pct": 1.4,
-   "pct_of_portfolio": 4.55
+   "price": 34.09,
+   "value": 4602.15,
+   "pnl": 55.35,
+   "pnl_pct": 1.22,
+   "pct_of_portfolio": 4.54
   }
  ],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T17:30:17.456Z"
+  "checked_at": "2026-12-18T17:34:27.747Z"
  },
  "calendar": [
   "2026-12-02",
@@ -19051,33 +18953,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T17:30:16.523Z"
+   "checked_at": "2026-12-18T17:34:20.450Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T17:30:16.525Z"
+   "checked_at": "2026-12-18T17:34:20.456Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T17:30:16.526Z"
+   "checked_at": "2026-12-18T17:34:20.449Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-18T17:30:16.523Z"
+   "count": 12,
+   "checked_at": "2026-12-18T17:34:20.445Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T17:30:16.633Z"
+   "checked_at": "2026-12-18T17:34:20.762Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 615,
-  "last_tick": "2026-12-18T17:30:14.720Z",
+  "ticks": 616,
+  "last_tick": "2026-12-18T17:34:19.263Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -19086,7 +18988,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T17:30:17.459Z",
+ "updated_at": "2026-12-18T17:34:27.749Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
