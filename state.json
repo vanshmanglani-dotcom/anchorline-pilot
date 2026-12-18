@@ -2240,9 +2240,9 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 34.3,
-   "unrealized": 83.7,
-   "unrealized_pct": 1.841,
+   "last_price": 34.255,
+   "unrealized": 77.63,
+   "unrealized_pct": 1.707,
    "pct_of_portfolio": 4.58,
    "sessions_held": 2
   },
@@ -2291,10 +2291,10 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 78.34,
-   "unrealized": 93.96,
-   "unrealized_pct": 2.112,
-   "pct_of_portfolio": 4.5,
+   "last_price": 78.265,
+   "unrealized": 89.61,
+   "unrealized_pct": 2.014,
+   "pct_of_portfolio": 4.49,
    "sessions_held": 2
   },
   {
@@ -2396,9 +2396,9 @@
    "entry_date": "2026-12-17",
    "cost": 4303.29,
    "qty_bought": 152,
-   "last_price": 29.33,
-   "unrealized": 154.87,
-   "unrealized_pct": 3.599,
+   "last_price": 29.315,
+   "unrealized": 152.59,
+   "unrealized_pct": 3.546,
    "pct_of_portfolio": 4.41,
    "sessions_held": 2
   },
@@ -2447,9 +2447,9 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 272.05,
-   "unrealized": 31.5,
-   "unrealized_pct": 0.834,
+   "last_price": 272.24,
+   "unrealized": 34.16,
+   "unrealized_pct": 0.904,
    "pct_of_portfolio": 3.77,
    "sessions_held": 2
   },
@@ -2508,9 +2508,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 154.6,
-   "unrealized": 54.08,
-   "unrealized_pct": 1.364,
+   "last_price": 154.755,
+   "unrealized": 58.11,
+   "unrealized_pct": 1.465,
    "pct_of_portfolio": 3.98,
    "sessions_held": 2
   },
@@ -2620,10 +2620,10 @@
    "entry_date": "2026-12-18",
    "cost": 4020.48,
    "qty_bought": 48,
-   "last_price": 84.83,
-   "unrealized": 51.36,
-   "unrealized_pct": 1.277,
-   "pct_of_portfolio": 4.03,
+   "last_price": 84.67,
+   "unrealized": 43.68,
+   "unrealized_pct": 1.086,
+   "pct_of_portfolio": 4.02,
    "sessions_held": 1
   },
   {
@@ -2677,10 +2677,10 @@
    "entry_date": "2026-12-18",
    "cost": 4018.09,
    "qty_bought": 132,
-   "last_price": 31.375,
-   "unrealized": 123.41,
-   "unrealized_pct": 3.071,
-   "pct_of_portfolio": 4.1,
+   "last_price": 31.46,
+   "unrealized": 134.63,
+   "unrealized_pct": 3.351,
+   "pct_of_portfolio": 4.11,
    "sessions_held": 1
   },
   {
@@ -2721,9 +2721,9 @@
    "entry_date": "2026-12-18",
    "cost": 4029,
    "qty_bought": 316,
-   "last_price": 12.8359,
-   "unrealized": 27.14,
-   "unrealized_pct": 0.674,
+   "last_price": 12.8297,
+   "unrealized": 25.19,
+   "unrealized_pct": 0.625,
    "pct_of_portfolio": 4.01,
    "sessions_held": 1
   }
@@ -18168,7 +18168,7 @@
  },
  "cursors": {
   "mail_last_uid": 1323,
-  "news_since": "2026-12-18T15:39:00.910Z"
+  "news_since": "2026-12-18T15:43:04.927Z"
  },
  "days": {
   "2026-12-16": {
@@ -18247,7 +18247,7 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 118,
+   "runs": 119,
    "llm_calls": 9,
    "input_tokens": 15684,
    "output_tokens": 8515,
@@ -18315,91 +18315,91 @@
   }
  ],
  "account": {
-  "equity": 101064.06,
+  "equity": 101059.63,
   "cash": 67333.9,
-  "positions_value": 33730.16,
+  "positions_value": 33725.73,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T15:39:01.070Z"
+  "updated_at": "2026-12-18T15:43:04.982Z"
  },
  "positions": [
   {
    "symbol": "BA",
    "qty": 26,
    "avg_entry": 152.52,
-   "price": 154.6,
-   "value": 4019.6,
-   "pnl": 54.08,
-   "pnl_pct": 1.36,
+   "price": 154.755,
+   "value": 4023.63,
+   "pnl": 58.11,
+   "pnl_pct": 1.47,
    "pct_of_portfolio": 3.98
   },
   {
    "symbol": "CCL",
    "qty": 132,
    "avg_entry": 30.440076,
-   "price": 31.375,
-   "value": 4141.5,
-   "pnl": 123.409968,
-   "pnl_pct": 3.07,
-   "pct_of_portfolio": 4.1
+   "price": 31.46,
+   "value": 4152.72,
+   "pnl": 134.629968,
+   "pnl_pct": 3.35,
+   "pct_of_portfolio": 4.11
   },
   {
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 272.05,
-   "value": 3808.7,
-   "pnl": 31.5,
-   "pnl_pct": 0.83,
+   "price": 272.24,
+   "value": 3811.36,
+   "pnl": 34.16,
+   "pnl_pct": 0.9,
    "pct_of_portfolio": 3.77
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 78.34,
-   "value": 4543.72,
-   "pnl": 93.96,
-   "pnl_pct": 2.11,
-   "pct_of_portfolio": 4.5
+   "price": 78.265,
+   "value": 4539.37,
+   "pnl": 89.61,
+   "pnl_pct": 2.01,
+   "pct_of_portfolio": 4.49
   },
   {
    "symbol": "GM",
    "qty": 48,
    "avg_entry": 83.76,
-   "price": 84.83,
-   "value": 4071.84,
-   "pnl": 51.36,
-   "pnl_pct": 1.28,
-   "pct_of_portfolio": 4.03
+   "price": 84.67,
+   "value": 4064.16,
+   "pnl": 43.68,
+   "pnl_pct": 1.09,
+   "pct_of_portfolio": 4.02
   },
   {
    "symbol": "HAL",
    "qty": 152,
    "avg_entry": 28.311053,
-   "price": 29.33,
-   "value": 4458.16,
-   "pnl": 154.879944,
-   "pnl_pct": 3.6,
+   "price": 29.315,
+   "value": 4455.88,
+   "pnl": 152.599944,
+   "pnl_pct": 3.55,
    "pct_of_portfolio": 4.41
   },
   {
    "symbol": "SOFI",
    "qty": 316,
    "avg_entry": 12.75,
-   "price": 12.8359,
-   "value": 4056.1444,
-   "pnl": 27.1444,
-   "pnl_pct": 0.67,
+   "price": 12.8297,
+   "value": 4054.1852,
+   "pnl": 25.1852,
+   "pnl_pct": 0.63,
    "pct_of_portfolio": 4.01
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 34.3,
-   "value": 4630.5,
-   "pnl": 83.7,
-   "pnl_pct": 1.84,
+   "price": 34.255,
+   "value": 4624.425,
+   "pnl": 77.625,
+   "pnl_pct": 1.71,
    "pct_of_portfolio": 4.58
   }
  ],
@@ -18407,7 +18407,7 @@
   "is_open": true,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T15:39:01.070Z"
+  "checked_at": "2026-12-18T15:43:04.982Z"
  },
  "calendar": [
   "2026-12-02",
@@ -18457,33 +18457,33 @@
   "prnewswire": {
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-18T15:38:59.981Z"
+   "checked_at": "2026-12-18T15:43:04.467Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T15:38:59.998Z"
+   "checked_at": "2026-12-18T15:43:04.493Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T15:39:00.019Z"
+   "checked_at": "2026-12-18T15:43:04.494Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 4,
-   "checked_at": "2026-12-18T15:38:59.983Z"
+   "count": 0,
+   "checked_at": "2026-12-18T15:43:04.500Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-18T15:39:00.706Z"
+   "count": 0,
+   "checked_at": "2026-12-18T15:43:04.776Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 585,
-  "last_tick": "2026-12-18T15:38:58.430Z",
+  "ticks": 586,
+  "last_tick": "2026-12-18T15:43:02.764Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -18492,7 +18492,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T15:39:01.073Z",
+ "updated_at": "2026-12-18T15:43:04.985Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
