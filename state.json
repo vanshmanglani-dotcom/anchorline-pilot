@@ -2426,9 +2426,9 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 811,
-   "unrealized": -89.7,
-   "unrealized_pct": -2.164,
+   "last_price": 811.34,
+   "unrealized": -88,
+   "unrealized_pct": -2.123,
    "pct_of_portfolio": 4.03,
    "sessions_held": 2
   }
@@ -16887,7 +16887,7 @@
   ]
  },
  "cursors": {
-  "mail_last_uid": 1321,
+  "mail_last_uid": 1322,
   "news_since": "2026-12-17T20:58:56.296Z"
  },
  "days": {
@@ -16951,7 +16951,7 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 62,
+   "runs": 63,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -16985,11 +16985,11 @@
   }
  ],
  "account": {
-  "equity": 100610.43,
+  "equity": 100612.13,
   "cash": 69837.39,
-  "positions_value": 30773.04,
+  "positions_value": 30774.74,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T10:52:55.284Z"
+  "updated_at": "2026-12-18T10:59:58.357Z"
  },
  "positions": [
   {
@@ -17046,10 +17046,10 @@
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 811,
-   "value": 4055,
-   "pnl": -89.7,
-   "pnl_pct": -2.16,
+   "price": 811.34,
+   "value": 4056.7,
+   "pnl": -88,
+   "pnl_pct": -2.12,
    "pct_of_portfolio": 4.03
   },
   {
@@ -17067,7 +17067,7 @@
   "is_open": false,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T10:52:55.284Z"
+  "checked_at": "2026-12-18T10:59:58.357Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17142,8 +17142,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 529,
-  "last_tick": "2026-12-18T10:52:54.304Z",
+  "ticks": 530,
+  "last_tick": "2026-12-18T10:59:57.049Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17152,7 +17152,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T10:52:55.287Z",
+ "updated_at": "2026-12-18T10:59:58.360Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
@@ -17272,6 +17272,6 @@
   }
  ],
  "email_counts": {
-  "ignored": 35
+  "ignored": 36
  }
 }
