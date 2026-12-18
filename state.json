@@ -2273,9 +2273,9 @@
    "entry_date": "2026-12-17",
    "cost": 4303.29,
    "qty_bought": 152,
-   "last_price": 28.66,
-   "unrealized": 53.03,
-   "unrealized_pct": 1.232,
+   "last_price": 28.65,
+   "unrealized": 51.51,
+   "unrealized_pct": 1.197,
    "pct_of_portfolio": 4.33,
    "sessions_held": 2
   },
@@ -2375,9 +2375,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 152.2,
-   "unrealized": -10.88,
-   "unrealized_pct": -0.21,
+   "last_price": 152.091,
+   "unrealized": -14.59,
+   "unrealized_pct": -0.281,
    "pct_of_portfolio": 5.14,
    "sessions_held": 2
   },
@@ -2426,9 +2426,9 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 815.38,
-   "unrealized": -67.8,
-   "unrealized_pct": -1.636,
+   "last_price": 814.8,
+   "unrealized": -70.7,
+   "unrealized_pct": -1.706,
    "pct_of_portfolio": 4.05,
    "sessions_held": 2
   }
@@ -9221,12 +9221,6 @@
     "headline": "TIC Solutions Reaffirms Full-Year 2026 Guidance and Provides Preliminary 2027 Outlook",
     "url": "https://www.businesswire.com/newsroom/industry/construction-property/residential-real-estate",
     "t": "2026-12-16T14:32:25Z"
-   },
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by TIC Solutions, Inc.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/2032966/000162828026079452/0001628280-26-079452-index.htm",
-    "t": "2026-12-16T12:11:29.000Z"
    }
   ],
   "EXC": [
@@ -9309,12 +9303,6 @@
     "headline": "ABM Industries Reports Q4 Financial Results, Initiates FY2027 Guidance and Increases Dividend",
     "url": "https://www.finanzen.ch/nachrichten/aktien/abm-industries-sees-growth-in-fy27;-boosts-dividend-11percent-update-1036843937",
     "t": "2026-12-16T14:32:22Z"
-   },
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by ABM INDUSTRIES INC /DE/: 2.02 Results of Operations and Financial Condition; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/0001193125-26-498453-index.htm",
-    "t": "2026-12-16T12:05:28.000Z"
    },
    {
     "source": "pub:marketscreener.com",
@@ -10107,42 +10095,12 @@
     "t": "2026-12-17T14:33:05Z"
    }
   ],
-  "ALKS": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Alkermes plc.: 7.01 Regulation FD Disclosure; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526498464/0001193125-26-498464-index.htm",
-    "t": "2026-12-16T12:08:01.000Z"
-   }
-  ],
-  "AURA": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Aura Biosciences, Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
-    "url": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526498458/0001193125-26-498458-index.htm",
-    "t": "2026-12-16T12:06:22.000Z"
-   }
-  ],
   "EYPT": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by EyePoint, Inc.: 2.05 Cost Associated with Exit or Disposal Activities; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1314102/000119312526498454/0001193125-26-498454-index.htm",
-    "t": "2026-12-16T12:05:39.000Z"
-   },
    {
     "source": "prnewswire",
     "headline": "EYPT SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds EyePoint (NASDAQ: EYPT) Investors of Securities Class Action Lawsuit Deadline on January 19, 2027",
     "url": "https://www.prnewswire.com/news-releases/eypt-shareholder-action-reminder-faruqi--faruqi-llp-reminds-eyepoint-nasdaq-eypt-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027-302969593.html",
     "t": "2026-12-17T14:40:00.000Z"
-   }
-  ],
-  "BSEM": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by BioStem Technologies, Inc.: 1.01 Entry into a Material Definitive Agreement; 7.01 Regulation FD Disclosure",
-    "url": "https://www.sec.gov/Archives/edgar/data/1658678/000119312526498451/0001193125-26-498451-index.htm",
-    "t": "2026-12-16T12:05:14.000Z"
    }
   ],
   "KRYS": [
@@ -16839,7 +16797,7 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 75,
+   "runs": 76,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -16873,11 +16831,11 @@
   }
  ],
  "account": {
-  "equity": 100615.51,
+  "equity": 100607.38,
   "cash": 69837.39,
-  "positions_value": 30778.12,
+  "positions_value": 30769.99,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T12:04:39.165Z"
+  "updated_at": "2026-12-18T12:11:42.148Z"
  },
  "positions": [
   {
@@ -16894,10 +16852,10 @@
    "symbol": "BA",
    "qty": 34,
    "avg_entry": 152.52,
-   "price": 152.2,
-   "value": 5174.8,
-   "pnl": -10.88,
-   "pnl_pct": -0.21,
+   "price": 152.091,
+   "value": 5171.094,
+   "pnl": -14.586,
+   "pnl_pct": -0.28,
    "pct_of_portfolio": 5.14
   },
   {
@@ -16924,20 +16882,20 @@
    "symbol": "HAL",
    "qty": 152,
    "avg_entry": 28.311053,
-   "price": 28.66,
-   "value": 4356.32,
-   "pnl": 53.039944,
-   "pnl_pct": 1.23,
+   "price": 28.65,
+   "value": 4354.8,
+   "pnl": 51.519944,
+   "pnl_pct": 1.2,
    "pct_of_portfolio": 4.33
   },
   {
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 815.38,
-   "value": 4076.9,
-   "pnl": -67.8,
-   "pnl_pct": -1.64,
+   "price": 814.8,
+   "value": 4074,
+   "pnl": -70.7,
+   "pnl_pct": -1.71,
    "pct_of_portfolio": 4.05
   },
   {
@@ -16955,7 +16913,7 @@
   "is_open": false,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T12:04:39.165Z"
+  "checked_at": "2026-12-18T12:11:42.148Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17030,8 +16988,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 542,
-  "last_tick": "2026-12-18T12:04:37.388Z",
+  "ticks": 543,
+  "last_tick": "2026-12-18T12:11:40.914Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17040,7 +16998,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T12:04:39.167Z",
+ "updated_at": "2026-12-18T12:11:42.150Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
