@@ -1,0 +1,74 @@
+Subject: Daily report | Anchorline news-driven pilot | Friday, 18 December 2026
+Saved: 2026-12-18T13:01:57.985Z
+
+Karthik,
+This is the automated report ahead of the US market open on Friday, 18 December 2026. It covers everything since 17 Dec, 06:33 pm IST.
+
+PORTFOLIO
+Value $100,589.61 (+0.59% since the $100,000 start). Cash $69,837.39. 7 open positions.
+Completed trades: 9 of the 20 the committee needs (6 gained, 3 lost; realised result $431.62).
+
+BOUGHT (8)
+- WULF: Bought 455 WULF shares at $10.77 (about 4.89% of the portfolio). News event: "TeraWulf Announces Anthropic Lease and Sale of Abernathy Joint Venture Interest" from stockanalysis.com, published 17 Dec, 08:02 pm IST. Why: Securing a long-term AI infrastructure lease with a high-profile partner like Anthropic significantly improves growth prospects. Also seen in: marketscreener.com. Checks passed: stock was +7.36% on the day, so the market was confirming the news without having run away; score 0.897 against a bar of 0.55 (event strength 0.86, source trust 0.45); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.
+  news link: https://stockanalysis.com/private/fluidstack/
+  supporting link: https://www.marketscreener.com/news/terawulf-completes-168-mw-ai-data-center-at-lake-mariner-ce7850dcd980fe20
+- TDS: Bought 135 TDS shares at $33.68 (about 4.5% of the portfolio). News event: "Hawk Ridge Capital Management Calls for Sale Process of Array Digital Infrastructure Assets" from moomoo.com, published 17 Dec, 08:02 pm IST. Why: Activist pressure to sell remaining infrastructure assets often spurs speculative buying. Checks passed: stock was +3% on the day, so the market was confirming the news without having run away; score 0.703 against a bar of 0.55 (event strength 0.74, source trust 0.45); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.
+  news link: https://www.moomoo.com/news/post/1007902276/hawk-ridge-sends-letter-to-array-digital-infrastructure-board-of
+- GEHC: Bought 58 GEHC shares at $76.72 (about 4.43% of the portfolio). News event: "Tufts Medicine and GE HealthCare Announce 10-Year Care Alliance" from Business Wire (company press releases), published 17 Dec, 08:02 pm IST. Why: A 10-year alliance with a major health system represents solid commercial execution though typical for large equipment vendors. Also seen in: finanzen.at. Checks passed: stock was -0.65% on the day, so the market was confirming the news without having run away; score 0.678 against a bar of 0.55 (event strength 0.57, source trust 0.55); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.
+  news link: https://www.businesswire.com/newsroom/industry/health
+  supporting link: https://www.finanzen.at/nachrichten/aktien/eqs-news-eckert-&-ziegler-expands-contract-manufacturing-with-start-of-sehcat-production-1036845681
+- ALL: Bought 17 ALL shares at $246.23 (about 4.16% of the portfolio). News event: "The Allstate Corporation Announces New $5 Billion Share Repurchase Program" from PR Newswire company press releases, published 17 Dec, 08:01 pm IST. Why: Headline reports a capital return, which usually lifts a stock over the next session or two. Also seen in: SEC EDGAR 8-K filings. Checks passed: stock was +0.33% on the day, so the market was confirming the news without having run away; score 0.66 against a bar of 0.55 (event strength 0.58, source trust 0.5); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.
+  news link: https://www.prnewswire.com/news-releases/allstate-announces-5-billion-share-repurchase-authorization-302970849.html
+  supporting link: https://www.sec.gov/Archives/edgar/data/899051/000089905126000168/0000899051-26-000168-index.htm
+- HAL: Bought 152 HAL shares at $28.31 (about 4.28% of the portfolio). News event: "Shell Selects Halliburton for Deepwater Completions Project in Malaysia" from finanznachrichten.de, published 17 Dec, 08:01 pm IST. Why: Headline reports a contract win, which usually lifts a stock over the next session or two. Checks passed: stock was +2.17% on the day, so the market was confirming the news without having run away; score 0.627 against a bar of 0.55 (event strength 0.66, source trust 0.45); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.
+  news link: https://www.finanznachrichten.de/nachrichten-index/europe-50.htm
+- DGX: Bought 14 DGX shares at $269.80 (about 3.75% of the portfolio). News event: "Quest Diagnostics Labs Now Available in the Apple Health App Nationwide" from avanza.se, published 17 Dec, 08:02 pm IST. Why: Direct integration into Apple Health broadens accessibility but offers limited immediate financial upside. Also seen in: marketscreener.com. Checks passed: stock was +0.21% on the day, so the market was confirming the news without having run away; score 0.583 against a bar of 0.55 (event strength 0.53, source trust 0.45); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.
+  news link: https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F39_0441378c-393f-4ea1-8478-8552552ef451
+  supporting link: https://www.marketscreener.com/news/barclays-adjusts-quest-diagnostics-price-target-to-290-from-260-ce7850dcd98aff2d
+- BA: Bought 34 BA shares at $152.52 (about 5.17% of the portfolio). News event: "UPS Orders 20 Boeing 777 and 777-8 Freighters" from PR Newswire company press releases, published 17 Dec, 09:31 pm IST. Why: A firm order of 20 777 freighters from UPS provides valuable backlog expansion for Boeing's commercial division. Also seen in: marketscreener.com. Checks passed: stock was +1.33% on the day, so the market was confirming the news without having run away; score 0.862 against a bar of 0.55 (event strength 0.7, source trust 0.617); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.
+  news link: https://www.prnewswire.com/news-releases/ups-orders-20-boeing-777-and-777-8-freighters-302970891.html
+  supporting link: https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-boeing-to-185-from-195-keeps-equalweight-rating-ce7850dcd888f127
+- MU: Bought 5 MU shares at $828.94 (about 4.13% of the portfolio). News event: "Micron Announces $25 Billion Investment in New York Advanced Packaging Facility" from investors.micron.com, published 17 Dec, 09:31 pm IST. Why: A massive $25 billion commitment to build domestic HBM packaging solidifies Micron's AI memory leadership narrative. Also seen in: GlobeNewswire company press releases. Checks passed: stock was +3.46% on the day, so the market was confirming the news without having run away; score 0.745 against a bar of 0.55 (event strength 0.7, source trust 0.45); position is under the 10% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.
+  news link: https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx
+  supporting link: https://www.globenewswire.com/news-release/2026/12/16/3422938/14450/en/micron-commits-90-million-to-accelerate-lake-hazel-road-extension-and-orchard-street-realignment-projects-in-boise.html
+
+SOLD (8)
+- AAPL: sold 15 shares, the last at $328.35 (bought at $324.52). Result $57.44 (+1.18%). Reason for selling: planned exit. News effects fade quickly, so the plan was to sell by the close of trading day 2. Result at exit: 1.18%. Original reason for buying: "Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory".
+  news link: https://stockhouse.com/news/newswire/2026/12/16/micron-and-apple-sign-deals-for-modem-memory-made-virginia
+- GILD: sold 28 shares, the last at $154.85 (bought at $155.54). Result -$19.32 (-0.44%). Reason for selling: planned exit. News effects fade quickly, so the plan was to sell by the close of trading day 2. Result at exit: -0.44%. Original reason for buying: "Gilead Sciences Completes Negotiations with pCPA for HEPCLUDEX® in Canada".
+  news link: https://www.newswire.ca/news-releases/gilead-concludes-pan-canadian-negotiations-for-hepcludex-r-bulevirtide-advancing-public-access-for-canadians-with-hepatitis-delta-815847956.html
+- APP: sold 9 shares, the last at $447.80 (bought at $436.83). Result $98.72 (+2.51%). Reason for selling: planned exit. News effects fade quickly, so the plan was to sell by the close of trading day 2. Result at exit: 2.64%. Original reason for buying: "Mizuho Initiates Coverage on AppLovin With Outperform Rating".
+  news link: https://www.marketscreener.com/news/mizuho-initiates-applovin-at-outperform-with-550-price-target-ce7850dfd08ef122
+- CRTO: sold 213 shares, the last at $26.49 (bought at $26.40). Result $19.17 (+0.34%). Reason for selling: planned exit. News effects fade quickly, so the plan was to sell by the close of trading day 2. Result at exit: 0.38%. Original reason for buying: "AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share".
+  news link: https://www.barchart.com/press-releases/9309089/applovin-submits-binding-offer-to-acquire-criteo-for-27-50-per-share-in-cash-to-accelerate-growth-of-consumer-advertising-business
+- QBTS: sold 497 shares, the last at $9.28 (bought at $8.81). Result $233.59 (+5.34%). Reason for selling: take-profit. Up 5.45%, past the 4% target, so the gain was banked. Original reason for buying: "QuantumCT Enters into $15M Purchase Agreement for a D-Wave Gate-Model Quantum Computer".
+  news link: https://www.barchart.com/press-releases/9307258/quantumct-enters-into-15m-purchase-agreement-for-a-d-wave-gate-model-quantum-computer
+- FLG: sold 463 shares, the last at $9.51 (bought at $9.21). Result $138.90 (+3.26%). Reason for selling: planned exit. News effects fade quickly, so the plan was to sell by the close of trading day 2. Result at exit: 3.31%. Original reason for buying: "Liberty 77 Capital Discloses $50.1 Million Share Purchase in Flagstar Bank".
+  news link: https://finviz.com/news/434217/why-is-flagstar-bank-stock-climbing-today
+- UBER: sold 74 shares, the last at $59.70 (bought at $57.26). Result $180.56 (+4.26%). Reason for selling: take-profit. Up 4.28%, past the 4% target, so the gain was banked. Original reason for buying: "Rivian Achieves Second Milestone in Autonomous Vehicle Partnership with Uber".
+  news link: https://www.prnewswire.com/news-releases/driverless-rideshare-evs-under-50-000-and-a-plants-second-life-headline-a-busy-auto-week-302969708.html
+- WULF: sold 455 shares, the last at $10.47 (bought at $10.77). Result -$135.36 (-2.76%). Reason for selling: stop-loss. Down -2.72% from the purchase price, beyond the 2.5% stop-loss. The news did not play out, so the loss was cut. Original reason for buying: "TeraWulf Announces Anthropic Lease and Sale of Abernathy Joint Venture Interest".
+  news link: https://stockanalysis.com/private/fluidstack/
+
+WHAT HAPPENED TO EARLIER TRADES
+1 trade closed before the last report: 0 gained and 1 lost, for -$142.08 in total. Every one is listed with its reason on the dashboard.
+
+WHAT THE SYSTEM HAS LEARNED ABOUT ITS SOURCES
+- PR Newswire company press releases: trust 0.5 at the start, 0.591 now, after 2 closed trades (1 gained, 1 lost).
+- SEC EDGAR 8-K filings: trust 0.7 at the start, 0.767 now, after 4 closed trades (3 gained, 1 lost).
+- finanzen.ch: trust 0.4 at the start, 0.294 now, after 1 closed trade (0 gained, 1 lost).
+- Stockhouse (reprinted wire releases): trust 0.45 at the start, 0.514 now, after 1 closed trade (1 gained, 0 lost).
+- marketscreener.com: trust 0.45 at the start, 0.499 now, after 2 closed trades (1 gained, 1 lost).
+- barchart.com: trust 0.45 at the start, 0.589 now, after 2 closed trades (2 gained, 0 lost).
+- Business Wire (company press releases): trust 0.55 at the start, 0.609 now, after 1 closed trade (1 gained, 0 lost).
+- finviz.com: trust 0.45 at the start, 0.561 now, after 1 closed trade (1 gained, 0 lost).
+- stockanalysis.com: trust 0.45 at the start, 0.344 now, after 1 closed trade (0 gained, 1 lost).
+
+PILOT CONDITIONS IN FORCE
+No single stock above 5% of the portfolio. Sell within 3 trading days. Keep at least 10% in cash. At most 8 new positions a day.
+- Change received by email ("Change to pilot conditions: 5% limit per stock"): Reduce maximum position size from 10% to 5% of the portfolio.
+
+RUNNING COST
+Latest day: $0.0008 (1 AI calls, 85 system runs). Total so far: $0.3576. Hosting and scheduling run on free tiers.
+
+Sent automatically by the Anchorline pilot system. Paper trading only; no real money is involved.
