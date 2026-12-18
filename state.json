@@ -2554,10 +2554,10 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 34.09,
-   "unrealized": 55.35,
-   "unrealized_pct": 1.217,
-   "pct_of_portfolio": 4.55,
+   "last_price": 34.44,
+   "unrealized": 102.6,
+   "unrealized_pct": 2.257,
+   "pct_of_portfolio": 4.58,
    "sessions_held": 2
   },
   {
@@ -2605,10 +2605,10 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 78.135,
-   "unrealized": 82.07,
-   "unrealized_pct": 1.844,
-   "pct_of_portfolio": 4.48,
+   "last_price": 77.9239,
+   "unrealized": 69.83,
+   "unrealized_pct": 1.569,
+   "pct_of_portfolio": 4.46,
    "sessions_held": 2
   },
   {
@@ -2771,9 +2771,9 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 271.17,
-   "unrealized": 19.18,
-   "unrealized_pct": 0.508,
+   "last_price": 271.8139,
+   "unrealized": 28.19,
+   "unrealized_pct": 0.746,
    "pct_of_portfolio": 3.75,
    "sessions_held": 2
   },
@@ -2832,10 +2832,10 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 156.545,
-   "unrealized": 104.65,
-   "unrealized_pct": 2.639,
-   "pct_of_portfolio": 4.02,
+   "last_price": 156.2,
+   "unrealized": 95.68,
+   "unrealized_pct": 2.413,
+   "pct_of_portfolio": 4,
    "sessions_held": 2
   },
   {
@@ -2944,10 +2944,10 @@
    "entry_date": "2026-12-18",
    "cost": 4020.48,
    "qty_bought": 48,
-   "last_price": 85.38,
-   "unrealized": 77.76,
-   "unrealized_pct": 1.934,
-   "pct_of_portfolio": 4.05,
+   "last_price": 85.1578,
+   "unrealized": 67.09,
+   "unrealized_pct": 1.669,
+   "pct_of_portfolio": 4.03,
    "sessions_held": 1
   },
   {
@@ -3055,10 +3055,10 @@
    "entry_date": "2026-12-18",
    "cost": 4029,
    "qty_bought": 316,
-   "last_price": 13.09,
-   "unrealized": 107.44,
-   "unrealized_pct": 2.667,
-   "pct_of_portfolio": 4.09,
+   "last_price": 13.18,
+   "unrealized": 135.88,
+   "unrealized_pct": 3.373,
+   "pct_of_portfolio": 4.11,
    "sessions_held": 1
   },
   {
@@ -3112,9 +3112,9 @@
    "entry_date": "2026-12-18",
    "cost": 3935.16,
    "qty_bought": 36,
-   "last_price": 108.71,
-   "unrealized": -21.6,
-   "unrealized_pct": -0.549,
+   "last_price": 108.97,
+   "unrealized": -12.24,
+   "unrealized_pct": -0.311,
    "pct_of_portfolio": 3.87,
    "sessions_held": 1
   },
@@ -3169,10 +3169,10 @@
    "entry_date": "2026-12-18",
    "cost": 4034.32,
    "qty_bought": 211,
-   "last_price": 19.035,
-   "unrealized": -17.94,
-   "unrealized_pct": -0.445,
-   "pct_of_portfolio": 3.97,
+   "last_price": 19.04,
+   "unrealized": -16.88,
+   "unrealized_pct": -0.418,
+   "pct_of_portfolio": 3.96,
    "sessions_held": 1
   },
   {
@@ -3220,10 +3220,10 @@
    "entry_date": "2026-12-18",
    "cost": 4050.4,
    "qty_bought": 305,
-   "last_price": 13.245,
-   "unrealized": -10.68,
-   "unrealized_pct": -0.264,
-   "pct_of_portfolio": 3.99,
+   "last_price": 13.48,
+   "unrealized": 61,
+   "unrealized_pct": 1.506,
+   "pct_of_portfolio": 4.05,
    "sessions_held": 1
   },
   {
@@ -3264,10 +3264,10 @@
    "entry_date": "2026-12-18",
    "cost": 4054.22,
    "qty_bought": 94,
-   "last_price": 43.14,
-   "unrealized": 0.94,
-   "unrealized_pct": 0.023,
-   "pct_of_portfolio": 4.01,
+   "last_price": 43.2,
+   "unrealized": 6.58,
+   "unrealized_pct": 0.162,
+   "pct_of_portfolio": 4,
    "sessions_held": 1
   },
   {
@@ -3315,10 +3315,10 @@
    "entry_date": "2026-12-18",
    "cost": 3954.6,
    "qty_bought": 195,
-   "last_price": 20.2,
-   "unrealized": -15.6,
-   "unrealized_pct": -0.394,
-   "pct_of_portfolio": 3.89,
+   "last_price": 20.95,
+   "unrealized": 130.65,
+   "unrealized_pct": 3.304,
+   "pct_of_portfolio": 4.03,
    "sessions_held": 1
   }
  ],
@@ -10474,12 +10474,6 @@
   ],
   "JBS": [
    {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by JBS N.V.: 7.01 Regulation FD Disclosure; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1791942/000179194226000014/0001791942-26-000014-index.htm",
-    "t": "2026-12-16T22:40:49.000Z"
-   },
-   {
     "source": "pub:marketscreener.com",
     "headline": "Pilgrim's Pride Faces Investigation Over $5 Million Inauguration Donation",
     "url": "https://www.marketscreener.com/news/jbs-unit-pilgrim-s-pride-faces-probe-over-5-million-trump-inauguration-donation-ce7850ddd88ff02d",
@@ -11044,14 +11038,6 @@
     "t": "2026-12-18T14:32:39Z"
    }
   ],
-  "KN": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Knowles Corp: 1.01 Entry into a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1587523/000158752326000039/0001587523-26-000039-index.htm",
-    "t": "2026-12-16T22:43:03.000Z"
-   }
-  ],
   "APLD": [
    {
     "source": "pub:marketscreener.com",
@@ -11544,61 +11530,7 @@
     "t": "2026-12-18T16:01:39Z"
    }
   ],
-  "HIGR": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Hi-Great Group Holding Co: 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/1807616/000121390026130098/0001213900-26-130098-index.htm",
-    "t": "2026-12-16T20:08:03.000Z"
-   }
-  ],
-  "BDX": [
-   {
-    "source": "prnewswire",
-    "headline": "Karim Mansour s'apprête à rejoindre BD en tant que vice-président exécutif et président pour l'Europe",
-    "url": "https://www.prnewswire.com/news-releases/karim-mansour-sapprete-a-rejoindre-bd-en-tant-que-vice-president-executif-et-president-pour-leurope-302969797.html",
-    "t": "2026-12-16T20:06:00.000Z"
-   }
-  ],
-  "SLP": [
-   {
-    "source": "prnewswire",
-    "headline": "SLP Shareholder Investigation - Robbins LLP Reminds Investors It is Investigating Possible Violations of Securities Laws and Breaches of Fiduciary Duties by Simulations Plus, Inc. and Its Board Members",
-    "url": "https://www.prnewswire.com/news-releases/slp-shareholder-investigation--robbins-llp-reminds-investors-it-is-investigating-possible-violations-of-securities-laws-and-breaches-of-fiduciary-duties-by-simulations-plus-inc-and-its-board-members-302969623.html",
-    "t": "2026-12-16T20:12:00.000Z"
-   }
-  ],
-  "GLND": [
-   {
-    "source": "prnewswire",
-    "headline": "GLND Shareholder Alert: Robbins LLP is Investigating Allegations that the Officers and Directors of Greenland Energy Company Violated Securities Laws and Breached Fiduciary Duties to Shareholders",
-    "url": "https://www.prnewswire.com/news-releases/glnd-shareholder-alert-robbins-llp-is-investigating-allegations-that-the-officers-and-directors-of-greenland-energy-company-violated-securities-laws-and-breached-fiduciary-duties-to-shareholders-302969616.html",
-    "t": "2026-12-16T20:09:00.000Z"
-   }
-  ],
-  "VHUB": [
-   {
-    "source": "prnewswire",
-    "headline": "VHUB Shareholder Investigation - Robbins LLP Reminds Investors It is Investigating the VenHub Global, Inc. for Violations of Securities Laws",
-    "url": "https://www.prnewswire.com/news-releases/vhub-shareholder-investigation---robbins-llp-reminds-investors-it-is-investigating-the-venhub-global-inc-for-violations-of-securities-laws-302969643.html",
-    "t": "2026-12-16T20:16:00.000Z"
-   }
-  ],
-  "ASTC": [
-   {
-    "source": "prnewswire",
-    "headline": "ASTC Investigation: Robbins LLP Reminds Shareholders It is Investigating the Officers and Directors of Astrotech Corporation for Violations of Securities Laws and Breaches of Fiduciary Duties",
-    "url": "https://www.prnewswire.com/news-releases/astc-investigation-robbins-llp-reminds-shareholders-it-is-investigating-the-officers-and-directors-of-astrotech-corporation-for-violations-of-securities-laws-and-breaches-of-fiduciary-duties-302969631.html",
-    "t": "2026-12-16T20:21:00.000Z"
-   }
-  ],
   "FJET": [
-   {
-    "source": "prnewswire",
-    "headline": "Investors of Starfighters Space, Inc. Should Contact Robbins LLP for Information About Our Investigation into $JFET",
-    "url": "https://www.prnewswire.com/news-releases/investors-of-starfighters-space-inc-should-contact-robbins-llp-for-information-about-our-investigation-into-jfet-302969696.html",
-    "t": "2026-12-16T20:26:00.000Z"
-   },
    {
     "source": "sec_edgar_8k",
     "headline": "8-K filed by Starfighters Space, Inc.: 5.07 Submission of Matters to a Vote of Security Holders; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
@@ -11606,53 +11538,7 @@
     "t": "2026-12-18T11:01:32.000Z"
    }
   ],
-  "SG": [
-   {
-    "source": "prnewswire",
-    "headline": "Investors of Sweetgreen, Inc. Should Contact Robbins LLP for Information About Our Investigation into $SG",
-    "url": "https://www.prnewswire.com/news-releases/investors-of-sweetgreen-inc-should-contact-robbins-llp-for-information-about-our-investigation-into-sg-302969658.html",
-    "t": "2026-12-16T20:23:00.000Z"
-   }
-  ],
-  "ARCO": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Goldman Sachs Downgrades Arcos Dorados to Neutral",
-    "url": "https://www.marketscreener.com/news/goldman-sachs-downgrades-arcos-dorados-to-neutral-from-buy-7-70-price-target-ce7850dfd08ff626",
-    "t": "2026-12-16T20:32:03Z"
-   }
-  ],
-  "PRXA": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by PROCACCIANTI HOTEL REIT, INC.: 1.01 Entry into a Material Definitive Agreement; 1.02 Termination of a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant",
-    "url": "https://www.sec.gov/Archives/edgar/data/1692345/000110465926137851/0001104659-26-137851-index.htm",
-    "t": "2026-12-16T20:39:10.000Z"
-   }
-  ],
-  "SKHY": [
-   {
-    "source": "prnewswire",
-    "headline": "Rosen Law Firm Encourages SK hynix Inc. Investors to Inquire About Securities Class Action Investigation - SKHY",
-    "url": "https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-sk-hynix-inc-investors-to-inquire-about-securities-class-action-investigation---skhy-302969661.html",
-    "t": "2026-12-16T20:40:00.000Z"
-   }
-  ],
-  "WLY": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by JOHN WILEY & SONS, INC.: 1.01 Entry into a Material Definitive Agreement; 1.02 Termination of a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant",
-    "url": "https://www.sec.gov/Archives/edgar/data/107140/000162828026079649/0001628280-26-079649-index.htm",
-    "t": "2026-12-16T20:38:54.000Z"
-   }
-  ],
   "TENX": [
-   {
-    "source": "prnewswire",
-    "headline": "TENX Deadline: TENX Investors Have Opportunity to Lead Tenax Therapeutics, Inc. Securities Fraud Lawsuit",
-    "url": "https://www.prnewswire.com/news-releases/tenx-deadline-tenx-investors-have-opportunity-to-lead-tenax-therapeutics-inc-securities-fraud-lawsuit-302969674.html",
-    "t": "2026-12-16T20:54:00.000Z"
-   },
    {
     "source": "prnewswire",
     "headline": "TENX SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Tenax Therapeutics (NASDAQ: TENX) Investors of Securities Class Action Lawsuit Deadline on December 28, 2026",
@@ -11660,21 +11546,7 @@
     "t": "2026-12-17T15:50:00.000Z"
    }
   ],
-  "GLOH": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Glow Holdings, Inc.: 1.01 Entry into a Material Definitive Agreement; 2.01 Completion of Acquisition or Disposition of Assets; 3.02 Unregistered Sales of Equity Securities",
-    "url": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826009584/0001683168-26-009584-index.htm",
-    "t": "2026-12-16T20:51:44.000Z"
-   }
-  ],
   "SRXH": [
-   {
-    "source": "prnewswire",
-    "headline": "SRXH Investors Have Opportunity to Lead SRX Global Inc. f/k/a SRx Health Solutions, Inc. Securities Lawsuit",
-    "url": "https://www.prnewswire.com/news-releases/srxh-investors-have-opportunity-to-lead-srx-global-inc-fka-srx-health-solutions-inc-securities-lawsuit-302969666.html",
-    "t": "2026-12-16T20:51:00.000Z"
-   },
    {
     "source": "prnewswire",
     "headline": "Pomerantz Law Firm Announces the Filing of a Class Action Against SRX Global Inc. f/k/a SRx Health Solutions, Inc. Fund and Certain Officers - SRXH",
@@ -12860,12 +12732,6 @@
     "headline": "8-K filed by BioRestorative Therapies, Inc.: 4.02 Non-Reliance on Previously Issued Financial Statements or a Related Audit Report or Completed Interim Review; 9.01 Financial Statements and Exhibits",
     "url": "https://www.sec.gov/Archives/edgar/data/1505497/000121390026130310/0001213900-26-130310-index.htm",
     "t": "2026-12-17T14:25:13.000Z"
-   },
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by BioRestorative Therapies, Inc.: 4.02 Non-Reliance on Previously Issued Financial Statements or a Related Audit Report or Completed Interim Review; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1505497/000121390026130203/0001213900-26-130203-index.htm",
-    "t": "2026-12-16T23:02:05.000Z"
    }
   ],
   "RKLB": [
@@ -13350,12 +13216,6 @@
     "headline": "8-K filed by Energy Services of America CORP: 8.01 Other Events",
     "url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926138014/0001104659-26-138014-index.htm",
     "t": "2026-12-17T11:05:04.000Z"
-   },
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Energy Services of America CORP: 1.01 Entry into a Material Definitive Agreement; 3.02 Unregistered Sales of Equity Securities; 7.01 Regulation FD Disclosure",
-    "url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926137948/0001104659-26-137948-index.htm",
-    "t": "2026-12-16T22:42:21.000Z"
    }
   ],
   "SBC": [
@@ -13458,53 +13318,7 @@
     "t": "2026-12-16T23:29:58.000Z"
    }
   ],
-  "FLOC": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Flowco Holdings Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/2035149/000119312526499667/0001193125-26-499667-index.htm",
-    "t": "2026-12-16T22:51:00.000Z"
-   }
-  ],
-  "CALC": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by CalciMedica, Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
-    "url": "https://www.sec.gov/Archives/edgar/data/1534133/000119312526499655/0001193125-26-499655-index.htm",
-    "t": "2026-12-16T22:44:19.000Z"
-   }
-  ],
-  "SMP": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by STANDARD MOTOR PRODUCTS, INC.: 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/93389/000009338926000118/0000093389-26-000118-index.htm",
-    "t": "2026-12-16T22:44:04.000Z"
-   }
-  ],
-  "PROV": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by PROVIDENT FINANCIAL HOLDINGS INC: 5.04 Temporary Suspension of Trading Under Registrant's Employee Benefit Plans; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1010470/000093905726000326/0000939057-26-000326-index.htm",
-    "t": "2026-12-16T22:32:34.000Z"
-   }
-  ],
-  "CBNK": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Capital Bancorp Inc: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499618/0001193125-26-499618-index.htm",
-    "t": "2026-12-16T22:31:50.000Z"
-   }
-  ],
   "AZO": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by AUTOZONE INC: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 5.07 Submission of Matters to a Vote of Security Holders; 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/866787/000117184326008122/0001171843-26-008122-index.htm",
-    "t": "2026-12-16T22:30:16.000Z"
-   },
    {
     "source": "pub:briefs.co",
     "headline": "AutoZone Board Approves Additional $1.5 Billion Share Repurchase Authorization",
@@ -13515,55 +13329,9 @@
   "CTSO": [
    {
     "source": "sec_edgar_8k",
-    "headline": "8-K filed by Cytosorbents Corp: 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/1175151/000110465926137941/0001104659-26-137941-index.htm",
-    "t": "2026-12-16T22:26:28.000Z"
-   },
-   {
-    "source": "sec_edgar_8k",
     "headline": "8-K filed by Cytosorbents Corp: 7.01 Regulation FD Disclosure; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
     "url": "https://www.sec.gov/Archives/edgar/data/1175151/000110465926138905/0001104659-26-138905-index.htm",
     "t": "2026-12-18T13:44:37.000Z"
-   }
-  ],
-  "SLRC": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by SLR Investment Corp.: 1.01 Entry into a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1418076/000119312526499598/0001193125-26-499598-index.htm",
-    "t": "2026-12-16T22:25:23.000Z"
-   }
-  ],
-  "BEAM": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Beam Therapeutics Inc.: 3.02 Unregistered Sales of Equity Securities",
-    "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526499596/0001193125-26-499596-index.htm",
-    "t": "2026-12-16T22:24:42.000Z"
-   }
-  ],
-  "SCNX": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Scienture Holdings, Inc.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1382574/000149315226057076/0001493152-26-057076-index.htm",
-    "t": "2026-12-16T22:23:44.000Z"
-   }
-  ],
-  "OVV": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Ovintiv Inc.: 5.04 Temporary Suspension of Trading Under Registrant's Employee Benefit Plans; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1792580/000119312526499588/0001193125-26-499588-index.htm",
-    "t": "2026-12-16T22:20:47.000Z"
-   }
-  ],
-  "GVAI": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Goodvision AI Holding Ltd: 1.01 Entry into a Material Definitive Agreement; 1.02 Termination of a Material Definitive Agreement; 2.01 Completion of Acquisition or Disposition of Assets",
-    "url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226057073/0001493152-26-057073-index.htm",
-    "t": "2026-12-16T22:18:37.000Z"
    }
   ],
   "STLD": [
@@ -19096,7 +18864,7 @@
   ]
  },
  "cursors": {
-  "mail_last_uid": 1324,
+  "mail_last_uid": 1325,
   "news_since": "2026-12-18T20:05:33.700Z"
  },
  "days": {
@@ -19182,7 +18950,7 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 190,
+   "runs": 191,
    "llm_calls": 30,
    "input_tokens": 51195,
    "output_tokens": 30816,
@@ -19250,129 +19018,129 @@
   }
  ],
  "account": {
-  "equity": 101161.28,
+  "equity": 101448.09,
   "cash": 55962.24,
-  "positions_value": 45199.04,
+  "positions_value": 45485.85,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T20:05:33.744Z"
+  "updated_at": "2026-12-18T23:03:29.811Z"
  },
  "positions": [
   {
    "symbol": "AIR",
    "qty": 36,
    "avg_entry": 109.31,
-   "price": 108.71,
-   "value": 3913.56,
-   "pnl": -21.6,
-   "pnl_pct": -0.55,
+   "price": 108.97,
+   "value": 3922.92,
+   "pnl": -12.24,
+   "pnl_pct": -0.31,
    "pct_of_portfolio": 3.87
   },
   {
    "symbol": "BA",
    "qty": 26,
    "avg_entry": 152.52,
-   "price": 156.545,
-   "value": 4070.17,
-   "pnl": 104.65,
-   "pnl_pct": 2.64,
-   "pct_of_portfolio": 4.02
+   "price": 156.2,
+   "value": 4061.2,
+   "pnl": 95.68,
+   "pnl_pct": 2.41,
+   "pct_of_portfolio": 4
   },
   {
    "symbol": "DAN",
    "qty": 195,
    "avg_entry": 20.28,
-   "price": 20.2,
-   "value": 3939,
-   "pnl": -15.6,
-   "pnl_pct": -0.39,
-   "pct_of_portfolio": 3.89
+   "price": 20.95,
+   "value": 4085.25,
+   "pnl": 130.65,
+   "pnl_pct": 3.3,
+   "pct_of_portfolio": 4.03
   },
   {
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 271.17,
-   "value": 3796.38,
-   "pnl": 19.18,
-   "pnl_pct": 0.51,
+   "price": 271.8139,
+   "value": 3805.3946,
+   "pnl": 28.1946,
+   "pnl_pct": 0.75,
    "pct_of_portfolio": 3.75
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 78.135,
-   "value": 4531.83,
-   "pnl": 82.07,
-   "pnl_pct": 1.84,
-   "pct_of_portfolio": 4.48
+   "price": 77.9239,
+   "value": 4519.5862,
+   "pnl": 69.8262,
+   "pnl_pct": 1.57,
+   "pct_of_portfolio": 4.46
   },
   {
    "symbol": "GM",
    "qty": 48,
    "avg_entry": 83.76,
-   "price": 85.38,
-   "value": 4098.24,
-   "pnl": 77.76,
-   "pnl_pct": 1.93,
-   "pct_of_portfolio": 4.05
+   "price": 85.1578,
+   "value": 4087.5744,
+   "pnl": 67.0944,
+   "pnl_pct": 1.67,
+   "pct_of_portfolio": 4.03
   },
   {
    "symbol": "HIMS",
    "qty": 305,
    "avg_entry": 13.28,
-   "price": 13.245,
-   "value": 4039.725,
-   "pnl": -10.675,
-   "pnl_pct": -0.26,
-   "pct_of_portfolio": 3.99
+   "price": 13.48,
+   "value": 4111.4,
+   "pnl": 61,
+   "pnl_pct": 1.51,
+   "pct_of_portfolio": 4.05
   },
   {
    "symbol": "LTC",
    "qty": 94,
    "avg_entry": 43.13,
-   "price": 43.14,
-   "value": 4055.16,
-   "pnl": 0.94,
-   "pnl_pct": 0.02,
-   "pct_of_portfolio": 4.01
+   "price": 43.2,
+   "value": 4060.8,
+   "pnl": 6.58,
+   "pnl_pct": 0.16,
+   "pct_of_portfolio": 4
   },
   {
    "symbol": "PFS",
    "qty": 211,
    "avg_entry": 19.12,
-   "price": 19.035,
-   "value": 4016.385,
-   "pnl": -17.935,
-   "pnl_pct": -0.44,
-   "pct_of_portfolio": 3.97
+   "price": 19.04,
+   "value": 4017.44,
+   "pnl": -16.88,
+   "pnl_pct": -0.42,
+   "pct_of_portfolio": 3.96
   },
   {
    "symbol": "SOFI",
    "qty": 316,
    "avg_entry": 12.75,
-   "price": 13.09,
-   "value": 4136.44,
-   "pnl": 107.44,
-   "pnl_pct": 2.67,
-   "pct_of_portfolio": 4.09
+   "price": 13.18,
+   "value": 4164.88,
+   "pnl": 135.88,
+   "pnl_pct": 3.37,
+   "pct_of_portfolio": 4.11
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 34.09,
-   "value": 4602.15,
-   "pnl": 55.35,
-   "pnl_pct": 1.22,
-   "pct_of_portfolio": 4.55
+   "price": 34.44,
+   "value": 4649.4,
+   "pnl": 102.6,
+   "pnl_pct": 2.26,
+   "pct_of_portfolio": 4.58
   }
  ],
  "clock": {
-  "is_open": true,
+  "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
-  "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T20:05:33.744Z"
+  "next_close": "2026-12-21T16:00:00-05:00",
+  "checked_at": "2026-12-18T23:03:29.811Z"
  },
  "calendar": [
   "2026-12-02",
@@ -19447,8 +19215,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 657,
-  "last_tick": "2026-12-18T20:05:22.918Z",
+  "ticks": 658,
+  "last_tick": "2026-12-18T23:03:28.060Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -19457,7 +19225,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T20:05:33.748Z",
+ "updated_at": "2026-12-18T23:03:29.814Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
@@ -19577,6 +19345,6 @@
   }
  ],
  "email_counts": {
-  "ignored": 37
+  "ignored": 38
  }
 }
