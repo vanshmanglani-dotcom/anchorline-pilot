@@ -2375,10 +2375,10 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 152.1997,
-   "unrealized": -10.89,
-   "unrealized_pct": -0.21,
-   "pct_of_portfolio": 5.15,
+   "last_price": 152,
+   "unrealized": -17.68,
+   "unrealized_pct": -0.341,
+   "pct_of_portfolio": 5.14,
    "sessions_held": 1
   },
   {
@@ -2426,10 +2426,10 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 801.79,
-   "unrealized": -135.75,
-   "unrealized_pct": -3.275,
-   "pct_of_portfolio": 3.99,
+   "last_price": 799.39,
+   "unrealized": -147.75,
+   "unrealized_pct": -3.565,
+   "pct_of_portfolio": 3.98,
    "sessions_held": 1
   }
  ],
@@ -16887,7 +16887,7 @@
   ]
  },
  "cursors": {
-  "mail_last_uid": 1315,
+  "mail_last_uid": 1316,
   "news_since": "2026-12-17T20:58:56.296Z"
  },
  "days": {
@@ -16943,7 +16943,7 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 287,
+   "runs": 288,
    "llm_calls": 35,
    "input_tokens": 54950,
    "output_tokens": 33137,
@@ -16977,11 +16977,11 @@
   }
  ],
  "account": {
-  "equity": 100565.15,
+  "equity": 100546.36,
   "cash": 69838.17,
-  "positions_value": 30726.98,
+  "positions_value": 30708.19,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-18T04:40:50.374Z"
+  "updated_at": "2026-12-18T04:47:53.782Z"
  },
  "positions": [
   {
@@ -16998,11 +16998,11 @@
    "symbol": "BA",
    "qty": 34,
    "avg_entry": 152.52,
-   "price": 152.1997,
-   "value": 5174.7898,
-   "pnl": -10.8902,
-   "pnl_pct": -0.21,
-   "pct_of_portfolio": 5.15
+   "price": 152,
+   "value": 5168,
+   "pnl": -17.68,
+   "pnl_pct": -0.34,
+   "pct_of_portfolio": 5.14
   },
   {
    "symbol": "DGX",
@@ -17038,11 +17038,11 @@
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 801.79,
-   "value": 4008.95,
-   "pnl": -135.75,
-   "pnl_pct": -3.28,
-   "pct_of_portfolio": 3.99
+   "price": 799.39,
+   "value": 3996.95,
+   "pnl": -147.75,
+   "pnl_pct": -3.56,
+   "pct_of_portfolio": 3.98
   },
   {
    "symbol": "TDS",
@@ -17059,7 +17059,7 @@
   "is_open": false,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T04:40:50.374Z"
+  "checked_at": "2026-12-18T04:47:53.782Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17134,8 +17134,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 464,
-  "last_tick": "2026-12-18T04:40:49.077Z",
+  "ticks": 465,
+  "last_tick": "2026-12-18T04:47:52.009Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17144,7 +17144,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T04:40:50.377Z",
+ "updated_at": "2026-12-18T04:47:53.786Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
@@ -17264,6 +17264,6 @@
   }
  ],
  "email_counts": {
-  "ignored": 29
+  "ignored": 30
  }
 }
