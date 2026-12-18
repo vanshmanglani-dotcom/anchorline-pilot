@@ -2434,10 +2434,10 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 34.21,
-   "unrealized": 71.55,
-   "unrealized_pct": 1.574,
-   "pct_of_portfolio": 4.56,
+   "last_price": 34.265,
+   "unrealized": 78.98,
+   "unrealized_pct": 1.737,
+   "pct_of_portfolio": 4.57,
    "sessions_held": 2
   },
   {
@@ -2485,9 +2485,9 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 78.79,
-   "unrealized": 120.06,
-   "unrealized_pct": 2.698,
+   "last_price": 78.775,
+   "unrealized": 119.19,
+   "unrealized_pct": 2.679,
    "pct_of_portfolio": 4.51,
    "sessions_held": 2
   },
@@ -2651,9 +2651,9 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 273.47,
-   "unrealized": 51.38,
-   "unrealized_pct": 1.36,
+   "last_price": 273.495,
+   "unrealized": 51.73,
+   "unrealized_pct": 1.37,
    "pct_of_portfolio": 3.78,
    "sessions_held": 2
   },
@@ -2712,9 +2712,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 155.98,
-   "unrealized": 89.96,
-   "unrealized_pct": 2.269,
+   "last_price": 155.83,
+   "unrealized": 86.06,
+   "unrealized_pct": 2.17,
    "pct_of_portfolio": 4,
    "sessions_held": 2
   },
@@ -2824,10 +2824,10 @@
    "entry_date": "2026-12-18",
    "cost": 4020.48,
    "qty_bought": 48,
-   "last_price": 85.83,
-   "unrealized": 99.36,
-   "unrealized_pct": 2.471,
-   "pct_of_portfolio": 4.07,
+   "last_price": 85.71,
+   "unrealized": 93.6,
+   "unrealized_pct": 2.328,
+   "pct_of_portfolio": 4.06,
    "sessions_held": 1
   },
   {
@@ -2935,10 +2935,10 @@
    "entry_date": "2026-12-18",
    "cost": 4029,
    "qty_bought": 316,
-   "last_price": 13.015,
-   "unrealized": 83.74,
-   "unrealized_pct": 2.078,
-   "pct_of_portfolio": 4.06,
+   "last_price": 13.045,
+   "unrealized": 93.22,
+   "unrealized_pct": 2.314,
+   "pct_of_portfolio": 4.07,
    "sessions_held": 1
   },
   {
@@ -2992,25 +2992,14 @@
    "entry_date": "2026-12-18",
    "cost": 3935.16,
    "qty_bought": 36,
-   "last_price": 109.37,
-   "unrealized": 2.16,
-   "unrealized_pct": 0.055,
-   "pct_of_portfolio": 3.89,
+   "last_price": 109.105,
+   "unrealized": -7.38,
+   "unrealized_pct": -0.188,
+   "pct_of_portfolio": 3.88,
    "sessions_held": 1
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-17T16:04:49.449Z",
-   "symbol": "KCR",
-   "headline": "Georgia Ports Authority Orders Four Electric Ship-to-Shore Cranes from Konecranes",
-   "source": "pub:middlegeorgiaceo.com",
-   "url": "https://middlegeorgiaceo.com/news/2026/12/georgia-ports-orders-four-more-ship-shore-cranes-ocean-terminal/",
-   "score": 0.641,
-   "action": "skip",
-   "bucket": "daily or portfolio limit reached",
-   "reason": "Limit reached (8 new positions a day, 14 open at once)."
-  },
   {
    "t": "2026-12-17T16:04:49.449Z",
    "symbol": "NOW",
@@ -7422,6 +7411,17 @@
    "action": "skip",
    "bucket": "no clear catalyst",
    "reason": "Sale-leaseback of a local site is an ordinary real estate transaction immaterial to Heineken's consolidated results."
+  },
+  {
+   "t": "2026-12-18T17:09:51.508Z",
+   "symbol": "TOL",
+   "headline": "Toll Brothers Announces Final Opportunity at Middletown Walk in Middletown, New Jersey",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424585/1924/en/toll-brothers-announces-final-opportunity-at-middletown-walk-in-middletown-new-jersey.html",
+   "published_at": "2026-12-18T17:06:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine marketing announcement regarding the final homes available at a single community, having no material financial impact."
   }
  ],
  "seen": {
@@ -9135,7 +9135,10 @@
   "bz:147633685": 1797613478180,
   "bz:147633684": 1797613478180,
   "prnewswire:https://www.prnewswire.com/news-releases/intc-shareholder-notice-intel-corporation-investors-with-substantial-losses-have-opportunity-to-lead-the-intel-class-action-lawsuit-302971789.html": 1797613542312,
-  "prnewswire:https://www.prnewswire.com/news-releases/nvda-shareholder-notice-nvidia-corporation-investors-with-substantial-losses-have-opportunity-to-lead-the-nvidia-class-action-lawsuit-302971783.html": 1797613542312
+  "prnewswire:https://www.prnewswire.com/news-releases/nvda-shareholder-notice-nvidia-corporation-investors-with-substantial-losses-have-opportunity-to-lead-the-nvidia-class-action-lawsuit-302971783.html": 1797613542312,
+  "prnewswire:https://www.prnewswire.com/news-releases/mdln-shareholder-notice-medline-inc-investors-alerted-to-jan-25-2027-lead-plaintiff-deadline-in-securities-fraud-class-action-302971797.html": 1797613789954,
+  "prnewswire:https://www.prnewswire.com/news-releases/frvo-shareholder-notice-fervo-energy-company-investors-alerted-to-jan-19-2027-lead-plaintiff-deadline-in-securities-class-action-302971847.html": 1797613789955,
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424585/1924/en/toll-brothers-announces-final-opportunity-at-middletown-walk-in-middletown-new-jersey.html": 1797613789955
  },
  "recent": {
   "MCO": [
@@ -9760,6 +9763,12 @@
     "headline": "FRVO UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Fervo Energy (NASDAQ: FRVO) Investors of Securities Class Action Lawsuit Deadline on January 19, 2027",
     "url": "https://www.prnewswire.com/news-releases/frvo-upcoming-deadline-faruqi--faruqi-llp-reminds-fervo-energy-nasdaq-frvo-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027-302970502.html",
     "t": "2026-12-18T14:46:00.000Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "FRVO SHAREHOLDER NOTICE: Fervo Energy Company Investors Alerted to Jan. 19, 2027 Lead Plaintiff Deadline in Securities Class Action",
+    "url": "https://www.prnewswire.com/news-releases/frvo-shareholder-notice-fervo-energy-company-investors-alerted-to-jan-19-2027-lead-plaintiff-deadline-in-securities-class-action-302971847.html",
+    "t": "2026-12-18T17:07:00.000Z"
    }
   ],
   "FCX": [
@@ -11492,6 +11501,12 @@
     "headline": "Toll Brothers Announces Model Homes for Sale at Seven Shores Community in Naples, Florida",
     "url": "https://www.globenewswire.com/news-release/2026/12/18/3424546/1924/en/toll-brothers-announces-model-homes-for-sale-at-seven-shores-community-in-naples-florida.html",
     "t": "2026-12-18T15:53:00.000Z"
+   },
+   {
+    "source": "globenewswire",
+    "headline": "Toll Brothers Announces Final Opportunity at Middletown Walk in Middletown, New Jersey",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424585/1924/en/toll-brothers-announces-final-opportunity-at-middletown-walk-in-middletown-new-jersey.html",
+    "t": "2026-12-18T17:06:00.000Z"
    }
   ],
   "AXTA": [
@@ -14230,6 +14245,12 @@
     "headline": "MDLN UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Medline (NASDAQ: MDLN) Investors of Securities Class Action Lawsuit Deadline on January 25, 2027",
     "url": "https://www.prnewswire.com/news-releases/mdln-upcoming-deadline-faruqi--faruqi-llp-reminds-medline-nasdaq-mdln-investors-of-securities-class-action-lawsuit-deadline-on-january-25-2027-302970531.html",
     "t": "2026-12-18T15:44:00.000Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "MDLN SHAREHOLDER NOTICE: Medline Inc. Investors Alerted to Jan. 25, 2027 Lead Plaintiff Deadline in Securities Fraud Class Action",
+    "url": "https://www.prnewswire.com/news-releases/mdln-shareholder-notice-medline-inc-investors-alerted-to-jan-25-2027-lead-plaintiff-deadline-in-securities-fraud-class-action-302971797.html",
+    "t": "2026-12-18T17:09:00.000Z"
    }
   ],
   "IVA": [
@@ -18734,8 +18755,8 @@
   ]
  },
  "cursors": {
-  "mail_last_uid": 1323,
-  "news_since": "2026-12-18T17:05:42.366Z"
+  "mail_last_uid": 1324,
+  "news_since": "2026-12-18T17:09:51.521Z"
  },
  "days": {
   "2026-12-16": {
@@ -18780,15 +18801,15 @@
    "notes": []
   },
   "2026-12-18": {
-   "news_read": 454,
-   "screened": 299,
+   "news_read": 457,
+   "screened": 300,
    "entered": 4,
    "exited": 4,
    "skipped": {
     "negative news (long-only pilot)": 14,
-    "no clear catalyst": 154,
+    "no clear catalyst": 155,
     "news link may not open for readers": 108,
-    "not a company event": 17,
+    "not a company event": 19,
     "spread too wide": 7,
     "conviction too low": 6,
     "too thinly traded": 2,
@@ -18816,11 +18837,11 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 142,
-   "llm_calls": 17,
-   "input_tokens": 31415,
-   "output_tokens": 19184,
-   "llm_usd": 0.095504,
+   "runs": 143,
+   "llm_calls": 18,
+   "input_tokens": 31880,
+   "output_tokens": 19253,
+   "llm_usd": 0.096112,
    "infra_usd": 0
   }
  },
@@ -18884,89 +18905,89 @@
   }
  ],
  "account": {
-  "equity": 101297.91,
+  "equity": 101295.1,
   "cash": 72055.78,
-  "positions_value": 29242.13,
+  "positions_value": 29239.32,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T17:05:42.435Z"
+  "updated_at": "2026-12-18T17:09:51.539Z"
  },
  "positions": [
   {
    "symbol": "AIR",
    "qty": 36,
    "avg_entry": 109.31,
-   "price": 109.37,
-   "value": 3937.32,
-   "pnl": 2.16,
-   "pnl_pct": 0.06,
-   "pct_of_portfolio": 3.89
+   "price": 109.105,
+   "value": 3927.78,
+   "pnl": -7.38,
+   "pnl_pct": -0.19,
+   "pct_of_portfolio": 3.88
   },
   {
    "symbol": "BA",
    "qty": 26,
    "avg_entry": 152.52,
-   "price": 155.98,
-   "value": 4055.48,
-   "pnl": 89.96,
-   "pnl_pct": 2.27,
+   "price": 155.83,
+   "value": 4051.58,
+   "pnl": 86.06,
+   "pnl_pct": 2.17,
    "pct_of_portfolio": 4
   },
   {
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 273.47,
-   "value": 3828.58,
-   "pnl": 51.38,
-   "pnl_pct": 1.36,
+   "price": 273.495,
+   "value": 3828.93,
+   "pnl": 51.73,
+   "pnl_pct": 1.37,
    "pct_of_portfolio": 3.78
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 78.79,
-   "value": 4569.82,
-   "pnl": 120.06,
-   "pnl_pct": 2.7,
+   "price": 78.775,
+   "value": 4568.95,
+   "pnl": 119.19,
+   "pnl_pct": 2.68,
    "pct_of_portfolio": 4.51
   },
   {
    "symbol": "GM",
    "qty": 48,
    "avg_entry": 83.76,
-   "price": 85.83,
-   "value": 4119.84,
-   "pnl": 99.36,
-   "pnl_pct": 2.47,
-   "pct_of_portfolio": 4.07
+   "price": 85.71,
+   "value": 4114.08,
+   "pnl": 93.6,
+   "pnl_pct": 2.33,
+   "pct_of_portfolio": 4.06
   },
   {
    "symbol": "SOFI",
    "qty": 316,
    "avg_entry": 12.75,
-   "price": 13.015,
-   "value": 4112.74,
-   "pnl": 83.74,
-   "pnl_pct": 2.08,
-   "pct_of_portfolio": 4.06
+   "price": 13.045,
+   "value": 4122.22,
+   "pnl": 93.22,
+   "pnl_pct": 2.31,
+   "pct_of_portfolio": 4.07
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 34.21,
-   "value": 4618.35,
-   "pnl": 71.55,
-   "pnl_pct": 1.57,
-   "pct_of_portfolio": 4.56
+   "price": 34.265,
+   "value": 4625.775,
+   "pnl": 78.975,
+   "pnl_pct": 1.74,
+   "pct_of_portfolio": 4.57
   }
  ],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T17:05:42.435Z"
+  "checked_at": "2026-12-18T17:09:51.539Z"
  },
  "calendar": [
   "2026-12-02",
@@ -19015,34 +19036,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 2,
-   "checked_at": "2026-12-18T17:05:42.021Z"
+   "count": 4,
+   "checked_at": "2026-12-18T17:09:49.345Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T17:05:42.030Z"
+   "checked_at": "2026-12-18T17:09:49.356Z"
   },
   "globenewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-18T17:05:42.024Z"
+   "count": 1,
+   "checked_at": "2026-12-18T17:09:49.343Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 17,
-   "checked_at": "2026-12-18T17:05:42.023Z"
+   "count": 2,
+   "checked_at": "2026-12-18T17:09:49.331Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T17:05:42.312Z"
+   "checked_at": "2026-12-18T17:09:49.954Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 609,
-  "last_tick": "2026-12-18T17:05:37.026Z",
+  "ticks": 610,
+  "last_tick": "2026-12-18T17:09:48.049Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -19051,7 +19072,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T17:05:42.437Z",
+ "updated_at": "2026-12-18T17:09:51.541Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
@@ -19171,6 +19192,6 @@
   }
  ],
  "email_counts": {
-  "ignored": 36
+  "ignored": 37
  }
 }
