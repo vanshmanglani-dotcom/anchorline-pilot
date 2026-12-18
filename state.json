@@ -2375,10 +2375,10 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 152.2588,
-   "unrealized": -8.88,
-   "unrealized_pct": -0.171,
-   "pct_of_portfolio": 5.15,
+   "last_price": 152.0912,
+   "unrealized": -14.58,
+   "unrealized_pct": -0.281,
+   "pct_of_portfolio": 5.14,
    "sessions_held": 1
   },
   {
@@ -2426,10 +2426,10 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 796.6,
-   "unrealized": -161.7,
-   "unrealized_pct": -3.901,
-   "pct_of_portfolio": 3.96,
+   "last_price": 799.5,
+   "unrealized": -147.2,
+   "unrealized_pct": -3.552,
+   "pct_of_portfolio": 3.97,
    "sessions_held": 1
   }
  ],
@@ -10339,14 +10339,6 @@
     "t": "2026-12-16T00:49:25.000Z"
    }
   ],
-  "HOPE": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by HOPE BANCORP INC: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1128361/000112836126000058/0001128361-26-000058-index.htm",
-    "t": "2026-12-16T00:27:14.000Z"
-   }
-  ],
   "MTN": [
    {
     "source": "sec_edgar_8k",
@@ -16987,7 +16979,7 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 242,
+   "runs": 243,
    "llm_calls": 35,
    "input_tokens": 54950,
    "output_tokens": 33137,
@@ -17021,11 +17013,11 @@
   }
  ],
  "account": {
-  "equity": 100562.67,
+  "equity": 100571.47,
   "cash": 69838.17,
-  "positions_value": 30724.5,
+  "positions_value": 30733.3,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-18T00:23:45.581Z"
+  "updated_at": "2026-12-18T00:30:48.367Z"
  },
  "positions": [
   {
@@ -17042,11 +17034,11 @@
    "symbol": "BA",
    "qty": 34,
    "avg_entry": 152.52,
-   "price": 152.2588,
-   "value": 5176.7992,
-   "pnl": -8.8808,
-   "pnl_pct": -0.17,
-   "pct_of_portfolio": 5.15
+   "price": 152.0912,
+   "value": 5171.1008,
+   "pnl": -14.5792,
+   "pnl_pct": -0.28,
+   "pct_of_portfolio": 5.14
   },
   {
    "symbol": "DGX",
@@ -17082,11 +17074,11 @@
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 796.6,
-   "value": 3983,
-   "pnl": -161.7,
-   "pnl_pct": -3.9,
-   "pct_of_portfolio": 3.96
+   "price": 799.5,
+   "value": 3997.5,
+   "pnl": -147.2,
+   "pnl_pct": -3.55,
+   "pct_of_portfolio": 3.97
   },
   {
    "symbol": "TDS",
@@ -17103,7 +17095,7 @@
   "is_open": false,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T00:23:45.581Z"
+  "checked_at": "2026-12-18T00:30:48.367Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17178,8 +17170,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 419,
-  "last_tick": "2026-12-18T00:23:44.226Z",
+  "ticks": 420,
+  "last_tick": "2026-12-18T00:30:47.245Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17188,7 +17180,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T00:23:45.583Z",
+ "updated_at": "2026-12-18T00:30:48.370Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
