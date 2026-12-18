@@ -2178,10 +2178,10 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 77.12,
-   "unrealized": 23.2,
-   "unrealized_pct": 0.521,
-   "pct_of_portfolio": 4.44,
+   "last_price": 76.83,
+   "unrealized": 6.38,
+   "unrealized_pct": 0.143,
+   "pct_of_portfolio": 4.43,
    "sessions_held": 2
   },
   {
@@ -2327,7 +2327,7 @@
    "last_price": 271.33,
    "unrealized": 21.42,
    "unrealized_pct": 0.567,
-   "pct_of_portfolio": 3.77,
+   "pct_of_portfolio": 3.78,
    "sessions_held": 2
   },
   {
@@ -2375,9 +2375,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 152.39,
-   "unrealized": -4.42,
-   "unrealized_pct": -0.085,
+   "last_price": 152.44,
+   "unrealized": -2.72,
+   "unrealized_pct": -0.052,
    "pct_of_portfolio": 5.15,
    "sessions_held": 2
   },
@@ -2426,9 +2426,9 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 813.51,
-   "unrealized": -77.15,
-   "unrealized_pct": -1.861,
+   "last_price": 813.47,
+   "unrealized": -77.35,
+   "unrealized_pct": -1.866,
    "pct_of_portfolio": 4.04,
    "sessions_held": 2
   }
@@ -10181,30 +10181,6 @@
     "t": "2026-12-16T12:00:21.000Z"
    }
   ],
-  "BKU": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by BankUnited, Inc.: 7.01 Regulation FD Disclosure",
-    "url": "https://www.sec.gov/Archives/edgar/data/1504008/000150400826000098/0001504008-26-000098-index.htm",
-    "t": "2026-12-16T11:47:19.000Z"
-   }
-  ],
-  "AEE": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by AMEREN CORP: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
-    "url": "https://www.sec.gov/Archives/edgar/data/1002910/000110465926137568/0001104659-26-137568-index.htm",
-    "t": "2026-12-16T11:46:56.000Z"
-   }
-  ],
-  "GANX": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Gain Therapeutics, Inc.: 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/1819411/000110465926137565/0001104659-26-137565-index.htm",
-    "t": "2026-12-16T11:45:30.000Z"
-   }
-  ],
   "JBS": [
    {
     "source": "sec_edgar_8k",
@@ -16891,7 +16867,7 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 71,
+   "runs": 72,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -16925,11 +16901,11 @@
   }
  ],
  "account": {
-  "equity": 100629.44,
+  "equity": 100614.12,
   "cash": 69837.39,
-  "positions_value": 30792.05,
+  "positions_value": 30776.73,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T11:43:12.220Z"
+  "updated_at": "2026-12-18T11:50:15.584Z"
  },
  "positions": [
   {
@@ -16946,10 +16922,10 @@
    "symbol": "BA",
    "qty": 34,
    "avg_entry": 152.52,
-   "price": 152.39,
-   "value": 5181.26,
-   "pnl": -4.42,
-   "pnl_pct": -0.08,
+   "price": 152.44,
+   "value": 5182.96,
+   "pnl": -2.72,
+   "pnl_pct": -0.05,
    "pct_of_portfolio": 5.15
   },
   {
@@ -16960,17 +16936,17 @@
    "value": 3798.62,
    "pnl": 21.42,
    "pnl_pct": 0.57,
-   "pct_of_portfolio": 3.77
+   "pct_of_portfolio": 3.78
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 77.12,
-   "value": 4472.96,
-   "pnl": 23.2,
-   "pnl_pct": 0.52,
-   "pct_of_portfolio": 4.44
+   "price": 76.83,
+   "value": 4456.14,
+   "pnl": 6.38,
+   "pnl_pct": 0.14,
+   "pct_of_portfolio": 4.43
   },
   {
    "symbol": "HAL",
@@ -16986,10 +16962,10 @@
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 813.51,
-   "value": 4067.55,
-   "pnl": -77.15,
-   "pnl_pct": -1.86,
+   "price": 813.47,
+   "value": 4067.35,
+   "pnl": -77.35,
+   "pnl_pct": -1.87,
    "pct_of_portfolio": 4.04
   },
   {
@@ -17007,7 +16983,7 @@
   "is_open": false,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T11:43:12.220Z"
+  "checked_at": "2026-12-18T11:50:15.584Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17082,8 +17058,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 538,
-  "last_tick": "2026-12-18T11:43:10.237Z",
+  "ticks": 539,
+  "last_tick": "2026-12-18T11:50:13.977Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17092,7 +17068,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T11:43:12.223Z",
+ "updated_at": "2026-12-18T11:50:15.587Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
