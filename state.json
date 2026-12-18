@@ -2390,9 +2390,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 152.02,
-   "unrealized": -17,
-   "unrealized_pct": -0.328,
+   "last_price": 152.01,
+   "unrealized": -17.34,
+   "unrealized_pct": -0.334,
    "pct_of_portfolio": 5.14,
    "sessions_held": 2
   },
@@ -2441,10 +2441,10 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 815.7,
-   "unrealized": -66.2,
-   "unrealized_pct": -1.597,
-   "pct_of_portfolio": 4.05,
+   "last_price": 815.9997,
+   "unrealized": -64.7,
+   "unrealized_pct": -1.561,
+   "pct_of_portfolio": 4.06,
    "sessions_held": 2
   }
  ],
@@ -10060,49 +10060,13 @@
   ],
   "JBL": [
    {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by JABIL INC: 2.02 Results of Operations and Financial Condition; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/0001628280-26-079456-index.htm",
-    "t": "2026-12-16T12:33:12.000Z"
-   },
-   {
     "source": "pub:marketscreener.com",
     "headline": "Analysts Update Ratings and Price Targets for Jabil",
     "url": "https://www.marketscreener.com/news/argus-research-adjusts-jabil-price-target-to-375-from-475-ce7850ddd88eff2c",
     "t": "2026-12-17T19:02:52Z"
    }
   ],
-  "TPB": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Turning Point Brands, Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1290677/000143774926039964/0001437749-26-039964-index.htm",
-    "t": "2026-12-16T12:31:58.000Z"
-   }
-  ],
-  "SDCH": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by SideChannel, Inc.: 2.02 Results of Operations and Financial Condition; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1022505/000149315226056957/0001493152-26-056957-index.htm",
-    "t": "2026-12-16T12:30:30.000Z"
-   }
-  ],
-  "IXHL": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Incannex Healthcare Inc.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1873875/000121390026129920/0001213900-26-129920-index.htm",
-    "t": "2026-12-16T12:30:17.000Z"
-   }
-  ],
   "HRMY": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Harmony Biosciences Holdings, Inc.: 1.01 Entry into a Material Definitive Agreement; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/0001104659-26-137591-index.htm",
-    "t": "2026-12-16T12:30:16.000Z"
-   },
    {
     "source": "pub:marketscreener.com",
     "headline": "Oppenheimer Raises Price Target on Harmony Biosciences",
@@ -16812,7 +16776,7 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 79,
+   "runs": 80,
    "llm_calls": 1,
    "input_tokens": 640,
    "output_tokens": 88,
@@ -16869,11 +16833,11 @@
   }
  ],
  "account": {
-  "equity": 100604.91,
+  "equity": 100606.07,
   "cash": 69837.39,
-  "positions_value": 30767.52,
+  "positions_value": 30768.68,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T12:26:13.918Z"
+  "updated_at": "2026-12-18T12:33:18.747Z"
  },
  "positions": [
   {
@@ -16890,9 +16854,9 @@
    "symbol": "BA",
    "qty": 34,
    "avg_entry": 152.52,
-   "price": 152.02,
-   "value": 5168.68,
-   "pnl": -17,
+   "price": 152.01,
+   "value": 5168.34,
+   "pnl": -17.34,
    "pnl_pct": -0.33,
    "pct_of_portfolio": 5.14
   },
@@ -16930,11 +16894,11 @@
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 815.7,
-   "value": 4078.5,
-   "pnl": -66.2,
-   "pnl_pct": -1.6,
-   "pct_of_portfolio": 4.05
+   "price": 815.9997,
+   "value": 4079.9985,
+   "pnl": -64.7015,
+   "pnl_pct": -1.56,
+   "pct_of_portfolio": 4.06
   },
   {
    "symbol": "TDS",
@@ -16951,7 +16915,7 @@
   "is_open": false,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T12:26:13.918Z"
+  "checked_at": "2026-12-18T12:33:18.747Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17026,8 +16990,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 546,
-  "last_tick": "2026-12-18T12:26:12.254Z",
+  "ticks": 547,
+  "last_tick": "2026-12-18T12:33:17.963Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17036,7 +17000,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T12:26:13.921Z",
+ "updated_at": "2026-12-18T12:33:18.749Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
