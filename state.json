@@ -2554,9 +2554,9 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 34.03,
-   "unrealized": 47.25,
-   "unrealized_pct": 1.039,
+   "last_price": 34.04,
+   "unrealized": 48.6,
+   "unrealized_pct": 1.069,
    "pct_of_portfolio": 4.54,
    "sessions_held": 2
   },
@@ -2605,9 +2605,9 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 78.05,
-   "unrealized": 77.14,
-   "unrealized_pct": 1.734,
+   "last_price": 78.035,
+   "unrealized": 76.27,
+   "unrealized_pct": 1.714,
    "pct_of_portfolio": 4.48,
    "sessions_held": 2
   },
@@ -2771,9 +2771,9 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 271.125,
-   "unrealized": 18.55,
-   "unrealized_pct": 0.491,
+   "last_price": 271.135,
+   "unrealized": 18.69,
+   "unrealized_pct": 0.495,
    "pct_of_portfolio": 3.75,
    "sessions_held": 2
   },
@@ -2832,9 +2832,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 156.2,
-   "unrealized": 95.68,
-   "unrealized_pct": 2.413,
+   "last_price": 156.21,
+   "unrealized": 95.94,
+   "unrealized_pct": 2.419,
    "pct_of_portfolio": 4.02,
    "sessions_held": 2
   },
@@ -2944,9 +2944,9 @@
    "entry_date": "2026-12-18",
    "cost": 4020.48,
    "qty_bought": 48,
-   "last_price": 85.29,
-   "unrealized": 73.44,
-   "unrealized_pct": 1.827,
+   "last_price": 85.35,
+   "unrealized": 76.32,
+   "unrealized_pct": 1.898,
    "pct_of_portfolio": 4.05,
    "sessions_held": 1
   },
@@ -3055,9 +3055,9 @@
    "entry_date": "2026-12-18",
    "cost": 4029,
    "qty_bought": 316,
-   "last_price": 13.0648,
-   "unrealized": 99.48,
-   "unrealized_pct": 2.469,
+   "last_price": 13.055,
+   "unrealized": 96.38,
+   "unrealized_pct": 2.392,
    "pct_of_portfolio": 4.08,
    "sessions_held": 1
   },
@@ -3112,10 +3112,10 @@
    "entry_date": "2026-12-18",
    "cost": 3935.16,
    "qty_bought": 36,
-   "last_price": 108.945,
-   "unrealized": -13.14,
-   "unrealized_pct": -0.334,
-   "pct_of_portfolio": 3.88,
+   "last_price": 109.14,
+   "unrealized": -6.12,
+   "unrealized_pct": -0.156,
+   "pct_of_portfolio": 3.89,
    "sessions_held": 1
   },
   {
@@ -3169,9 +3169,9 @@
    "entry_date": "2026-12-18",
    "cost": 4034.32,
    "qty_bought": 211,
-   "last_price": 19.08,
-   "unrealized": -8.44,
-   "unrealized_pct": -0.209,
+   "last_price": 19.055,
+   "unrealized": -13.72,
+   "unrealized_pct": -0.34,
    "pct_of_portfolio": 3.98,
    "sessions_held": 1
   },
@@ -3220,10 +3220,10 @@
    "entry_date": "2026-12-18",
    "cost": 4050.4,
    "qty_bought": 305,
-   "last_price": 13.245,
-   "unrealized": -10.68,
-   "unrealized_pct": -0.264,
-   "pct_of_portfolio": 3.99,
+   "last_price": 13.18,
+   "unrealized": -30.5,
+   "unrealized_pct": -0.753,
+   "pct_of_portfolio": 3.98,
    "sessions_held": 1
   },
   {
@@ -3264,9 +3264,9 @@
    "entry_date": "2026-12-18",
    "cost": 4054.22,
    "qty_bought": 94,
-   "last_price": 43.04,
-   "unrealized": -8.46,
-   "unrealized_pct": -0.209,
+   "last_price": 43.05,
+   "unrealized": -7.52,
+   "unrealized_pct": -0.185,
    "pct_of_portfolio": 4,
    "sessions_held": 1
   },
@@ -3315,25 +3315,14 @@
    "entry_date": "2026-12-18",
    "cost": 3954.6,
    "qty_bought": 195,
-   "last_price": 20.225,
-   "unrealized": -10.72,
-   "unrealized_pct": -0.271,
+   "last_price": 20.215,
+   "unrealized": -12.68,
+   "unrealized_pct": -0.321,
    "pct_of_portfolio": 3.9,
    "sessions_held": 1
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-17T17:34:07.751Z",
-   "symbol": "SSPG",
-   "headline": "SSP Group plc: PDMR Dealing Notification",
-   "source": "pub:investegate.co.uk",
-   "url": "https://www.investegate.co.uk/announcement/rns/ssp-group--sspg/director-pdmr-shareholding/9931411",
-   "published_at": "2026-12-17T17:31:51Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine share incentive plan transaction by management."
-  },
   {
    "t": "2026-12-17T17:34:07.751Z",
    "symbol": "ELIX",
@@ -7741,6 +7730,17 @@
    "action": "enter",
    "trade_id": "tr_mxtd0xbh19dh",
    "reason": "Analyst coverage initiation with an Outperform rating can provide a mild positive sentiment boost, but typically lacks multi-day momentum for this strategy."
+  },
+  {
+   "t": "2026-12-18T19:19:30.294Z",
+   "symbol": "LFWD",
+   "headline": "Lifeward to Host Investor Conference Call on December 21 to Discuss Landmark National Distribution Agreement with Numotion for the ReWalk® Robotic Exoskeleton",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424636/32993/en/lifeward-to-host-investor-conference-call-on-december-21-to-discuss-landmark-national-distribution-agreement-with-numotion-for-the-rewalk-robotic-exoskeleton.html",
+   "score": 0.622,
+   "action": "skip",
+   "bucket": "daily or portfolio limit reached",
+   "reason": "Limit reached (8 new positions a day, 14 open at once)."
   }
  ],
  "seen": {
@@ -9620,7 +9620,8 @@
   "bz:147767063": 1797620766115,
   "bz:147767062": 1797620766115,
   "bz:147767061": 1797620766115,
-  "bz:147767060": 1797620766115
+  "bz:147767060": 1797620766115,
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424636/32993/en/lifeward-to-host-investor-conference-call-on-december-21-to-discuss-landmark-national-distribution-agreement-with-numotion-for-the-rewalk-robotic-exoskeleton.html": 1797621568587
  },
  "recent": {
   "MCO": [
@@ -19050,11 +19051,19 @@
     "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html",
     "t": "2026-12-18T19:01:41Z"
    }
+  ],
+  "LFWD": [
+   {
+    "source": "globenewswire",
+    "headline": "Lifeward to Host Investor Conference Call on December 21 to Discuss Landmark National Distribution Agreement with Numotion for the ReWalk® Robotic Exoskeleton",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424636/32993/en/lifeward-to-host-investor-conference-call-on-december-21-to-discuss-landmark-national-distribution-agreement-with-numotion-for-the-rewalk-robotic-exoskeleton.html",
+    "t": "2026-12-18T19:15:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1324,
-  "news_since": "2026-12-18T19:15:23.780Z"
+  "news_since": "2026-12-18T19:19:30.295Z"
  },
  "days": {
   "2026-12-16": {
@@ -19099,8 +19108,8 @@
    "notes": []
   },
   "2026-12-18": {
-   "news_read": 620,
-   "screened": 455,
+   "news_read": 621,
+   "screened": 456,
    "entered": 8,
    "exited": 4,
    "skipped": {
@@ -19114,7 +19123,8 @@
     "no reliable price": 3,
     "price outside range": 2,
     "already traded today": 1,
-    "already held": 1
+    "already held": 1,
+    "daily or portfolio limit reached": 1
    },
    "notes": []
   }
@@ -19137,11 +19147,11 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 177,
-   "llm_calls": 28,
-   "input_tokens": 49229,
-   "output_tokens": 29804,
-   "llm_usd": 0.148692,
+   "runs": 178,
+   "llm_calls": 29,
+   "input_tokens": 49709,
+   "output_tokens": 29888,
+   "llm_usd": 0.149367,
    "infra_usd": 0
   }
  },
@@ -19205,121 +19215,121 @@
   }
  ],
  "account": {
-  "equity": 101139.8,
+  "equity": 101121.37,
   "cash": 55962.24,
-  "positions_value": 45177.56,
+  "positions_value": 45159.13,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T19:15:24.005Z"
+  "updated_at": "2026-12-18T19:19:30.355Z"
  },
  "positions": [
   {
    "symbol": "AIR",
    "qty": 36,
    "avg_entry": 109.31,
-   "price": 108.945,
-   "value": 3922.02,
-   "pnl": -13.14,
-   "pnl_pct": -0.33,
-   "pct_of_portfolio": 3.88
+   "price": 109.14,
+   "value": 3929.04,
+   "pnl": -6.12,
+   "pnl_pct": -0.16,
+   "pct_of_portfolio": 3.89
   },
   {
    "symbol": "BA",
    "qty": 26,
    "avg_entry": 152.52,
-   "price": 156.2,
-   "value": 4061.2,
-   "pnl": 95.68,
-   "pnl_pct": 2.41,
+   "price": 156.21,
+   "value": 4061.46,
+   "pnl": 95.94,
+   "pnl_pct": 2.42,
    "pct_of_portfolio": 4.02
   },
   {
    "symbol": "DAN",
    "qty": 195,
    "avg_entry": 20.28,
-   "price": 20.225,
-   "value": 3943.875,
-   "pnl": -10.725,
-   "pnl_pct": -0.27,
+   "price": 20.215,
+   "value": 3941.925,
+   "pnl": -12.675,
+   "pnl_pct": -0.32,
    "pct_of_portfolio": 3.9
   },
   {
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 271.125,
-   "value": 3795.75,
-   "pnl": 18.55,
-   "pnl_pct": 0.49,
+   "price": 271.135,
+   "value": 3795.89,
+   "pnl": 18.69,
+   "pnl_pct": 0.5,
    "pct_of_portfolio": 3.75
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 78.05,
-   "value": 4526.9,
-   "pnl": 77.14,
-   "pnl_pct": 1.73,
+   "price": 78.035,
+   "value": 4526.03,
+   "pnl": 76.27,
+   "pnl_pct": 1.71,
    "pct_of_portfolio": 4.48
   },
   {
    "symbol": "GM",
    "qty": 48,
    "avg_entry": 83.76,
-   "price": 85.29,
-   "value": 4093.92,
-   "pnl": 73.44,
-   "pnl_pct": 1.83,
+   "price": 85.35,
+   "value": 4096.8,
+   "pnl": 76.32,
+   "pnl_pct": 1.9,
    "pct_of_portfolio": 4.05
   },
   {
    "symbol": "HIMS",
    "qty": 305,
    "avg_entry": 13.28,
-   "price": 13.245,
-   "value": 4039.725,
-   "pnl": -10.675,
-   "pnl_pct": -0.26,
-   "pct_of_portfolio": 3.99
+   "price": 13.18,
+   "value": 4019.9,
+   "pnl": -30.5,
+   "pnl_pct": -0.75,
+   "pct_of_portfolio": 3.98
   },
   {
    "symbol": "LTC",
    "qty": 94,
    "avg_entry": 43.13,
-   "price": 43.04,
-   "value": 4045.76,
-   "pnl": -8.46,
-   "pnl_pct": -0.21,
+   "price": 43.05,
+   "value": 4046.7,
+   "pnl": -7.52,
+   "pnl_pct": -0.18,
    "pct_of_portfolio": 4
   },
   {
    "symbol": "PFS",
    "qty": 211,
    "avg_entry": 19.12,
-   "price": 19.08,
-   "value": 4025.88,
-   "pnl": -8.44,
-   "pnl_pct": -0.21,
+   "price": 19.055,
+   "value": 4020.605,
+   "pnl": -13.715,
+   "pnl_pct": -0.34,
    "pct_of_portfolio": 3.98
   },
   {
    "symbol": "SOFI",
    "qty": 316,
    "avg_entry": 12.75,
-   "price": 13.0648,
-   "value": 4128.4768,
-   "pnl": 99.4768,
-   "pnl_pct": 2.47,
+   "price": 13.055,
+   "value": 4125.38,
+   "pnl": 96.38,
+   "pnl_pct": 2.39,
    "pct_of_portfolio": 4.08
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 34.03,
-   "value": 4594.05,
-   "pnl": 47.25,
-   "pnl_pct": 1.04,
+   "price": 34.04,
+   "value": 4595.4,
+   "pnl": 48.6,
+   "pnl_pct": 1.07,
    "pct_of_portfolio": 4.54
   }
  ],
@@ -19327,7 +19337,7 @@
   "is_open": true,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T19:15:24.005Z"
+  "checked_at": "2026-12-18T19:19:30.355Z"
  },
  "calendar": [
   "2026-12-02",
@@ -19377,33 +19387,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T19:15:21.213Z"
+   "checked_at": "2026-12-18T19:19:28.398Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T19:15:21.239Z"
+   "checked_at": "2026-12-18T19:19:28.478Z"
   },
   "globenewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-18T19:15:21.294Z"
+   "count": 1,
+   "checked_at": "2026-12-18T19:19:28.396Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T19:15:21.296Z"
+   "checked_at": "2026-12-18T19:19:28.397Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T19:15:23.686Z"
+   "checked_at": "2026-12-18T19:19:28.587Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 644,
-  "last_tick": "2026-12-18T19:15:19.684Z",
+  "ticks": 645,
+  "last_tick": "2026-12-18T19:19:26.141Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -19412,7 +19422,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T19:15:24.009Z",
+ "updated_at": "2026-12-18T19:19:30.359Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
