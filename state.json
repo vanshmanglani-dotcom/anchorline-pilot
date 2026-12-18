@@ -2268,10 +2268,10 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 34.32,
-   "unrealized": 86.4,
-   "unrealized_pct": 1.9,
-   "pct_of_portfolio": 4.58,
+   "last_price": 34.22,
+   "unrealized": 72.9,
+   "unrealized_pct": 1.603,
+   "pct_of_portfolio": 4.57,
    "sessions_held": 2
   },
   {
@@ -2319,9 +2319,9 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 78.61,
-   "unrealized": 109.62,
-   "unrealized_pct": 2.464,
+   "last_price": 78.66,
+   "unrealized": 112.52,
+   "unrealized_pct": 2.529,
    "pct_of_portfolio": 4.51,
    "sessions_held": 2
   },
@@ -2424,10 +2424,10 @@
    "entry_date": "2026-12-17",
    "cost": 4303.29,
    "qty_bought": 152,
-   "last_price": 29.305,
-   "unrealized": 151.07,
-   "unrealized_pct": 3.511,
-   "pct_of_portfolio": 4.4,
+   "last_price": 29.235,
+   "unrealized": 140.43,
+   "unrealized_pct": 3.263,
+   "pct_of_portfolio": 4.39,
    "sessions_held": 2
   },
   {
@@ -2536,9 +2536,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 155.21,
-   "unrealized": 69.94,
-   "unrealized_pct": 1.764,
+   "last_price": 155.27,
+   "unrealized": 71.5,
+   "unrealized_pct": 1.803,
    "pct_of_portfolio": 3.99,
    "sessions_held": 2
   },
@@ -2648,10 +2648,10 @@
    "entry_date": "2026-12-18",
    "cost": 4020.48,
    "qty_bought": 48,
-   "last_price": 85.27,
-   "unrealized": 72.48,
-   "unrealized_pct": 1.803,
-   "pct_of_portfolio": 4.04,
+   "last_price": 85.38,
+   "unrealized": 77.76,
+   "unrealized_pct": 1.934,
+   "pct_of_portfolio": 4.05,
    "sessions_held": 1
   },
   {
@@ -2759,36 +2759,14 @@
    "entry_date": "2026-12-18",
    "cost": 4029,
    "qty_bought": 316,
-   "last_price": 12.9111,
-   "unrealized": 50.91,
-   "unrealized_pct": 1.264,
+   "last_price": 12.91,
+   "unrealized": 50.56,
+   "unrealized_pct": 1.255,
    "pct_of_portfolio": 4.03,
    "sessions_held": 1
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-16T19:36:38.170Z",
-   "symbol": "BDN",
-   "headline": "Brandywine Realty Trust Announces Quarterly Common Dividend, and Confirms Fourth Quarter 2026 Earnings Release and Conference Call",
-   "source": "globenewswire",
-   "url": "https://www.globenewswire.com/news-release/2026/12/16/3423066/0/en/brandywine-realty-trust-announces-quarterly-common-dividend-and-confirms-fourth-quarter-2026-earnings-release-and-conference-call.html",
-   "published_at": "2026-12-16T19:31:00.000Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine quarterly dividend declaration and earnings call scheduling are standard corporate events that do not typically drive short-term price momentum."
-  },
-  {
-   "t": "2026-12-16T19:49:29.729Z",
-   "symbol": "RUBI",
-   "headline": "Rubico Inc. Announces Fiscal Year and Fourth Quarter 2026 Adjusted EBITDA Estimates of Approximately $10.0 to $10.4 Million and $3.7 to $4.1 Million",
-   "source": "globenewswire",
-   "url": "https://www.globenewswire.com/news-release/2026/12/16/3423069/0/en/rubico-inc-announces-fiscal-year-and-fourth-quarter-2026-adjusted-ebitda-estimates-of-approximately-10-0-to-10-4-million-and-3-7-to-4-1-million.html",
-   "score": 0.68,
-   "action": "skip",
-   "bucket": "daily or portfolio limit reached",
-   "reason": "Limit reached (8 new positions a day, 14 open at once)."
-  },
   {
    "t": "2026-12-16T20:05:58.935Z",
    "symbol": "UBER",
@@ -7191,6 +7169,28 @@
    "action": "skip",
    "bucket": "too thinly traded",
    "reason": "Too little trading volume to get in and out at a fair price."
+  },
+  {
+   "t": "2026-12-18T15:55:41.006Z",
+   "symbol": "ELVR",
+   "headline": "Elevra Lithium Provides Moblan Scoping Study Update",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424547/0/en/elevra-lithium-provides-moblan-scoping-study-update.html",
+   "published_at": "2026-12-18T15:53:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A preliminary scoping study update for an early-stage lithium project rarely causes a material short-term price move without concrete financial or production surprises."
+  },
+  {
+   "t": "2026-12-18T15:55:41.006Z",
+   "symbol": "TOL",
+   "headline": "Toll Brothers Announces Model Homes for Sale at Seven Shores Community in Naples, Florida",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424546/1924/en/toll-brothers-announces-model-homes-for-sale-at-seven-shores-community-in-naples-florida.html",
+   "published_at": "2026-12-18T15:53:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Announcements of model homes for sale are routine operational marketing press releases with no material impact on earnings or stock price."
   }
  ],
  "seen": {
@@ -8729,7 +8729,10 @@
   "prnewswire:https://www.prnewswire.com/news-releases/magh-upcoming-deadline-faruqi--faruqi-llp-reminds-magnitude-international-limited-nasdaq-magh-investors-of-securities-class-action-lawsuit-deadline-on-february-2-2027-302970532.html": 1797608340706,
   "prnewswire:https://www.prnewswire.com/news-releases/mdln-upcoming-deadline-faruqi--faruqi-llp-reminds-medline-nasdaq-mdln-investors-of-securities-class-action-lawsuit-deadline-on-january-25-2027-302970560.html": 1797608849423,
   "prnewswire:https://www.prnewswire.com/news-releases/mdln-upcoming-deadline-faruqi--faruqi-llp-reminds-medline-nasdaq-mdln-investors-of-securities-class-action-lawsuit-deadline-on-january-25-2027-302970531.html": 1797608849423,
-  "prnewswire:https://www.prnewswire.com/news-releases/mntn-upcoming-deadline-faruqi--faruqi-llp-reminds-mntn-nyse-mntn-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027-302970533.html": 1797609093139
+  "prnewswire:https://www.prnewswire.com/news-releases/mntn-upcoming-deadline-faruqi--faruqi-llp-reminds-mntn-nyse-mntn-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027-302970533.html": 1797609093139,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-130746": 1797609338691,
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424547/0/en/elevra-lithium-provides-moblan-scoping-study-update.html": 1797609338691,
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424546/1924/en/toll-brothers-announces-model-homes-for-sale-at-seven-shores-community-in-naples-florida.html": 1797609338691
  },
  "recent": {
   "CFFI": [
@@ -9244,14 +9247,6 @@
     "headline": "SpaceX Rebuts AT&T Allegations in FCC Spectrum License Dispute",
     "url": "https://www.finanzen.ch/nachrichten/aktien/spacex-aktie-musk-wehrt-sich-gegen-at&t-im-streit-um-milliarden-frequenzen-1036841553",
     "t": "2026-12-16T16:01:32Z"
-   }
-  ],
-  "NXL": [
-   {
-    "source": "globenewswire",
-    "headline": "Nexalin Announces Pricing of $3.5 Million Follow-On Offering",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422881/0/en/nexalin-announces-pricing-of-3-5-million-follow-on-offering.html",
-    "t": "2026-12-16T15:55:00.000Z"
    }
   ],
   "ALV": [
@@ -11888,6 +11883,12 @@
     "headline": "Toll Brothers Announces Availability of Quick Move-In Homes at The Crossing at Coal Mountain",
     "url": "https://www.globenewswire.com/news-release/2026/12/17/3423613/1924/en/toll-brothers-at-the-crossing-at-coal-mountain-offers-quick-move-in-homes-in-cumming-georgia.html",
     "t": "2026-12-17T19:02:38Z"
+   },
+   {
+    "source": "globenewswire",
+    "headline": "Toll Brothers Announces Model Homes for Sale at Seven Shores Community in Naples, Florida",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424546/1924/en/toll-brothers-announces-model-homes-for-sale-at-seven-shores-community-in-naples-florida.html",
+    "t": "2026-12-18T15:53:00.000Z"
    }
   ],
   "AXTA": [
@@ -18207,11 +18208,27 @@
     "url": "https://www.prnewswire.com/news-releases/magh-upcoming-deadline-faruqi--faruqi-llp-reminds-magnitude-international-limited-nasdaq-magh-investors-of-securities-class-action-lawsuit-deadline-on-february-2-2027-302970532.html",
     "t": "2026-12-18T15:37:00.000Z"
    }
+  ],
+  "SBFG": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by SB FINANCIAL GROUP, INC.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/767405/000121390026130746/0001213900-26-130746-index.htm",
+    "t": "2026-12-18T15:53:30.000Z"
+   }
+  ],
+  "ELVR": [
+   {
+    "source": "globenewswire",
+    "headline": "Elevra Lithium Provides Moblan Scoping Study Update",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424547/0/en/elevra-lithium-provides-moblan-scoping-study-update.html",
+    "t": "2026-12-18T15:53:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1323,
-  "news_since": "2026-12-18T15:51:35.449Z"
+  "news_since": "2026-12-18T15:55:41.091Z"
  },
  "days": {
   "2026-12-16": {
@@ -18256,13 +18273,13 @@
    "notes": []
   },
   "2026-12-18": {
-   "news_read": 279,
-   "screened": 163,
+   "news_read": 282,
+   "screened": 165,
    "entered": 3,
    "exited": 3,
    "skipped": {
     "negative news (long-only pilot)": 5,
-    "no clear catalyst": 71,
+    "no clear catalyst": 73,
     "news link may not open for readers": 77,
     "not a company event": 10,
     "spread too wide": 5,
@@ -18290,11 +18307,11 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 122,
-   "llm_calls": 9,
-   "input_tokens": 15684,
-   "output_tokens": 8515,
-   "llm_usd": 0.043696,
+   "runs": 123,
+   "llm_calls": 10,
+   "input_tokens": 16285,
+   "output_tokens": 8663,
+   "llm_usd": 0.044702,
    "infra_usd": 0
   }
  },
@@ -18358,21 +18375,21 @@
   }
  ],
  "account": {
-  "equity": 101187.07,
+  "equity": 101172.32,
   "cash": 71513.02,
-  "positions_value": 29674.05,
+  "positions_value": 29659.3,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T15:51:35.529Z"
+  "updated_at": "2026-12-18T15:55:41.162Z"
  },
  "positions": [
   {
    "symbol": "BA",
    "qty": 26,
    "avg_entry": 152.52,
-   "price": 155.21,
-   "value": 4035.46,
-   "pnl": 69.94,
-   "pnl_pct": 1.76,
+   "price": 155.27,
+   "value": 4037.02,
+   "pnl": 71.5,
+   "pnl_pct": 1.8,
    "pct_of_portfolio": 3.99
   },
   {
@@ -18389,39 +18406,39 @@
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 78.61,
-   "value": 4559.38,
-   "pnl": 109.62,
-   "pnl_pct": 2.46,
+   "price": 78.66,
+   "value": 4562.28,
+   "pnl": 112.52,
+   "pnl_pct": 2.53,
    "pct_of_portfolio": 4.51
   },
   {
    "symbol": "GM",
    "qty": 48,
    "avg_entry": 83.76,
-   "price": 85.27,
-   "value": 4092.96,
-   "pnl": 72.48,
-   "pnl_pct": 1.8,
-   "pct_of_portfolio": 4.04
+   "price": 85.38,
+   "value": 4098.24,
+   "pnl": 77.76,
+   "pnl_pct": 1.93,
+   "pct_of_portfolio": 4.05
   },
   {
    "symbol": "HAL",
    "qty": 152,
    "avg_entry": 28.311053,
-   "price": 29.305,
-   "value": 4454.36,
-   "pnl": 151.079944,
-   "pnl_pct": 3.51,
-   "pct_of_portfolio": 4.4
+   "price": 29.235,
+   "value": 4443.72,
+   "pnl": 140.439944,
+   "pnl_pct": 3.26,
+   "pct_of_portfolio": 4.39
   },
   {
    "symbol": "SOFI",
    "qty": 316,
    "avg_entry": 12.75,
-   "price": 12.9111,
-   "value": 4079.9076,
-   "pnl": 50.9076,
+   "price": 12.91,
+   "value": 4079.56,
+   "pnl": 50.56,
    "pnl_pct": 1.26,
    "pct_of_portfolio": 4.03
   },
@@ -18429,18 +18446,18 @@
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 34.32,
-   "value": 4633.2,
-   "pnl": 86.4,
-   "pnl_pct": 1.9,
-   "pct_of_portfolio": 4.58
+   "price": 34.22,
+   "value": 4619.7,
+   "pnl": 72.9,
+   "pnl_pct": 1.6,
+   "pct_of_portfolio": 4.57
   }
  ],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T15:51:35.529Z"
+  "checked_at": "2026-12-18T15:55:41.162Z"
  },
  "calendar": [
   "2026-12-02",
@@ -18489,34 +18506,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-18T15:51:32.691Z"
+   "count": 0,
+   "checked_at": "2026-12-18T15:55:38.486Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T15:51:32.724Z"
+   "checked_at": "2026-12-18T15:55:38.533Z"
   },
   "globenewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-18T15:51:32.707Z"
+   "count": 2,
+   "checked_at": "2026-12-18T15:55:38.524Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T15:51:33.138Z"
+   "checked_at": "2026-12-18T15:55:38.663Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-18T15:51:32.998Z"
+   "count": 1,
+   "checked_at": "2026-12-18T15:55:38.691Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 589,
-  "last_tick": "2026-12-18T15:51:31.207Z",
+  "ticks": 590,
+  "last_tick": "2026-12-18T15:55:37.216Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -18525,7 +18542,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T15:51:35.532Z",
+ "updated_at": "2026-12-18T15:55:41.165Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
