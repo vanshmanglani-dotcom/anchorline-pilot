@@ -2426,10 +2426,10 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 798.78,
-   "unrealized": -150.8,
-   "unrealized_pct": -3.638,
-   "pct_of_portfolio": 3.97,
+   "last_price": 801.16,
+   "unrealized": -138.9,
+   "unrealized_pct": -3.351,
+   "pct_of_portfolio": 3.98,
    "sessions_held": 1
   }
  ],
@@ -10289,24 +10289,10 @@
   ],
   "AXIN": [
    {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Axiom Intelligence Acquisition Corp 1: 1.01 Entry into a Material Definitive Agreement; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/2057030/000121390026129877/0001213900-26-129877-index.htm",
-    "t": "2026-12-16T02:45:52.000Z"
-   },
-   {
     "source": "pub:streetinsider.com",
     "headline": "Axiom and the OpenSSL Foundation Announce the First Formal Proof of Functional Correctness for OpenSSL's TLS 1.3 Client",
     "url": "https://www.streetinsider.com/Press+Releases?before_id=27486201",
     "t": "2026-12-17T17:32:28Z"
-   }
-  ],
-  "SVAQ": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Silicon Valley Acquisition Corp.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026129876/0001213900-26-129876-index.htm",
-    "t": "2026-12-16T02:45:10.000Z"
    }
   ],
   "NWSA": [
@@ -16901,7 +16887,7 @@
   ]
  },
  "cursors": {
-  "mail_last_uid": 1314,
+  "mail_last_uid": 1315,
   "news_since": "2026-12-17T20:58:56.296Z"
  },
  "days": {
@@ -16957,7 +16943,7 @@
    "infra_usd": 0
   },
   "2026-12-17": {
-   "runs": 266,
+   "runs": 267,
    "llm_calls": 35,
    "input_tokens": 54950,
    "output_tokens": 33137,
@@ -16991,11 +16977,11 @@
   }
  ],
  "account": {
-  "equity": 100536.51,
+  "equity": 100548.41,
   "cash": 69838.17,
-  "positions_value": 30698.34,
+  "positions_value": 30710.24,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-18T02:39:35.859Z"
+  "updated_at": "2026-12-18T02:46:39.260Z"
  },
  "positions": [
   {
@@ -17052,11 +17038,11 @@
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 798.78,
-   "value": 3993.9,
-   "pnl": -150.8,
-   "pnl_pct": -3.64,
-   "pct_of_portfolio": 3.97
+   "price": 801.16,
+   "value": 4005.8,
+   "pnl": -138.9,
+   "pnl_pct": -3.35,
+   "pct_of_portfolio": 3.98
   },
   {
    "symbol": "TDS",
@@ -17073,7 +17059,7 @@
   "is_open": false,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T02:39:35.859Z"
+  "checked_at": "2026-12-18T02:46:39.260Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17148,8 +17134,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 443,
-  "last_tick": "2026-12-18T02:39:34.395Z",
+  "ticks": 444,
+  "last_tick": "2026-12-18T02:46:37.706Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17158,7 +17144,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T02:39:35.862Z",
+ "updated_at": "2026-12-18T02:46:39.263Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
@@ -17278,6 +17264,6 @@
   }
  ],
  "email_counts": {
-  "ignored": 28
+  "ignored": 29
  }
 }
