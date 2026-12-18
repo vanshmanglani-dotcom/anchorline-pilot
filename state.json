@@ -3055,9 +3055,9 @@
    "entry_date": "2026-12-18",
    "cost": 4029,
    "qty_bought": 316,
-   "last_price": 13.2167,
-   "unrealized": 147.48,
-   "unrealized_pct": 3.66,
+   "last_price": 13.2198,
+   "unrealized": 148.46,
+   "unrealized_pct": 3.685,
    "pct_of_portfolio": 4.11,
    "sessions_held": 1
   },
@@ -3220,10 +3220,10 @@
    "entry_date": "2026-12-18",
    "cost": 4050.4,
    "qty_bought": 305,
-   "last_price": 13.48,
-   "unrealized": 61,
-   "unrealized_pct": 1.506,
-   "pct_of_portfolio": 4.05,
+   "last_price": 13.53,
+   "unrealized": 76.25,
+   "unrealized_pct": 1.883,
+   "pct_of_portfolio": 4.06,
    "sessions_held": 1
   },
   {
@@ -13296,14 +13296,6 @@
     "t": "2026-12-17T00:02:30.000Z"
    }
   ],
-  "DJT": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Trump Media & Technology Group Corp.: 2.01 Completion of Acquisition or Disposition of Assets; 3.03 Material Modifications to Rights of Security Holders; 5.01 Changes in Control of Registrant",
-    "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926040069/0001437749-26-040069-index.htm",
-    "t": "2026-12-16T23:49:04.000Z"
-   }
-  ],
   "AZO": [
    {
     "source": "pub:briefs.co",
@@ -18936,7 +18928,7 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 198,
+   "runs": 199,
    "llm_calls": 30,
    "input_tokens": 51195,
    "output_tokens": 30816,
@@ -19004,11 +18996,11 @@
   }
  ],
  "account": {
-  "equity": 101509.68,
+  "equity": 101525.91,
   "cash": 55962.24,
-  "positions_value": 45547.44,
+  "positions_value": 45563.67,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T23:46:29.009Z"
+  "updated_at": "2026-12-18T23:53:31.520Z"
  },
  "positions": [
   {
@@ -19075,11 +19067,11 @@
    "symbol": "HIMS",
    "qty": 305,
    "avg_entry": 13.28,
-   "price": 13.48,
-   "value": 4111.4,
-   "pnl": 61,
-   "pnl_pct": 1.51,
-   "pct_of_portfolio": 4.05
+   "price": 13.53,
+   "value": 4126.65,
+   "pnl": 76.25,
+   "pnl_pct": 1.88,
+   "pct_of_portfolio": 4.06
   },
   {
    "symbol": "LTC",
@@ -19105,10 +19097,10 @@
    "symbol": "SOFI",
    "qty": 316,
    "avg_entry": 12.75,
-   "price": 13.2167,
-   "value": 4176.4772,
-   "pnl": 147.4772,
-   "pnl_pct": 3.66,
+   "price": 13.2198,
+   "value": 4177.4568,
+   "pnl": 148.4568,
+   "pnl_pct": 3.69,
    "pct_of_portfolio": 4.11
   },
   {
@@ -19126,7 +19118,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-18T23:46:29.009Z"
+  "checked_at": "2026-12-18T23:53:31.520Z"
  },
  "calendar": [
   "2026-12-02",
@@ -19201,8 +19193,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 665,
-  "last_tick": "2026-12-18T23:46:27.964Z",
+  "ticks": 666,
+  "last_tick": "2026-12-18T23:53:30.525Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -19211,7 +19203,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T23:46:29.011Z",
+ "updated_at": "2026-12-18T23:53:31.523Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
