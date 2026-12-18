@@ -2378,7 +2378,7 @@
    "last_price": 152.88,
    "unrealized": 12.24,
    "unrealized_pct": 0.236,
-   "pct_of_portfolio": 5.16,
+   "pct_of_portfolio": 5.17,
    "sessions_held": 2
   },
   {
@@ -2426,9 +2426,9 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 812.12,
-   "unrealized": -84.1,
-   "unrealized_pct": -2.029,
+   "last_price": 811.49,
+   "unrealized": -87.25,
+   "unrealized_pct": -2.105,
    "pct_of_portfolio": 4.03,
    "sessions_held": 2
   }
@@ -16951,7 +16951,7 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 51,
+   "runs": 52,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -16985,11 +16985,11 @@
   }
  ],
  "account": {
-  "equity": 100639.15,
+  "equity": 100636,
   "cash": 69837.39,
-  "positions_value": 30801.76,
+  "positions_value": 30798.61,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T09:48:34.921Z"
+  "updated_at": "2026-12-18T09:55:38.145Z"
  },
  "positions": [
   {
@@ -17010,7 +17010,7 @@
    "value": 5197.92,
    "pnl": 12.24,
    "pnl_pct": 0.24,
-   "pct_of_portfolio": 5.16
+   "pct_of_portfolio": 5.17
   },
   {
    "symbol": "DGX",
@@ -17046,10 +17046,10 @@
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 812.12,
-   "value": 4060.6,
-   "pnl": -84.1,
-   "pnl_pct": -2.03,
+   "price": 811.49,
+   "value": 4057.45,
+   "pnl": -87.25,
+   "pnl_pct": -2.1,
    "pct_of_portfolio": 4.03
   },
   {
@@ -17067,7 +17067,7 @@
   "is_open": false,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T09:48:34.921Z"
+  "checked_at": "2026-12-18T09:55:38.145Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17142,8 +17142,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 518,
-  "last_tick": "2026-12-18T09:48:32.958Z",
+  "ticks": 519,
+  "last_tick": "2026-12-18T09:55:36.664Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17152,7 +17152,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T09:48:34.924Z",
+ "updated_at": "2026-12-18T09:55:38.148Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
