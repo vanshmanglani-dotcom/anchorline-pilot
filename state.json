@@ -2240,10 +2240,10 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 34.17,
-   "unrealized": 66.15,
-   "unrealized_pct": 1.455,
-   "pct_of_portfolio": 4.57,
+   "last_price": 34.08,
+   "unrealized": 54,
+   "unrealized_pct": 1.188,
+   "pct_of_portfolio": 4.56,
    "sessions_held": 2
   },
   {
@@ -2291,9 +2291,9 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 78.13,
-   "unrealized": 81.78,
-   "unrealized_pct": 1.838,
+   "last_price": 78.115,
+   "unrealized": 80.91,
+   "unrealized_pct": 1.818,
    "pct_of_portfolio": 4.49,
    "sessions_held": 2
   },
@@ -2396,10 +2396,10 @@
    "entry_date": "2026-12-17",
    "cost": 4303.29,
    "qty_bought": 152,
-   "last_price": 29.015,
-   "unrealized": 106.99,
-   "unrealized_pct": 2.486,
-   "pct_of_portfolio": 4.37,
+   "last_price": 29.13,
+   "unrealized": 124.47,
+   "unrealized_pct": 2.893,
+   "pct_of_portfolio": 4.39,
    "sessions_held": 2
   },
   {
@@ -2447,10 +2447,10 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 272.1775,
-   "unrealized": 33.28,
-   "unrealized_pct": 0.881,
-   "pct_of_portfolio": 3.78,
+   "last_price": 271.33,
+   "unrealized": 21.42,
+   "unrealized_pct": 0.567,
+   "pct_of_portfolio": 3.77,
    "sessions_held": 2
   },
   {
@@ -2508,9 +2508,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 153.56,
-   "unrealized": 27.04,
-   "unrealized_pct": 0.682,
+   "last_price": 153.76,
+   "unrealized": 32.24,
+   "unrealized_pct": 0.813,
    "pct_of_portfolio": 3.96,
    "sessions_held": 2
   },
@@ -2620,10 +2620,10 @@
    "entry_date": "2026-12-18",
    "cost": 4020.48,
    "qty_bought": 48,
-   "last_price": 85.38,
-   "unrealized": 77.76,
-   "unrealized_pct": 1.934,
-   "pct_of_portfolio": 4.06,
+   "last_price": 84.85,
+   "unrealized": 52.32,
+   "unrealized_pct": 1.301,
+   "pct_of_portfolio": 4.04,
    "sessions_held": 1
   },
   {
@@ -2677,25 +2677,14 @@
    "entry_date": "2026-12-18",
    "cost": 4018.09,
    "qty_bought": 132,
-   "last_price": 30.66,
-   "unrealized": 29.03,
-   "unrealized_pct": 0.722,
-   "pct_of_portfolio": 4.01,
+   "last_price": 30.9,
+   "unrealized": 60.71,
+   "unrealized_pct": 1.511,
+   "pct_of_portfolio": 4.04,
    "sessions_held": 1
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-16T19:07:43.684Z",
-   "symbol": "INTC",
-   "headline": "Intel Selects Bechtel to Complete Fab 62 Facility in Arizona",
-   "source": "prnewswire",
-   "url": "https://www.prnewswire.com/news-releases/bechtel-to-complete-intels-arizona-chipmaking-facility-302969397.html",
-   "published_at": "2026-12-16T19:01:59Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Contractor appointment to finish existing fab construction is a routine project management development."
-  },
   {
    "t": "2026-12-16T19:07:43.852Z",
    "symbol": "TTC",
@@ -7108,6 +7097,17 @@
    "action": "skip",
    "bucket": "spread too wide",
    "reason": "Bid-ask spread of 17.3% is too wide."
+  },
+  {
+   "t": "2026-12-18T15:05:36.110Z",
+   "symbol": "ALKT",
+   "headline": "Educational Systems Federal Credit Union Goes Live on Alkami's Digital Sales & Service Platform",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/educational-systems-federal-credit-union-goes-live-on-alkamis-digital-sales--service-platform-302971195.html",
+   "published_at": "2026-12-18T15:00:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A standard announcement of a single credit union client going live is routine business for Alkami and unlikely to move the stock."
   }
  ],
  "seen": {
@@ -8622,7 +8622,9 @@
   "sec:urn:tag:sec.gov,2008:accession-number=0001140361-26-048726": 1797605313672,
   "prnewswire:https://www.prnewswire.com/news-releases/frvo-upcoming-deadline-faruqi--faruqi-llp-reminds-fervo-energy-nasdaq-frvo-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027-302970502.html": 1797605313672,
   "prnewswire:https://www.prnewswire.com/news-releases/fmc-upcoming-deadline-faruqi--faruqi-llp-reminds-fmc-nyse-fmc-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027-302970506.html": 1797606074064,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502222": 1797606074065
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502222": 1797606074065,
+  "bz:147518781": 1797606334037,
+  "prnewswire:https://www.prnewswire.com/news-releases/educational-systems-federal-credit-union-goes-live-on-alkamis-digital-sales--service-platform-302971195.html": 1797606334037
  },
  "recent": {
   "CFFI": [
@@ -11995,6 +11997,12 @@
     "headline": "8-K filed by Accenture plc: 2.02 Results of Operations and Financial Condition; 9.01 Financial Statements and Exhibits",
     "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/0001467373-26-000056-index.htm",
     "t": "2026-12-17T11:41:25.000Z"
+   },
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Morgan Stanley Adjusts Accenture Price Target to $233",
+    "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-accenture-to-233-from-236-maintains-equalweight-rating-ce7850d2d880f72d",
+    "t": "2026-12-18T15:01:57Z"
    }
   ],
   "CVX": [
@@ -18044,11 +18052,19 @@
     "url": "https://www.prnewswire.com/news-releases/fmc-upcoming-deadline-faruqi--faruqi-llp-reminds-fmc-nyse-fmc-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027-302970506.html",
     "t": "2026-12-18T14:57:00.000Z"
    }
+  ],
+  "ALKT": [
+   {
+    "source": "prnewswire",
+    "headline": "Educational Systems Federal Credit Union Goes Live on Alkami's Digital Sales & Service Platform",
+    "url": "https://www.prnewswire.com/news-releases/educational-systems-federal-credit-union-goes-live-on-alkamis-digital-sales--service-platform-302971195.html",
+    "t": "2026-12-18T15:00:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1323,
-  "news_since": "2026-12-18T15:01:14.223Z"
+  "news_since": "2026-12-18T15:05:36.211Z"
  },
  "days": {
   "2026-12-16": {
@@ -18093,14 +18109,14 @@
    "notes": []
   },
   "2026-12-18": {
-   "news_read": 255,
-   "screened": 152,
+   "news_read": 257,
+   "screened": 154,
    "entered": 2,
    "exited": 2,
    "skipped": {
     "negative news (long-only pilot)": 5,
-    "no clear catalyst": 65,
-    "news link may not open for readers": 75,
+    "no clear catalyst": 66,
+    "news link may not open for readers": 76,
     "not a company event": 3,
     "spread too wide": 5
    },
@@ -18125,11 +18141,11 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 108,
-   "llm_calls": 5,
-   "input_tokens": 13118,
-   "output_tokens": 7736,
-   "llm_usd": 0.038849,
+   "runs": 109,
+   "llm_calls": 6,
+   "input_tokens": 13663,
+   "output_tokens": 7883,
+   "llm_usd": 0.039809,
    "infra_usd": 0
   }
  },
@@ -18193,89 +18209,89 @@
   }
  ],
  "account": {
-  "equity": 100866.08,
+  "equity": 100870.11,
   "cash": 71362.9,
-  "positions_value": 29503.18,
+  "positions_value": 29507.21,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T15:01:14.415Z"
+  "updated_at": "2026-12-18T15:05:36.544Z"
  },
  "positions": [
   {
    "symbol": "BA",
    "qty": 26,
    "avg_entry": 152.52,
-   "price": 153.56,
-   "value": 3992.56,
-   "pnl": 27.04,
-   "pnl_pct": 0.68,
+   "price": 153.76,
+   "value": 3997.76,
+   "pnl": 32.24,
+   "pnl_pct": 0.81,
    "pct_of_portfolio": 3.96
   },
   {
    "symbol": "CCL",
    "qty": 132,
    "avg_entry": 30.440076,
-   "price": 30.66,
-   "value": 4047.12,
-   "pnl": 29.029968,
-   "pnl_pct": 0.72,
-   "pct_of_portfolio": 4.01
+   "price": 30.9,
+   "value": 4078.8,
+   "pnl": 60.709968,
+   "pnl_pct": 1.51,
+   "pct_of_portfolio": 4.04
   },
   {
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 272.1775,
-   "value": 3810.485,
-   "pnl": 33.285,
-   "pnl_pct": 0.88,
-   "pct_of_portfolio": 3.78
+   "price": 271.33,
+   "value": 3798.62,
+   "pnl": 21.42,
+   "pnl_pct": 0.57,
+   "pct_of_portfolio": 3.77
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 78.13,
-   "value": 4531.54,
-   "pnl": 81.78,
-   "pnl_pct": 1.84,
+   "price": 78.115,
+   "value": 4530.67,
+   "pnl": 80.91,
+   "pnl_pct": 1.82,
    "pct_of_portfolio": 4.49
   },
   {
    "symbol": "GM",
    "qty": 48,
    "avg_entry": 83.76,
-   "price": 85.38,
-   "value": 4098.24,
-   "pnl": 77.76,
-   "pnl_pct": 1.93,
-   "pct_of_portfolio": 4.06
+   "price": 84.85,
+   "value": 4072.8,
+   "pnl": 52.32,
+   "pnl_pct": 1.3,
+   "pct_of_portfolio": 4.04
   },
   {
    "symbol": "HAL",
    "qty": 152,
    "avg_entry": 28.311053,
-   "price": 29.015,
-   "value": 4410.28,
-   "pnl": 106.999944,
-   "pnl_pct": 2.49,
-   "pct_of_portfolio": 4.37
+   "price": 29.13,
+   "value": 4427.76,
+   "pnl": 124.479944,
+   "pnl_pct": 2.89,
+   "pct_of_portfolio": 4.39
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 34.17,
-   "value": 4612.95,
-   "pnl": 66.15,
-   "pnl_pct": 1.46,
-   "pct_of_portfolio": 4.57
+   "price": 34.08,
+   "value": 4600.8,
+   "pnl": 54,
+   "pnl_pct": 1.19,
+   "pct_of_portfolio": 4.56
   }
  ],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T15:01:14.415Z"
+  "checked_at": "2026-12-18T15:05:36.544Z"
  },
  "calendar": [
   "2026-12-02",
@@ -18325,33 +18341,33 @@
   "prnewswire": {
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-18T15:01:13.492Z"
+   "checked_at": "2026-12-18T15:05:23.473Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T15:01:13.559Z"
+   "checked_at": "2026-12-18T15:05:23.511Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T15:01:13.571Z"
+   "checked_at": "2026-12-18T15:05:23.579Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-18T15:01:13.557Z"
+   "count": 1,
+   "checked_at": "2026-12-18T15:05:23.486Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-18T15:01:14.064Z"
+   "count": 0,
+   "checked_at": "2026-12-18T15:05:34.037Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 575,
-  "last_tick": "2026-12-18T15:01:11.581Z",
+  "ticks": 576,
+  "last_tick": "2026-12-18T15:05:22.170Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -18360,7 +18376,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T15:01:14.418Z",
+ "updated_at": "2026-12-18T15:05:36.548Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
