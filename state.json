@@ -2338,10 +2338,10 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 34.06,
-   "unrealized": 51.3,
-   "unrealized_pct": 1.128,
-   "pct_of_portfolio": 4.54,
+   "last_price": 34.1,
+   "unrealized": 56.7,
+   "unrealized_pct": 1.247,
+   "pct_of_portfolio": 4.55,
    "sessions_held": 2
   },
   {
@@ -2389,9 +2389,9 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 78.9,
-   "unrealized": 126.44,
-   "unrealized_pct": 2.842,
+   "last_price": 78.89,
+   "unrealized": 125.86,
+   "unrealized_pct": 2.828,
    "pct_of_portfolio": 4.52,
    "sessions_held": 2
   },
@@ -2555,9 +2555,9 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 273.7,
-   "unrealized": 54.6,
-   "unrealized_pct": 1.446,
+   "last_price": 274.06,
+   "unrealized": 59.64,
+   "unrealized_pct": 1.579,
    "pct_of_portfolio": 3.79,
    "sessions_held": 2
   },
@@ -2616,9 +2616,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 155.275,
-   "unrealized": 71.63,
-   "unrealized_pct": 1.806,
+   "last_price": 155.325,
+   "unrealized": 72.93,
+   "unrealized_pct": 1.839,
    "pct_of_portfolio": 3.99,
    "sessions_held": 2
   },
@@ -2728,9 +2728,9 @@
    "entry_date": "2026-12-18",
    "cost": 4020.48,
    "qty_bought": 48,
-   "last_price": 85.4,
-   "unrealized": 78.72,
-   "unrealized_pct": 1.958,
+   "last_price": 85.3357,
+   "unrealized": 75.63,
+   "unrealized_pct": 1.881,
    "pct_of_portfolio": 4.05,
    "sessions_held": 1
   },
@@ -2839,25 +2839,14 @@
    "entry_date": "2026-12-18",
    "cost": 4029,
    "qty_bought": 316,
-   "last_price": 12.9574,
-   "unrealized": 65.54,
-   "unrealized_pct": 1.627,
-   "pct_of_portfolio": 4.04,
+   "last_price": 12.975,
+   "unrealized": 71.1,
+   "unrealized_pct": 1.765,
+   "pct_of_portfolio": 4.05,
    "sessions_held": 1
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-17T14:36:45.147Z",
-   "symbol": "KRYS",
-   "headline": "Krystal Biotech Price Target Raised Following Positive Study Results",
-   "source": "pub:cbonds.com",
-   "url": "https://cbonds.com/news/4235733/",
-   "published_at": "2026-12-17T14:32:50Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Vague recap of analyst target increases after previous clinical study results."
-  },
   {
    "t": "2026-12-17T14:36:45.148Z",
    "symbol": "BEN",
@@ -7272,6 +7261,17 @@
    "action": "skip",
    "bucket": "spread too wide",
    "reason": "Bid-ask spread of 1.47% is too wide."
+  },
+  {
+   "t": "2026-12-18T16:29:12.416Z",
+   "symbol": "HCAI",
+   "headline": "Huachen AI Parking Management Technology Holding Co., Ltd. Announces Pricing of $4.0 Million Registered Direct Offering",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424564/0/en/huachen-ai-parking-management-technology-holding-co-ltd-announces-pricing-of-4-0-million-registered-direct-offering.html",
+   "published_at": "2026-12-18T16:27:00.000Z",
+   "action": "skip",
+   "bucket": "negative news (long-only pilot)",
+   "reason": "The pricing of a registered direct offering will dilute existing shareholders and typically exerts downward pressure on the stock price over the next one to two sessions."
   }
  ],
  "seen": {
@@ -8851,7 +8851,9 @@
   "prnewswire:https://www.prnewswire.com/news-releases/smr-upcoming-deadline-faruqi--faruqi-llp-reminds-nuscale-power-nyse-smr-investors-of-securities-class-action-lawsuit-deadline-on-january-11-2027-302970541.html": 1797610335146,
   "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502578": 1797610354694,
   "sec:urn:tag:sec.gov,2008:accession-number=0001174947-26-001057": 1797610354694,
-  "prnewswire:https://www.prnewswire.com/news-releases/oi-upcoming-deadline-faruqi--faruqi-llp-reminds-o-i-glass-nyse-oi-investors-of-securities-class-action-lawsuit-deadline-on-december-28-2026-302970553.html": 1797611103488
+  "prnewswire:https://www.prnewswire.com/news-releases/oi-upcoming-deadline-faruqi--faruqi-llp-reminds-o-i-glass-nyse-oi-investors-of-securities-class-action-lawsuit-deadline-on-december-28-2026-302970553.html": 1797611103488,
+  "prnewswire:https://www.prnewswire.com/news-releases/srxh-upcoming-deadline-faruqi--faruqi-llp-reminds-srx-global-nyse-american-srxh-investors-of-securities-class-action-lawsuit-deadline-on-february-8-2027-302970548.html": 1797611350549,
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424564/0/en/huachen-ai-parking-management-technology-holding-co-ltd-announces-pricing-of-4-0-million-registered-direct-offering.html": 1797611350549
  },
  "recent": {
   "MCO": [
@@ -12664,6 +12666,12 @@
     "headline": "8-K filed by SRX Global Inc.: 1.01 Entry into a Material Definitive Agreement; 2.01 Completion of Acquisition or Disposition of Assets; 3.02 Unregistered Sales of Equity Securities",
     "url": "https://www.sec.gov/Archives/edgar/data/1471727/000149315226057225/0001493152-26-057225-index.htm",
     "t": "2026-12-17T21:45:25.000Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "SRXH UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds SRX Global (NYSE American: SRXH) Investors of Securities Class Action Lawsuit Deadline on February 8, 2027",
+    "url": "https://www.prnewswire.com/news-releases/srxh-upcoming-deadline-faruqi--faruqi-llp-reminds-srx-global-nyse-american-srxh-investors-of-securities-class-action-lawsuit-deadline-on-february-8-2027-302970548.html",
+    "t": "2026-12-18T16:28:00.000Z"
    }
   ],
   "XYL": [
@@ -18365,11 +18373,19 @@
     "url": "https://www.prnewswire.com/news-releases/oi-upcoming-deadline-faruqi--faruqi-llp-reminds-o-i-glass-nyse-oi-investors-of-securities-class-action-lawsuit-deadline-on-december-28-2026-302970553.html",
     "t": "2026-12-18T16:22:00.000Z"
    }
+  ],
+  "HCAI": [
+   {
+    "source": "globenewswire",
+    "headline": "Huachen AI Parking Management Technology Holding Co., Ltd. Announces Pricing of $4.0 Million Registered Direct Offering",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424564/0/en/huachen-ai-parking-management-technology-holding-co-ltd-announces-pricing-of-4-0-million-registered-direct-offering.html",
+    "t": "2026-12-18T16:27:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1323,
-  "news_since": "2026-12-18T16:25:04.048Z"
+  "news_since": "2026-12-18T16:29:12.572Z"
  },
  "days": {
   "2026-12-16": {
@@ -18414,15 +18430,15 @@
    "notes": []
   },
   "2026-12-18": {
-   "news_read": 320,
-   "screened": 195,
+   "news_read": 322,
+   "screened": 196,
    "entered": 3,
    "exited": 4,
    "skipped": {
-    "negative news (long-only pilot)": 5,
+    "negative news (long-only pilot)": 6,
     "no clear catalyst": 85,
     "news link may not open for readers": 93,
-    "not a company event": 14,
+    "not a company event": 15,
     "spread too wide": 6,
     "conviction too low": 2,
     "too thinly traded": 1
@@ -18448,11 +18464,11 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 131,
-   "llm_calls": 12,
-   "input_tokens": 19766,
-   "output_tokens": 10571,
-   "llm_usd": 0.054468,
+   "runs": 132,
+   "llm_calls": 13,
+   "input_tokens": 20232,
+   "output_tokens": 10650,
+   "llm_usd": 0.055114,
    "infra_usd": 0
   }
  },
@@ -18516,79 +18532,79 @@
   }
  ],
  "account": {
-  "equity": 101227.93,
+  "equity": 101241.56,
   "cash": 75990.94,
-  "positions_value": 25236.99,
+  "positions_value": 25250.62,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T16:25:04.585Z"
+  "updated_at": "2026-12-18T16:29:12.701Z"
  },
  "positions": [
   {
    "symbol": "BA",
    "qty": 26,
    "avg_entry": 152.52,
-   "price": 155.275,
-   "value": 4037.15,
-   "pnl": 71.63,
-   "pnl_pct": 1.81,
+   "price": 155.325,
+   "value": 4038.45,
+   "pnl": 72.93,
+   "pnl_pct": 1.84,
    "pct_of_portfolio": 3.99
   },
   {
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 273.7,
-   "value": 3831.8,
-   "pnl": 54.6,
-   "pnl_pct": 1.45,
+   "price": 274.06,
+   "value": 3836.84,
+   "pnl": 59.64,
+   "pnl_pct": 1.58,
    "pct_of_portfolio": 3.79
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 78.9,
-   "value": 4576.2,
-   "pnl": 126.44,
-   "pnl_pct": 2.84,
+   "price": 78.89,
+   "value": 4575.62,
+   "pnl": 125.86,
+   "pnl_pct": 2.83,
    "pct_of_portfolio": 4.52
   },
   {
    "symbol": "GM",
    "qty": 48,
    "avg_entry": 83.76,
-   "price": 85.4,
-   "value": 4099.2,
-   "pnl": 78.72,
-   "pnl_pct": 1.96,
+   "price": 85.3357,
+   "value": 4096.1136,
+   "pnl": 75.6336,
+   "pnl_pct": 1.88,
    "pct_of_portfolio": 4.05
   },
   {
    "symbol": "SOFI",
    "qty": 316,
    "avg_entry": 12.75,
-   "price": 12.9574,
-   "value": 4094.5384,
-   "pnl": 65.5384,
-   "pnl_pct": 1.63,
-   "pct_of_portfolio": 4.04
+   "price": 12.975,
+   "value": 4100.1,
+   "pnl": 71.1,
+   "pnl_pct": 1.77,
+   "pct_of_portfolio": 4.05
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 34.06,
-   "value": 4598.1,
-   "pnl": 51.3,
-   "pnl_pct": 1.13,
-   "pct_of_portfolio": 4.54
+   "price": 34.1,
+   "value": 4603.5,
+   "pnl": 56.7,
+   "pnl_pct": 1.25,
+   "pct_of_portfolio": 4.55
   }
  ],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T16:25:04.585Z"
+  "checked_at": "2026-12-18T16:29:12.701Z"
  },
  "calendar": [
   "2026-12-02",
@@ -18638,33 +18654,33 @@
   "prnewswire": {
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-18T16:24:53.239Z"
+   "checked_at": "2026-12-18T16:29:07.816Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T16:24:53.288Z"
+   "checked_at": "2026-12-18T16:29:07.917Z"
   },
   "globenewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-18T16:24:53.483Z"
+   "count": 1,
+   "checked_at": "2026-12-18T16:29:07.986Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T16:24:53.299Z"
+   "checked_at": "2026-12-18T16:29:07.845Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T16:25:03.488Z"
+   "checked_at": "2026-12-18T16:29:10.549Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 598,
-  "last_tick": "2026-12-18T16:24:51.809Z",
+  "ticks": 599,
+  "last_tick": "2026-12-18T16:29:06.331Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -18673,7 +18689,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T16:25:04.588Z",
+ "updated_at": "2026-12-18T16:29:12.704Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
