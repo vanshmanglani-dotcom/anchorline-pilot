@@ -2327,7 +2327,7 @@
    "last_price": 271.33,
    "unrealized": 21.42,
    "unrealized_pct": 0.567,
-   "pct_of_portfolio": 3.78,
+   "pct_of_portfolio": 3.77,
    "sessions_held": 2
   },
   {
@@ -2426,10 +2426,10 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 813.85,
-   "unrealized": -75.45,
-   "unrealized_pct": -1.82,
-   "pct_of_portfolio": 4.04,
+   "last_price": 814.46,
+   "unrealized": -72.4,
+   "unrealized_pct": -1.747,
+   "pct_of_portfolio": 4.05,
    "sessions_held": 2
   }
  ],
@@ -16951,7 +16951,7 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 58,
+   "runs": 59,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -16985,11 +16985,11 @@
   }
  ],
  "account": {
-  "equity": 100624.68,
+  "equity": 100627.73,
   "cash": 69837.39,
-  "positions_value": 30787.29,
+  "positions_value": 30790.34,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T10:31:14.024Z"
+  "updated_at": "2026-12-18T10:31:39.826Z"
  },
  "positions": [
   {
@@ -17020,7 +17020,7 @@
    "value": 3798.62,
    "pnl": 21.42,
    "pnl_pct": 0.57,
-   "pct_of_portfolio": 3.78
+   "pct_of_portfolio": 3.77
   },
   {
    "symbol": "GEHC",
@@ -17046,11 +17046,11 @@
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 813.85,
-   "value": 4069.25,
-   "pnl": -75.45,
-   "pnl_pct": -1.82,
-   "pct_of_portfolio": 4.04
+   "price": 814.46,
+   "value": 4072.3,
+   "pnl": -72.4,
+   "pnl_pct": -1.75,
+   "pct_of_portfolio": 4.05
   },
   {
    "symbol": "TDS",
@@ -17067,7 +17067,7 @@
   "is_open": false,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T10:31:14.024Z"
+  "checked_at": "2026-12-18T10:31:39.826Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17142,8 +17142,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 525,
-  "last_tick": "2026-12-18T10:31:12.757Z",
+  "ticks": 526,
+  "last_tick": "2026-12-18T10:31:38.569Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17152,7 +17152,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T10:31:14.027Z",
+ "updated_at": "2026-12-18T10:31:39.829Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
