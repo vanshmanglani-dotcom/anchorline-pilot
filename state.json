@@ -149,11 +149,11 @@
    "label": "PR Newswire company press releases",
    "kind": "press_release",
    "initial_trust": 0.5,
-   "trust": 0.707,
-   "trades": 3,
-   "wins": 2,
+   "trust": 0.823,
+   "trades": 4,
+   "wins": 3,
    "losses": 1,
-   "pnl": 328.18,
+   "pnl": 489.21,
    "muted": false,
    "history": [
     {
@@ -182,6 +182,15 @@
      "before": 0.591,
      "after": 0.707,
      "role": "lead"
+    },
+    {
+     "t": "2026-12-18T15:51:35.350Z",
+     "trade_id": "tr_mxt3hv2dpm8h",
+     "symbol": "CCL",
+     "pnl_pct": 4.008,
+     "before": 0.707,
+     "after": 0.823,
+     "role": "lead"
     }
    ]
   },
@@ -189,11 +198,11 @@
    "label": "SEC EDGAR 8-K filings",
    "kind": "regulator_filing",
    "initial_trust": 0.7,
-   "trust": 0.825,
-   "trades": 5,
-   "wins": 4,
+   "trust": 0.883,
+   "trades": 6,
+   "wins": 5,
    "losses": 1,
-   "pnl": 188.18,
+   "pnl": 268.7,
    "muted": false,
    "history": [
     {
@@ -239,6 +248,15 @@
      "pnl_pct": 3.988,
      "before": 0.767,
      "after": 0.825,
+     "role": "corroborating"
+    },
+    {
+     "t": "2026-12-18T15:51:35.350Z",
+     "trade_id": "tr_mxt3hv2dpm8h",
+     "symbol": "CCL",
+     "pnl_pct": 4.008,
+     "before": 0.825,
+     "after": 0.883,
      "role": "corroborating"
     }
    ]
@@ -509,13 +527,23 @@
    "label": "avanza.se",
    "kind": "publisher",
    "initial_trust": 0.45,
-   "trust": 0.45,
-   "trades": 0,
-   "wins": 0,
+   "trust": 0.508,
+   "trades": 1,
+   "wins": 1,
    "losses": 0,
-   "pnl": 0,
+   "pnl": 80.52,
    "muted": false,
-   "history": []
+   "history": [
+    {
+     "t": "2026-12-18T15:51:35.350Z",
+     "trade_id": "tr_mxt3hv2dpm8h",
+     "symbol": "CCL",
+     "pnl_pct": 4.008,
+     "before": 0.45,
+     "after": 0.508,
+     "role": "corroborating"
+    }
+   ]
   },
   "pub:fticonsulting.com": {
    "label": "fticonsulting.com",
@@ -2291,10 +2319,10 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 78.425,
-   "unrealized": 98.89,
-   "unrealized_pct": 2.222,
-   "pct_of_portfolio": 4.5,
+   "last_price": 78.61,
+   "unrealized": 109.62,
+   "unrealized_pct": 2.464,
+   "pct_of_portfolio": 4.51,
    "sessions_held": 2
   },
   {
@@ -2396,9 +2424,9 @@
    "entry_date": "2026-12-17",
    "cost": 4303.29,
    "qty_bought": 152,
-   "last_price": 29.3074,
-   "unrealized": 151.44,
-   "unrealized_pct": 3.519,
+   "last_price": 29.305,
+   "unrealized": 151.07,
+   "unrealized_pct": 3.511,
    "pct_of_portfolio": 4.4,
    "sessions_held": 2
   },
@@ -2447,9 +2475,9 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 272.21,
-   "unrealized": 33.74,
-   "unrealized_pct": 0.893,
+   "last_price": 272.77,
+   "unrealized": 41.58,
+   "unrealized_pct": 1.101,
    "pct_of_portfolio": 3.77,
    "sessions_held": 2
   },
@@ -2508,9 +2536,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 155.1,
-   "unrealized": 67.08,
-   "unrealized_pct": 1.692,
+   "last_price": 155.21,
+   "unrealized": 69.94,
+   "unrealized_pct": 1.764,
    "pct_of_portfolio": 3.99,
    "sessions_held": 2
   },
@@ -2620,16 +2648,16 @@
    "entry_date": "2026-12-18",
    "cost": 4020.48,
    "qty_bought": 48,
-   "last_price": 85.05,
-   "unrealized": 61.92,
-   "unrealized_pct": 1.54,
+   "last_price": 85.27,
+   "unrealized": 72.48,
+   "unrealized_pct": 1.803,
    "pct_of_portfolio": 4.04,
    "sessions_held": 1
   },
   {
    "id": "tr_mxt3hv2dpm8h",
    "symbol": "CCL",
-   "status": "open",
+   "status": "closed",
    "news": {
     "id": "prnewswire:https://www.prnewswire.com/news-releases/carnival-corporation-outperforms-guidance-delivering-best-ever-full-year-revenues-net-yields-and-adjusted-net-income-302971393.html",
     "source": "prnewswire",
@@ -2677,11 +2705,21 @@
    "entry_date": "2026-12-18",
    "cost": 4018.09,
    "qty_bought": 132,
-   "last_price": 31.6401,
-   "unrealized": 158.4,
-   "unrealized_pct": 3.942,
+   "last_price": 31.675,
+   "unrealized": 163.01,
+   "unrealized_pct": 4.057,
    "pct_of_portfolio": 4.13,
-   "sessions_held": 1
+   "sessions_held": 1,
+   "exit_order_id": "6637d823-efab-4396-8ebf-6ec5656c91e1",
+   "exit_submitted_at": "2026-12-18T15:51:33.217Z",
+   "exit_reason": "take-profit",
+   "exit_detail": "Up 4.06%, past the 4% target, so the gain was banked.",
+   "exit_price": 31.66,
+   "exit_time": "2026-12-18T15:51:33.459478209Z",
+   "pnl": 161.03,
+   "pnl_pct": 4.008,
+   "held_sessions": 1,
+   "learned": true
   },
   {
    "id": "tr_mxt4jnylbrae",
@@ -2721,9 +2759,9 @@
    "entry_date": "2026-12-18",
    "cost": 4029,
    "qty_bought": 316,
-   "last_price": 12.9051,
-   "unrealized": 49.01,
-   "unrealized_pct": 1.216,
+   "last_price": 12.9111,
+   "unrealized": 50.91,
+   "unrealized_pct": 1.264,
    "pct_of_portfolio": 4.03,
    "sessions_held": 1
   }
@@ -8690,7 +8728,8 @@
   "prnewswire:https://www.prnewswire.com/news-releases/vail-resorts-announces-certified-voting-results-from-2026-meeting-302971819.html": 1797608092128,
   "prnewswire:https://www.prnewswire.com/news-releases/magh-upcoming-deadline-faruqi--faruqi-llp-reminds-magnitude-international-limited-nasdaq-magh-investors-of-securities-class-action-lawsuit-deadline-on-february-2-2027-302970532.html": 1797608340706,
   "prnewswire:https://www.prnewswire.com/news-releases/mdln-upcoming-deadline-faruqi--faruqi-llp-reminds-medline-nasdaq-mdln-investors-of-securities-class-action-lawsuit-deadline-on-january-25-2027-302970560.html": 1797608849423,
-  "prnewswire:https://www.prnewswire.com/news-releases/mdln-upcoming-deadline-faruqi--faruqi-llp-reminds-medline-nasdaq-mdln-investors-of-securities-class-action-lawsuit-deadline-on-january-25-2027-302970531.html": 1797608849423
+  "prnewswire:https://www.prnewswire.com/news-releases/mdln-upcoming-deadline-faruqi--faruqi-llp-reminds-medline-nasdaq-mdln-investors-of-securities-class-action-lawsuit-deadline-on-january-25-2027-302970531.html": 1797608849423,
+  "prnewswire:https://www.prnewswire.com/news-releases/mntn-upcoming-deadline-faruqi--faruqi-llp-reminds-mntn-nyse-mntn-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027-302970533.html": 1797609093139
  },
  "recent": {
   "CFFI": [
@@ -14597,6 +14636,12 @@
     "headline": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in MNTN, Inc. of Class Action Lawsuit and Upcoming Deadlines - MNTN",
     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-mntn-inc-of-class-action-lawsuit-and-upcoming-deadlines--mntn-302970304.html",
     "t": "2026-12-17T15:00:00.000Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "MNTN UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds MNTN (NYSE: MNTN) Investors of Securities Class Action Lawsuit Deadline on January 19, 2027",
+    "url": "https://www.prnewswire.com/news-releases/mntn-upcoming-deadline-faruqi--faruqi-llp-reminds-mntn-nyse-mntn-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027-302970533.html",
+    "t": "2026-12-18T15:47:00.000Z"
    }
   ],
   "F": [
@@ -18166,7 +18211,7 @@
  },
  "cursors": {
   "mail_last_uid": 1323,
-  "news_since": "2026-12-18T15:47:29.504Z"
+  "news_since": "2026-12-18T15:51:35.449Z"
  },
  "days": {
   "2026-12-16": {
@@ -18211,15 +18256,15 @@
    "notes": []
   },
   "2026-12-18": {
-   "news_read": 278,
+   "news_read": 279,
    "screened": 163,
    "entered": 3,
-   "exited": 2,
+   "exited": 3,
    "skipped": {
     "negative news (long-only pilot)": 5,
     "no clear catalyst": 71,
     "news link may not open for readers": 77,
-    "not a company event": 9,
+    "not a company event": 10,
     "spread too wide": 5,
     "conviction too low": 1,
     "too thinly traded": 1
@@ -18245,7 +18290,7 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 121,
+   "runs": 122,
    "llm_calls": 9,
    "input_tokens": 15684,
    "output_tokens": 8515,
@@ -18313,81 +18358,71 @@
   }
  ],
  "account": {
-  "equity": 101150.92,
-  "cash": 67333.9,
-  "positions_value": 33817.02,
+  "equity": 101187.07,
+  "cash": 71513.02,
+  "positions_value": 29674.05,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T15:47:29.584Z"
+  "updated_at": "2026-12-18T15:51:35.529Z"
  },
  "positions": [
   {
    "symbol": "BA",
    "qty": 26,
    "avg_entry": 152.52,
-   "price": 155.1,
-   "value": 4032.6,
-   "pnl": 67.08,
-   "pnl_pct": 1.69,
+   "price": 155.21,
+   "value": 4035.46,
+   "pnl": 69.94,
+   "pnl_pct": 1.76,
    "pct_of_portfolio": 3.99
-  },
-  {
-   "symbol": "CCL",
-   "qty": 132,
-   "avg_entry": 30.440076,
-   "price": 31.6401,
-   "value": 4176.4932,
-   "pnl": 158.403168,
-   "pnl_pct": 3.94,
-   "pct_of_portfolio": 4.13
   },
   {
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 272.21,
-   "value": 3810.94,
-   "pnl": 33.74,
-   "pnl_pct": 0.89,
+   "price": 272.77,
+   "value": 3818.78,
+   "pnl": 41.58,
+   "pnl_pct": 1.1,
    "pct_of_portfolio": 3.77
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 78.425,
-   "value": 4548.65,
-   "pnl": 98.89,
-   "pnl_pct": 2.22,
-   "pct_of_portfolio": 4.5
+   "price": 78.61,
+   "value": 4559.38,
+   "pnl": 109.62,
+   "pnl_pct": 2.46,
+   "pct_of_portfolio": 4.51
   },
   {
    "symbol": "GM",
    "qty": 48,
    "avg_entry": 83.76,
-   "price": 85.05,
-   "value": 4082.4,
-   "pnl": 61.92,
-   "pnl_pct": 1.54,
+   "price": 85.27,
+   "value": 4092.96,
+   "pnl": 72.48,
+   "pnl_pct": 1.8,
    "pct_of_portfolio": 4.04
   },
   {
    "symbol": "HAL",
    "qty": 152,
    "avg_entry": 28.311053,
-   "price": 29.3074,
-   "value": 4454.7248,
-   "pnl": 151.444744,
-   "pnl_pct": 3.52,
+   "price": 29.305,
+   "value": 4454.36,
+   "pnl": 151.079944,
+   "pnl_pct": 3.51,
    "pct_of_portfolio": 4.4
   },
   {
    "symbol": "SOFI",
    "qty": 316,
    "avg_entry": 12.75,
-   "price": 12.9051,
-   "value": 4078.0116,
-   "pnl": 49.0116,
-   "pnl_pct": 1.22,
+   "price": 12.9111,
+   "value": 4079.9076,
+   "pnl": 50.9076,
+   "pnl_pct": 1.26,
    "pct_of_portfolio": 4.03
   },
   {
@@ -18405,7 +18440,7 @@
   "is_open": true,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T15:47:29.584Z"
+  "checked_at": "2026-12-18T15:51:35.529Z"
  },
  "calendar": [
   "2026-12-02",
@@ -18454,34 +18489,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 2,
-   "checked_at": "2026-12-18T15:47:29.192Z"
+   "count": 1,
+   "checked_at": "2026-12-18T15:51:32.691Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T15:47:29.230Z"
+   "checked_at": "2026-12-18T15:51:32.724Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T15:47:29.350Z"
+   "checked_at": "2026-12-18T15:51:32.707Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T15:47:29.357Z"
+   "checked_at": "2026-12-18T15:51:33.138Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T15:47:29.423Z"
+   "checked_at": "2026-12-18T15:51:32.998Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 588,
-  "last_tick": "2026-12-18T15:47:28.035Z",
+  "ticks": 589,
+  "last_tick": "2026-12-18T15:51:31.207Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -18490,7 +18525,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T15:47:29.588Z",
+ "updated_at": "2026-12-18T15:51:35.532Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
