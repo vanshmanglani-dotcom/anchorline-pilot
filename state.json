@@ -2240,10 +2240,10 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 34.4,
-   "unrealized": 97.2,
-   "unrealized_pct": 2.138,
-   "pct_of_portfolio": 4.59,
+   "last_price": 34.29,
+   "unrealized": 82.35,
+   "unrealized_pct": 1.811,
+   "pct_of_portfolio": 4.58,
    "sessions_held": 2
   },
   {
@@ -2291,10 +2291,10 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 78.5,
-   "unrealized": 103.24,
-   "unrealized_pct": 2.32,
-   "pct_of_portfolio": 4.5,
+   "last_price": 78.25,
+   "unrealized": 88.74,
+   "unrealized_pct": 1.994,
+   "pct_of_portfolio": 4.49,
    "sessions_held": 2
   },
   {
@@ -2396,9 +2396,9 @@
    "entry_date": "2026-12-17",
    "cost": 4303.29,
    "qty_bought": 152,
-   "last_price": 29.285,
-   "unrealized": 148.03,
-   "unrealized_pct": 3.44,
+   "last_price": 29.255,
+   "unrealized": 143.47,
+   "unrealized_pct": 3.334,
    "pct_of_portfolio": 4.4,
    "sessions_held": 2
   },
@@ -2447,9 +2447,9 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 271.835,
-   "unrealized": 28.49,
-   "unrealized_pct": 0.754,
+   "last_price": 272.21,
+   "unrealized": 33.74,
+   "unrealized_pct": 0.893,
    "pct_of_portfolio": 3.77,
    "sessions_held": 2
   },
@@ -2508,10 +2508,10 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 154.68,
-   "unrealized": 56.16,
-   "unrealized_pct": 1.416,
-   "pct_of_portfolio": 3.98,
+   "last_price": 154.45,
+   "unrealized": 50.18,
+   "unrealized_pct": 1.265,
+   "pct_of_portfolio": 3.97,
    "sessions_held": 2
   },
   {
@@ -2620,9 +2620,9 @@
    "entry_date": "2026-12-18",
    "cost": 4020.48,
    "qty_bought": 48,
-   "last_price": 84.83,
-   "unrealized": 51.36,
-   "unrealized_pct": 1.277,
+   "last_price": 84.75,
+   "unrealized": 47.52,
+   "unrealized_pct": 1.182,
    "pct_of_portfolio": 4.03,
    "sessions_held": 1
   },
@@ -2677,9 +2677,9 @@
    "entry_date": "2026-12-18",
    "cost": 4018.09,
    "qty_bought": 132,
-   "last_price": 31.2119,
-   "unrealized": 101.88,
-   "unrealized_pct": 2.535,
+   "last_price": 31.2401,
+   "unrealized": 105.6,
+   "unrealized_pct": 2.628,
    "pct_of_portfolio": 4.08,
    "sessions_held": 1
   },
@@ -2721,80 +2721,14 @@
    "entry_date": "2026-12-18",
    "cost": 4029,
    "qty_bought": 316,
-   "last_price": 12.9103,
-   "unrealized": 50.65,
-   "unrealized_pct": 1.257,
-   "pct_of_portfolio": 4.04,
+   "last_price": 12.84,
+   "unrealized": 28.44,
+   "unrealized_pct": 0.706,
+   "pct_of_portfolio": 4.02,
    "sessions_held": 1
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-16T19:07:44.062Z",
-   "symbol": "FLG",
-   "headline": "Liberty 77 Capital Discloses $50.1 Million Share Purchase in Flagstar Bank",
-   "source": "pub:finviz.com",
-   "url": "https://finviz.com/news/434217/why-is-flagstar-bank-stock-climbing-today",
-   "score": 0.617,
-   "action": "enter",
-   "trade_id": "tr_mxqi62g65l25",
-   "reason": "A significant $50M open-market purchase by an affiliate of prominent director Steven Mnuchin provides a strong positive confidence signal."
-  },
-  {
-   "t": "2026-12-16T19:07:44.223Z",
-   "symbol": "UBER",
-   "headline": "Rivian Achieves Second Milestone in Autonomous Vehicle Partnership with Uber",
-   "source": "prnewswire",
-   "url": "https://www.prnewswire.com/news-releases/driverless-rideshare-evs-under-50-000-and-a-plants-second-life-headline-a-busy-auto-week-302969708.html",
-   "score": 0.58,
-   "action": "enter",
-   "trade_id": "tr_mxqi62lf7nsm",
-   "reason": "Progressing autonomous vehicle milestones triggers further strategic collaboration, though immediate financial impact remains moderate."
-  },
-  {
-   "t": "2026-12-16T19:07:44.223Z",
-   "symbol": "PPL",
-   "headline": "Pembina Pipeline Corporation Upgraded to Outperformer at CIBC",
-   "source": "pub:moomoo.com",
-   "url": "https://www.moomoo.com/news/post/1007784227/pembina-pipeline-upgraded-to-outperformer-at-cibc",
-   "score": 0.555,
-   "action": "skip",
-   "bucket": "daily or portfolio limit reached",
-   "reason": "Limit reached (8 new positions a day, 14 open at once)."
-  },
-  {
-   "t": "2026-12-16T19:07:44.223Z",
-   "symbol": "LDOS",
-   "headline": "Leidos Missile Sensor Advances U.S. Army Precision Strike Capabilities",
-   "source": "prnewswire",
-   "url": "https://www.prnewswire.com/news-releases/leidos-missile-sensor-advances-us-army-precision-strike-capabilities-302968409.html",
-   "score": 0.55,
-   "action": "skip",
-   "bucket": "daily or portfolio limit reached",
-   "reason": "Limit reached (8 new positions a day, 14 open at once)."
-  },
-  {
-   "t": "2026-12-16T19:20:16.355Z",
-   "symbol": "MLDN",
-   "headline": "Medline's Mpower™ demonstrates measurable impact across healthcare supply chains",
-   "source": "prnewswire",
-   "url": "https://www.prnewswire.com/news-releases/medlines-mpower-demonstrates-measurable-impact-across-healthcare-supply-chains-302969743.html",
-   "published_at": "2026-12-16T19:14:00.000Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Initial customer results for a software platform constitute a routine promotional press release rather than a financially material catalyst."
-  },
-  {
-   "t": "2026-12-16T19:32:33.273Z",
-   "symbol": "MELI",
-   "headline": "Jefferies Maintains Buy Rating on MercadoLibre",
-   "source": "pub:moomoo.com",
-   "url": "https://www.moomoo.com/news/post/1007761434/jefferies-maintains-mercadolibre-melius-with-buy-rating",
-   "published_at": "2026-12-16T19:31:29Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "A maintained buy rating without a significant price target revision or upgrade is routine and unlikely to materially move the stock."
-  },
   {
    "t": "2026-12-16T19:36:38.170Z",
    "symbol": "BDN",
@@ -7152,6 +7086,73 @@
    "action": "skip",
    "bucket": "no clear catalyst",
    "reason": "This is merely a routine scheduling announcement for an upcoming earnings call and contains no financial results or material catalysts."
+  },
+  {
+   "t": "2026-12-18T15:34:56.649Z",
+   "symbol": "DHL",
+   "headline": "German Federal Network Agency Provisionally Approves Higher Postage Rates for Deutsche Post",
+   "source": "pub:finanzen.net",
+   "url": "https://www.finanzen.net/nachricht/aktien/bundesnetzagentur-genehmigt-neue-brief-und-privatpaket-portos-vorlaeufig-16124839",
+   "published_at": "2026-12-18T15:31:48Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Primary listing is non-US and preliminary postage rate approval represents incremental regulatory news rather than a short-term catalyst."
+  },
+  {
+   "t": "2026-12-18T15:34:56.649Z",
+   "symbol": "E",
+   "headline": "Mediobanca Research Upgrades Eni S.p.A. Target Price",
+   "source": "pub:milanofinanza.it",
+   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-eni-1-3-mb-alza-target-price-202612181420021373",
+   "published_at": "2026-12-18T15:31:45Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine target price adjustment from Mediobanca is unlikely to produce a material 1-2 day move."
+  },
+  {
+   "t": "2026-12-18T15:34:56.649Z",
+   "symbol": "GLE",
+   "headline": "Société Générale Increases Stake in Rotork P.L.C.",
+   "source": "pub:investegate.co.uk",
+   "url": "https://www.investegate.co.uk/announcement/rns/rotork--ror/holding-s-in-company/9933673",
+   "published_at": "2026-12-18T15:31:42Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A minor fractional increase in passive voting rights does not represent a material trading catalyst."
+  },
+  {
+   "t": "2026-12-18T15:34:56.649Z",
+   "symbol": "EQNR",
+   "headline": "Equinor Signs Long-Term LNG Agreement for PNG LNG Project",
+   "source": "pub:moomoo.com",
+   "url": "https://www.moomoo.com/ja/news/post/1008014112",
+   "published_at": "2026-12-18T15:31:39Z",
+   "action": "skip",
+   "bucket": "conviction too low",
+   "score": 0.494,
+   "reason": "Score 0.494 is below the bar of 0.55 (event strength 0.52, source trust 0.45). Long-term LNG supply agreement is positive commercial progress but modest in size relative to Equinor's overall operations."
+  },
+  {
+   "t": "2026-12-18T15:34:56.649Z",
+   "symbol": "MTN",
+   "headline": "Vail Resorts Announces Certified Voting Results from 2026 Meeting",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/vail-resorts-announces-certified-voting-results-from-2026-meeting-302971819.html",
+   "published_at": "2026-12-18T15:30:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine certification of annual shareholder meeting voting results provides no new material market-moving information."
+  },
+  {
+   "t": "2026-12-18T15:34:56.729Z",
+   "symbol": "DRTS",
+   "headline": "Alpha Tau Medical Announces First Patient Treatments in ReFOCUS Prostate Cancer Study and $20 Million Milestone Payment",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424325/0/en/alpha-tau-successfully-treats-first-two-patients-with-locally-recurrent-prostate-cancer-using-alpha-dart-in-its-u-s-multicenter-refocus-clinical-trial.html",
+   "score": 0.763,
+   "action": "skip",
+   "bucket": "too thinly traded",
+   "reason": "Too little trading volume to get in and out at a fair price."
   }
  ],
  "seen": {
@@ -8673,7 +8674,20 @@
   "sec:urn:tag:sec.gov,2008:accession-number=0000080661-26-000396": 1797606835870,
   "prnewswire:https://www.prnewswire.com/news-releases/inod-upcoming-deadline-faruqi--faruqi-llp-reminds-innodata-nasdaq-inod-investors-of-securities-class-action-lawsuit-deadline-on-february-1-2027-302970500.html": 1797606835870,
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424511/33544/en/west-bancorporation-inc-to-announce-quarterly-results-hold-conference-call.html": 1797607107269,
-  "prnewswire:https://www.prnewswire.com/news-releases/kgc-upcoming-deadline-faruqi--faruqi-llp-reminds-kinross-gold-nyse-kgc-investors-of-securities-class-action-lawsuit-deadline-on-january-5-2027-302970567.html": 1797607597799
+  "prnewswire:https://www.prnewswire.com/news-releases/kgc-upcoming-deadline-faruqi--faruqi-llp-reminds-kinross-gold-nyse-kgc-investors-of-securities-class-action-lawsuit-deadline-on-january-5-2027-302970567.html": 1797607597799,
+  "bz:147547574": 1797608092128,
+  "sec:urn:tag:sec.gov,2008:accession-number=0000812011-26-000190": 1797608092128,
+  "bz:147546636": 1797608092128,
+  "bz:147546635": 1797608092128,
+  "bz:147546634": 1797608092128,
+  "bz:147545699": 1797608092128,
+  "bz:147545698": 1797608092128,
+  "bz:147545697": 1797608092128,
+  "bz:147545696": 1797608092128,
+  "bz:147545695": 1797608092128,
+  "bz:147545694": 1797608092128,
+  "prnewswire:https://www.prnewswire.com/news-releases/lulu-upcoming-deadline-faruqi--faruqi-llp-reminds-lululemon-nasdaq-lulu-investors-of-securities-class-action-lawsuit-deadline-on-january-4-2027-302970565.html": 1797608092128,
+  "prnewswire:https://www.prnewswire.com/news-releases/vail-resorts-announces-certified-voting-results-from-2026-meeting-302971819.html": 1797608092128
  },
  "recent": {
   "CFFI": [
@@ -9214,21 +9228,7 @@
     "t": "2026-12-16T15:44:25.000Z"
    }
   ],
-  "DB": [
-   {
-    "source": "pub:themalaysianreserve.com",
-    "headline": "Deutsche Bank Survey Identifies Cyberattacks as Top Market Risk for 2027",
-    "url": "https://themalaysianreserve.com/2026/12/16/cyberattacks-top-market-risks-in-2027-deutsche-bank-survey-says/",
-    "t": "2026-12-16T15:34:22Z"
-   }
-  ],
   "ALV": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "RBC Capital Markets Raises Allianz Price Target",
-    "url": "https://www.marketscreener.com/news/allianz-price-target-raised-as-rbc-notes-strength-in-diversification-capital-position-ce7850dcd98df420",
-    "t": "2026-12-16T15:32:14Z"
-   },
    {
     "source": "pub:finanzen.ch",
     "headline": "Allianz Trade to Integrate Brazilian Operations into Solunion Joint Venture",
@@ -9236,27 +9236,7 @@
     "t": "2026-12-17T16:31:43Z"
    }
   ],
-  "WISA": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "WISA Group Plc Revises Financial Reporting Schedule for 2027",
-    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F8_04c75d5f-09aa-48ab-8d04-8f7c67470900",
-    "t": "2026-12-16T15:32:04Z"
-   }
-  ],
   "SPOT": [
-   {
-    "source": "globenewswire",
-    "headline": "DoubleVerify Expands Podcast Brand Suitability Controls to Spotify",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422619/0/en/dv-ushers-in-greater-cross-platform-brand-suitability-precision-and-control-across-podcasts-on-adswizz-audacy-and-spotify.html",
-    "t": "2026-12-16T15:31:42Z"
-   },
-   {
-    "source": "globenewswire",
-    "headline": "beehiiv Launches Video Podcast Integration for Spotify and YouTube",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422675/0/en/beehiiv-launches-video-podcasts-letting-creators-publish-to-youtube-and-spotify-from-a-single-upload.html",
-    "t": "2026-12-16T15:31:42Z"
-   },
    {
     "source": "pub:moomoo.com",
     "headline": "UBS Raises Spotify Price Target to $725",
@@ -9266,40 +9246,10 @@
   ],
   "SAN": [
    {
-    "source": "pub:einpresswire.com",
-    "headline": "Santander Climate Fund Co-Leads €25 Million Series A for QphoX",
-    "url": "https://www.einpresswire.com/article/962835919/qphox-announces-25-million-series-a-to-connect-and-scale-quantum-computers",
-    "t": "2026-12-16T15:31:39Z"
-   },
-   {
     "source": "pub:moomoo.com",
     "headline": "Shareholders Approve Share Issuance for Santander Brasil Buyout",
     "url": "https://www.moomoo.com/news/post/1007794222/sector-update-financial-stocks-flat-pre-bell-wednesday",
     "t": "2026-12-16T16:31:43Z"
-   }
-  ],
-  "NYAX": [
-   {
-    "source": "globenewswire",
-    "headline": "Nayax Strengthens Payment Infrastructure in Hungary Through Partnership With SimplePay",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422490/0/en/nayax-strengthens-payment-infrastructure-in-hungary-through-partnership-with-simplepay-of-otp-bank-group.html",
-    "t": "2026-12-16T15:31:37Z"
-   }
-  ],
-  "ABBN": [
-   {
-    "source": "pub:einpresswire.com",
-    "headline": "ABB Appoints Usain Bolt as Chief Outrun Officer",
-    "url": "https://www.einpresswire.com/article/962940624/effective-immediately-abb-appoints-usain-bolt-as-chief-outrun-officer",
-    "t": "2026-12-16T15:31:32Z"
-   }
-  ],
-  "NVS": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Citi Analysts Project Growth for Novartis in 2027",
-    "url": "https://www.moomoo.com/news/post/1007764009/novartis-s-long-term-outlook-is-improving-market-talk",
-    "t": "2026-12-16T15:31:30Z"
    }
   ],
   "VYLR": [
@@ -9664,6 +9614,12 @@
     "headline": "Pomerantz Law Firm Announces the Filing of a Class Action Against lululemon athletica inc. and Certain Officers - LULU",
     "url": "https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-lululemon-athletica-inc-and-certain-officers--lulu-302970509.html",
     "t": "2026-12-17T15:00:00.000Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "LULU UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds lululemon (NASDAQ: LULU) Investors of Securities Class Action Lawsuit Deadline on January 4, 2027",
+    "url": "https://www.prnewswire.com/news-releases/lulu-upcoming-deadline-faruqi--faruqi-llp-reminds-lululemon-nasdaq-lulu-investors-of-securities-class-action-lawsuit-deadline-on-january-4-2027-302970565.html",
+    "t": "2026-12-18T15:31:00.000Z"
    }
   ],
   "AAL": [
@@ -9890,6 +9846,18 @@
     "headline": "Vail Resorts Board of Directors Issues Update on its 2026 Annual Shareholder Meeting Vote",
     "url": "https://www.prnewswire.com/news-releases/vail-resorts-board-of-directors-issues-update-on-its-2026-annual-shareholder-meeting-vote-302971168.html",
     "t": "2026-12-17T19:30:00.000Z"
+   },
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by VAIL RESORTS INC: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 5.07 Submission of Matters to a Vote of Security Holders",
+    "url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000190/0000812011-26-000190-index.htm",
+    "t": "2026-12-18T15:32:17.000Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "Vail Resorts Announces Certified Voting Results from 2026 Meeting",
+    "url": "https://www.prnewswire.com/news-releases/vail-resorts-announces-certified-voting-results-from-2026-meeting-302971819.html",
+    "t": "2026-12-18T15:30:00.000Z"
    }
   ],
   "SYSR": [
@@ -10620,6 +10588,12 @@
     "headline": "Société Générale Expands Turbo Open End Certificate Offering",
     "url": "https://www.milanofinanza.it/investimenti-trading/socgen-aggiorna-la-gamma-dei-turbo-open-end-202612171607402025",
     "t": "2026-12-17T16:32:04Z"
+   },
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "Société Générale Increases Stake in Rotork P.L.C.",
+    "url": "https://www.investegate.co.uk/announcement/rns/rotork--ror/holding-s-in-company/9933673",
+    "t": "2026-12-18T15:31:42Z"
    }
   ],
   "INDT": [
@@ -14708,6 +14682,12 @@
     "headline": "Alpha Tau Medical Receives FDA Approval for OUTSMART Clinical Trial",
     "url": "https://www.globenewswire.com/news-release/2026/12/17/3423509/0/en/alpha-tau-receives-fda-approval-to-initiate-first-alpha-dart-clinical-trial-for-recurrent-brain-metastases.html",
     "t": "2026-12-17T15:31:55Z"
+   },
+   {
+    "source": "globenewswire",
+    "headline": "Alpha Tau Medical Announces First Patient Treatments in ReFOCUS Prostate Cancer Study and $20 Million Milestone Payment",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424325/0/en/alpha-tau-successfully-treats-first-two-patients-with-locally-recurrent-prostate-cancer-using-alpha-dart-in-its-u-s-multicenter-refocus-clinical-trial.html",
+    "t": "2026-12-18T15:31:43Z"
    }
   ],
   "DHL": [
@@ -14716,6 +14696,12 @@
     "headline": "BofA Securities Updates DHL Group Estimates Amid Strong Fourth-Quarter Outlook",
     "url": "https://www.moomoo.com/hant/news/post/1007908009/global-equities-roundup-market-talk",
     "t": "2026-12-17T15:31:48Z"
+   },
+   {
+    "source": "pub:finanzen.net",
+    "headline": "German Federal Network Agency Provisionally Approves Higher Postage Rates for Deutsche Post",
+    "url": "https://www.finanzen.net/nachricht/aktien/bundesnetzagentur-genehmigt-neue-brief-und-privatpaket-portos-vorlaeufig-16124839",
+    "t": "2026-12-18T15:31:48Z"
    }
   ],
   "LONN": [
@@ -18145,11 +18131,35 @@
     "url": "https://www.globenewswire.com/news-release/2026/12/18/3424511/33544/en/west-bancorporation-inc-to-announce-quarterly-results-hold-conference-call.html",
     "t": "2026-12-18T15:15:00.000Z"
    }
+  ],
+  "RACE": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "HSBC Identifies F80 Ramp-up as Key Profit Driver for Ferrari in FY27",
+    "url": "https://www.marketscreener.com/news/hsbc-sees-f80-ramp-up-as-key-profit-driver-for-ferrari-in-fy27-ce7850d2d98ef620",
+    "t": "2026-12-18T15:33:11Z"
+   }
+  ],
+  "E": [
+   {
+    "source": "pub:milanofinanza.it",
+    "headline": "Mediobanca Research Upgrades Eni S.p.A. Target Price",
+    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-eni-1-3-mb-alza-target-price-202612181420021373",
+    "t": "2026-12-18T15:31:45Z"
+   }
+  ],
+  "EQNR": [
+   {
+    "source": "pub:moomoo.com",
+    "headline": "Equinor Signs Long-Term LNG Agreement for PNG LNG Project",
+    "url": "https://www.moomoo.com/ja/news/post/1008014112",
+    "t": "2026-12-18T15:31:39Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1323,
-  "news_since": "2026-12-18T15:30:45.229Z"
+  "news_since": "2026-12-18T15:34:56.729Z"
  },
  "days": {
   "2026-12-16": {
@@ -18194,16 +18204,18 @@
    "notes": []
   },
   "2026-12-18": {
-   "news_read": 262,
-   "screened": 156,
+   "news_read": 275,
+   "screened": 163,
    "entered": 3,
    "exited": 2,
    "skipped": {
     "negative news (long-only pilot)": 5,
-    "no clear catalyst": 67,
-    "news link may not open for readers": 76,
-    "not a company event": 5,
-    "spread too wide": 5
+    "no clear catalyst": 71,
+    "news link may not open for readers": 77,
+    "not a company event": 6,
+    "spread too wide": 5,
+    "conviction too low": 1,
+    "too thinly traded": 1
    },
    "notes": []
   }
@@ -18226,11 +18238,11 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 116,
-   "llm_calls": 8,
-   "input_tokens": 14595,
-   "output_tokens": 8034,
-   "llm_usd": 0.041075,
+   "runs": 117,
+   "llm_calls": 9,
+   "input_tokens": 15684,
+   "output_tokens": 8515,
+   "llm_usd": 0.043696,
    "infra_usd": 0
   }
  },
@@ -18294,99 +18306,99 @@
   }
  ],
  "account": {
-  "equity": 101077.74,
+  "equity": 101024.08,
   "cash": 67333.9,
-  "positions_value": 33747.16,
+  "positions_value": 33690.18,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T15:30:45.948Z"
+  "updated_at": "2026-12-18T15:34:56.784Z"
  },
  "positions": [
   {
    "symbol": "BA",
    "qty": 26,
    "avg_entry": 152.52,
-   "price": 154.68,
-   "value": 4021.68,
-   "pnl": 56.16,
-   "pnl_pct": 1.42,
-   "pct_of_portfolio": 3.98
+   "price": 154.45,
+   "value": 4015.7,
+   "pnl": 50.18,
+   "pnl_pct": 1.26,
+   "pct_of_portfolio": 3.97
   },
   {
    "symbol": "CCL",
    "qty": 132,
    "avg_entry": 30.440076,
-   "price": 31.2119,
-   "value": 4119.9708,
-   "pnl": 101.880768,
-   "pnl_pct": 2.54,
+   "price": 31.2401,
+   "value": 4123.6932,
+   "pnl": 105.603168,
+   "pnl_pct": 2.63,
    "pct_of_portfolio": 4.08
   },
   {
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 271.835,
-   "value": 3805.69,
-   "pnl": 28.49,
-   "pnl_pct": 0.75,
+   "price": 272.21,
+   "value": 3810.94,
+   "pnl": 33.74,
+   "pnl_pct": 0.89,
    "pct_of_portfolio": 3.77
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 78.5,
-   "value": 4553,
-   "pnl": 103.24,
-   "pnl_pct": 2.32,
-   "pct_of_portfolio": 4.5
+   "price": 78.25,
+   "value": 4538.5,
+   "pnl": 88.74,
+   "pnl_pct": 1.99,
+   "pct_of_portfolio": 4.49
   },
   {
    "symbol": "GM",
    "qty": 48,
    "avg_entry": 83.76,
-   "price": 84.83,
-   "value": 4071.84,
-   "pnl": 51.36,
-   "pnl_pct": 1.28,
+   "price": 84.75,
+   "value": 4068,
+   "pnl": 47.52,
+   "pnl_pct": 1.18,
    "pct_of_portfolio": 4.03
   },
   {
    "symbol": "HAL",
    "qty": 152,
    "avg_entry": 28.311053,
-   "price": 29.285,
-   "value": 4451.32,
-   "pnl": 148.039944,
-   "pnl_pct": 3.44,
+   "price": 29.255,
+   "value": 4446.76,
+   "pnl": 143.479944,
+   "pnl_pct": 3.33,
    "pct_of_portfolio": 4.4
   },
   {
    "symbol": "SOFI",
    "qty": 316,
    "avg_entry": 12.75,
-   "price": 12.9103,
-   "value": 4079.6548,
-   "pnl": 50.6548,
-   "pnl_pct": 1.26,
-   "pct_of_portfolio": 4.04
+   "price": 12.84,
+   "value": 4057.44,
+   "pnl": 28.44,
+   "pnl_pct": 0.71,
+   "pct_of_portfolio": 4.02
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 34.4,
-   "value": 4644,
-   "pnl": 97.2,
-   "pnl_pct": 2.14,
-   "pct_of_portfolio": 4.59
+   "price": 34.29,
+   "value": 4629.15,
+   "pnl": 82.35,
+   "pnl_pct": 1.81,
+   "pct_of_portfolio": 4.58
   }
  ],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T15:30:45.948Z"
+  "checked_at": "2026-12-18T15:34:56.784Z"
  },
  "calendar": [
   "2026-12-02",
@@ -18435,34 +18447,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-18T15:30:41.493Z"
+   "count": 2,
+   "checked_at": "2026-12-18T15:34:48.939Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T15:30:41.520Z"
+   "checked_at": "2026-12-18T15:34:48.950Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T15:30:41.553Z"
+   "checked_at": "2026-12-18T15:34:48.945Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-18T15:30:41.504Z"
+   "count": 10,
+   "checked_at": "2026-12-18T15:34:48.926Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-18T15:30:45.176Z"
+   "count": 1,
+   "checked_at": "2026-12-18T15:34:52.128Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 583,
-  "last_tick": "2026-12-18T15:30:39.676Z",
+  "ticks": 584,
+  "last_tick": "2026-12-18T15:34:47.668Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -18471,7 +18483,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T15:30:45.952Z",
+ "updated_at": "2026-12-18T15:34:56.787Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
