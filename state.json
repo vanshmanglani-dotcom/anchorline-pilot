@@ -2458,9 +2458,9 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 34.225,
-   "unrealized": 73.58,
-   "unrealized_pct": 1.618,
+   "last_price": 34.23,
+   "unrealized": 74.25,
+   "unrealized_pct": 1.633,
    "pct_of_portfolio": 4.57,
    "sessions_held": 2
   },
@@ -2736,9 +2736,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 156.06,
-   "unrealized": 92.04,
-   "unrealized_pct": 2.321,
+   "last_price": 156.085,
+   "unrealized": 92.69,
+   "unrealized_pct": 2.337,
    "pct_of_portfolio": 4.01,
    "sessions_held": 2
   },
@@ -2848,10 +2848,10 @@
    "entry_date": "2026-12-18",
    "cost": 4020.48,
    "qty_bought": 48,
-   "last_price": 85.12,
-   "unrealized": 65.28,
-   "unrealized_pct": 1.624,
-   "pct_of_portfolio": 4.04,
+   "last_price": 85.04,
+   "unrealized": 61.44,
+   "unrealized_pct": 1.528,
+   "pct_of_portfolio": 4.03,
    "sessions_held": 1
   },
   {
@@ -2959,9 +2959,9 @@
    "entry_date": "2026-12-18",
    "cost": 4029,
    "qty_bought": 316,
-   "last_price": 13.08,
-   "unrealized": 104.28,
-   "unrealized_pct": 2.588,
+   "last_price": 13.075,
+   "unrealized": 102.7,
+   "unrealized_pct": 2.549,
    "pct_of_portfolio": 4.08,
    "sessions_held": 1
   },
@@ -3016,10 +3016,10 @@
    "entry_date": "2026-12-18",
    "cost": 3935.16,
    "qty_bought": 36,
-   "last_price": 108.95,
-   "unrealized": -12.96,
-   "unrealized_pct": -0.329,
-   "pct_of_portfolio": 3.88,
+   "last_price": 108.89,
+   "unrealized": -15.12,
+   "unrealized_pct": -0.384,
+   "pct_of_portfolio": 3.87,
    "sessions_held": 1
   }
  ],
@@ -9369,12 +9369,6 @@
   ],
   "AXP": [
    {
-    "source": "pub:barchart.com",
-    "headline": "American Express and Fiserv Expand Global Strategic Partnership",
-    "url": "https://www.barchart.com/press-releases/9310521/american-express-and-fiserv-expand-global-strategic-partnership-to-bring-increased-value-and-payments-capabilities-to-businesses",
-    "t": "2026-12-16T19:01:59Z"
-   },
-   {
     "source": "prnewswire",
     "headline": "Mercantile Partners with American Express to Launch Business Credit Card for Michigan Legal Professionals",
     "url": "https://www.prnewswire.com/news-releases/mercantile-partners-with-american-express-and-the-state-bar-of-michigan-launch-a-small-business-card-for-legal-professionals-302968966.html",
@@ -9430,12 +9424,6 @@
    }
   ],
   "AMZN": [
-   {
-    "source": "pub:morningstar.com",
-    "headline": "ButterflyMX Integrates with Amazon Key for Secure Property Access",
-    "url": "https://www.morningstar.com/news/pr-newswire/20261216ny21698/butterflymx-announces-amazon-key-integration-available-now-to-streamline-entry-for-authorized-delivery-drivers-to-more-than-25000-eligible-buildings",
-    "t": "2026-12-16T19:01:52Z"
-   },
    {
     "source": "prnewswire",
     "headline": "Amazon Opposes New York City Legislative Ordinance",
@@ -10505,29 +10493,7 @@
     "t": "2026-12-16T19:03:01Z"
    }
   ],
-  "CSCO": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "Cisco Announces Dividend Increase Following Annual General Meeting",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/dow-jones-30-industrial-wert-cisco-aktie-ueber-diese-dividende-koennen-sich-cisco-anleger-freuen-1036844427",
-    "t": "2026-12-16T19:01:59Z"
-   }
-  ],
-  "ADM": [
-   {
-    "source": "pub:finanznachrichten.de",
-    "headline": "Mitsubishi Heavy Industries to Supply Technology for Broadwing Energy CCS Project",
-    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70404749-mitsubishi-heavy-industries-mhi-mhi-group-to-supply-power-generation-carbon-capture-technology-and-equipment-to-broadwing-energy-011.htm",
-    "t": "2026-12-16T19:01:58Z"
-   }
-  ],
   "VZ": [
-   {
-    "source": "prnewswire",
-    "headline": "Telit Cinterion 5G RedCap Module Receives Verizon VoNR Certification",
-    "url": "https://www.prnewswire.com/news-releases/telit-cinterion-fe910c04-ww-becomes-first-5g-redcap-module-approved-for-vonr-on-verizon-302969334.html",
-    "t": "2026-12-16T19:01:56Z"
-   },
    {
     "source": "pub:morningstar.com",
     "headline": "Verizon Donates $50,000 to Support Southern California Flood Recovery",
@@ -10549,12 +10515,6 @@
   ],
   "MU": [
    {
-    "source": "globenewswire",
-    "headline": "Micron Commits $90 Million to Accelerate Boise Roadway Projects",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422938/14450/en/micron-commits-90-million-to-accelerate-lake-hazel-road-extension-and-orchard-street-realignment-projects-in-boise.html",
-    "t": "2026-12-16T19:01:56Z"
-   },
-   {
     "source": "pub:investors.micron.com",
     "headline": "Micron Announces $25 Billion Investment in New York Advanced Packaging Facility",
     "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx",
@@ -10562,12 +10522,6 @@
    }
   ],
   "SPG": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Simon Property Group Preferred Series J Ex-Dividend Date",
-    "url": "https://www.moomoo.com/hans/news/post/1007703277/simon-property-group-inc-8-375-prf-ser-j-usd50",
-    "t": "2026-12-16T19:01:54Z"
-   },
    {
     "source": "pub:de.marketscreener.com",
     "headline": "Mizuho Securities Adjusts Price Target on Simon Property Group",
@@ -10587,29 +10541,7 @@
     "t": "2026-12-18T17:01:48Z"
    }
   ],
-  "AVGO": [
-   {
-    "source": "globenewswire",
-    "headline": "Broadcom Announces New Continuous Security Capabilities for TrueSource Data Services",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422637/19933/en/broadcom-s-truesource-brings-continuous-security-to-the-open-source-data-engines-enterprises-run-in-production.html",
-    "t": "2026-12-16T19:01:52Z"
-   }
-  ],
-  "ORCL": [
-   {
-    "source": "pub:erp-leaders.com",
-    "headline": "Oracle to Refund $13.3 Billion in Customer Prepayments Following Regulatory Changes",
-    "url": "https://www.erp-leaders.com/news/oracle-will-refund-13-3-billion-of-prepayments-after-a-us-rule-its/",
-    "t": "2026-12-16T19:01:51Z"
-   }
-  ],
   "DHR": [
-   {
-    "source": "prnewswire",
-    "headline": "IDBS Launches AI-Powered Polar Co-Scientist for Biopharma",
-    "url": "https://www.prnewswire.com/news-releases/idbs-launches-polar-co-scientist-with-built-in-ai-to-help-scientists-unlock-the-value-of-connected-knowledge-302969315.html",
-    "t": "2026-12-16T19:01:50Z"
-   },
    {
     "source": "prnewswire",
     "headline": "Genedata Announces Partnership with Astellas",
@@ -10623,21 +10555,7 @@
     "t": "2026-12-17T19:01:49Z"
    }
   ],
-  "V": [
-   {
-    "source": "globenewswire",
-    "headline": "Bitget Wallet and Reap Partner to Launch USD-Denominated Visa Credit Card",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422740/0/en/bitget-wallet-and-reap-partner-to-scale-stablecoin-payments.html",
-    "t": "2026-12-16T19:01:49Z"
-   }
-  ],
   "PANW": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Palo Alto Networks Named 2026 Enterprise Software Vendor of the Year",
-    "url": "https://www.moomoo.com/news/post/1007809585/anthropic-palo-alto-networks-adobe-servicenow-and-databricks-lead-top",
-    "t": "2026-12-16T19:01:47Z"
-   },
    {
     "source": "pub:de.marketscreener.com",
     "headline": "Capital One Securities Maintains Sell Rating on Palo Alto Networks",
@@ -10649,14 +10567,6 @@
     "headline": "Palo Alto Networks Announces Intent to Acquire Clutch Security",
     "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise-302970246.html",
     "t": "2026-12-17T14:32:10Z"
-   }
-  ],
-  "ANT": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Arm and Anthropic Partner to Integrate AI with Physical Robots",
-    "url": "https://www.marketscreener.com/news/arm-and-anthropic-partner-to-bring-ai-to-physical-robots-ce7850dcda88f223",
-    "t": "2026-12-16T19:01:45Z"
    }
   ],
   "THFF": [
@@ -11745,21 +11655,7 @@
     "t": "2026-12-17T19:01:58Z"
    }
   ],
-  "ARES": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "Ares Management Appoints Steve Porto as Co-Head of Infrastructure Equity",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/ares-appoints-steve-porto-as-co-head-of-infrastructure-equity-1036844515",
-    "t": "2026-12-16T19:02:00Z"
-   }
-  ],
   "SHOP": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "OpenAI and Shopify Discussing AI Agent Checkout Confirmation Mechanism",
-    "url": "https://www.moomoo.com/hans/news/post/1007806594/openai-reports-that-more-websites-are-allowing-chatgpt-agents-access",
-    "t": "2026-12-16T19:02:00Z"
-   },
    {
     "source": "pub:moomoo.com",
     "headline": "Piper Sandler Raises Shopify Price Target",
@@ -11768,12 +11664,6 @@
    }
   ],
   "SIE": [
-   {
-    "source": "pub:newswiretoday.com",
-    "headline": "Siemens AUTOSAR Software Deployed in BMW 'Neue Klasse' Architecture",
-    "url": "https://www.newswiretoday.com/news/187423/Siemens-AUTOSAR-Enables-In-house-ECU-Advancements-for-BMW-Groups-Neue-Klasse/",
-    "t": "2026-12-16T19:02:00Z"
-   },
    {
     "source": "pub:manilatimes.net",
     "headline": "NUCLIDIUM and Siemens Healthineers Announce Strategic Supply Partnership for Copper-61",
@@ -11788,12 +11678,6 @@
    }
   ],
   "INTC": [
-   {
-    "source": "prnewswire",
-    "headline": "Intel Selects Bechtel to Complete Fab 62 Facility in Arizona",
-    "url": "https://www.prnewswire.com/news-releases/bechtel-to-complete-intels-arizona-chipmaking-facility-302969397.html",
-    "t": "2026-12-16T19:01:59Z"
-   },
    {
     "source": "prnewswire",
     "headline": "INTC SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Intel (NASDAQ: INTC) Investors of Securities Class Action Lawsuit Deadline on January 12, 2027",
@@ -18642,7 +18526,7 @@
  },
  "cursors": {
   "mail_last_uid": 1324,
-  "news_since": "2026-12-18T19:01:39.867Z"
+  "news_since": "2026-12-18T19:02:00.538Z"
  },
  "days": {
   "2026-12-16": {
@@ -18723,7 +18607,7 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 173,
+   "runs": 174,
    "llm_calls": 24,
    "input_tokens": 36489,
    "output_tokens": 21083,
@@ -18791,31 +18675,31 @@
   }
  ],
  "account": {
-  "equity": 101208.94,
+  "equity": 101205.75,
   "cash": 72055.78,
-  "positions_value": 29153.16,
+  "positions_value": 29146.9,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T19:01:39.937Z"
+  "updated_at": "2026-12-18T19:02:00.752Z"
  },
  "positions": [
   {
    "symbol": "AIR",
    "qty": 36,
    "avg_entry": 109.31,
-   "price": 108.95,
-   "value": 3922.2,
-   "pnl": -12.96,
-   "pnl_pct": -0.33,
-   "pct_of_portfolio": 3.88
+   "price": 108.89,
+   "value": 3920.04,
+   "pnl": -15.12,
+   "pnl_pct": -0.38,
+   "pct_of_portfolio": 3.87
   },
   {
    "symbol": "BA",
    "qty": 26,
    "avg_entry": 152.52,
-   "price": 156.06,
-   "value": 4057.56,
-   "pnl": 92.04,
-   "pnl_pct": 2.32,
+   "price": 156.085,
+   "value": 4058.21,
+   "pnl": 92.69,
+   "pnl_pct": 2.34,
    "pct_of_portfolio": 4.01
   },
   {
@@ -18842,30 +18726,30 @@
    "symbol": "GM",
    "qty": 48,
    "avg_entry": 83.76,
-   "price": 85.12,
-   "value": 4085.76,
-   "pnl": 65.28,
-   "pnl_pct": 1.62,
-   "pct_of_portfolio": 4.04
+   "price": 85.04,
+   "value": 4081.92,
+   "pnl": 61.44,
+   "pnl_pct": 1.53,
+   "pct_of_portfolio": 4.03
   },
   {
    "symbol": "SOFI",
    "qty": 316,
    "avg_entry": 12.75,
-   "price": 13.08,
-   "value": 4133.28,
-   "pnl": 104.28,
-   "pnl_pct": 2.59,
+   "price": 13.075,
+   "value": 4131.7,
+   "pnl": 102.7,
+   "pnl_pct": 2.55,
    "pct_of_portfolio": 4.08
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 34.225,
-   "value": 4620.375,
-   "pnl": 73.575,
-   "pnl_pct": 1.62,
+   "price": 34.23,
+   "value": 4621.05,
+   "pnl": 74.25,
+   "pnl_pct": 1.63,
    "pct_of_portfolio": 4.57
   }
  ],
@@ -18873,7 +18757,7 @@
   "is_open": true,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T19:01:39.937Z"
+  "checked_at": "2026-12-18T19:02:00.752Z"
  },
  "calendar": [
   "2026-12-02",
@@ -18923,33 +18807,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T19:01:39.473Z"
+   "checked_at": "2026-12-18T19:02:00.156Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T19:01:39.572Z"
+   "checked_at": "2026-12-18T19:02:00.226Z"
   },
   "globenewswire": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-18T19:01:39.557Z"
+   "count": 0,
+   "checked_at": "2026-12-18T19:02:00.209Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T19:01:39.605Z"
+   "checked_at": "2026-12-18T19:02:00.144Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-18T19:01:39.789Z"
+   "count": 0,
+   "checked_at": "2026-12-18T19:02:00.391Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 640,
-  "last_tick": "2026-12-18T19:01:38.622Z",
+  "ticks": 641,
+  "last_tick": "2026-12-18T19:01:58.685Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -18958,7 +18842,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T19:01:39.940Z",
+ "updated_at": "2026-12-18T19:02:00.756Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
