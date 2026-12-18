@@ -2338,10 +2338,10 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 34.19,
-   "unrealized": 68.85,
-   "unrealized_pct": 1.514,
-   "pct_of_portfolio": 4.56,
+   "last_price": 34.06,
+   "unrealized": 51.3,
+   "unrealized_pct": 1.128,
+   "pct_of_portfolio": 4.54,
    "sessions_held": 2
   },
   {
@@ -2389,9 +2389,9 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 78.87,
-   "unrealized": 124.7,
-   "unrealized_pct": 2.802,
+   "last_price": 78.9,
+   "unrealized": 126.44,
+   "unrealized_pct": 2.842,
    "pct_of_portfolio": 4.52,
    "sessions_held": 2
   },
@@ -2555,10 +2555,10 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 273.51,
-   "unrealized": 51.94,
-   "unrealized_pct": 1.375,
-   "pct_of_portfolio": 3.78,
+   "last_price": 273.7,
+   "unrealized": 54.6,
+   "unrealized_pct": 1.446,
+   "pct_of_portfolio": 3.79,
    "sessions_held": 2
   },
   {
@@ -2616,9 +2616,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 155.22,
-   "unrealized": 70.2,
-   "unrealized_pct": 1.77,
+   "last_price": 155.275,
+   "unrealized": 71.63,
+   "unrealized_pct": 1.806,
    "pct_of_portfolio": 3.99,
    "sessions_held": 2
   },
@@ -2728,10 +2728,10 @@
    "entry_date": "2026-12-18",
    "cost": 4020.48,
    "qty_bought": 48,
-   "last_price": 85.24,
-   "unrealized": 71.04,
-   "unrealized_pct": 1.767,
-   "pct_of_portfolio": 4.04,
+   "last_price": 85.4,
+   "unrealized": 78.72,
+   "unrealized_pct": 1.958,
+   "pct_of_portfolio": 4.05,
    "sessions_held": 1
   },
   {
@@ -2839,9 +2839,9 @@
    "entry_date": "2026-12-18",
    "cost": 4029,
    "qty_bought": 316,
-   "last_price": 12.94,
-   "unrealized": 60.04,
-   "unrealized_pct": 1.49,
+   "last_price": 12.9574,
+   "unrealized": 65.54,
+   "unrealized_pct": 1.627,
    "pct_of_portfolio": 4.04,
    "sessions_held": 1
   }
@@ -8850,7 +8850,8 @@
   "bz:147575786": 1797610088868,
   "prnewswire:https://www.prnewswire.com/news-releases/smr-upcoming-deadline-faruqi--faruqi-llp-reminds-nuscale-power-nyse-smr-investors-of-securities-class-action-lawsuit-deadline-on-january-11-2027-302970541.html": 1797610335146,
   "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502578": 1797610354694,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001174947-26-001057": 1797610354694
+  "sec:urn:tag:sec.gov,2008:accession-number=0001174947-26-001057": 1797610354694,
+  "prnewswire:https://www.prnewswire.com/news-releases/oi-upcoming-deadline-faruqi--faruqi-llp-reminds-o-i-glass-nyse-oi-investors-of-securities-class-action-lawsuit-deadline-on-december-28-2026-302970553.html": 1797611103488
  },
  "recent": {
   "MCO": [
@@ -18356,11 +18357,19 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1437479/000117494726001057/0001174947-26-001057-index.htm",
     "t": "2026-12-18T16:11:32.000Z"
    }
+  ],
+  "OI": [
+   {
+    "source": "prnewswire",
+    "headline": "OI UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds O-I Glass (NYSE: OI) Investors of Securities Class Action Lawsuit Deadline on December 28, 2026",
+    "url": "https://www.prnewswire.com/news-releases/oi-upcoming-deadline-faruqi--faruqi-llp-reminds-o-i-glass-nyse-oi-investors-of-securities-class-action-lawsuit-deadline-on-december-28-2026-302970553.html",
+    "t": "2026-12-18T16:22:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1323,
-  "news_since": "2026-12-18T16:20:49.428Z"
+  "news_since": "2026-12-18T16:25:04.048Z"
  },
  "days": {
   "2026-12-16": {
@@ -18405,7 +18414,7 @@
    "notes": []
   },
   "2026-12-18": {
-   "news_read": 319,
+   "news_read": 320,
    "screened": 195,
    "entered": 3,
    "exited": 4,
@@ -18413,7 +18422,7 @@
     "negative news (long-only pilot)": 5,
     "no clear catalyst": 85,
     "news link may not open for readers": 93,
-    "not a company event": 13,
+    "not a company event": 14,
     "spread too wide": 6,
     "conviction too low": 2,
     "too thinly traded": 1
@@ -18439,7 +18448,7 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 130,
+   "runs": 131,
    "llm_calls": 12,
    "input_tokens": 19766,
    "output_tokens": 10571,
@@ -18507,79 +18516,79 @@
   }
  ],
  "account": {
-  "equity": 101226.47,
+  "equity": 101227.93,
   "cash": 75990.94,
-  "positions_value": 25235.53,
+  "positions_value": 25236.99,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T16:20:49.953Z"
+  "updated_at": "2026-12-18T16:25:04.585Z"
  },
  "positions": [
   {
    "symbol": "BA",
    "qty": 26,
    "avg_entry": 152.52,
-   "price": 155.22,
-   "value": 4035.72,
-   "pnl": 70.2,
-   "pnl_pct": 1.77,
+   "price": 155.275,
+   "value": 4037.15,
+   "pnl": 71.63,
+   "pnl_pct": 1.81,
    "pct_of_portfolio": 3.99
   },
   {
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 273.51,
-   "value": 3829.14,
-   "pnl": 51.94,
-   "pnl_pct": 1.38,
-   "pct_of_portfolio": 3.78
+   "price": 273.7,
+   "value": 3831.8,
+   "pnl": 54.6,
+   "pnl_pct": 1.45,
+   "pct_of_portfolio": 3.79
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 78.87,
-   "value": 4574.46,
-   "pnl": 124.7,
-   "pnl_pct": 2.8,
+   "price": 78.9,
+   "value": 4576.2,
+   "pnl": 126.44,
+   "pnl_pct": 2.84,
    "pct_of_portfolio": 4.52
   },
   {
    "symbol": "GM",
    "qty": 48,
    "avg_entry": 83.76,
-   "price": 85.24,
-   "value": 4091.52,
-   "pnl": 71.04,
-   "pnl_pct": 1.77,
-   "pct_of_portfolio": 4.04
+   "price": 85.4,
+   "value": 4099.2,
+   "pnl": 78.72,
+   "pnl_pct": 1.96,
+   "pct_of_portfolio": 4.05
   },
   {
    "symbol": "SOFI",
    "qty": 316,
    "avg_entry": 12.75,
-   "price": 12.94,
-   "value": 4089.04,
-   "pnl": 60.04,
-   "pnl_pct": 1.49,
+   "price": 12.9574,
+   "value": 4094.5384,
+   "pnl": 65.5384,
+   "pnl_pct": 1.63,
    "pct_of_portfolio": 4.04
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 34.19,
-   "value": 4615.65,
-   "pnl": 68.85,
-   "pnl_pct": 1.51,
-   "pct_of_portfolio": 4.56
+   "price": 34.06,
+   "value": 4598.1,
+   "pnl": 51.3,
+   "pnl_pct": 1.13,
+   "pct_of_portfolio": 4.54
   }
  ],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T16:20:49.953Z"
+  "checked_at": "2026-12-18T16:25:04.585Z"
  },
  "calendar": [
   "2026-12-02",
@@ -18628,34 +18637,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-18T16:20:46.735Z"
+   "count": 1,
+   "checked_at": "2026-12-18T16:24:53.239Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T16:20:46.903Z"
+   "checked_at": "2026-12-18T16:24:53.288Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T16:20:46.813Z"
+   "checked_at": "2026-12-18T16:24:53.483Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T16:20:46.919Z"
+   "checked_at": "2026-12-18T16:24:53.299Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T16:20:49.367Z"
+   "checked_at": "2026-12-18T16:25:03.488Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 597,
-  "last_tick": "2026-12-18T16:20:44.849Z",
+  "ticks": 598,
+  "last_tick": "2026-12-18T16:24:51.809Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -18664,7 +18673,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T16:20:49.956Z",
+ "updated_at": "2026-12-18T16:25:04.588Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
