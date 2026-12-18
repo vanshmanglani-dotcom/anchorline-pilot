@@ -2145,7 +2145,7 @@
    "last_price": 34.31,
    "unrealized": 85.05,
    "unrealized_pct": 1.871,
-   "pct_of_portfolio": 4.61,
+   "pct_of_portfolio": 4.6,
    "sessions_held": 2
   },
   {
@@ -2288,10 +2288,10 @@
    "entry_date": "2026-12-17",
    "cost": 4303.29,
    "qty_bought": 152,
-   "last_price": 28.66,
-   "unrealized": 53.03,
-   "unrealized_pct": 1.232,
-   "pct_of_portfolio": 4.33,
+   "last_price": 28.909,
+   "unrealized": 90.88,
+   "unrealized_pct": 2.112,
+   "pct_of_portfolio": 4.37,
    "sessions_held": 2
   },
   {
@@ -2390,10 +2390,10 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 151.9,
-   "unrealized": -21.08,
-   "unrealized_pct": -0.407,
-   "pct_of_portfolio": 5.14,
+   "last_price": 151.8,
+   "unrealized": -24.48,
+   "unrealized_pct": -0.472,
+   "pct_of_portfolio": 5.13,
    "sessions_held": 2
   },
   {
@@ -2441,9 +2441,9 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 807.2,
-   "unrealized": -108.7,
-   "unrealized_pct": -2.623,
+   "last_price": 806.34,
+   "unrealized": -113,
+   "unrealized_pct": -2.726,
    "pct_of_portfolio": 4.01,
    "sessions_held": 2
   }
@@ -9914,30 +9914,6 @@
     "t": "2026-12-17T14:31:57Z"
    }
   ],
-  "SYY": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by SYSCO CORP: 2.01 Completion of Acquisition or Disposition of Assets; 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; 3.03 Material Modifications to Rights of Security Holders",
-    "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/0001104659-26-137621-index.htm",
-    "t": "2026-12-16T13:34:47.000Z"
-   }
-  ],
-  "PKBK": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by PARKE BANCORP, INC.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1315399/000143774926039966/0001437749-26-039966-index.htm",
-    "t": "2026-12-16T13:31:56.000Z"
-   }
-  ],
-  "JTAI": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Jet.AI Inc.: 1.01 Entry into a Material Definitive Agreement; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1861622/000149315226056968/0001493152-26-056968-index.htm",
-    "t": "2026-12-16T13:31:28.000Z"
-   }
-  ],
   "TTC": [
    {
     "source": "pub:businesswire.com",
@@ -16680,7 +16656,7 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 90,
+   "runs": 91,
    "llm_calls": 1,
    "input_tokens": 640,
    "output_tokens": 88,
@@ -16748,11 +16724,11 @@
   }
  ],
  "account": {
-  "equity": 100574.27,
+  "equity": 100604.42,
   "cash": 69837.39,
-  "positions_value": 30736.88,
+  "positions_value": 30767.03,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T13:30:38.392Z"
+  "updated_at": "2026-12-18T13:37:41.524Z"
  },
  "positions": [
   {
@@ -16769,11 +16745,11 @@
    "symbol": "BA",
    "qty": 34,
    "avg_entry": 152.52,
-   "price": 151.9,
-   "value": 5164.6,
-   "pnl": -21.08,
-   "pnl_pct": -0.41,
-   "pct_of_portfolio": 5.14
+   "price": 151.8,
+   "value": 5161.2,
+   "pnl": -24.48,
+   "pnl_pct": -0.47,
+   "pct_of_portfolio": 5.13
   },
   {
    "symbol": "DGX",
@@ -16799,20 +16775,20 @@
    "symbol": "HAL",
    "qty": 152,
    "avg_entry": 28.311053,
-   "price": 28.66,
-   "value": 4356.32,
-   "pnl": 53.039944,
-   "pnl_pct": 1.23,
-   "pct_of_portfolio": 4.33
+   "price": 28.909,
+   "value": 4394.168,
+   "pnl": 90.887944,
+   "pnl_pct": 2.11,
+   "pct_of_portfolio": 4.37
   },
   {
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 807.2,
-   "value": 4036,
-   "pnl": -108.7,
-   "pnl_pct": -2.62,
+   "price": 806.34,
+   "value": 4031.7,
+   "pnl": -113,
+   "pnl_pct": -2.73,
    "pct_of_portfolio": 4.01
   },
   {
@@ -16823,14 +16799,14 @@
    "value": 4631.85,
    "pnl": 85.05,
    "pnl_pct": 1.87,
-   "pct_of_portfolio": 4.61
+   "pct_of_portfolio": 4.6
   }
  ],
  "clock": {
   "is_open": false,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T13:30:38.392Z"
+  "checked_at": "2026-12-18T13:37:41.524Z"
  },
  "calendar": [
   "2026-12-02",
@@ -16905,8 +16881,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 557,
-  "last_tick": "2026-12-18T13:30:37.472Z",
+  "ticks": 558,
+  "last_tick": "2026-12-18T13:37:40.708Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -16915,7 +16891,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T13:30:38.395Z",
+ "updated_at": "2026-12-18T13:37:41.527Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
