@@ -2240,10 +2240,10 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 34.2601,
-   "unrealized": 78.31,
-   "unrealized_pct": 1.722,
-   "pct_of_portfolio": 4.58,
+   "last_price": 34.47,
+   "unrealized": 106.65,
+   "unrealized_pct": 2.346,
+   "pct_of_portfolio": 4.6,
    "sessions_held": 2
   },
   {
@@ -2291,9 +2291,9 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 78.315,
-   "unrealized": 92.51,
-   "unrealized_pct": 2.079,
+   "last_price": 78.345,
+   "unrealized": 94.25,
+   "unrealized_pct": 2.118,
    "pct_of_portfolio": 4.5,
    "sessions_held": 2
   },
@@ -2396,10 +2396,10 @@
    "entry_date": "2026-12-17",
    "cost": 4303.29,
    "qty_bought": 152,
-   "last_price": 29.23,
-   "unrealized": 139.67,
-   "unrealized_pct": 3.246,
-   "pct_of_portfolio": 4.4,
+   "last_price": 29.21,
+   "unrealized": 136.63,
+   "unrealized_pct": 3.175,
+   "pct_of_portfolio": 4.39,
    "sessions_held": 2
   },
   {
@@ -2447,9 +2447,9 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 271.87,
-   "unrealized": 28.98,
-   "unrealized_pct": 0.767,
+   "last_price": 271.83,
+   "unrealized": 28.42,
+   "unrealized_pct": 0.752,
    "pct_of_portfolio": 3.77,
    "sessions_held": 2
   },
@@ -2508,9 +2508,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 154.33,
-   "unrealized": 47.06,
-   "unrealized_pct": 1.187,
+   "last_price": 154.495,
+   "unrealized": 51.35,
+   "unrealized_pct": 1.295,
    "pct_of_portfolio": 3.97,
    "sessions_held": 2
   },
@@ -2620,10 +2620,10 @@
    "entry_date": "2026-12-18",
    "cost": 4020.48,
    "qty_bought": 48,
-   "last_price": 84.71,
-   "unrealized": 45.6,
-   "unrealized_pct": 1.134,
-   "pct_of_portfolio": 4.02,
+   "last_price": 84.93,
+   "unrealized": 56.16,
+   "unrealized_pct": 1.397,
+   "pct_of_portfolio": 4.03,
    "sessions_held": 1
   },
   {
@@ -2677,9 +2677,9 @@
    "entry_date": "2026-12-18",
    "cost": 4018.09,
    "qty_bought": 132,
-   "last_price": 31.2809,
-   "unrealized": 110.99,
-   "unrealized_pct": 2.762,
+   "last_price": 31.325,
+   "unrealized": 116.81,
+   "unrealized_pct": 2.907,
    "pct_of_portfolio": 4.09,
    "sessions_held": 1
   },
@@ -2721,9 +2721,9 @@
    "entry_date": "2026-12-18",
    "cost": 4029,
    "qty_bought": 316,
-   "last_price": 12.885,
-   "unrealized": 42.66,
-   "unrealized_pct": 1.059,
+   "last_price": 12.8753,
+   "unrealized": 39.59,
+   "unrealized_pct": 0.983,
    "pct_of_portfolio": 4.03,
    "sessions_held": 1
   }
@@ -8672,7 +8672,8 @@
   "prnewswire:https://www.prnewswire.com/news-releases/edx-markets-partners-with-sofi-to-list-sofiusd-support-tokenized-deposits-and-enhance-crypto-trading-liquidity-302971816.html": 1797606580368,
   "sec:urn:tag:sec.gov,2008:accession-number=0000080661-26-000396": 1797606835870,
   "prnewswire:https://www.prnewswire.com/news-releases/inod-upcoming-deadline-faruqi--faruqi-llp-reminds-innodata-nasdaq-inod-investors-of-securities-class-action-lawsuit-deadline-on-february-1-2027-302970500.html": 1797606835870,
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424511/33544/en/west-bancorporation-inc-to-announce-quarterly-results-hold-conference-call.html": 1797607107269
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424511/33544/en/west-bancorporation-inc-to-announce-quarterly-results-hold-conference-call.html": 1797607107269,
+  "prnewswire:https://www.prnewswire.com/news-releases/kgc-upcoming-deadline-faruqi--faruqi-llp-reminds-kinross-gold-nyse-kgc-investors-of-securities-class-action-lawsuit-deadline-on-january-5-2027-302970567.html": 1797607597799
  },
  "recent": {
   "CFFI": [
@@ -14609,6 +14610,12 @@
     "headline": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Kinross Gold Corporation of Class Action Lawsuit and Upcoming Deadlines - KGC",
     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-kinross-gold-corporation-of-class-action-lawsuit-and-upcoming-deadlines--kgc-302970537.html",
     "t": "2026-12-17T15:00:00.000Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "KGC UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Kinross Gold (NYSE: KGC) Investors of Securities Class Action Lawsuit Deadline on January 5, 2027",
+    "url": "https://www.prnewswire.com/news-releases/kgc-upcoming-deadline-faruqi--faruqi-llp-reminds-kinross-gold-nyse-kgc-investors-of-securities-class-action-lawsuit-deadline-on-january-5-2027-302970567.html",
+    "t": "2026-12-18T15:24:00.000Z"
    }
   ],
   "MNTN": [
@@ -18142,7 +18149,7 @@
  },
  "cursors": {
   "mail_last_uid": 1323,
-  "news_since": "2026-12-18T15:22:33.653Z"
+  "news_since": "2026-12-18T15:26:37.821Z"
  },
  "days": {
   "2026-12-16": {
@@ -18187,7 +18194,7 @@
    "notes": []
   },
   "2026-12-18": {
-   "news_read": 261,
+   "news_read": 262,
    "screened": 156,
    "entered": 3,
    "exited": 2,
@@ -18195,7 +18202,7 @@
     "negative news (long-only pilot)": 5,
     "no clear catalyst": 67,
     "news link may not open for readers": 76,
-    "not a company event": 4,
+    "not a company event": 5,
     "spread too wide": 5
    },
    "notes": []
@@ -18219,7 +18226,7 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 114,
+   "runs": 115,
    "llm_calls": 8,
    "input_tokens": 14595,
    "output_tokens": 8034,
@@ -18287,99 +18294,99 @@
   }
  ],
  "account": {
-  "equity": 101029.82,
+  "equity": 101073.9,
   "cash": 67333.9,
-  "positions_value": 33695.92,
+  "positions_value": 33740,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T15:22:33.669Z"
+  "updated_at": "2026-12-18T15:26:37.937Z"
  },
  "positions": [
   {
    "symbol": "BA",
    "qty": 26,
    "avg_entry": 152.52,
-   "price": 154.33,
-   "value": 4012.58,
-   "pnl": 47.06,
-   "pnl_pct": 1.19,
+   "price": 154.495,
+   "value": 4016.87,
+   "pnl": 51.35,
+   "pnl_pct": 1.3,
    "pct_of_portfolio": 3.97
   },
   {
    "symbol": "CCL",
    "qty": 132,
    "avg_entry": 30.440076,
-   "price": 31.2809,
-   "value": 4129.0788,
-   "pnl": 110.988768,
-   "pnl_pct": 2.76,
+   "price": 31.325,
+   "value": 4134.9,
+   "pnl": 116.809968,
+   "pnl_pct": 2.91,
    "pct_of_portfolio": 4.09
   },
   {
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 271.87,
-   "value": 3806.18,
-   "pnl": 28.98,
-   "pnl_pct": 0.77,
+   "price": 271.83,
+   "value": 3805.62,
+   "pnl": 28.42,
+   "pnl_pct": 0.75,
    "pct_of_portfolio": 3.77
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 78.315,
-   "value": 4542.27,
-   "pnl": 92.51,
-   "pnl_pct": 2.08,
+   "price": 78.345,
+   "value": 4544.01,
+   "pnl": 94.25,
+   "pnl_pct": 2.12,
    "pct_of_portfolio": 4.5
   },
   {
    "symbol": "GM",
    "qty": 48,
    "avg_entry": 83.76,
-   "price": 84.71,
-   "value": 4066.08,
-   "pnl": 45.6,
-   "pnl_pct": 1.13,
-   "pct_of_portfolio": 4.02
+   "price": 84.93,
+   "value": 4076.64,
+   "pnl": 56.16,
+   "pnl_pct": 1.4,
+   "pct_of_portfolio": 4.03
   },
   {
    "symbol": "HAL",
    "qty": 152,
    "avg_entry": 28.311053,
-   "price": 29.23,
-   "value": 4442.96,
-   "pnl": 139.679944,
-   "pnl_pct": 3.25,
-   "pct_of_portfolio": 4.4
+   "price": 29.21,
+   "value": 4439.92,
+   "pnl": 136.639944,
+   "pnl_pct": 3.18,
+   "pct_of_portfolio": 4.39
   },
   {
    "symbol": "SOFI",
    "qty": 316,
    "avg_entry": 12.75,
-   "price": 12.885,
-   "value": 4071.66,
-   "pnl": 42.66,
-   "pnl_pct": 1.06,
+   "price": 12.8753,
+   "value": 4068.5948,
+   "pnl": 39.5948,
+   "pnl_pct": 0.98,
    "pct_of_portfolio": 4.03
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 34.2601,
-   "value": 4625.1135,
-   "pnl": 78.3135,
-   "pnl_pct": 1.72,
-   "pct_of_portfolio": 4.58
+   "price": 34.47,
+   "value": 4653.45,
+   "pnl": 106.65,
+   "pnl_pct": 2.35,
+   "pct_of_portfolio": 4.6
   }
  ],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T15:22:33.669Z"
+  "checked_at": "2026-12-18T15:26:37.937Z"
  },
  "calendar": [
   "2026-12-02",
@@ -18428,34 +18435,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-18T15:22:33.465Z"
+   "count": 1,
+   "checked_at": "2026-12-18T15:26:37.708Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T15:22:33.494Z"
+   "checked_at": "2026-12-18T15:26:37.742Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T15:22:33.635Z"
+   "checked_at": "2026-12-18T15:26:37.753Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T15:22:33.455Z"
+   "checked_at": "2026-12-18T15:26:37.688Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T15:22:33.545Z"
+   "checked_at": "2026-12-18T15:26:37.799Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 581,
-  "last_tick": "2026-12-18T15:22:31.857Z",
+  "ticks": 582,
+  "last_tick": "2026-12-18T15:26:36.385Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -18464,7 +18471,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T15:22:33.672Z",
+ "updated_at": "2026-12-18T15:26:37.940Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
