@@ -2181,7 +2181,7 @@
    "last_price": 77.12,
    "unrealized": 23.2,
    "unrealized_pct": 0.521,
-   "pct_of_portfolio": 4.45,
+   "pct_of_portfolio": 4.44,
    "sessions_held": 2
   },
   {
@@ -2327,7 +2327,7 @@
    "last_price": 271.33,
    "unrealized": 21.42,
    "unrealized_pct": 0.567,
-   "pct_of_portfolio": 3.78,
+   "pct_of_portfolio": 3.77,
    "sessions_held": 2
   },
   {
@@ -2426,10 +2426,10 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 808.4,
-   "unrealized": -102.7,
-   "unrealized_pct": -2.478,
-   "pct_of_portfolio": 4.02,
+   "last_price": 813.51,
+   "unrealized": -77.15,
+   "unrealized_pct": -1.861,
+   "pct_of_portfolio": 4.04,
    "sessions_held": 2
   }
  ],
@@ -10208,12 +10208,6 @@
   "JBS": [
    {
     "source": "sec_edgar_8k",
-    "headline": "8-K filed by JBS N.V.: 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; 5.07 Submission of Matters to a Vote of Security Holders; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1791942/000121390026129904/0001213900-26-129904-index.htm",
-    "t": "2026-12-16T11:43:07.000Z"
-   },
-   {
-    "source": "sec_edgar_8k",
     "headline": "8-K filed by JBS N.V.: 7.01 Regulation FD Disclosure; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
     "url": "https://www.sec.gov/Archives/edgar/data/1791942/000179194226000014/0001791942-26-000014-index.htm",
     "t": "2026-12-16T22:40:49.000Z"
@@ -16897,7 +16891,7 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 70,
+   "runs": 71,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -16931,11 +16925,11 @@
   }
  ],
  "account": {
-  "equity": 100603.89,
+  "equity": 100629.44,
   "cash": 69837.39,
-  "positions_value": 30766.5,
+  "positions_value": 30792.05,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T11:36:08.546Z"
+  "updated_at": "2026-12-18T11:43:12.220Z"
  },
  "positions": [
   {
@@ -16966,7 +16960,7 @@
    "value": 3798.62,
    "pnl": 21.42,
    "pnl_pct": 0.57,
-   "pct_of_portfolio": 3.78
+   "pct_of_portfolio": 3.77
   },
   {
    "symbol": "GEHC",
@@ -16976,7 +16970,7 @@
    "value": 4472.96,
    "pnl": 23.2,
    "pnl_pct": 0.52,
-   "pct_of_portfolio": 4.45
+   "pct_of_portfolio": 4.44
   },
   {
    "symbol": "HAL",
@@ -16992,11 +16986,11 @@
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 808.4,
-   "value": 4042,
-   "pnl": -102.7,
-   "pnl_pct": -2.48,
-   "pct_of_portfolio": 4.02
+   "price": 813.51,
+   "value": 4067.55,
+   "pnl": -77.15,
+   "pnl_pct": -1.86,
+   "pct_of_portfolio": 4.04
   },
   {
    "symbol": "TDS",
@@ -17013,7 +17007,7 @@
   "is_open": false,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T11:36:08.546Z"
+  "checked_at": "2026-12-18T11:43:12.220Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17088,8 +17082,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 537,
-  "last_tick": "2026-12-18T11:36:06.890Z",
+  "ticks": 538,
+  "last_tick": "2026-12-18T11:43:10.237Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17098,7 +17092,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T11:36:08.549Z",
+ "updated_at": "2026-12-18T11:43:12.223Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
