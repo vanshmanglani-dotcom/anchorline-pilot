@@ -2458,9 +2458,9 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 34.325,
-   "unrealized": 87.08,
-   "unrealized_pct": 1.915,
+   "last_price": 34.31,
+   "unrealized": 85.05,
+   "unrealized_pct": 1.871,
    "pct_of_portfolio": 4.58,
    "sessions_held": 2
   },
@@ -2509,9 +2509,9 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 78.16,
-   "unrealized": 83.52,
-   "unrealized_pct": 1.877,
+   "last_price": 78.12,
+   "unrealized": 81.2,
+   "unrealized_pct": 1.825,
    "pct_of_portfolio": 4.48,
    "sessions_held": 2
   },
@@ -2675,9 +2675,9 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 271.88,
-   "unrealized": 29.12,
-   "unrealized_pct": 0.771,
+   "last_price": 272.09,
+   "unrealized": 32.06,
+   "unrealized_pct": 0.849,
    "pct_of_portfolio": 3.76,
    "sessions_held": 2
   },
@@ -2736,9 +2736,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 155.98,
-   "unrealized": 89.96,
-   "unrealized_pct": 2.269,
+   "last_price": 155.94,
+   "unrealized": 88.92,
+   "unrealized_pct": 2.242,
    "pct_of_portfolio": 4.01,
    "sessions_held": 2
   },
@@ -2848,9 +2848,9 @@
    "entry_date": "2026-12-18",
    "cost": 4020.48,
    "qty_bought": 48,
-   "last_price": 85.125,
-   "unrealized": 65.52,
-   "unrealized_pct": 1.63,
+   "last_price": 85.12,
+   "unrealized": 65.28,
+   "unrealized_pct": 1.624,
    "pct_of_portfolio": 4.04,
    "sessions_held": 1
   },
@@ -2959,9 +2959,9 @@
    "entry_date": "2026-12-18",
    "cost": 4029,
    "qty_bought": 316,
-   "last_price": 13.055,
-   "unrealized": 96.38,
-   "unrealized_pct": 2.392,
+   "last_price": 13.06,
+   "unrealized": 97.96,
+   "unrealized_pct": 2.431,
    "pct_of_portfolio": 4.08,
    "sessions_held": 1
   },
@@ -3016,25 +3016,14 @@
    "entry_date": "2026-12-18",
    "cost": 3935.16,
    "qty_bought": 36,
-   "last_price": 108.8425,
-   "unrealized": -16.83,
-   "unrealized_pct": -0.428,
+   "last_price": 108.83,
+   "unrealized": -17.28,
+   "unrealized_pct": -0.439,
    "pct_of_portfolio": 3.87,
    "sessions_held": 1
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-17T16:35:15.965Z",
-   "symbol": "CEVI",
-   "headline": "CellaVision Announces Capital Markets Day for February 2027",
-   "source": "pub:avanza.se",
-   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F16_d01a160c-0506-4127-829e-00935f15c377",
-   "published_at": "2026-12-17T16:32:14Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Capital Markets Day announcement is a routine scheduling notice."
-  },
   {
    "t": "2026-12-17T16:35:15.966Z",
    "symbol": "NCAB",
@@ -7446,6 +7435,17 @@
    "action": "skip",
    "bucket": "no clear catalyst",
    "reason": "Delivering an already-contracted submarine is routine business execution and unlikely to cause a short-term price movement."
+  },
+  {
+   "t": "2026-12-18T18:57:35.765Z",
+   "symbol": "DTCK",
+   "headline": "First Half of Fiscal Year 2026 Unaudited Financial Results",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424626/0/en/first-half-of-fiscal-year-2026-unaudited-financial-results.html",
+   "published_at": "2026-12-18T18:55:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Earnings results are announced, but the headline/summary lacks specific figures indicating whether performance was positive or negative."
   }
  ],
  "seen": {
@@ -9192,7 +9192,9 @@
   "bz:147703217": 1797617272140,
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424620/14858/en/hii-s-newport-news-shipbuilding-delivers-arkansas-ssn-800-to-the-u-s-navy.html": 1797618752595,
   "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-080313": 1797619756841,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502986": 1797619756841
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502986": 1797619756841,
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424626/0/en/first-half-of-fiscal-year-2026-unaudited-financial-results.html": 1797620254295,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-139045": 1797620254295
  },
  "recent": {
   "MCO": [
@@ -18634,11 +18636,27 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1070680/000119312526502986/0001193125-26-502986-index.htm",
     "t": "2026-12-18T18:45:23.000Z"
    }
+  ],
+  "DTCK": [
+   {
+    "source": "globenewswire",
+    "headline": "First Half of Fiscal Year 2026 Unaudited Financial Results",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424626/0/en/first-half-of-fiscal-year-2026-unaudited-financial-results.html",
+    "t": "2026-12-18T18:55:00.000Z"
+   }
+  ],
+  "SMBC": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by SOUTHERN MISSOURI BANCORP, INC.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/916907/000110465926139045/0001104659-26-139045-index.htm",
+    "t": "2026-12-18T18:54:50.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1324,
-  "news_since": "2026-12-18T18:53:20.984Z"
+  "news_since": "2026-12-18T18:57:35.960Z"
  },
  "days": {
   "2026-12-16": {
@@ -18683,13 +18701,13 @@
    "notes": []
   },
   "2026-12-18": {
-   "news_read": 487,
-   "screened": 326,
+   "news_read": 489,
+   "screened": 327,
    "entered": 4,
    "exited": 4,
    "skipped": {
     "negative news (long-only pilot)": 15,
-    "no clear catalyst": 172,
+    "no clear catalyst": 173,
     "news link may not open for readers": 113,
     "not a company event": 20,
     "spread too wide": 8,
@@ -18719,11 +18737,11 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 171,
-   "llm_calls": 23,
-   "input_tokens": 36031,
-   "output_tokens": 21012,
-   "llm_usd": 0.105822,
+   "runs": 172,
+   "llm_calls": 24,
+   "input_tokens": 36489,
+   "output_tokens": 21083,
+   "llm_usd": 0.106432,
    "infra_usd": 0
   }
  },
@@ -18787,81 +18805,81 @@
   }
  ],
  "account": {
-  "equity": 101214.45,
+  "equity": 101212.89,
   "cash": 72055.78,
-  "positions_value": 29158.67,
+  "positions_value": 29157.11,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T18:53:21.059Z"
+  "updated_at": "2026-12-18T18:57:36.166Z"
  },
  "positions": [
   {
    "symbol": "AIR",
    "qty": 36,
    "avg_entry": 109.31,
-   "price": 108.8425,
-   "value": 3918.33,
-   "pnl": -16.83,
-   "pnl_pct": -0.43,
+   "price": 108.83,
+   "value": 3917.88,
+   "pnl": -17.28,
+   "pnl_pct": -0.44,
    "pct_of_portfolio": 3.87
   },
   {
    "symbol": "BA",
    "qty": 26,
    "avg_entry": 152.52,
-   "price": 155.98,
-   "value": 4055.48,
-   "pnl": 89.96,
-   "pnl_pct": 2.27,
+   "price": 155.94,
+   "value": 4054.44,
+   "pnl": 88.92,
+   "pnl_pct": 2.24,
    "pct_of_portfolio": 4.01
   },
   {
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 271.88,
-   "value": 3806.32,
-   "pnl": 29.12,
-   "pnl_pct": 0.77,
+   "price": 272.09,
+   "value": 3809.26,
+   "pnl": 32.06,
+   "pnl_pct": 0.85,
    "pct_of_portfolio": 3.76
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 78.16,
-   "value": 4533.28,
-   "pnl": 83.52,
-   "pnl_pct": 1.88,
+   "price": 78.12,
+   "value": 4530.96,
+   "pnl": 81.2,
+   "pnl_pct": 1.83,
    "pct_of_portfolio": 4.48
   },
   {
    "symbol": "GM",
    "qty": 48,
    "avg_entry": 83.76,
-   "price": 85.125,
-   "value": 4086,
-   "pnl": 65.52,
-   "pnl_pct": 1.63,
+   "price": 85.12,
+   "value": 4085.76,
+   "pnl": 65.28,
+   "pnl_pct": 1.62,
    "pct_of_portfolio": 4.04
   },
   {
    "symbol": "SOFI",
    "qty": 316,
    "avg_entry": 12.75,
-   "price": 13.055,
-   "value": 4125.38,
-   "pnl": 96.38,
-   "pnl_pct": 2.39,
+   "price": 13.06,
+   "value": 4126.96,
+   "pnl": 97.96,
+   "pnl_pct": 2.43,
    "pct_of_portfolio": 4.08
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 34.325,
-   "value": 4633.875,
-   "pnl": 87.075,
-   "pnl_pct": 1.92,
+   "price": 34.31,
+   "value": 4631.85,
+   "pnl": 85.05,
+   "pnl_pct": 1.87,
    "pct_of_portfolio": 4.58
   }
  ],
@@ -18869,7 +18887,7 @@
   "is_open": true,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T18:53:21.059Z"
+  "checked_at": "2026-12-18T18:57:36.166Z"
  },
  "calendar": [
   "2026-12-02",
@@ -18919,33 +18937,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T18:53:20.378Z"
+   "checked_at": "2026-12-18T18:57:33.959Z"
   },
   "federal_reserve": {
-   "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-18T18:53:20.423Z"
+   "ok": false,
+   "error": "HTTP 404 GET https://www.federalreserve.gov/feeds/press_all.xml: <!doctype html>\r\n<html lang=\"en\" class=\"no-js\">\r\n  <head>\r\n    <meta charset=\"utf-8\" />\r\n    <m",
+   "checked_at": "2026-12-18T18:57:34.028Z"
   },
   "globenewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-18T18:53:20.411Z"
+   "count": 1,
+   "checked_at": "2026-12-18T18:57:34.205Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T18:53:20.484Z"
+   "checked_at": "2026-12-18T18:57:34.040Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-18T18:53:20.914Z"
+   "checked_at": "2026-12-18T18:57:34.295Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 638,
-  "last_tick": "2026-12-18T18:53:19.488Z",
+  "ticks": 639,
+  "last_tick": "2026-12-18T18:57:23.166Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -18954,7 +18972,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T18:53:21.061Z",
+ "updated_at": "2026-12-18T18:57:36.168Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
