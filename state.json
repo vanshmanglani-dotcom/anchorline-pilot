@@ -2554,9 +2554,9 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 34.105,
-   "unrealized": 57.37,
-   "unrealized_pct": 1.262,
+   "last_price": 34.09,
+   "unrealized": 55.35,
+   "unrealized_pct": 1.217,
    "pct_of_portfolio": 4.55,
    "sessions_held": 2
   },
@@ -2605,9 +2605,9 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 78.14,
-   "unrealized": 82.36,
-   "unrealized_pct": 1.851,
+   "last_price": 78.135,
+   "unrealized": 82.07,
+   "unrealized_pct": 1.844,
    "pct_of_portfolio": 4.48,
    "sessions_held": 2
   },
@@ -2771,9 +2771,9 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 270.95,
-   "unrealized": 16.1,
-   "unrealized_pct": 0.426,
+   "last_price": 271.17,
+   "unrealized": 19.18,
+   "unrealized_pct": 0.508,
    "pct_of_portfolio": 3.75,
    "sessions_held": 2
   },
@@ -2832,9 +2832,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 156.505,
-   "unrealized": 103.61,
-   "unrealized_pct": 2.613,
+   "last_price": 156.545,
+   "unrealized": 104.65,
+   "unrealized_pct": 2.639,
    "pct_of_portfolio": 4.02,
    "sessions_held": 2
   },
@@ -2944,10 +2944,10 @@
    "entry_date": "2026-12-18",
    "cost": 4020.48,
    "qty_bought": 48,
-   "last_price": 85.19,
-   "unrealized": 68.64,
-   "unrealized_pct": 1.707,
-   "pct_of_portfolio": 4.04,
+   "last_price": 85.38,
+   "unrealized": 77.76,
+   "unrealized_pct": 1.934,
+   "pct_of_portfolio": 4.05,
    "sessions_held": 1
   },
   {
@@ -3055,9 +3055,9 @@
    "entry_date": "2026-12-18",
    "cost": 4029,
    "qty_bought": 316,
-   "last_price": 13.0999,
-   "unrealized": 110.57,
-   "unrealized_pct": 2.744,
+   "last_price": 13.09,
+   "unrealized": 107.44,
+   "unrealized_pct": 2.667,
    "pct_of_portfolio": 4.09,
    "sessions_held": 1
   },
@@ -3112,9 +3112,9 @@
    "entry_date": "2026-12-18",
    "cost": 3935.16,
    "qty_bought": 36,
-   "last_price": 108.845,
-   "unrealized": -16.74,
-   "unrealized_pct": -0.425,
+   "last_price": 108.71,
+   "unrealized": -21.6,
+   "unrealized_pct": -0.549,
    "pct_of_portfolio": 3.87,
    "sessions_held": 1
   },
@@ -3169,9 +3169,9 @@
    "entry_date": "2026-12-18",
    "cost": 4034.32,
    "qty_bought": 211,
-   "last_price": 19.055,
-   "unrealized": -13.72,
-   "unrealized_pct": -0.34,
+   "last_price": 19.035,
+   "unrealized": -17.94,
+   "unrealized_pct": -0.445,
    "pct_of_portfolio": 3.97,
    "sessions_held": 1
   },
@@ -3264,9 +3264,9 @@
    "entry_date": "2026-12-18",
    "cost": 4054.22,
    "qty_bought": 94,
-   "last_price": 43.12,
-   "unrealized": -0.94,
-   "unrealized_pct": -0.023,
+   "last_price": 43.14,
+   "unrealized": 0.94,
+   "unrealized_pct": 0.023,
    "pct_of_portfolio": 4.01,
    "sessions_held": 1
   },
@@ -3323,95 +3323,6 @@
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-17T17:34:07.751Z",
-   "symbol": "ELIX",
-   "headline": "Elixirr International plc Offer Period and Regulatory Dispensations",
-   "source": "pub:ticker.app",
-   "url": "https://www.ticker.app/news/rns/2026-12-16/Disclosure-Table/6185H",
-   "published_at": "2026-12-17T17:31:50Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Procedural Takeover Panel dispensation rather than a new takeover offer or terms update."
-  },
-  {
-   "t": "2026-12-17T17:34:07.751Z",
-   "symbol": "FGP",
-   "headline": "FirstGroup plc Announces Appointment of CFO Ryan Mangold to MJ Gleeson plc Board",
-   "source": "pub:finanznachrichten.de",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70410678-firstgroup-plc-director-declaration-008.htm",
-   "published_at": "2026-12-17T17:31:46Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "CFO taking an outside non-executive director role is non-material."
-  },
-  {
-   "t": "2026-12-17T17:34:07.751Z",
-   "symbol": "AVON",
-   "headline": "Avon Protection Named as Industry Partner for U.S. Army High-Cut Helmet Modernization",
-   "source": "pub:dvidshub.net",
-   "url": "https://www.dvidshub.net/news/581680/army-advances-high-cut-helmet-modernization-better-protect-and-connect-soldiers",
-   "published_at": "2026-12-17T17:31:45Z",
-   "action": "skip",
-   "bucket": "conviction too low",
-   "score": 0.494,
-   "reason": "Score 0.494 is below the bar of 0.55 (event strength 0.52, source trust 0.45). Selection as an industry partner for U.S. Army helmet modernization offers potential future revenues, but specific contract values are not detailed."
-  },
-  {
-   "t": "2026-12-17T17:34:07.752Z",
-   "symbol": "FSG",
-   "headline": "Foresight VCT PLC Announces Transaction in Own Securities",
-   "source": "globenewswire",
-   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423808/0/en/transaction-in-own-shares.html",
-   "published_at": "2026-12-17T17:31:43Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine transaction in own shares for cancellation by a closed-end VCT."
-  },
-  {
-   "t": "2026-12-17T17:34:07.752Z",
-   "symbol": "PBEE",
-   "headline": "PensionBee Appoints Nicole DeFusco as Chief Marketing Officer U.S.",
-   "source": "globenewswire",
-   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423575/0/en/pensionbee-appoints-nicole-defusco-as-chief-marketing-officer-us.html",
-   "published_at": "2026-12-17T17:31:40Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Internal promotion to CMO is routine corporate personnel movement."
-  },
-  {
-   "t": "2026-12-17T17:34:07.752Z",
-   "symbol": "HTG",
-   "headline": "Hunting PLC Announces Share Buyback Results",
-   "source": "pub:investegate.co.uk",
-   "url": "https://www.investegate.co.uk/announcement/rns/hunting--htg/transaction-in-own-shares/9931648",
-   "published_at": "2026-12-17T17:31:39Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine daily update on an existing share buyback program."
-  },
-  {
-   "t": "2026-12-17T17:34:07.752Z",
-   "symbol": "GBG",
-   "headline": "Bank of America Corporation reduces stake in GB Group plc",
-   "source": "pub:investegate.co.uk",
-   "url": "https://www.investegate.co.uk/announcement/rns/gb-group--gbg/holding-s-in-company/9928847",
-   "published_at": "2026-12-17T17:31:37Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Institutional stake reduction crossing below threshold is standard portfolio rebalancing."
-  },
-  {
-   "t": "2026-12-17T17:34:07.752Z",
-   "symbol": "TSQ",
-   "headline": "Townsquare and Eagle Communications Partner to Bring Digital Advertising Solutions to Rural Communities",
-   "source": "globenewswire",
-   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423949/0/en/townsquare-and-eagle-communications-partner-to-bring-digital-advertising-solutions-to-rural-communities.html",
-   "published_at": "2026-12-17T17:30:00.000Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Commercial partnership announcement without immediate, measurable material financial impact."
-  },
   {
    "t": "2026-12-17T18:03:23.882Z",
    "symbol": "AAL",
@@ -7741,6 +7652,94 @@
    "action": "skip",
    "bucket": "daily or portfolio limit reached",
    "reason": "Limit reached (8 new positions a day, 14 open at once)."
+  },
+  {
+   "t": "2026-12-18T20:05:33.659Z",
+   "symbol": "UNP",
+   "headline": "Union Pacific and Norfolk Southern Withdraw Merger Support Letters",
+   "source": "pub:trains.com",
+   "url": "https://www.trains.com/pro/freight/class-i/up-and-ns-pull-a-dozen-letters-of-support-from-merger-filings/",
+   "published_at": "2026-12-18T20:01:58Z",
+   "action": "skip",
+   "bucket": "negative news (long-only pilot)",
+   "reason": "Withdrawal of merger support letters due to an STB audit introduces regulatory friction, though immediate trading impact remains moderate without full deal termination."
+  },
+  {
+   "t": "2026-12-18T20:05:33.659Z",
+   "symbol": "SPCX",
+   "headline": "SpaceX Prepares for Starship Launch and Double-Catch Attempt",
+   "source": "pub:moomoo.com",
+   "url": "https://www.moomoo.com/hans/news/post/1008066663/spacex-is-taking-another-shot-at-an-elusive-move-that",
+   "published_at": "2026-12-18T20:01:55Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "SpaceX is private and SPCX is not a direct liquid primary listing, making launch previews immaterial for direct equity trading."
+  },
+  {
+   "t": "2026-12-18T20:05:33.659Z",
+   "symbol": "NET",
+   "headline": "Citi Maintains Buy Rating and $450 Price Target for Cloudflare",
+   "source": "pub:moomoo.com",
+   "url": "https://www.moomoo.com/hans/news/post/1008031616/citi-maintains-cloudflare-netus-with-buy-rating-maintains-target-price",
+   "published_at": "2026-12-18T20:01:54Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Reiteration of an existing Buy rating and price target is routine and not a stock-moving event."
+  },
+  {
+   "t": "2026-12-18T20:05:33.659Z",
+   "symbol": "LIN",
+   "headline": "Citigroup Analyst Maintains Bullish Rating on Linde",
+   "source": "pub:moomoo.com",
+   "url": "https://www.moomoo.com/ja/news/post/1008038409/citi-maintains-linde-linus-with-buy-rating-maintains-target-price",
+   "published_at": "2026-12-18T20:01:45Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Reiteration of an existing rating and price target is routine coverage maintenance."
+  },
+  {
+   "t": "2026-12-18T20:05:33.660Z",
+   "symbol": "BAC",
+   "headline": "BofA Securities Analysts Comment on Post-Quantum Cryptography Transition",
+   "source": "pub:manilatimes.net",
+   "url": "https://www.manilatimes.net/2026/12/19/business/foreign-business/jp-morgan-eyes-post-quantum-encryption-mid-2027/2494515",
+   "published_at": "2026-12-18T20:01:31Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "The summary reflects sell-side commentary on industry cryptography trends, which is not a material event for Bank of America equity."
+  },
+  {
+   "t": "2026-12-18T20:05:33.660Z",
+   "symbol": "UNH",
+   "headline": "Family of Late UnitedHealthcare CEO Brian Thompson Speaks at Sentencing Hearing",
+   "source": "pub:insurancenewsnet.com",
+   "url": "https://insurancenewsnet.com/oarticle/luigi-mangione-set-to-be-sentenced-on-federal-charges-in-killing-of-unitedhealthcare-ceo",
+   "published_at": "2026-12-18T20:01:21Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Sentencing hearing statements related to the CEO homicide are tragic but carry no direct financial or operational impact for UNH stock."
+  },
+  {
+   "t": "2026-12-18T20:05:33.660Z",
+   "symbol": "BDL",
+   "headline": "FLANIGAN'S REPORTS EARNINGS",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/flanigans-reports-earnings-302972009.html",
+   "published_at": "2026-12-18T19:59:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Full financial performance metrics and comparative figures are truncated, making it impossible to establish an earnings surprise direction."
+  },
+  {
+   "t": "2026-12-18T20:05:33.700Z",
+   "symbol": "AMZN",
+   "headline": "Amazon Partners with Zipline for Drone Delivery",
+   "source": "pub:retailtechinnovationhub.com",
+   "url": "https://www.retailtechinnovationhub.com/home/2026/12/18/zipline-gears-up-to-offer-drone-delivery-service-for-amazon-orders-in-america-during-2027",
+   "action": "skip",
+   "bucket": "too close to the close",
+   "score": 0.555,
+   "reason": "Final session of the pilot: no new positions this close to the end."
   }
  ],
  "seen": {
@@ -9622,7 +9621,21 @@
   "bz:147767061": 1797620766115,
   "bz:147767060": 1797620766115,
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424636/32993/en/lifeward-to-host-investor-conference-call-on-december-21-to-discuss-landmark-national-distribution-agreement-with-numotion-for-the-rewalk-robotic-exoskeleton.html": 1797621568587,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-503081": 1797623566813
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-503081": 1797623566813,
+  "bz:147844497": 1797624326385,
+  "bz:147841978": 1797624326385,
+  "bz:147841977": 1797624326385,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-503103": 1797624326385,
+  "bz:147841976": 1797624326385,
+  "bz:147841975": 1797624326385,
+  "bz:147841974": 1797624326385,
+  "bz:147841973": 1797624326385,
+  "bz:147841972": 1797624326385,
+  "bz:147841971": 1797624326385,
+  "bz:147841970": 1797624326385,
+  "bz:147841969": 1797624326385,
+  "bz:147841968": 1797624326385,
+  "prnewswire:https://www.prnewswire.com/news-releases/flanigans-reports-earnings-302972009.html": 1797624326385
  },
  "recent": {
   "MCO": [
@@ -9767,12 +9780,6 @@
   ],
   "BAC": [
    {
-    "source": "prnewswire",
-    "headline": "Bank of America Announces $500,000 Grant to The Milwaukee Public Museum",
-    "url": "https://www.prnewswire.com/news-releases/bank-of-america-awards-500-000-grant-to-support-the-nature--culture-museum-of-wisconsin-302969468.html",
-    "t": "2026-12-16T20:01:46Z"
-   },
-   {
     "source": "pub:marketscreener.com",
     "headline": "JPMorgan Adjusts Price Target on Bank of America to $56.50 From $59.50",
     "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-price-target-on-bank-of-america-to-56-50-from-59-50-ce7850dddb8bf02c",
@@ -9783,6 +9790,12 @@
     "headline": "US Banks Face Heightened Cybersecurity Concerns Amid AI-Driven Threats",
     "url": "https://www.moomoo.com/news/post/1008030842/market-chatter-us-banks-suspect-china-other-state-actors-behind",
     "t": "2026-12-18T14:31:47Z"
+   },
+   {
+    "source": "pub:manilatimes.net",
+    "headline": "BofA Securities Analysts Comment on Post-Quantum Cryptography Transition",
+    "url": "https://www.manilatimes.net/2026/12/19/business/foreign-business/jp-morgan-eyes-post-quantum-encryption-mid-2027/2494515",
+    "t": "2026-12-18T20:01:31Z"
    }
   ],
   "UPS": [
@@ -9873,6 +9886,12 @@
     "headline": "Amazon MGM Studios and IO Interactive Announce Sequel to 007 First Light",
     "url": "https://www.cgmagonline.com/news/007-first-light-sequel-game-io-amazon/",
     "t": "2026-12-18T16:01:17Z"
+   },
+   {
+    "source": "pub:retailtechinnovationhub.com",
+    "headline": "Amazon Partners with Zipline for Drone Delivery",
+    "url": "https://www.retailtechinnovationhub.com/home/2026/12/18/zipline-gears-up-to-offer-drone-delivery-service-for-amazon-orders-in-america-during-2027",
+    "t": "2026-12-18T20:01:19Z"
    }
   ],
   "MSFT": [
@@ -9947,12 +9966,6 @@
   ],
   "MS": [
    {
-    "source": "pub:marketscreener.com",
-    "headline": "Morgan Stanley Adjusts Northrop Grumman Price Target",
-    "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-northrop-grumman-price-target-to-627-from-765-maintains-overweight-rating-ce7850dcd888f321",
-    "t": "2026-12-16T20:02:09Z"
-   },
-   {
     "source": "pub:finviz.com",
     "headline": "Morgan Stanley Infrastructure Partners Invests in Data Center Operator Colovore",
     "url": "https://finviz.com/news/434796/morgan-stanley-infrastructure-partners-invests-in-us-data-center-owner-and-developer-colovore",
@@ -10011,16 +10024,16 @@
   ],
   "UNH": [
    {
-    "source": "pub:finanzen.ch",
-    "headline": "UnitedHealth Group Announces $5 Billion Share Repurchase Plan for 2027",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/unitedhealth-aktie-dennoch-schwacher-konzern-stellt-kraftigen-gewinnanstieg-fuer-2027-in-aussicht-1036843051",
-    "t": "2026-12-16T20:01:42Z"
-   },
-   {
     "source": "pub:wjno.iheart.com",
     "headline": "Luigi Mangione Sentenced for Killing of UnitedHealthcare CEO Brian Thompson",
     "url": "https://wjno.iheart.com/content/2026-12-18-mangione-faces-sentencing-for-ceos-death/",
     "t": "2026-12-18T14:31:43Z"
+   },
+   {
+    "source": "pub:insurancenewsnet.com",
+    "headline": "Family of Late UnitedHealthcare CEO Brian Thompson Speaks at Sentencing Hearing",
+    "url": "https://insurancenewsnet.com/oarticle/luigi-mangione-set-to-be-sentenced-on-federal-charges-in-killing-of-unitedhealthcare-ceo",
+    "t": "2026-12-18T20:01:21Z"
    }
   ],
   "SRE": [
@@ -10659,14 +10672,6 @@
     "t": "2026-12-18T19:01:59Z"
    }
   ],
-  "SHEL": [
-   {
-    "source": "globenewswire",
-    "headline": "Shell plc Announces Ongoing Share Buy-Back Programme Transactions",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422389/0/en/transaction-in-own-shares.html",
-    "t": "2026-12-16T20:01:30Z"
-   }
-  ],
   "VWS": [
    {
     "source": "pub:avanza.se",
@@ -10971,6 +10976,12 @@
     "headline": "Blackstone Executive Discusses AI Integration in Software Sector",
     "url": "https://www.moomoo.com/news/post/1008041604/the-software-doomsday-storm-triggered-by-claude-is-far-from",
     "t": "2026-12-18T16:01:29Z"
+   },
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Blackstone's Head of European Infrastructure for Credit and Insurance Departs",
+    "url": "https://www.marketscreener.com/news/blackstone-s-head-of-european-infrastructure-at-credit-and-insurance-steps-down-ce7850d2da8ff721",
+    "t": "2026-12-18T20:03:44Z"
    }
   ],
   "PEG": [
@@ -11343,6 +11354,12 @@
     "headline": "Google Receives Approval for Humboldt Subsea Cable Project in Chile",
     "url": "https://www.marketscreener.com/news/google-gets-approval-in-chile-to-complete-humboldt-subsea-cable-project-ce7850d2da8cf62c",
     "t": "2026-12-18T19:02:01Z"
+   },
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Google Launches Gemini Helium AI Model",
+    "url": "https://www.marketscreener.com/news/google-launches-gemini-helium-ai-model-ce7850d2da8cfe23",
+    "t": "2026-12-18T20:01:47Z"
    }
   ],
   "MAR": [
@@ -11433,14 +11450,6 @@
     "t": "2026-12-18T16:02:28Z"
    }
   ],
-  "UBER": [
-   {
-    "source": "pub:quantisnow.com",
-    "headline": "Uber and Illumia Announce Partnership for Campus Dining and Mobility",
-    "url": "https://www.quantisnow.com/insight/uber-and-illumia-partner-to-advance-innovation-in-campus-dining-6831195",
-    "t": "2026-12-16T20:01:50Z"
-   }
-  ],
   "KEYS": [
    {
     "source": "pub:businesswire.com",
@@ -11501,12 +11510,6 @@
   ],
   "AMGN": [
    {
-    "source": "pub:moomoo.com",
-    "headline": "Analyst Maintains Buy Rating and $542 Price Target for Amgen",
-    "url": "https://www.moomoo.com/hans/news/post/1007789376/piper-sandler-maintains-amgen-amgnus-with-buy-rating-maintains-target",
-    "t": "2026-12-16T20:01:47Z"
-   },
-   {
     "source": "pub:marketscreener.com",
     "headline": "UBS Adjusts Amgen Price Target to $550 From $530, Maintains Buy Rating",
     "url": "https://www.marketscreener.com/news/ubs-adjusts-amgen-price-target-to-550-from-530-maintains-buy-rating-ce7850d2db8bf122",
@@ -11515,12 +11518,6 @@
   ],
   "LRCX": [
    {
-    "source": "pub:moomoo.com",
-    "headline": "Analyst CJ Muse Adjusts Lam Research Price Target",
-    "url": "https://www.moomoo.com/hans/news/post/1007789070/cantor-fitzgerald-maintains-lam-research-lrcxus-with-buy-rating-cuts",
-    "t": "2026-12-16T20:01:36Z"
-   },
-   {
     "source": "pub:de.marketscreener.com",
     "headline": "Susquehanna Adjusts Lam Research Price Target to $435 From $475",
     "url": "https://de.marketscreener.com/boerse-nachrichten/lam-research-corporation-susquehanna-gibt-eine-kauf-bewertung-ab-ce7850ddd88bf126",
@@ -11528,12 +11525,6 @@
    }
   ],
   "MA": [
-   {
-    "source": "pub:economia.ig.com.br",
-    "headline": "Mastercard Updates Premium Card Benefit Criteria and Expands High-Tier Offerings",
-    "url": "https://economia.ig.com.br/colunas/pedemilha/2026-12-16/a-farra-dos-cartoes-black-esta-chegando-ao-fim.html",
-    "t": "2026-12-16T20:01:35Z"
-   },
    {
     "source": "pub:marketscreener.com",
     "headline": "Autonomous Research Adjusts Mastercard Price Target",
@@ -14455,6 +14446,12 @@
     "headline": "BofA Securities Adjusts PepsiCo Price Target to $153",
     "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-pepsico-price-target-to-153-from-145-maintains-neutral-rating-ce7850d2d880f22c",
     "t": "2026-12-18T16:02:24Z"
+   },
+   {
+    "source": "pub:de.marketscreener.com",
+    "headline": "BTIG Downgrades PepsiCo to Neutral",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/pepsico-inc-btig-senkt-seine-meinung-und-wechselt-zu-neutral-ce7850d2d98df424",
+    "t": "2026-12-18T20:02:00Z"
    }
   ],
   "AERO": [
@@ -17647,6 +17644,12 @@
     "headline": "Bernstein Adjusts Price Target on Union Pacific to $341 From $347",
     "url": "https://www.marketscreener.com/news/bernstein-adjusts-price-target-on-union-pacific-to-341-from-347-ce7850d2db8df124",
     "t": "2026-12-18T16:02:12Z"
+   },
+   {
+    "source": "pub:trains.com",
+    "headline": "Union Pacific and Norfolk Southern Withdraw Merger Support Letters",
+    "url": "https://www.trains.com/pro/freight/class-i/up-and-ns-pull-a-dozen-letters-of-support-from-merger-filings/",
+    "t": "2026-12-18T20:01:58Z"
    }
   ],
   "EOG": [
@@ -18901,6 +18904,12 @@
     "headline": "Cloudflare CEO Matthew Prince Discusses AI Cybersecurity Risks",
     "url": "https://www.crowdfundinsider.com/tag/matthew-prince/",
     "t": "2026-12-18T19:02:01Z"
+   },
+   {
+    "source": "pub:moomoo.com",
+    "headline": "Citi Maintains Buy Rating and $450 Price Target for Cloudflare",
+    "url": "https://www.moomoo.com/hans/news/post/1008031616/citi-maintains-cloudflare-netus-with-buy-rating-maintains-target-price",
+    "t": "2026-12-18T20:01:54Z"
    }
   ],
   "ERAS": [
@@ -19038,11 +19047,57 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1698538/000119312526503081/0001193125-26-503081-index.htm",
     "t": "2026-12-18T19:51:07.000Z"
    }
+  ],
+  "SLAB": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by SILICON LABORATORIES INC.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+    "url": "https://www.sec.gov/Archives/edgar/data/1038074/000119312526503103/0001193125-26-503103-index.htm",
+    "t": "2026-12-18T20:01:58.000Z"
+   }
+  ],
+  "CVX": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Hess Midstream to Rebrand as Rockcrest Infrastructure Following Chevron Acquisition",
+    "url": "https://www.marketscreener.com/news/hess-midstream-to-change-name-to-rockcrest-infrastructure-when-chevron-deal-closes-ce7850d2da8ff524",
+    "t": "2026-12-18T20:01:56Z"
+   }
+  ],
+  "SPCX": [
+   {
+    "source": "pub:moomoo.com",
+    "headline": "SpaceX Prepares for Starship Launch and Double-Catch Attempt",
+    "url": "https://www.moomoo.com/hans/news/post/1008066663/spacex-is-taking-another-shot-at-an-elusive-move-that",
+    "t": "2026-12-18T20:01:55Z"
+   },
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "SpaceX to Donate Shares to Trump Accounts Incrementally",
+    "url": "https://www.marketscreener.com/news/spacex-to-donate-shares-to-trump-accounts-incrementally-ce7850ddd18eff24",
+    "t": "2026-12-18T20:01:55Z"
+   }
+  ],
+  "LIN": [
+   {
+    "source": "pub:moomoo.com",
+    "headline": "Citigroup Analyst Maintains Bullish Rating on Linde",
+    "url": "https://www.moomoo.com/ja/news/post/1008038409/citi-maintains-linde-linus-with-buy-rating-maintains-target-price",
+    "t": "2026-12-18T20:01:45Z"
+   }
+  ],
+  "BDL": [
+   {
+    "source": "prnewswire",
+    "headline": "FLANIGAN'S REPORTS EARNINGS",
+    "url": "https://www.prnewswire.com/news-releases/flanigans-reports-earnings-302972009.html",
+    "t": "2026-12-18T19:59:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1324,
-  "news_since": "2026-12-18T20:01:16.416Z"
+  "news_since": "2026-12-18T20:05:33.700Z"
  },
  "days": {
   "2026-12-16": {
@@ -19087,14 +19142,14 @@
    "notes": []
   },
   "2026-12-18": {
-   "news_read": 622,
-   "screened": 456,
+   "news_read": 636,
+   "screened": 469,
    "entered": 8,
    "exited": 4,
    "skipped": {
-    "negative news (long-only pilot)": 19,
-    "no clear catalyst": 238,
-    "news link may not open for readers": 162,
+    "negative news (long-only pilot)": 20,
+    "no clear catalyst": 244,
+    "news link may not open for readers": 167,
     "not a company event": 21,
     "spread too wide": 9,
     "conviction too low": 8,
@@ -19103,7 +19158,8 @@
     "price outside range": 2,
     "already traded today": 1,
     "already held": 1,
-    "daily or portfolio limit reached": 1
+    "daily or portfolio limit reached": 1,
+    "too close to the close": 1
    },
    "notes": []
   }
@@ -19126,11 +19182,11 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 189,
-   "llm_calls": 29,
-   "input_tokens": 49709,
-   "output_tokens": 29888,
-   "llm_usd": 0.149367,
+   "runs": 190,
+   "llm_calls": 30,
+   "input_tokens": 51195,
+   "output_tokens": 30816,
+   "llm_usd": 0.153962,
    "infra_usd": 0
   }
  },
@@ -19194,31 +19250,31 @@
   }
  ],
  "account": {
-  "equity": 101160.68,
+  "equity": 101161.28,
   "cash": 55962.24,
-  "positions_value": 45198.44,
+  "positions_value": 45199.04,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T20:01:16.458Z"
+  "updated_at": "2026-12-18T20:05:33.744Z"
  },
  "positions": [
   {
    "symbol": "AIR",
    "qty": 36,
    "avg_entry": 109.31,
-   "price": 108.845,
-   "value": 3918.42,
-   "pnl": -16.74,
-   "pnl_pct": -0.43,
+   "price": 108.71,
+   "value": 3913.56,
+   "pnl": -21.6,
+   "pnl_pct": -0.55,
    "pct_of_portfolio": 3.87
   },
   {
    "symbol": "BA",
    "qty": 26,
    "avg_entry": 152.52,
-   "price": 156.505,
-   "value": 4069.13,
-   "pnl": 103.61,
-   "pnl_pct": 2.61,
+   "price": 156.545,
+   "value": 4070.17,
+   "pnl": 104.65,
+   "pnl_pct": 2.64,
    "pct_of_portfolio": 4.02
   },
   {
@@ -19235,31 +19291,31 @@
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 270.95,
-   "value": 3793.3,
-   "pnl": 16.1,
-   "pnl_pct": 0.43,
+   "price": 271.17,
+   "value": 3796.38,
+   "pnl": 19.18,
+   "pnl_pct": 0.51,
    "pct_of_portfolio": 3.75
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 78.14,
-   "value": 4532.12,
-   "pnl": 82.36,
-   "pnl_pct": 1.85,
+   "price": 78.135,
+   "value": 4531.83,
+   "pnl": 82.07,
+   "pnl_pct": 1.84,
    "pct_of_portfolio": 4.48
   },
   {
    "symbol": "GM",
    "qty": 48,
    "avg_entry": 83.76,
-   "price": 85.19,
-   "value": 4089.12,
-   "pnl": 68.64,
-   "pnl_pct": 1.71,
-   "pct_of_portfolio": 4.04
+   "price": 85.38,
+   "value": 4098.24,
+   "pnl": 77.76,
+   "pnl_pct": 1.93,
+   "pct_of_portfolio": 4.05
   },
   {
    "symbol": "HIMS",
@@ -19275,40 +19331,40 @@
    "symbol": "LTC",
    "qty": 94,
    "avg_entry": 43.13,
-   "price": 43.12,
-   "value": 4053.28,
-   "pnl": -0.94,
-   "pnl_pct": -0.02,
+   "price": 43.14,
+   "value": 4055.16,
+   "pnl": 0.94,
+   "pnl_pct": 0.02,
    "pct_of_portfolio": 4.01
   },
   {
    "symbol": "PFS",
    "qty": 211,
    "avg_entry": 19.12,
-   "price": 19.055,
-   "value": 4020.605,
-   "pnl": -13.715,
-   "pnl_pct": -0.34,
+   "price": 19.035,
+   "value": 4016.385,
+   "pnl": -17.935,
+   "pnl_pct": -0.44,
    "pct_of_portfolio": 3.97
   },
   {
    "symbol": "SOFI",
    "qty": 316,
    "avg_entry": 12.75,
-   "price": 13.0999,
-   "value": 4139.5684,
-   "pnl": 110.5684,
-   "pnl_pct": 2.74,
+   "price": 13.09,
+   "value": 4136.44,
+   "pnl": 107.44,
+   "pnl_pct": 2.67,
    "pct_of_portfolio": 4.09
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 34.105,
-   "value": 4604.175,
-   "pnl": 57.375,
-   "pnl_pct": 1.26,
+   "price": 34.09,
+   "value": 4602.15,
+   "pnl": 55.35,
+   "pnl_pct": 1.22,
    "pct_of_portfolio": 4.55
   }
  ],
@@ -19316,7 +19372,7 @@
   "is_open": true,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T20:01:16.458Z"
+  "checked_at": "2026-12-18T20:05:33.744Z"
  },
  "calendar": [
   "2026-12-02",
@@ -19365,34 +19421,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-18T20:01:13.223Z"
+   "count": 1,
+   "checked_at": "2026-12-18T20:05:24.229Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T20:01:13.325Z"
+   "checked_at": "2026-12-18T20:05:24.250Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T20:01:13.278Z"
+   "checked_at": "2026-12-18T20:05:24.409Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-18T20:01:13.240Z"
+   "count": 12,
+   "checked_at": "2026-12-18T20:05:24.203Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-18T20:01:16.368Z"
+   "count": 1,
+   "checked_at": "2026-12-18T20:05:26.385Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 656,
-  "last_tick": "2026-12-18T20:01:11.974Z",
+  "ticks": 657,
+  "last_tick": "2026-12-18T20:05:22.918Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -19401,7 +19457,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T20:01:16.461Z",
+ "updated_at": "2026-12-18T20:05:33.748Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
