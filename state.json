@@ -2390,10 +2390,10 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 151.8573,
-   "unrealized": -22.53,
-   "unrealized_pct": -0.435,
-   "pct_of_portfolio": 5.13,
+   "last_price": 152.1,
+   "unrealized": -14.28,
+   "unrealized_pct": -0.275,
+   "pct_of_portfolio": 5.14,
    "sessions_held": 2
   },
   {
@@ -2441,10 +2441,10 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 803.5001,
-   "unrealized": -127.2,
-   "unrealized_pct": -3.069,
-   "pct_of_portfolio": 3.99,
+   "last_price": 805.37,
+   "unrealized": -117.85,
+   "unrealized_pct": -2.843,
+   "pct_of_portfolio": 4,
    "sessions_held": 2
   }
  ],
@@ -9808,37 +9808,7 @@
     "t": "2026-12-17T14:30:00.000Z"
    }
   ],
-  "KITT": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Nauticus Robotics, Inc.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1849820/000184982026000185/0001849820-26-000185-index.htm",
-    "t": "2026-12-16T14:18:57.000Z"
-   }
-  ],
-  "XENE": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Xenon Pharmaceuticals Inc.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526498652/0001193125-26-498652-index.htm",
-    "t": "2026-12-16T14:18:04.000Z"
-   }
-  ],
-  "DAKT": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by DAKTRONICS INC /SD/: 5.04 Temporary Suspension of Trading Under Registrant's Employee Benefit Plans; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/915779/000162828026079482/0001628280-26-079482-index.htm",
-    "t": "2026-12-16T14:17:15.000Z"
-   }
-  ],
   "DBX": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by DROPBOX, INC.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1467623/000146762326000065/0001467623-26-000065-index.htm",
-    "t": "2026-12-16T14:15:19.000Z"
-   },
    {
     "source": "pub:marketscreener.com",
     "headline": "Dropbox Appoints Ashraf Alkarmi as CEO and Drew Houston as Executive Chairman",
@@ -16596,7 +16566,7 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 97,
+   "runs": 98,
    "llm_calls": 1,
    "input_tokens": 640,
    "output_tokens": 88,
@@ -16664,11 +16634,11 @@
   }
  ],
  "account": {
-  "equity": 100592.17,
+  "equity": 100609.77,
   "cash": 69837.39,
-  "positions_value": 30754.78,
+  "positions_value": 30772.38,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T14:13:25.915Z"
+  "updated_at": "2026-12-18T14:20:28.965Z"
  },
  "positions": [
   {
@@ -16685,11 +16655,11 @@
    "symbol": "BA",
    "qty": 34,
    "avg_entry": 152.52,
-   "price": 151.8573,
-   "value": 5163.1482,
-   "pnl": -22.5318,
-   "pnl_pct": -0.43,
-   "pct_of_portfolio": 5.13
+   "price": 152.1,
+   "value": 5171.4,
+   "pnl": -14.28,
+   "pnl_pct": -0.27,
+   "pct_of_portfolio": 5.14
   },
   {
    "symbol": "DGX",
@@ -16725,11 +16695,11 @@
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 803.5001,
-   "value": 4017.5005,
-   "pnl": -127.1995,
-   "pnl_pct": -3.07,
-   "pct_of_portfolio": 3.99
+   "price": 805.37,
+   "value": 4026.85,
+   "pnl": -117.85,
+   "pnl_pct": -2.84,
+   "pct_of_portfolio": 4
   },
   {
    "symbol": "TDS",
@@ -16746,7 +16716,7 @@
   "is_open": false,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T14:13:25.915Z"
+  "checked_at": "2026-12-18T14:20:28.965Z"
  },
  "calendar": [
   "2026-12-02",
@@ -16821,8 +16791,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 564,
-  "last_tick": "2026-12-18T14:13:24.947Z",
+  "ticks": 565,
+  "last_tick": "2026-12-18T14:20:27.956Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -16831,7 +16801,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T14:13:25.918Z",
+ "updated_at": "2026-12-18T14:20:28.968Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
