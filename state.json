@@ -1794,6 +1794,78 @@
    "pnl": 0,
    "muted": false,
    "history": []
+  },
+  "pub:cash-online.de": {
+   "label": "cash-online.de",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
+  },
+  "pub:it.marketscreener.com": {
+   "label": "it.marketscreener.com",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
+  },
+  "pub:iconnect007.com": {
+   "label": "iconnect007.com",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
+  },
+  "pub:techmeme.com": {
+   "label": "techmeme.com",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
+  },
+  "pub:offshore-energy.biz": {
+   "label": "offshore-energy.biz",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
+  },
+  "pub:cioinfluence.com": {
+   "label": "cioinfluence.com",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
   }
  },
  "trades": [
@@ -2362,10 +2434,10 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 34.17,
-   "unrealized": 66.15,
-   "unrealized_pct": 1.455,
-   "pct_of_portfolio": 4.55,
+   "last_price": 34.2,
+   "unrealized": 70.2,
+   "unrealized_pct": 1.544,
+   "pct_of_portfolio": 4.56,
    "sessions_held": 2
   },
   {
@@ -2413,9 +2485,9 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 78.78,
-   "unrealized": 119.48,
-   "unrealized_pct": 2.685,
+   "last_price": 78.76,
+   "unrealized": 118.32,
+   "unrealized_pct": 2.659,
    "pct_of_portfolio": 4.51,
    "sessions_held": 2
   },
@@ -2579,9 +2651,9 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 273.73,
-   "unrealized": 55.02,
-   "unrealized_pct": 1.457,
+   "last_price": 273.47,
+   "unrealized": 51.38,
+   "unrealized_pct": 1.36,
    "pct_of_portfolio": 3.78,
    "sessions_held": 2
   },
@@ -2640,9 +2712,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 155.9399,
-   "unrealized": 88.92,
-   "unrealized_pct": 2.242,
+   "last_price": 155.97,
+   "unrealized": 89.7,
+   "unrealized_pct": 2.262,
    "pct_of_portfolio": 4,
    "sessions_held": 2
   },
@@ -2752,10 +2824,10 @@
    "entry_date": "2026-12-18",
    "cost": 4020.48,
    "qty_bought": 48,
-   "last_price": 85.7,
-   "unrealized": 93.12,
-   "unrealized_pct": 2.316,
-   "pct_of_portfolio": 4.06,
+   "last_price": 85.805,
+   "unrealized": 98.16,
+   "unrealized_pct": 2.441,
+   "pct_of_portfolio": 4.07,
    "sessions_held": 1
   },
   {
@@ -2863,10 +2935,10 @@
    "entry_date": "2026-12-18",
    "cost": 4029,
    "qty_bought": 316,
-   "last_price": 12.99,
-   "unrealized": 75.84,
-   "unrealized_pct": 1.882,
-   "pct_of_portfolio": 4.05,
+   "last_price": 13.02,
+   "unrealized": 85.32,
+   "unrealized_pct": 2.118,
+   "pct_of_portfolio": 4.06,
    "sessions_held": 1
   },
   {
@@ -2920,532 +2992,14 @@
    "entry_date": "2026-12-18",
    "cost": 3935.16,
    "qty_bought": 36,
-   "last_price": 109.175,
-   "unrealized": -4.86,
-   "unrealized_pct": -0.124,
+   "last_price": 109.115,
+   "unrealized": -7.02,
+   "unrealized_pct": -0.178,
    "pct_of_portfolio": 3.88,
    "sessions_held": 1
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-17T14:36:47.370Z",
-   "symbol": "WULF",
-   "headline": "TeraWulf Announces Anthropic Lease and Sale of Abernathy Joint Venture Interest",
-   "source": "pub:stockanalysis.com",
-   "url": "https://stockanalysis.com/private/fluidstack/",
-   "score": 0.897,
-   "action": "enter",
-   "trade_id": "tr_mxrnxhfee5xm",
-   "reason": "Securing a long-term AI infrastructure lease with a high-profile partner like Anthropic significantly improves growth prospects."
-  },
-  {
-   "t": "2026-12-17T14:36:47.370Z",
-   "symbol": "IRDM",
-   "headline": "Rocket Lab Completes Acquisition of Iridium Communications",
-   "source": "prnewswire",
-   "url": "https://www.newswire.ca/news-releases/rocket-lab-completes-iridium-acquisition-creating-an-end-to-end-space-company-that-builds-launches-and-operates-satellite-constellations-831292880.html",
-   "score": 0.86,
-   "action": "skip",
-   "bucket": "spread too wide",
-   "reason": "Bid-ask spread of 5.35% is too wide."
-  },
-  {
-   "t": "2026-12-17T14:36:47.443Z",
-   "symbol": "TDS",
-   "headline": "Hawk Ridge Capital Management Calls for Sale Process of Array Digital Infrastructure Assets",
-   "source": "pub:moomoo.com",
-   "url": "https://www.moomoo.com/news/post/1007902276/hawk-ridge-sends-letter-to-array-digital-infrastructure-board-of",
-   "score": 0.703,
-   "action": "enter",
-   "trade_id": "tr_mxrnxhg5vtep",
-   "reason": "Activist pressure to sell remaining infrastructure assets often spurs speculative buying."
-  },
-  {
-   "t": "2026-12-17T14:36:47.448Z",
-   "symbol": "ONDS",
-   "headline": "Cyberhawk Receives Nationwide FAA Waiver for Multi-Drone BVLOS Operations",
-   "source": "pub:morningstar.com",
-   "url": "https://www.morningstar.com/news/accesswire/1554905msn/cyberhawk-secures-nationwide-faa-waiver-to-fly-up-to-four-inspection-drones-per-pilot",
-   "score": 0.684,
-   "action": "skip",
-   "bucket": "price outside range",
-   "reason": "Share price $3.98 is outside the $5.00 to $2,000.00 range."
-  },
-  {
-   "t": "2026-12-17T14:36:47.477Z",
-   "symbol": "GEHC",
-   "headline": "Tufts Medicine and GE HealthCare Announce 10-Year Care Alliance",
-   "source": "pub:businesswire.com",
-   "url": "https://www.businesswire.com/newsroom/industry/health",
-   "score": 0.678,
-   "action": "enter",
-   "trade_id": "tr_mxrnxhib3df3",
-   "reason": "A 10-year alliance with a major health system represents solid commercial execution though typical for large equipment vendors."
-  },
-  {
-   "t": "2026-12-17T14:36:47.477Z",
-   "symbol": "HGTY",
-   "headline": "Broad Arrow Reports $951 Million in 2026 Transaction Value",
-   "source": "globenewswire",
-   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423637/0/en/broad-arrow-achieves-951-million-in-total-transactions-across-auctions-private-sales-and-financing-in-2026.html",
-   "score": 0.66,
-   "action": "skip",
-   "bucket": "too thinly traded",
-   "reason": "Too little trading volume to get in and out at a fair price."
-  },
-  {
-   "t": "2026-12-17T14:36:47.508Z",
-   "symbol": "ALL",
-   "headline": "The Allstate Corporation Announces New $5 Billion Share Repurchase Program",
-   "source": "prnewswire",
-   "url": "https://www.prnewswire.com/news-releases/allstate-announces-5-billion-share-repurchase-authorization-302970849.html",
-   "score": 0.66,
-   "action": "enter",
-   "trade_id": "tr_mxrnxhj99glo",
-   "reason": "Headline reports a capital return, which usually lifts a stock over the next session or two."
-  },
-  {
-   "t": "2026-12-17T14:36:47.563Z",
-   "symbol": "HAL",
-   "headline": "Shell Selects Halliburton for Deepwater Completions Project in Malaysia",
-   "source": "pub:finanznachrichten.de",
-   "url": "https://www.finanznachrichten.de/nachrichten-index/europe-50.htm",
-   "score": 0.627,
-   "action": "enter",
-   "trade_id": "tr_mxrnxhk24as5",
-   "reason": "Headline reports a contract win, which usually lifts a stock over the next session or two."
-  },
-  {
-   "t": "2026-12-17T14:36:47.597Z",
-   "symbol": "DGX",
-   "headline": "Quest Diagnostics Labs Now Available in the Apple Health App Nationwide",
-   "source": "pub:avanza.se",
-   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F39_0441378c-393f-4ea1-8478-8552552ef451",
-   "score": 0.583,
-   "action": "enter",
-   "trade_id": "tr_mxrnxhllfeq9",
-   "reason": "Direct integration into Apple Health broadens accessibility but offers limited immediate financial upside."
-  },
-  {
-   "t": "2026-12-17T14:36:47.597Z",
-   "symbol": "MDA",
-   "headline": "MDA Space Signs Multi-Year Radar Data Contract with New India Customer",
-   "source": "pub:stockhouse.com",
-   "url": "https://stockhouse.com/news/newswire/2026/12/17/mda-space-signs-multi-year-radar-data-contract-with-new-india-customer",
-   "score": 0.58,
-   "action": "skip",
-   "bucket": "spread too wide",
-   "reason": "Bid-ask spread of 15.99% is too wide."
-  },
-  {
-   "t": "2026-12-17T14:45:29.922Z",
-   "symbol": "CTEV",
-   "headline": "Claritev Names Healthcare Benefits Veteran Dallas Scrip Chief Operating Officer",
-   "source": "globenewswire",
-   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423672/0/en/claritev-names-healthcare-benefits-veteran-dallas-scrip-chief-operating-officer.html",
-   "published_at": "2026-12-17T14:42:00.000Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine COO transition and retirement is generally not a material market-moving catalyst over a 1-2 day trading horizon."
-  },
-  {
-   "t": "2026-12-17T15:05:54.658Z",
-   "symbol": "HSBC",
-   "headline": "HSBC Holdings plc Announces Share Repurchase and Cancellation",
-   "source": "pub:moomoo.com",
-   "url": "https://www.moomoo.com/ja/news/post/1007889826/hsbc-holdings-00005-hk-repurchased-980000-shares-on-december-16",
-   "published_at": "2026-12-17T15:01:42Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine daily execution update of an ongoing share repurchase program does not represent a new material catalyst."
-  },
-  {
-   "t": "2026-12-17T15:05:54.658Z",
-   "symbol": "PSEC",
-   "headline": "Prospect Capital Corporation Announces Pricing of $25 Million Institutional Offering of 8.95% Unsecured Notes due 2031",
-   "source": "globenewswire",
-   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423709/0/en/prospect-capital-corporation-announces-pricing-of-25-million-institutional-offering-of-8-95-unsecured-notes-due-2031.html",
-   "published_at": "2026-12-17T15:01:00.000Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "A modest $25 million unsecured notes add-on offering is routine debt financing for a BDC and unlikely to move the stock significantly."
-  },
-  {
-   "t": "2026-12-17T15:35:24.837Z",
-   "symbol": "ATRAV",
-   "headline": "Mikkel Lohmann Davidsen appointed to lead Atria Denmark",
-   "source": "pub:avanza.se",
-   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F8_bafe344d-4050-4285-83b0-360240939697",
-   "published_at": "2026-12-17T15:33:00Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Executive appointment for a regional division is routine and unlikely to materially impact shares."
-  },
-  {
-   "t": "2026-12-17T15:35:24.838Z",
-   "symbol": "OMASP",
-   "headline": "OmaSp to Discontinue Individual Pillar III Disclosure Reports",
-   "source": "globenewswire",
-   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423487/0/en/oma-savings-bank-plc-no-longer-publishing-pillar-iii-disclosure-reporting.html",
-   "published_at": "2026-12-17T15:31:59Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Discontinuation of individual Pillar III disclosures following acquisition integration is administrative."
-  },
-  {
-   "t": "2026-12-17T15:35:24.838Z",
-   "symbol": "OMASP",
-   "headline": "OmaSp Appoints Markus Lauri as Chief Business Officer",
-   "source": "globenewswire",
-   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423493/0/en/markus-lauri-appointed-as-chief-business-officer-at-oma-savings-bank-plc.html",
-   "published_at": "2026-12-17T15:31:59Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Appointment of a Chief Business Officer is routine executive management change with negligible near-term trading impact."
-  },
-  {
-   "t": "2026-12-17T15:35:24.838Z",
-   "symbol": "AMX",
-   "headline": "Veea Inc. Announces Commercial Adoption of SecureConnect via Telcel",
-   "source": "pub:morningstar.com",
-   "url": "https://www.morningstar.com/news/globe-newswire/9898147/veea-advances-commercialization-in-mexico-as-16-businesses-adopt-secureconnect-following-successful-proof-of-concept-deployments",
-   "published_at": "2026-12-17T15:31:57Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Commercial adoption by 16 small business clients through a subsidiary is immaterial for a massive telecom operator like América Móvil."
-  },
-  {
-   "t": "2026-12-17T15:35:24.838Z",
-   "symbol": "DHL",
-   "headline": "BofA Securities Updates DHL Group Estimates Amid Strong Fourth-Quarter Outlook",
-   "source": "pub:moomoo.com",
-   "url": "https://www.moomoo.com/hant/news/post/1007908009/global-equities-roundup-market-talk",
-   "published_at": "2026-12-17T15:31:48Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine analyst price target update is not a significant catalyst for a large-cap global logistics stock."
-  },
-  {
-   "t": "2026-12-17T15:35:24.838Z",
-   "symbol": "LONN",
-   "headline": "Lonza Receives Price Target Increase from Octavian",
-   "source": "pub:finanzen.ch",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-schweiz-smi-von-schwergewichten-in-erholung-gebremst-1036845461",
-   "published_at": "2026-12-17T15:31:48Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Minor price target change from a regional firm does not constitute a major actionable catalyst."
-  },
-  {
-   "t": "2026-12-17T15:35:24.838Z",
-   "symbol": "ING",
-   "headline": "ING Bank Śląski S.A. Announces Early Repayment of Senior Non-Preferred Loan to ING Bank N.V.",
-   "source": "pub:pap-mediaroom.pl",
-   "url": "https://pap-mediaroom.pl/biznes-i-finanse/ing-bank-slaski-sa-282026-decyzja-zarzadu-banku-w-sprawie-splaty",
-   "published_at": "2026-12-17T15:31:47Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Internal intercompany loan repayment between subsidiaries is ordinary balance sheet management."
-  },
-  {
-   "t": "2026-12-17T15:35:24.838Z",
-   "symbol": "RMS",
-   "headline": "J.P. Morgan Lowers Price Target for Hermès",
-   "source": "pub:milanofinanza.it",
-   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-hermes-jpm-riduce-target-price-202612171316029674",
-   "published_at": "2026-12-17T15:31:41Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine price target trim by an analyst while maintaining a neutral rating is not materially tradeable."
-  },
-  {
-   "t": "2026-12-17T15:35:25.256Z",
-   "symbol": "DRTS",
-   "headline": "Alpha Tau Medical Receives FDA Approval for OUTSMART Clinical Trial",
-   "source": "globenewswire",
-   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423509/0/en/alpha-tau-receives-fda-approval-to-initiate-first-alpha-dart-clinical-trial-for-recurrent-brain-metastases.html",
-   "score": 0.79,
-   "action": "skip",
-   "bucket": "too thinly traded",
-   "reason": "Too little trading volume to get in and out at a fair price."
-  },
-  {
-   "t": "2026-12-17T15:35:25.256Z",
-   "symbol": "ONC",
-   "headline": "BeOne Medicines Announces Public Funding for TEVIMBRA in Ontario",
-   "source": "prnewswire",
-   "url": "https://www.newswire.ca/fr/news-releases/tevimbra-md-est-maintenant-rembourse-par-le-regime-public-en-ontario-pour-le-traitement-de-premiere-intention-du-carcinome-nasopharynge-recurrent-ou-metastatique-832959084.html",
-   "score": 0.681,
-   "action": "skip",
-   "bucket": "spread too wide",
-   "reason": "Bid-ask spread of 15.86% is too wide."
-  },
-  {
-   "t": "2026-12-17T16:04:48.917Z",
-   "symbol": "HIAB",
-   "headline": "Hiab Announces Proposals for 2027 Annual General Meeting",
-   "source": "pub:avanza.se",
-   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F8_afc57406-9a2c-4dd9-af9a-e1abcfcfbe4e",
-   "published_at": "2026-12-17T16:03:03Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine corporate governance nomination board proposals do not impact near-term share price."
-  },
-  {
-   "t": "2026-12-17T16:04:48.918Z",
-   "symbol": "HIAB",
-   "headline": "Oshkosh Defense Selects Hiab for U.S. Army Program",
-   "source": "pub:avanza.se",
-   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fuppgifter-volvo-cars-problem-med-ex60-storre-an-tidigare-kant-2026-12-17",
-   "published_at": "2026-12-17T16:03:03Z",
-   "action": "skip",
-   "bucket": "conviction too low",
-   "score": 0.494,
-   "reason": "Score 0.494 is below the bar of 0.55 (event strength 0.52, source trust 0.45). Selection by Oshkosh Defense for a military program is positive but details on contract size are limited."
-  },
-  {
-   "t": "2026-12-17T16:04:48.918Z",
-   "symbol": "CVS",
-   "headline": "CVS Pharmacy Launches Exclusive Disney x Blockbuster Collectibles",
-   "source": "prnewswire",
-   "url": "https://www.prnewswire.com/news-releases/blockbuster-is-back-the-magic-of-disney-meets-the-nostalgia-of-blockbuster-in-new-vhs-inspired-collectibles-from-pmi-302970234.html",
-   "published_at": "2026-12-17T16:02:02Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "A retail novelty merchandise launch is immaterial to CVS's broader financial performance."
-  },
-  {
-   "t": "2026-12-17T16:04:48.918Z",
-   "symbol": "GLXY",
-   "headline": "ERCOT Confirms Studied Load Classifications for Galaxy's Caspian and Selene Projects",
-   "source": "prnewswire",
-   "url": "https://www.prnewswire.com/news-releases/ercot-confirms-studied-load-classifications-for-galaxys-caspian-and-selene-projects-302970977.html",
-   "published_at": "2026-12-17T16:02:00.000Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "ERCOT confirmation consistent with prior September status offers little new fundamental upside."
-  },
-  {
-   "t": "2026-12-17T16:04:48.919Z",
-   "symbol": "SCHW",
-   "headline": "Charles Schwab Reports Outage on Thinkorswim Desktop Platform",
-   "source": "pub:baystreet.ca",
-   "url": "https://www.baystreet.ca/stockstowatch/24630/US-Brokerage-Charles-Schwab-Hit-By-Outage",
-   "published_at": "2026-12-17T16:01:50Z",
-   "action": "skip",
-   "bucket": "negative news (long-only pilot)",
-   "reason": "A brief platform desktop outage has limited lasting financial impact and usually resolves quickly."
-  },
-  {
-   "t": "2026-12-17T16:04:48.919Z",
-   "symbol": "DAC",
-   "headline": "Danaos Corporation CFO Evangelos Chatzis Sells Shares",
-   "source": "pub:moomoo.com",
-   "url": "https://www.moomoo.com/news/post/1007888287/danaos-insider-sold-shares-worth-2336080-according-to-a-recent",
-   "published_at": "2026-12-17T16:01:47Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "A small insider sale by the CFO is routine and not sufficiently large to signal distress."
-  },
-  {
-   "t": "2026-12-17T16:04:48.919Z",
-   "symbol": "TGT",
-   "headline": "MONCLOS Personal Care Brand Reports Strong Sales Debut at Target",
-   "source": "prnewswire",
-   "url": "https://www.prnewswire.com/news-releases/monclos-makes-strong-us-debut-at-target-generating-210-000-in-sales-within-two-weeks-and-ranking-no-2-among-personal-care-bestsellers-302970573.html",
-   "published_at": "2026-12-17T16:01:46Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "A small brand reporting $210k in sales has negligible materiality for Target."
-  },
-  {
-   "t": "2026-12-17T16:04:48.919Z",
-   "symbol": "SHOP",
-   "headline": "Piper Sandler Raises Shopify Price Target",
-   "source": "pub:moomoo.com",
-   "url": "https://www.moomoo.com/hans/news/flash/1007884949/shopify-inc-piper-sandler-raises-target-price-to-190-from",
-   "published_at": "2026-12-17T16:01:46Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "A routine analyst price target hike is not a significant standalone catalyst."
-  },
-  {
-   "t": "2026-12-17T16:04:48.919Z",
-   "symbol": "CLBT",
-   "headline": "Cellebrite Launches Genesis On-Prem for Controlled Digital Investigations",
-   "source": "prnewswire",
-   "url": "https://www.prnewswire.com/br/comunicados-para-a-imprensa/cellebrite-amplia-o-alcance-de-sua-plataforma-de-ia-agentiva-com-o-genesis-em-versao-local-on-premises-302970772.html",
-   "published_at": "2026-12-17T16:01:44Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Limited availability launch of an on-prem deployment is routine product roadmap execution."
-  },
-  {
-   "t": "2026-12-17T16:04:48.919Z",
-   "symbol": "CL",
-   "headline": "hello® Launches New Hydroxyapatite & Whitening Fluoride-Free Toothpaste",
-   "source": "prnewswire",
-   "url": "https://www.prnewswire.com/news-releases/hello-expands-portfolio-with-new-hydroxyapatite--whitening-fluoride-free-toothpaste-302970116.html",
-   "published_at": "2026-12-17T16:01:44Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine new toothpaste variant launch is not material for Colgate-Palmolive."
-  },
-  {
-   "t": "2026-12-17T16:04:48.919Z",
-   "symbol": "ADBE",
-   "headline": "Adobe Photoshop Named 2027 AI Image Editing Pick by Expert Consumers",
-   "source": "prnewswire",
-   "url": "https://www.prnewswire.com/news-releases/best-ai-image-editor-for-marketing-and-social-content-2027-adobe-photoshop-recognised-for-ai-powered-editing-and-professional-creative-workflows-by-expert-consumers-302970339.html",
-   "published_at": "2026-12-17T16:01:44Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Inclusion in a consumer award ranking does not impact Adobe's near-term share price."
-  },
-  {
-   "t": "2026-12-17T16:04:48.919Z",
-   "symbol": "AXP",
-   "headline": "Mercantile Partners with American Express to Launch Business Credit Card for Michigan Legal Professionals",
-   "source": "prnewswire",
-   "url": "https://www.prnewswire.com/news-releases/mercantile-partners-with-american-express-and-the-state-bar-of-michigan-launch-a-small-business-card-for-legal-professionals-302968966.html",
-   "published_at": "2026-12-17T16:01:43Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Niche partnership card launch with a state bar association is immaterial to American Express."
-  },
-  {
-   "t": "2026-12-17T16:04:48.919Z",
-   "symbol": "GFI",
-   "headline": "Benz Mining Corp. Acquires Balter Gold Project from Gold Fields Subsidiary",
-   "source": "pub:newsfilecorp.com",
-   "url": "https://www.newsfilecorp.com/release/329139/Benz-Announces-Balter-Gold-Project-Acquisition",
-   "published_at": "2026-12-17T16:01:42Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Divestment of an exploration-stage project is non-material for a major producer like Gold Fields."
-  },
-  {
-   "t": "2026-12-17T16:04:48.919Z",
-   "symbol": "META",
-   "headline": "Meta to Implement Monthly AI Token Budgets for Employees",
-   "source": "pub:moomoo.com",
-   "url": "https://www.moomoo.com/news/post/1007891099/market-chatter-meta-platforms-launches-ai-limits-for-employees-to",
-   "published_at": "2026-12-17T16:01:41Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Employee AI token caps are internal operational expense controls with negligible near-term earnings impact."
-  },
-  {
-   "t": "2026-12-17T16:04:48.919Z",
-   "symbol": "JPM",
-   "headline": "JPMorgan Chase Increases Stake in Vistry Group",
-   "source": "pub:investegate.co.uk",
-   "url": "https://www.investegate.co.uk/announcement/rns/vistry-group--vty/holding-s-in-company/9931182",
-   "published_at": "2026-12-17T16:01:39Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine regulatory stake disclosure for an asset management position is immaterial to JPMorgan Chase."
-  },
-  {
-   "t": "2026-12-17T16:04:48.919Z",
-   "symbol": "PSA",
-   "headline": "Public Storage Announces Multi-Year Partnership with Fluent, Inc.",
-   "source": "globenewswire",
-   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423560/0/en/fluent-partners-with-public-storage-to-turn-digital-customer-engagement-into-a-new-revenue-engine.html",
-   "published_at": "2026-12-17T16:01:38Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "A standard digital marketing partnership with Fluent is routine and immaterial for a mega-cap REIT like Public Storage."
-  },
-  {
-   "t": "2026-12-17T16:04:48.919Z",
-   "symbol": "GE",
-   "headline": "General Electric Pension Trust Seeds JUSE ETF Launch",
-   "source": "prnewswire",
-   "url": "https://www.prnewswire.com/news-releases/jp-morgan-asset-management-launches-jpmorgan-us-analyst-etf-juse-on-nasdaq-302970142.html",
-   "published_at": "2026-12-17T16:01:38Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Pension trust seed funding for an external ETF is ordinary portfolio rebalancing and does not impact GE Aerospace's core corporate performance."
-  },
-  {
-   "t": "2026-12-17T16:04:48.919Z",
-   "symbol": "AMZN",
-   "headline": "Amazon Opposes New York City Legislative Ordinance",
-   "source": "prnewswire",
-   "url": "https://www.prnewswire.com/news-releases/r-e-p-e-a-t----teamsters-to-rally-at-new-york-city-hall-ahead-of-delivery-protection-act-vote-302970150.html",
-   "published_at": "2026-12-17T16:01:35Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine municipal lobbying against proposed local legislation is non-material for an enterprise of Amazon's scale."
-  },
-  {
-   "t": "2026-12-17T16:04:48.919Z",
-   "symbol": "HD",
-   "headline": "The Home Depot to Showcase Hubspace Smart Home and Outdoor Product Expansion",
-   "source": "pub:einnews.com",
-   "url": "https://www.einnews.com/pr_news/963021686/showstoppers-announces-4-power-session-briefings-before-press-event-at-ces-2027",
-   "published_at": "2026-12-17T16:01:35Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Showcasing existing smart home product line expansions at a media event is routine PR that will not move the stock."
-  },
-  {
-   "t": "2026-12-17T16:04:48.919Z",
-   "symbol": "KR",
-   "headline": "Kroger builds stronger communities across the U.S.",
-   "source": "prnewswire",
-   "url": "https://www.prnewswire.com/news-releases/kroger-builds-stronger-communities-across-the-us-302970919.html",
-   "published_at": "2026-12-17T16:00:00.000Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine corporate social responsibility and standard multi-year capital investment announcements do not constitute short-term market-moving catalysts."
-  },
-  {
-   "t": "2026-12-17T16:04:49.227Z",
-   "symbol": "BA",
-   "headline": "UPS Orders 20 Boeing 777 and 777-8 Freighters",
-   "source": "prnewswire",
-   "url": "https://www.prnewswire.com/news-releases/ups-orders-20-boeing-777-and-777-8-freighters-302970891.html",
-   "score": 0.862,
-   "action": "enter",
-   "trade_id": "tr_mxrr2oudebzb",
-   "reason": "A firm order of 20 777 freighters from UPS provides valuable backlog expansion for Boeing's commercial division."
-  },
-  {
-   "t": "2026-12-17T16:04:49.227Z",
-   "symbol": "RTX",
-   "headline": "RTX's Raytheon Awarded $1.9 Billion Contract for Patriot Systems in Germany",
-   "source": "prnewswire",
-   "url": "https://www.prnewswire.com/news-releases/rtxs-raytheon-awarded-1-9-billion-contract-to-produce-truck-mounted-patriot-interceptor-configuration-for-germany-302970792.html",
-   "score": 0.86,
-   "action": "skip",
-   "bucket": "spread too wide",
-   "reason": "Bid-ask spread of 5.27% is too wide."
-  },
-  {
-   "t": "2026-12-17T16:04:49.449Z",
-   "symbol": "MU",
-   "headline": "Micron Announces $25 Billion Investment in New York Advanced Packaging Facility",
-   "source": "pub:investors.micron.com",
-   "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx",
-   "score": 0.745,
-   "action": "enter",
-   "trade_id": "tr_mxrr2p1i0ee1",
-   "reason": "A massive $25 billion commitment to build domestic HBM packaging solidifies Micron's AI memory leadership narrative."
-  },
-  {
-   "t": "2026-12-17T16:04:49.449Z",
-   "symbol": "IBKR",
-   "headline": "Interactive Brokers Launches Weekend Trading for US Stocks and ETFs",
-   "source": "pub:businesswire.com",
-   "url": "https://www.businesswire.com/newsroom",
-   "score": 0.688,
-   "action": "skip",
-   "bucket": "daily or portfolio limit reached",
-   "reason": "Limit reached (8 new positions a day, 14 open at once)."
-  },
   {
    "t": "2026-12-17T16:04:49.449Z",
    "symbol": "KCR",
@@ -7350,6 +6904,524 @@
    "action": "skip",
    "bucket": "no reliable price",
    "reason": "No recent price available for this stock."
+  },
+  {
+   "t": "2026-12-18T17:05:04.436Z",
+   "symbol": "CAST",
+   "headline": "Susquehanna International Group Increases Ownership in Castellum",
+   "source": "pub:avanza.se",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F8_ae23926a-959f-473c-9c25-d6f42fd5b4e9",
+   "published_at": "2026-12-18T17:03:34Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine regulatory ownership disclosure by an institutional holder with no major catalyst."
+  },
+  {
+   "t": "2026-12-18T17:05:04.436Z",
+   "symbol": "NDA",
+   "headline": "Aurubis AG Announces 2027 Annual General Meeting and Dividend Proposal",
+   "source": "pub:finanzen.ch",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-hv-aurubis-ag-bekanntmachung-der-einberufung-zur-hauptversammlung-am-11-02-2027-in-hamburg-mit-dem-ziel-der-europaweiten-verbreitung-gemass-%C2%A7121-aktg-1036847380",
+   "published_at": "2026-12-18T17:02:25Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine AGM convocation and ordinary annual dividend proposal."
+  },
+  {
+   "t": "2026-12-18T17:05:04.436Z",
+   "symbol": "VNA",
+   "headline": "Vonovia and Free State of Bavaria Sign Housing Construction MoU",
+   "source": "pub:cash-online.de",
+   "url": "https://www.cash-online.de/a/iw-so-wenige-neue-wohnungen-wie-seit-jahren-nicht-mehr-733888/",
+   "published_at": "2026-12-18T17:02:15Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Non-binding MoU spread over several years lacks near-term catalyst strength."
+  },
+  {
+   "t": "2026-12-18T17:05:04.436Z",
+   "symbol": "KBC",
+   "headline": "KBC Group NV Announces Results of Annual Employee Capital Increase",
+   "source": "pub:streetinsider.com",
+   "url": "https://www.streetinsider.com/Globe+Newswire/KBC+Group%3A+Results+of+the+capital+increase+of+KBC+Group+NV+for+the+employees+and+effects+on+the+transparency+obligations/27495115.html",
+   "published_at": "2026-12-18T17:02:07Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine annual employee capital increase with minimal dilution impact."
+  },
+  {
+   "t": "2026-12-18T17:05:04.437Z",
+   "symbol": "RNO",
+   "headline": "Renault Clio Named 'Car of the Year 2027' in Greece",
+   "source": "pub:euro2day.gr",
+   "url": "https://www.euro2day.gr/news/highlights/article-news/2385505/to-renault-clio-anadeihthhke-aytokinhto-ths-hronias-2027-gia-thn-ellada.html",
+   "published_at": "2026-12-18T17:02:01Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Marketing award has zero financial or market-moving significance."
+  },
+  {
+   "t": "2026-12-18T17:05:04.437Z",
+   "symbol": "VWS",
+   "headline": "Vestas Secures 65 MW Order in Germany",
+   "source": "pub:avanza.se",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fsaabs-miljardorder-brasilien-bestaller-ytterligare-16-gripen-e-2026-12-18",
+   "published_at": "2026-12-18T17:01:59Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A 65 MW turbine order represents routine commercial flow for Vestas."
+  },
+  {
+   "t": "2026-12-18T17:05:04.437Z",
+   "symbol": "LHA",
+   "headline": "SWISS Pilot Union Reports Stalled Contract Negotiations",
+   "source": "pub:finanzen.ch",
+   "url": "https://www.finanzen.ch/nachrichten/konjunktur/lufthansa-aktie-stabil-pilotengewerkschaft-von-swiss-beklagt-festgefahrene-gav-verhandlungen-1036847268",
+   "published_at": "2026-12-18T17:01:59Z",
+   "action": "skip",
+   "bucket": "negative news (long-only pilot)",
+   "reason": "Stalled pilot negotiations introduce labor uncertainty, though it remains an ongoing dispute."
+  },
+  {
+   "t": "2026-12-18T17:05:04.437Z",
+   "symbol": "RAA",
+   "headline": "RATIONAL Aktiengesellschaft: Directors' Dealings Notification",
+   "source": "pub:avanza.se",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_852cce38-60ee-41b7-8029-51dd23b72ddd",
+   "published_at": "2026-12-18T17:01:59Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine internal director/associated party dealing."
+  },
+  {
+   "t": "2026-12-18T17:05:04.437Z",
+   "symbol": "MTX",
+   "headline": "MTU Aero Engines Submits Preliminary Expression of Interest for Melrose Industries",
+   "source": "pub:finanznachrichten.de",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70427688-mtu-aero-interessiert-sich-fuer-britischen-luftfahrtkonzern-melrose-015.htm",
+   "published_at": "2026-12-18T17:01:59Z",
+   "action": "skip",
+   "bucket": "negative news (long-only pilot)",
+   "reason": "Preliminary expression of interest to acquire Melrose introduces potential acquisition cost and execution risks for MTU."
+  },
+  {
+   "t": "2026-12-18T17:05:04.437Z",
+   "symbol": "SCR",
+   "headline": "SCOR Completes Reinsurance Transactions for Postal Life Insurance Policies",
+   "source": "pub:finanznachrichten.de",
+   "url": "https://www.finanznachrichten.de/nachrichten-medien/globenewswire-europe.htm",
+   "published_at": "2026-12-18T17:01:58Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine closing of reinsurance operational transactions."
+  },
+  {
+   "t": "2026-12-18T17:05:04.437Z",
+   "symbol": "MB",
+   "headline": "Mediobanca Research Raises Target Price for Seco",
+   "source": "pub:milanofinanza.it",
+   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-seco-mb-alza-target-price-202612181500027601",
+   "published_at": "2026-12-18T17:01:56Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Mediobanca publishing research on a third-party company does not affect its own stock."
+  },
+  {
+   "t": "2026-12-18T17:05:04.437Z",
+   "symbol": "MB",
+   "headline": "Mediobanca Research Increases Eni Target Price",
+   "source": "pub:milanofinanza.it",
+   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-eni-1-3-mb-alza-target-price-202612181420021373",
+   "published_at": "2026-12-18T17:01:56Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Third-party research note published by Mediobanca's research arm."
+  },
+  {
+   "t": "2026-12-18T17:05:04.437Z",
+   "symbol": "ALO",
+   "headline": "Alstom and Rheinmetall Agree on Future of Kassel Plant",
+   "source": "pub:finanzen.at",
+   "url": "https://www.finanzen.at/nachrichten/aktien/rheinmetall-und-alstom-besiegeln-zukunft-des-werks-kassel-1036847743",
+   "published_at": "2026-12-18T17:01:56Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Agreement between manufacturers on a plant's future is operational and lacks defined financial details."
+  },
+  {
+   "t": "2026-12-18T17:05:04.437Z",
+   "symbol": "MB",
+   "headline": "Mediobanca Research Maintains Neutral Rating on Sesa",
+   "source": "pub:milanofinanza.it",
+   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-sesa-giudizi-confermati-dagli-analisti-dopo-i-conti-202612181132022629",
+   "published_at": "2026-12-18T17:01:56Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Third-party research publication by Mediobanca."
+  },
+  {
+   "t": "2026-12-18T17:05:04.437Z",
+   "symbol": "AC",
+   "headline": "Fairmont Hanoi Receives Green Globe Certification",
+   "source": "pub:einpresswire.com",
+   "url": "https://www.einpresswire.com/article/963334737/fairmont-hanoi-earns-green-globe-certification-reaffirming-its-commitment-to-responsible-luxury",
+   "published_at": "2026-12-18T17:01:54Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine hotel sustainability certification with no financial materiality."
+  },
+  {
+   "t": "2026-12-18T17:05:04.437Z",
+   "symbol": "AC",
+   "headline": "Swissôtel Marianske Lazne Achieves Green Globe Certification",
+   "source": "pub:einpresswire.com",
+   "url": "https://www.einpresswire.com/article/963344292/swiss-tel-marianske-lazne-first-hotel-in-czech-republic-to-achieve-green-globe-certification",
+   "published_at": "2026-12-18T17:01:54Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine green certification for an individual hotel property."
+  },
+  {
+   "t": "2026-12-18T17:05:04.437Z",
+   "symbol": "PUM",
+   "headline": "General Court Dismisses Puma SE Challenge to EU Design Validity",
+   "source": "pub:natlawreview.com",
+   "url": "https://natlawreview.com/article/eu-general-court-clarifies-role-disclaimed-features-design-invalidity-proceedings",
+   "published_at": "2026-12-18T17:01:53Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Dismissal of a minor design validity challenge is an immaterial legal event."
+  },
+  {
+   "t": "2026-12-18T17:05:04.437Z",
+   "symbol": "FRE",
+   "headline": "JPMorgan Maintains 'Overweight' Rating on Fresenius",
+   "source": "pub:finanzen.at",
+   "url": "https://www.finanzen.at/nachrichten/aktien/analyse-flash-jpmorgan-belasst-fresenius-auf-overweight-ziel-60-40-euro-1036847111",
+   "published_at": "2026-12-18T17:01:50Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Reiteration of existing rating and target price is not actionable."
+  },
+  {
+   "t": "2026-12-18T17:05:04.437Z",
+   "symbol": "SPG",
+   "headline": "Director's Dealings: Share Transaction by CEO and Associated Party",
+   "source": "pub:finanzen.ch",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-dd-springer-nature-ag-&-co-kgaa-gvh-vermoegensverwaltungsgesellschaft-xxxiii-mbh-erwerb-von-aktien-von-franciscus-vrancken-peeters-dem-vorstandsvorsitzenden-des-emittenten-1036847808",
+   "published_at": "2026-12-18T17:01:48Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Private transfer/sale between executives and associated parties."
+  },
+  {
+   "t": "2026-12-18T17:05:04.437Z",
+   "symbol": "ITUB",
+   "headline": "HSBC Upgrades Itaú Unibanco Holding to Buy",
+   "source": "pub:moomoo.com",
+   "url": "https://www.moomoo.com/hans/news/post/1008049413",
+   "published_at": "2026-12-18T17:01:48Z",
+   "action": "skip",
+   "bucket": "conviction too low",
+   "score": 0.513,
+   "reason": "Score 0.513 is below the bar of 0.55 (event strength 0.54, source trust 0.45). Upgrade to Buy by HSBC on this major US-listed ADR can generate positive short-term momentum."
+  },
+  {
+   "t": "2026-12-18T17:05:04.437Z",
+   "symbol": "MONC",
+   "headline": "Multiple Financial Institutions Adjust Moncler Price Targets",
+   "source": "pub:milanofinanza.it",
+   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-moncler-barclays-riduce-target-price-202612181228021166",
+   "published_at": "2026-12-18T17:01:48Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Generic summary of routine target price updates across several banks."
+  },
+  {
+   "t": "2026-12-18T17:05:04.437Z",
+   "symbol": "MYCR",
+   "headline": "Mycronic Receives Second Order for Prexision 8000 Evo",
+   "source": "pub:iconnect007.com",
+   "url": "https://iconnect007.com/landing/smt/news",
+   "published_at": "2026-12-18T17:01:48Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Securing a second mask writer order is positive operationally but lacks financial details to confirm market-moving materiality."
+  },
+  {
+   "t": "2026-12-18T17:05:04.437Z",
+   "symbol": "CPI",
+   "headline": "CPI Europe AG: Major Holdings Notification",
+   "source": "pub:tradegatebsx.com",
+   "url": "https://www.tradegatebsx.com/finanz-nachrichten-detail.php?id=20261218003986",
+   "published_at": "2026-12-18T17:01:47Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine voting rights notification that does not impact company fundamentals."
+  },
+  {
+   "t": "2026-12-18T17:05:04.437Z",
+   "symbol": "BB",
+   "headline": "Société BIC Announces Share Capital Adjustment Following Share Cancellation",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424570/0/en/bic-share-capital-reduction-by-cancellation-of-treasury-shares.html",
+   "published_at": "2026-12-18T17:01:46Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine update of share capital following previous share cancellations."
+  },
+  {
+   "t": "2026-12-18T17:05:04.438Z",
+   "symbol": "ELG",
+   "headline": "Elmos Semiconductor SE: Shares in Jumakos Beteiligungsgesellschaft transferred to charitable foundation",
+   "source": "pub:finanzen.ch",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-elmos-semiconductor-se-shares-in-jumakos-beteiligungsgesellschaft-transferred-to-charitable-foundation-1036847392",
+   "published_at": "2026-12-18T17:01:45Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Share transfer to a charitable foundation represents an ownership restructuring without direct economic impact on the business."
+  },
+  {
+   "t": "2026-12-18T17:05:04.438Z",
+   "symbol": "CDR",
+   "headline": "CD Projekt Establishes Dedicated Team for Side Content in The Witcher 4",
+   "source": "pub:techmeme.com",
+   "url": "https://techmeme.com/index.html",
+   "published_at": "2026-12-18T17:01:45Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Internal game studio development structuring is routine and has no immediate financial impact."
+  },
+  {
+   "t": "2026-12-18T17:05:04.438Z",
+   "symbol": "ZEAL",
+   "headline": "Zealand Pharma Announces Total Number of Shares and Voting Rights as of December 18, 2026",
+   "source": "pub:finanznachrichten.de",
+   "url": "https://www.finanznachrichten.de/nachrichten-branche/pharma.htm",
+   "published_at": "2026-12-18T17:01:45Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Statutory disclosure of outstanding shares and voting rights is completely routine."
+  },
+  {
+   "t": "2026-12-18T17:05:04.438Z",
+   "symbol": "SRG",
+   "headline": "Snam to Acquire Fin Gas to Gain Indirect Stake in LNG Medgas Terminal",
+   "source": "pub:offshore-energy.biz",
+   "url": "https://www.offshore-energy.biz/2026/12/18/snam-expands-portfolio-with-stake-in-italian-lng-project",
+   "published_at": "2026-12-18T17:01:43Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Acquisition of an indirect stake in a proposed LNG project is strategic but lacks financial terms and immediate earnings impact."
+  },
+  {
+   "t": "2026-12-18T17:05:04.438Z",
+   "symbol": "BRAV",
+   "headline": "SEB reiterates buy rating for Bravida",
+   "source": "pub:placera.se",
+   "url": "https://www.placera.se/telegram/bravida-holding-seb-ser-fortsatt-tillvaxtpotential-i-bravida-upprepar-kop-20261218",
+   "published_at": "2026-12-18T17:01:43Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Reiterated analyst rating with unchanged price target is non-material."
+  },
+  {
+   "t": "2026-12-18T17:05:04.438Z",
+   "symbol": "SCHO",
+   "headline": "Schouw & Co. Subsidiary BioMar Chile Receives First-Instance Ruling in Competition Case",
+   "source": "pub:manilatimes.net",
+   "url": "https://www.manilatimes.net/2026/12/19/tmt-newswire/globenewswire/first-instance-ruling-in-the-case-concerning-biomar-chile-sa/2494539",
+   "published_at": "2026-12-18T17:01:42Z",
+   "action": "skip",
+   "bucket": "negative news (long-only pilot)",
+   "reason": "Subsidiary fine of DKK 119 million creates negative financial and headline risk."
+  },
+  {
+   "t": "2026-12-18T17:05:04.438Z",
+   "symbol": "REP",
+   "headline": "AM Best Affirms Credit Ratings of Repsol's Captive Insurer Gaviota Re S.A.",
+   "source": "pub:insurancenewsnet.com",
+   "url": "https://insurancenewsnet.com/oarticle/am-best-affirms-credit-ratings-of-gaviota-re-s-a-2",
+   "published_at": "2026-12-18T17:01:42Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine affirmation of credit rating on a captive insurance subsidiary."
+  },
+  {
+   "t": "2026-12-18T17:05:04.438Z",
+   "symbol": "BKW",
+   "headline": "BKW to Build Large-Scale Battery Storage Project in Poland",
+   "source": "pub:finanzen.ch",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/bkw-aktie-in-gruen-konzern-baut-batteriespeicher-in-polen-1036847308",
+   "published_at": "2026-12-18T17:01:41Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Development partnership for a battery storage project is routine operational expansion without immediate financial impact."
+  },
+  {
+   "t": "2026-12-18T17:05:04.438Z",
+   "symbol": "DSY",
+   "headline": "Medidata Recognized as Leader in Everest Group's 2026 Life Sciences PEAK Matrix® Assessments",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424309/0/en/medidata-named-a-leader-in-everest-group-s-2026-life-sciences-clinical-data-analytics-d-a-platforms-peak-matrix-and-earns-star-performer-designation-in-2026-life-sciences-electroni.html",
+   "published_at": "2026-12-18T17:01:40Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Industry recognition and matrix assessments are non-material promotional news."
+  },
+  {
+   "t": "2026-12-18T17:05:04.438Z",
+   "symbol": "HLAG",
+   "headline": "Hapag-Lloyd Executive Board Member Maximilian Rothkopf to Depart",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424230/0/en/dfds-appoints-new-head-of-ferry-division.html",
+   "published_at": "2026-12-18T17:01:39Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Executive board member departure to another firm is routine executive turnover."
+  },
+  {
+   "t": "2026-12-18T17:05:04.438Z",
+   "symbol": "SOP",
+   "headline": "Sopra Steria Receives Tenth Consecutive 'A' Score from CDP for Climate Action",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/sopra-steria-sustains-its-climate-trajectory-with-a-tenth-consecutive-cdp-a-score-302971784.html",
+   "published_at": "2026-12-18T17:01:38Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine annual CDP climate score announcement is non-material for short-term stock trading."
+  },
+  {
+   "t": "2026-12-18T17:05:04.438Z",
+   "symbol": "AENA",
+   "headline": "Aena Reports Cyberattack and Data Leak",
+   "source": "pub:themalaysianreserve.com",
+   "url": "https://themalaysianreserve.com/2026/12/18/spain-hit-by-series-of-cyberattacks/",
+   "published_at": "2026-12-18T17:01:37Z",
+   "action": "skip",
+   "bucket": "negative news (long-only pilot)",
+   "reason": "Data leak generates negative publicity and potential regulatory scrutiny, though airport operations remain unaffected."
+  },
+  {
+   "t": "2026-12-18T17:05:04.438Z",
+   "symbol": "CAP",
+   "headline": "Parul University students secure 215 job placements at Capgemini",
+   "source": "pub:outlookbusiness.com",
+   "url": "https://www.outlookbusiness.com/spotlight/news-wire/313-parul-university-students-secure-job-placements-across-capgemini-collabera-product-squad-and-mu-sigma",
+   "published_at": "2026-12-18T17:01:37Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine campus recruitment drive announcement has zero material impact."
+  },
+  {
+   "t": "2026-12-18T17:05:04.438Z",
+   "symbol": "MBG",
+   "headline": "Bernstein Research Maintains 'Underperform' Rating on Mercedes-Benz",
+   "source": "pub:finanzen.ch",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/bernstein-research-veroeffentlicht-bewertung-mercedes-benz-group-ex-daimler-aktie-mit-underperform-1036847062",
+   "published_at": "2026-12-18T17:01:37Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Maintained underperform rating with unchanged target is non-actionable analyst commentary."
+  },
+  {
+   "t": "2026-12-18T17:05:04.438Z",
+   "symbol": "BOL",
+   "headline": "La Forestière Équatoriale Divests Stake in Société Bordelaise Africaine",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424571/0/fr/foresti%C3%A8re-equatoriale-cession-de-la-participation-dans-soci%C3%A9t%C3%A9-bordelaise-africaine.html",
+   "published_at": "2026-12-18T17:01:37Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Divestment of a minor minority stake as part of internal restructuring is non-material."
+  },
+  {
+   "t": "2026-12-18T17:05:04.438Z",
+   "symbol": "DSV",
+   "headline": "DSV A/S Announces Major Shareholder Disclosure",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424554/0/en/dsv-1187-major-shareholder-announcement.html",
+   "published_at": "2026-12-18T17:01:36Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Passive shareholder stake crossing below a 5% threshold is standard regulatory reporting."
+  },
+  {
+   "t": "2026-12-18T17:05:04.438Z",
+   "symbol": "BAS",
+   "headline": "BASF SE Announces Total Number of Voting Rights",
+   "source": "pub:finanzen.ch",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-nvr-basf-se-release-according-to-article-41-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036847130",
+   "published_at": "2026-12-18T17:01:35Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine statutory disclosure of total voting rights."
+  },
+  {
+   "t": "2026-12-18T17:05:04.438Z",
+   "symbol": "WKL",
+   "headline": "Wolters Kluwer Acquires Dutch Legal AI Startup Zeno",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424341/0/en/wolters-kluwer-acquires-dutch-legal-ai-provider-zeno.html",
+   "published_at": "2026-12-18T17:01:34Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Small bolt-on startup acquisition is immaterial to Wolters Kluwer's overall business."
+  },
+  {
+   "t": "2026-12-18T17:05:04.438Z",
+   "symbol": "LEG",
+   "headline": "LEG Immobilien SE: Release of a Voting Rights Announcement",
+   "source": "pub:finanzen.ch",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-leg-immobilien-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036846766",
+   "published_at": "2026-12-18T17:01:34Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine German regulatory notification regarding voting rights."
+  },
+  {
+   "t": "2026-12-18T17:05:04.438Z",
+   "symbol": "OMV",
+   "headline": "OMV Launches Test Drilling for \"Tiefenkraft\" Geothermal Project",
+   "source": "pub:finanzen.at",
+   "url": "https://www.finanzen.at/nachrichten/aktien/probebohrungen-fuer-geothermieprojekt-tiefenkraft-fuer-graz-gestartet-1036847377",
+   "published_at": "2026-12-18T17:01:32Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Initiating test drilling for a local geothermal project is early-stage and immaterial."
+  },
+  {
+   "t": "2026-12-18T17:05:04.438Z",
+   "symbol": "EN",
+   "headline": "Hiya and Orange Partner to Expand Branded Calling in France",
+   "source": "pub:cioinfluence.com",
+   "url": "https://cioinfluence.com/end-point-security/hiya-partners-with-orange-to-bring-branded-calling-to-over-half-of-french-subscribers/",
+   "published_at": "2026-12-18T17:01:32Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Commercial partnership rollout for calling solutions is routine operational news."
+  },
+  {
+   "t": "2026-12-18T17:05:04.438Z",
+   "symbol": "ABEV",
+   "headline": "Ambev S.A. Announces Upcoming Ex-Dividend Date and Payouts",
+   "source": "pub:moomoo.com",
+   "url": "https://www.moomoo.com/hans/news/post/1007968397/ambev-sa-to-go-ex-dividend-on-december-21st-2026",
+   "published_at": "2026-12-18T17:01:31Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine calendar reminder of an ex-dividend date does not present a directional trading catalyst."
+  },
+  {
+   "t": "2026-12-18T17:05:04.438Z",
+   "symbol": "HEIA",
+   "headline": "Heineken Sells Eichhof Site in Lucerne to the City",
+   "source": "pub:finanzen.ch",
+   "url": "https://www.finanzen.ch/nachrichten/konjunktur/heineken-verkauft-eichhofareal-an-die-stadt-luzern-1036847226",
+   "published_at": "2026-12-18T17:01:29Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Sale-leaseback of a local site is an ordinary real estate transaction immaterial to Heineken's consolidated results."
   }
  ],
  "seen": {
@@ -8990,7 +9062,78 @@
   "bz:147602892": 1797611596624,
   "bz:147602891": 1797611596624,
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424565/0/en/from-electric-vehicles-to-ai-power-azio-ai-holdings-on-where-it-stands-how-it-got-here-and-where-it-is-headed.html": 1797611596624,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502649": 1797612161949
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502649": 1797612161949,
+  "bz:147635920": 1797613478179,
+  "bz:147635919": 1797613478179,
+  "bz:147634824": 1797613478179,
+  "bz:147634823": 1797613478179,
+  "bz:147634822": 1797613478179,
+  "bz:147634821": 1797613478179,
+  "bz:147634820": 1797613478179,
+  "bz:147634819": 1797613478179,
+  "bz:147634818": 1797613478179,
+  "bz:147634817": 1797613478179,
+  "bz:147634816": 1797613478179,
+  "bz:147634815": 1797613478179,
+  "bz:147634814": 1797613478179,
+  "bz:147634813": 1797613478179,
+  "bz:147634812": 1797613478179,
+  "bz:147634811": 1797613478179,
+  "bz:147634810": 1797613478179,
+  "bz:147634809": 1797613478179,
+  "bz:147634808": 1797613478179,
+  "bz:147634807": 1797613478179,
+  "bz:147634806": 1797613478179,
+  "bz:147634805": 1797613478179,
+  "bz:147634803": 1797613478179,
+  "bz:147634801": 1797613478179,
+  "bz:147633730": 1797613478179,
+  "bz:147633729": 1797613478179,
+  "bz:147633728": 1797613478179,
+  "bz:147633727": 1797613478179,
+  "bz:147633726": 1797613478179,
+  "bz:147633725": 1797613478179,
+  "bz:147633724": 1797613478179,
+  "bz:147633723": 1797613478179,
+  "bz:147633722": 1797613478179,
+  "bz:147633721": 1797613478179,
+  "bz:147633720": 1797613478179,
+  "bz:147633719": 1797613478179,
+  "bz:147633718": 1797613478179,
+  "bz:147633717": 1797613478179,
+  "bz:147633716": 1797613478179,
+  "bz:147633715": 1797613478179,
+  "bz:147633714": 1797613478179,
+  "bz:147633713": 1797613478179,
+  "bz:147633712": 1797613478180,
+  "bz:147633711": 1797613478180,
+  "bz:147633710": 1797613478180,
+  "bz:147633709": 1797613478180,
+  "bz:147633708": 1797613478180,
+  "bz:147633707": 1797613478180,
+  "bz:147633706": 1797613478180,
+  "bz:147633705": 1797613478180,
+  "bz:147633704": 1797613478180,
+  "bz:147633703": 1797613478180,
+  "bz:147633702": 1797613478180,
+  "bz:147633701": 1797613478180,
+  "bz:147633700": 1797613478180,
+  "bz:147633699": 1797613478180,
+  "bz:147633698": 1797613478180,
+  "bz:147633697": 1797613478180,
+  "bz:147633696": 1797613478180,
+  "bz:147633695": 1797613478180,
+  "bz:147633694": 1797613478180,
+  "bz:147633693": 1797613478180,
+  "bz:147633692": 1797613478180,
+  "bz:147633691": 1797613478180,
+  "bz:147633690": 1797613478180,
+  "bz:147633689": 1797613478180,
+  "bz:147633688": 1797613478180,
+  "bz:147633687": 1797613478180,
+  "bz:147633686": 1797613478180,
+  "bz:147633685": 1797613478180,
+  "bz:147633684": 1797613478180
  },
  "recent": {
   "MCO": [
@@ -10057,91 +10200,31 @@
     "t": "2026-12-16T19:02:14Z"
    }
   ],
-  "PHG": [
-   {
-    "source": "prnewswire",
-    "headline": "Philips Avent Launches New Warming Wearable Breast Pump in U.S. and Canada",
-    "url": "https://www.prnewswire.com/news-releases/philips-avent-launches-its-first-ever-fully-hands-free-wearable-warming-electric-breast-pump-to-the-us-and-canada-designed-with-moms-in-mind-emphasizing-comfort-and-freedom-302969383.html",
-    "t": "2026-12-16T17:01:57Z"
-   }
-  ],
-  "KTY": [
-   {
-    "source": "pub:pap-mediaroom.pl",
-    "headline": "Grupa Kęty S.A. Releases Estimated Consolidated Financial Results for Q4 and Full Year 2026",
-    "url": "https://pap-mediaroom.pl/biznes-i-finanse/grupa-kety-sa-402026-szacunkowe-skonsolidowane-wyniki-finansowe-za-iv-kwartal-2026",
-    "t": "2026-12-16T17:01:56Z"
-   }
-  ],
-  "EBS": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Erste Group Downgrades Marriott International to Hold",
-    "url": "https://www.moomoo.com/news/post/1007803286/erste-group-downgrades-marriott-international-marus-to-hold-rating",
-    "t": "2026-12-16T17:01:54Z"
-   },
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Erste Group Upgrades BAE Systems to Buy",
-    "url": "https://www.moomoo.com/hans/news/post/1007803284/erste-group-upgrades-bae-systems-plc-sponsored-adr-baesyus-to",
-    "t": "2026-12-16T17:01:54Z"
-   }
-  ],
   "VWS": [
    {
-    "source": "pub:finanznachrichten.de",
-    "headline": "Vestas Completes Investigation into Offshore Wind Turbine Blade Incident",
-    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70403021-maerkte-europa-leichter-konjunktur-vor-ezb-im-fokus-015.htm",
-    "t": "2026-12-16T17:01:53Z"
-   }
-  ],
-  "AKZA": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "AkzoNobel and Axalta Outline Leadership and Structure for Combined Business",
-    "url": "https://www.moomoo.com/hans/news/post/1007788205/akzo-nobel-axalta-outline-leadership-structure-ahead-of-25-billion",
-    "t": "2026-12-16T17:01:53Z"
-   }
-  ],
-  "ERIC": [
-   {
-    "source": "globenewswire",
-    "headline": "Ericsson Selected as Platform Provider for Verizon's Navy Federal Credit Union Network Buildout",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422614/0/en/verizon-business-secures-multisite-wireless-infrastructure-contract-to-modernize-navy-federal-credit-union-campuses.html",
-    "t": "2026-12-16T17:01:50Z"
+    "source": "pub:avanza.se",
+    "headline": "Vestas Secures 65 MW Order in Germany",
+    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fsaabs-miljardorder-brasilien-bestaller-ytterligare-16-gripen-e-2026-12-18",
+    "t": "2026-12-18T17:01:59Z"
    }
   ],
   "HLAG": [
    {
-    "source": "pub:finanzen.ch",
-    "headline": "Hapag-Lloyd AG Announces Financial Reporting Schedule",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-afr-hapag-lloyd-ag-preliminary-announcement-of-the-publication-of-quarterly-reports-and-quarterly-interim-statements-1036843951",
-    "t": "2026-12-16T17:01:49Z"
+    "source": "globenewswire",
+    "headline": "Hapag-Lloyd Executive Board Member Maximilian Rothkopf to Depart",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424230/0/en/dfds-appoints-new-head-of-ferry-division.html",
+    "t": "2026-12-18T17:01:39Z"
    }
   ],
   "SCR": [
    {
-    "source": "globenewswire",
-    "headline": "SCOR Announces Winners of the 2026 Actuarial Awards",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422837/0/en/scor-s-actuarial-awards-reward-outstanding-research-across-five-countries-in-2026.html",
-    "t": "2026-12-16T17:01:48Z"
-   }
-  ],
-  "BSBR": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Shareholders Approve Share Issuance for Santander Brasil Buyout",
-    "url": "https://www.moomoo.com/hans/news/post/1007794222/sector-update-financial-stocks-flat-pre-bell-wednesday",
-    "t": "2026-12-16T17:01:45Z"
+    "source": "pub:finanznachrichten.de",
+    "headline": "SCOR Completes Reinsurance Transactions for Postal Life Insurance Policies",
+    "url": "https://www.finanznachrichten.de/nachrichten-medien/globenewswire-europe.htm",
+    "t": "2026-12-18T17:01:58Z"
    }
   ],
   "OHB": [
-   {
-    "source": "pub:finanzen.at",
-    "headline": "OHB SE Welcomes ESA Ministerial Meeting Decisions on European Space Exploration",
-    "url": "https://www.finanzen.at/nachrichten/aktien/eqs-news-esa-ministertreffen-in-rom-historische-weichenstellung-fuer-europas-zukunft-in-der-raumfahrt-1036844091",
-    "t": "2026-12-16T17:01:45Z"
-   },
    {
     "source": "pub:finanzen.ch",
     "headline": "Airbus Awarded German Armed Forces Contract for Early-Warning Satellites with OHB as Subcontractor",
@@ -10151,65 +10234,27 @@
   ],
   "KLAR": [
    {
-    "source": "pub:moomoo.com",
-    "headline": "Wells Fargo Analyst Raises Klarna Price Target to $30",
-    "url": "https://www.moomoo.com/ja/news/post/1007776740/wells-fargo-maintains-klarna-group-klarus-with-buy-rating-raises",
-    "t": "2026-12-16T17:01:44Z"
+    "source": "pub:marketscreener.com",
+    "headline": "Klarna Bank Faces Expanded Regulatory Requirements After Deposit Growth in Sweden",
+    "url": "https://www.marketscreener.com/news/klarna-bank-faces-expanded-regulatory-requirements-after-deposit-growth-in-sweden-ce7850d2db88f72c",
+    "t": "2026-12-18T17:02:24Z"
    }
   ],
   "MBG": [
-   {
-    "source": "pub:einpresswire.com",
-    "headline": "Mercedes-Benz, Momenta and LUMO Achieve End-to-End Ride Experience for Luxury Robolimousine Service in Abu Dhabi",
-    "url": "https://www.einpresswire.com/article/962984148/mercedes-benz-momenta-and-lumo-achieve-end-to-end-ride-experience-for-luxury-robolimousine-service-in-abu-dhabi",
-    "t": "2026-12-16T17:01:43Z"
-   },
    {
     "source": "pub:avanza.se",
     "headline": "Mercedes-Benz Group AG: Release of Voting Rights Notification",
     "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fnyheter%2Fki-lagkonjunkturen-ar-over-hojer-bnp-prognosen-2026-12-17",
     "t": "2026-12-17T17:02:52Z"
-   }
-  ],
-  "SOBI": [
-   {
-    "source": "globenewswire",
-    "headline": "Sobi and NV Therapeutics Announce Strategic Research Collaboration for Hemophilia A",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422516/0/en/nv-therapeutics-announces-strategic-collaboration-with-sobi-to-advance-genomic-medicine-for-hemophilia-a.html",
-    "t": "2026-12-16T17:01:37Z"
-   }
-  ],
-  "GIVN": [
+   },
    {
     "source": "pub:finanzen.ch",
-    "headline": "Barclays Raises Givaudan Price Target to 4700 CHF",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/overweight-fuer-givaudan-aktie-nach-barclays-capital-analyse-1036843887",
-    "t": "2026-12-16T17:01:34Z"
-   }
-  ],
-  "ACA": [
-   {
-    "source": "globenewswire",
-    "headline": "Crédit Agricole S.A. Publishes October 2026 Voting Rights Declaration",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422383/0/fr/credit-agricole-sa-declaration-des-droits-de-vote-octobre-2026.html",
-    "t": "2026-12-16T17:01:29Z"
-   }
-  ],
-  "CRGO": [
-   {
-    "source": "prnewswire",
-    "headline": "Freightos Concludes 2026 Annual General Meeting with Shareholder Support for Board and Strategic Direction",
-    "url": "https://www.prnewswire.com/news-releases/freightos-concludes-2026-annual-general-meeting-with-shareholder-support-for-board-and-strategic-direction-302969553.html",
-    "t": "2026-12-16T17:00:00.000Z"
+    "headline": "Bernstein Research Maintains 'Underperform' Rating on Mercedes-Benz",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/bernstein-research-veroeffentlicht-bewertung-mercedes-benz-group-ex-daimler-aktie-mit-underperform-1036847062",
+    "t": "2026-12-18T17:01:37Z"
    }
   ],
   "STLA": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Stellantis Delays Payments to Suppliers",
-    "url": "https://www.marketscreener.com/news/stellantis-said-to-delay-payments-to-several-suppliers-ce7850dcdb8cfe22",
-    "t": "2026-12-16T17:03:51Z"
-   },
    {
     "source": "globenewswire",
     "headline": "Stellantis Comments on Market Rumors",
@@ -10223,93 +10268,7 @@
     "t": "2026-12-17T17:02:10Z"
    }
   ],
-  "AF": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Air France and KLM Sign Interline Agreement with Brazil's Azul",
-    "url": "https://www.marketscreener.com/news/air-france-klm-sign-interline-agreement-with-brazil-s-azul-ce7850dcdb80fe27",
-    "t": "2026-12-16T17:03:31Z"
-   }
-  ],
-  "TKMS": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "Citigroup Downgrades TKMS to Neutral",
-    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_a19ea76a-5a6d-4514-8be8-68847f743fb5",
-    "t": "2026-12-16T17:03:02Z"
-   }
-  ],
-  "SRAIL": [
-   {
-    "source": "pub:ch.marketscreener.com",
-    "headline": "Stadler Rail Secures Contract for 27 Eurodual Locomotives in France",
-    "url": "https://ch.marketscreener.com/boerse-nachrichten/stadler-rail-erhaelt-auftrag-ueber-27-lokomotiven-in-frankreich-ce7850dfde8ff223",
-    "t": "2026-12-16T17:02:59Z"
-   }
-  ],
-  "KOG": [
-   {
-    "source": "pub:es.marketscreener.com",
-    "headline": "Kongsberg Gruppen Awarded NOK 2.4 Billion Joint Strike Missile Contract by Denmark",
-    "url": "https://es.marketscreener.com/noticias/kongsberg-gruppen-se-adjudica-un-contrato-de-2-400-millones-nok-con-dinamarca-para-el-misil-joint-st-ce7850dcdb8bf024",
-    "t": "2026-12-16T17:02:51Z"
-   }
-  ],
-  "VVVV": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "vVARDIS Reaches Milestone of Treating More Than 5 Million Teeth in the U.S.",
-    "url": "https://www.marketscreener.com/news/vvardis-says-it-has-reached-a-milestone-of-treating-more-than-5-million-teeth-in-the-us-ce7850dcd88bf222",
-    "t": "2026-12-16T17:02:47Z"
-   }
-  ],
-  "VACN": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "AlphaValue/Baader Europe Upgrades VAT Group Rating to Buy",
-    "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-upgrades-vat-group-rating-to-buy-ce7850dcd98cfe26",
-    "t": "2026-12-16T17:02:45Z"
-   }
-  ],
-  "FR": [
-   {
-    "source": "pub:milanofinanza.it",
-    "headline": "Valeo Developing Cooling Solutions for Data Centers",
-    "url": "https://www.milanofinanza.it/news/azioni-europee-ecco-chi-spendera-di-piu-in-investimenti-acquisizioni-dividendi-e-buyback-nel-2027-l-analisi-202612161141212816",
-    "t": "2026-12-16T17:02:43Z"
-   }
-  ],
-  "ZAL": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "AlphaValue/Baader Europe Upgrades Zalando to Buy Rating",
-    "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-upgrades-zalando-to-buy-rating-ce7850dcd98cf420",
-    "t": "2026-12-16T17:02:40Z"
-   }
-  ],
-  "VIE": [
-   {
-    "source": "pub:milanofinanza.it",
-    "headline": "Veolia Environnement Evaluates Potential Restructuring of Italian Operations for 2027",
-    "url": "https://www.milanofinanza.it/news/per-veolia-italia-si-apre-la-strada-del-riassetto-nel-2027-le-ipotesi-sul-tavolo-202612161319322284",
-    "t": "2026-12-16T17:02:39Z"
-   }
-  ],
-  "KPN": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "AlphaValue/Baader Europe Downgrades KPN to Reduce",
-    "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-downgrades-kpn-to-reduce-ce7850dcd98ff322",
-    "t": "2026-12-16T17:02:39Z"
-   }
-  ],
   "KER": [
-   {
-    "source": "pub:milanofinanza.it",
-    "headline": "Valentino and Shareholders Deny Rumors Regarding Creative Director",
-    "url": "https://www.milanofinanza.it/fashion/valentino-piena-fiducia-in-alessandro-michele-202612161125492782",
-    "t": "2026-12-16T17:02:34Z"
-   },
    {
     "source": "pub:abcbourse.com",
     "headline": "Bernstein Downgrades Kering to 'Underperform' Amid Luxury Sector Slowdown",
@@ -10320,12 +10279,6 @@
   "PUB": [
    {
     "source": "pub:marketscreener.com",
-    "headline": "BofA Downgrades Publicis Groupe to Neutral Rating",
-    "url": "https://www.marketscreener.com/news/bofa-downgrades-publicis-groupe-to-neutral-rating-lifts-pt-ce7850dcd98ff625",
-    "t": "2026-12-16T17:02:33Z"
-   },
-   {
-    "source": "pub:marketscreener.com",
     "headline": "AlphaValue/Baader Europe Raises Publicis Groupe to Add Rating",
     "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-raises-publicis-groupe-to-add-rating-ce7850ddd88dfe27",
     "t": "2026-12-17T17:02:16Z"
@@ -10333,33 +10286,13 @@
   ],
   "RNO": [
    {
-    "source": "pub:milanofinanza.it",
-    "headline": "Renault and Volkswagen Reportedly Considering Defense Sector Projects",
-    "url": "https://www.milanofinanza.it/news/azioni-europee-ecco-chi-spendera-di-piu-in-investimenti-acquisizioni-dividendi-e-buyback-nel-2027-l-analisi-202612161141212816",
-    "t": "2026-12-16T17:02:31Z"
-   }
-  ],
-  "BEI": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "Beiersdorf Announces Second Tranche of 2026/2027 Share Buyback Program",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-cms-beiersdorf-aktiengesellschaft-veroeffentlichung-einer-kapitalmarktinformation-1036844092",
-    "t": "2026-12-16T17:02:28Z"
+    "source": "pub:euro2day.gr",
+    "headline": "Renault Clio Named 'Car of the Year 2027' in Greece",
+    "url": "https://www.euro2day.gr/news/highlights/article-news/2385505/to-renault-clio-anadeihthhke-aytokinhto-ths-hronias-2027-gia-thn-ellada.html",
+    "t": "2026-12-18T17:02:01Z"
    }
   ],
   "GLE": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Société Générale Analysts Comment on Canadian Dollar Outlook",
-    "url": "https://www.marketscreener.com/news/canadian-dollar-could-recover-as-canada-s-economy-adapts-to-us-tariffs-socgen-says-ce7850dcd989f626",
-    "t": "2026-12-16T17:02:26Z"
-   },
-   {
-    "source": "pub:milanofinanza.it",
-    "headline": "Société Générale Lists New Cyber & AI Benchmark on SeDeX",
-    "url": "https://www.milanofinanza.it/investimenti-trading/da-socgen-un-benchmark-su-cyber-ai-security-202612161516575640",
-    "t": "2026-12-16T17:02:26Z"
-   },
    {
     "source": "pub:milanofinanza.it",
     "headline": "Société Générale Expands Turbo Open End Certificate Offering",
@@ -10373,29 +10306,7 @@
     "t": "2026-12-18T15:31:42Z"
    }
   ],
-  "INDT": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "Pareto Securities Projects Strong Fourth Quarter for Indutrade",
-    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_ad1b1bd0-ce44-42a2-9c25-a31d34056a9a",
-    "t": "2026-12-16T17:02:21Z"
-   }
-  ],
-  "AXFO": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "Umida Secures Listing for Joluca Energy Drink at Axfood",
-    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F13_0f7ceb8d-e0a1-4d49-b145-59779cd10f0b",
-    "t": "2026-12-16T17:02:21Z"
-   }
-  ],
   "ALE": [
-   {
-    "source": "pub:techsir.com",
-    "headline": "Allegro Deploys Google Cloud's Gemini Shopping Agent",
-    "url": "https://www.techsir.com/k/2026/83502.html",
-    "t": "2026-12-16T17:02:18Z"
-   },
    {
     "source": "pub:pap.pl",
     "headline": "Allegro Reports Record Sales During Holiday Peak",
@@ -10403,85 +10314,15 @@
     "t": "2026-12-17T17:02:08Z"
    }
   ],
-  "ONON": [
-   {
-    "source": "globenewswire",
-    "headline": "On Holding AG Announces Joint Development Project with Spinnova",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422689/0/en/spinnova-and-on-explore-the-use-of-textile-waste-based-fibers-in-future-products.html",
-    "t": "2026-12-16T17:02:17Z"
-   }
-  ],
-  "WDP": [
-   {
-    "source": "globenewswire",
-    "headline": "ARGAN Provides Update on Merger Progress with WDP",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422950/0/en/argan-provides-an-update-on-the-progress-of-its-merger-with-wdp-exit-right-support-from-its-banking-partners-500-million-bridge-loan-and-governance.html",
-    "t": "2026-12-16T17:02:16Z"
-   }
-  ],
-  "FMS": [
-   {
-    "source": "pub:eqs-news.com",
-    "headline": "Fresenius Medical Care AG Receives Voting Rights Notification from BlackRock, Inc.",
-    "url": "https://www.eqs-news.com/news/voting-rights/blackrock-inc-wilmington-delaware-united-states-of-america-usa/78f922b9-f9a9-463c-a4f3-03d53dd4ea7e_en",
-    "t": "2026-12-16T17:02:16Z"
-   }
-  ],
-  "AUTO": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "AutoStore Holdings Ltd. Announces Cancellation of Treasury Shares",
-    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F8_d524207e-9a58-4eeb-9084-7ef34b847754",
-    "t": "2026-12-16T17:02:16Z"
-   }
-  ],
   "MONC": [
    {
     "source": "pub:milanofinanza.it",
-    "headline": "Analysts Revise Target Prices for Moncler",
-    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-moncler-3-7-banca-akros-taglia-tp-202612161124024110",
-    "t": "2026-12-16T17:02:12Z"
-   }
-  ],
-  "ETL": [
-   {
-    "source": "globenewswire",
-    "headline": "Gogo Galileo Connectivity Deployed on NetJets Fleet Using Eutelsat OneWeb",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422554/0/en/gogo-continues-strengthening-value-of-netjets-portfolio.html",
-    "t": "2026-12-16T17:02:12Z"
-   }
-  ],
-  "TELIA": [
-   {
-    "source": "globenewswire",
-    "headline": "Telia Lietuva Announces 2027 Financial Reporting and AGM Schedule",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422605/0/en/telia-lietuva-reporting-dates-in-2027.html",
-    "t": "2026-12-16T17:02:09Z"
-   }
-  ],
-  "OTP": [
-   {
-    "source": "pub:morningstar.com",
-    "headline": "Nayax Partners with SimplePay of OTP Bank Group to Enhance Hungarian Payment Infrastructure",
-    "url": "https://www.morningstar.com/news/globe-newswire/9896186/nayax-strengthens-payment-infrastructure-in-hungary-through-partnership-with-simplepay-of-otp-bank-group",
-    "t": "2026-12-16T17:02:04Z"
-   }
-  ],
-  "CA": [
-   {
-    "source": "prnewswire",
-    "headline": "Carrefour Franchise Operator in Israel Deploys Lumana AI Video Intelligence",
-    "url": "https://www.prnewswire.com/il/news-releases/lumana-brings-real-time-ai-video-intelligence-to-physical-retail-with-nvidia-technologies-302969211.html",
-    "t": "2026-12-16T17:02:03Z"
+    "headline": "Multiple Financial Institutions Adjust Moncler Price Targets",
+    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-moncler-barclays-riduce-target-price-202612181228021166",
+    "t": "2026-12-18T17:01:48Z"
    }
   ],
   "TKA": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "thyssenkrupp nucera Reports Annual Results and Outlook",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/thyssenkrupp-nucera-aktie-in-rot-konzern-stellt-erneuten-verlust-in-aussicht-1036843338",
-    "t": "2026-12-16T17:02:03Z"
-   },
    {
     "source": "pub:finanzen.ch",
     "headline": "thyssenkrupp AG Announces Virtual Annual General Meeting for February 2027",
@@ -10489,20 +10330,12 @@
     "t": "2026-12-17T17:02:05Z"
    }
   ],
-  "SRAD": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "Sportradar Completes Sale of Atrium Sports to Teamworks Innovations",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/sportradar-aktie-gewinnt-konzern-schliesst-verkauf-von-atrium-sports-ab-1036844057",
-    "t": "2026-12-16T17:02:02Z"
-   }
-  ],
   "MYCR": [
    {
-    "source": "pub:avanza.se",
-    "headline": "Danske Bank Initiates Coverage of Mycronic with Buy Rating",
-    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F1_63120dbc-55af-45a7-984e-a508d436502d",
-    "t": "2026-12-16T17:02:02Z"
+    "source": "pub:iconnect007.com",
+    "headline": "Mycronic Receives Second Order for Prexision 8000 Evo",
+    "url": "https://iconnect007.com/landing/smt/news",
+    "t": "2026-12-18T17:01:48Z"
    }
   ],
   "TEL": [
@@ -11031,6 +10864,12 @@
     "headline": "Piper Sandler Adjusts Simon Property Price Target to $262 From $254",
     "url": "https://www.marketscreener.com/news/piper-sandler-adjusts-simon-property-price-target-to-262-from-254-ce7850d2d888ff2d",
     "t": "2026-12-18T14:33:06Z"
+   },
+   {
+    "source": "pub:finanzen.ch",
+    "headline": "Director's Dealings: Share Transaction by CEO and Associated Party",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-dd-springer-nature-ag-&-co-kgaa-gvh-vermoegensverwaltungsgesellschaft-xxxiii-mbh-erwerb-von-aktien-von-franciscus-vrancken-peeters-dem-vorstandsvorsitzenden-des-emittenten-1036847808",
+    "t": "2026-12-18T17:01:48Z"
    }
   ],
   "AVGO": [
@@ -15325,6 +15164,12 @@
     "headline": "AlphaValue/Baader Europe Upgrades MTU Aero Engines to Add",
     "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-upgrades-mtu-aero-engines-to-add-ce7850ddd88cf124",
     "t": "2026-12-17T17:02:32Z"
+   },
+   {
+    "source": "pub:finanznachrichten.de",
+    "headline": "MTU Aero Engines Submits Preliminary Expression of Interest for Melrose Industries",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70427688-mtu-aero-interessiert-sich-fuer-britischen-luftfahrtkonzern-melrose-015.htm",
+    "t": "2026-12-18T17:01:59Z"
    }
   ],
   "FGR": [
@@ -15381,6 +15226,12 @@
     "headline": "Capgemini Announces Share Capital Reduction",
     "url": "https://www.globenewswire.com/news-release/2026/12/17/3423892/0/en/capgemini-se-declaration-of-the-number-of-shares-and-voting-rights.html",
     "t": "2026-12-17T17:02:24Z"
+   },
+   {
+    "source": "pub:outlookbusiness.com",
+    "headline": "Parul University students secure 215 job placements at Capgemini",
+    "url": "https://www.outlookbusiness.com/spotlight/news-wire/313-parul-university-students-secure-job-placements-across-capgemini-collabera-product-squad-and-mu-sigma",
+    "t": "2026-12-18T17:01:37Z"
    }
   ],
   "ZGN": [
@@ -15437,6 +15288,12 @@
     "headline": "Rheinmetall Secures €1 Billion Artillery Ammunition Order from Bundeswehr",
     "url": "https://www.marketscreener.com/news/rheinmetall-secures-1-07-billion-german-artillery-ammunition-contract-ce7850ddd88ff12d",
     "t": "2026-12-17T17:02:08Z"
+   },
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Rheinmetall Plans New US Shipbuilding Facility in Florida",
+    "url": "https://www.marketscreener.com/news/rheinmetall-plans-new-us-shipbuilding-facility-for-gmf140-warships-under-mou-ce7850d2db8df727",
+    "t": "2026-12-18T17:02:29Z"
    }
   ],
   "ACS": [
@@ -15501,6 +15358,12 @@
     "headline": "Lufthansa Systems Expands Partnership with Rocket Software",
     "url": "https://www.globenewswire.com/news-release/2026/12/17/3423516/0/en/lufthansa-systems-expands-the-use-of-rocket-software-to-streamline-global-airline-operations-and-improve-reliability-in-remote-geographies.html",
     "t": "2026-12-17T17:01:52Z"
+   },
+   {
+    "source": "pub:finanzen.ch",
+    "headline": "SWISS Pilot Union Reports Stalled Contract Negotiations",
+    "url": "https://www.finanzen.ch/nachrichten/konjunktur/lufthansa-aktie-stabil-pilotengewerkschaft-von-swiss-beklagt-festgefahrene-gav-verhandlungen-1036847268",
+    "t": "2026-12-18T17:01:59Z"
    }
   ],
   "KD": [
@@ -16957,6 +16820,12 @@
     "headline": "8-K filed by BLACKBERRY Ltd: 2.02 Results of Operations and Financial Condition; 9.01 Financial Statements and Exhibits",
     "url": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000164/0001070235-26-000164-index.htm",
     "t": "2026-12-17T22:13:48.000Z"
+   },
+   {
+    "source": "globenewswire",
+    "headline": "Société BIC Announces Share Capital Adjustment Following Share Cancellation",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424570/0/en/bic-share-capital-reduction-by-cancellation-of-treasury-shares.html",
+    "t": "2026-12-18T17:01:46Z"
    }
   ],
   "DK": [
@@ -18526,11 +18395,339 @@
     "url": "https://www.sec.gov/Archives/edgar/data/881787/000119312526502649/0001193125-26-502649-index.htm",
     "t": "2026-12-18T16:41:49.000Z"
    }
+  ],
+  "CAST": [
+   {
+    "source": "pub:de.marketscreener.com",
+    "headline": "Castellum Divests Six Properties in Sweden",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/emilshus-uebernimmt-sechs-schwedische-gewerbeimmobilien-fuer-276-mio-sek-ce7850ddd08bff2c",
+    "t": "2026-12-18T17:03:34Z"
+   },
+   {
+    "source": "pub:avanza.se",
+    "headline": "Susquehanna International Group Increases Ownership in Castellum",
+    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F8_ae23926a-959f-473c-9c25-d6f42fd5b4e9",
+    "t": "2026-12-18T17:03:34Z"
+   }
+  ],
+  "NDA": [
+   {
+    "source": "pub:finanzen.ch",
+    "headline": "Aurubis AG Announces 2027 Annual General Meeting and Dividend Proposal",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-hv-aurubis-ag-bekanntmachung-der-einberufung-zur-hauptversammlung-am-11-02-2027-in-hamburg-mit-dem-ziel-der-europaweiten-verbreitung-gemass-%C2%A7121-aktg-1036847380",
+    "t": "2026-12-18T17:02:25Z"
+   }
+  ],
+  "DAN": [
+   {
+    "source": "pub:de.marketscreener.com",
+    "headline": "AlphaValue/Baader Europe Downgrades Danieli & C. Officine Meccaniche S.p.A.",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/danieli-c-officine-meccaniche-s-p-a-herabstufung-von-kaufen-auf-verkaufen-durch-alphavalue-baa-ce7850d2d88cfe2d",
+    "t": "2026-12-18T17:02:24Z"
+   }
+  ],
+  "PGE": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Ørsted to Sell 50% Stake in Baltica 3 Wind Farm JV to PGE",
+    "url": "https://www.marketscreener.com/news/orsted-to-sell-50-stake-in-baltica-3-wind-farm-jv-to-poland-s-pge-ce7850d2db88f524",
+    "t": "2026-12-18T17:02:22Z"
+   }
+  ],
+  "VNA": [
+   {
+    "source": "pub:cash-online.de",
+    "headline": "Vonovia and Free State of Bavaria Sign Housing Construction MoU",
+    "url": "https://www.cash-online.de/a/iw-so-wenige-neue-wohnungen-wie-seit-jahren-nicht-mehr-733888/",
+    "t": "2026-12-18T17:02:15Z"
+   }
+  ],
+  "COFA": [
+   {
+    "source": "pub:de.marketscreener.com",
+    "headline": "Berenberg Research Issues Buy Rating for Coface SA",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/coface-sa-berenberg-research-gibt-eine-kauf-bewertung-ab-ce7850d2d88ff522",
+    "t": "2026-12-18T17:02:14Z"
+   }
+  ],
+  "LTM": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "LATAM Airlines Taps Safran Electrical & Power for APU Generators Support on Entire Airbus Fleet",
+    "url": "https://www.marketscreener.com/news/latam-airlines-taps-safran-electrical-power-for-apu-generators-support-on-entire-airbus-fleet-ce7850d2d88af220",
+    "t": "2026-12-18T17:02:09Z"
+   }
+  ],
+  "BNR": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "AlsterResearch Upgrades Brenntag to Buy Rating",
+    "url": "https://www.marketscreener.com/news/alsterresearch-upgrades-brenntag-to-buy-rating-ce7850d2d88af72c",
+    "t": "2026-12-18T17:02:09Z"
+   }
+  ],
+  "KBC": [
+   {
+    "source": "pub:streetinsider.com",
+    "headline": "KBC Group NV Announces Results of Annual Employee Capital Increase",
+    "url": "https://www.streetinsider.com/Globe+Newswire/KBC+Group%3A+Results+of+the+capital+increase+of+KBC+Group+NV+for+the+employees+and+effects+on+the+transparency+obligations/27495115.html",
+    "t": "2026-12-18T17:02:07Z"
+   }
+  ],
+  "RAA": [
+   {
+    "source": "pub:avanza.se",
+    "headline": "RATIONAL Aktiengesellschaft: Directors' Dealings Notification",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_852cce38-60ee-41b7-8029-51dd23b72ddd",
+    "t": "2026-12-18T17:01:59Z"
+   }
+  ],
+  "MB": [
+   {
+    "source": "pub:milanofinanza.it",
+    "headline": "Mediobanca Research Raises Target Price for Seco",
+    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-seco-mb-alza-target-price-202612181500027601",
+    "t": "2026-12-18T17:01:56Z"
+   },
+   {
+    "source": "pub:milanofinanza.it",
+    "headline": "Mediobanca Research Increases Eni Target Price",
+    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-eni-1-3-mb-alza-target-price-202612181420021373",
+    "t": "2026-12-18T17:01:56Z"
+   },
+   {
+    "source": "pub:milanofinanza.it",
+    "headline": "Mediobanca Research Maintains Neutral Rating on Sesa",
+    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-sesa-giudizi-confermati-dagli-analisti-dopo-i-conti-202612181132022629",
+    "t": "2026-12-18T17:01:56Z"
+   }
+  ],
+  "ALO": [
+   {
+    "source": "pub:finanzen.at",
+    "headline": "Alstom and Rheinmetall Agree on Future of Kassel Plant",
+    "url": "https://www.finanzen.at/nachrichten/aktien/rheinmetall-und-alstom-besiegeln-zukunft-des-werks-kassel-1036847743",
+    "t": "2026-12-18T17:01:56Z"
+   }
+  ],
+  "TIT": [
+   {
+    "source": "pub:it.marketscreener.com",
+    "headline": "TIM Secures €500 Million Financing from European Investment Bank for 5G and Cloud Expansion",
+    "url": "https://it.marketscreener.com/notizie/tim-finanziamento-bei-da-500-mln-per-sviluppo-5g-cloud-e-data-center-ce7850d2d88af42d",
+    "t": "2026-12-18T17:01:56Z"
+   }
+  ],
+  "AC": [
+   {
+    "source": "pub:einpresswire.com",
+    "headline": "Fairmont Hanoi Receives Green Globe Certification",
+    "url": "https://www.einpresswire.com/article/963334737/fairmont-hanoi-earns-green-globe-certification-reaffirming-its-commitment-to-responsible-luxury",
+    "t": "2026-12-18T17:01:54Z"
+   },
+   {
+    "source": "pub:einpresswire.com",
+    "headline": "Swissôtel Marianske Lazne Achieves Green Globe Certification",
+    "url": "https://www.einpresswire.com/article/963344292/swiss-tel-marianske-lazne-first-hotel-in-czech-republic-to-achieve-green-globe-certification",
+    "t": "2026-12-18T17:01:54Z"
+   }
+  ],
+  "PUM": [
+   {
+    "source": "pub:natlawreview.com",
+    "headline": "General Court Dismisses Puma SE Challenge to EU Design Validity",
+    "url": "https://natlawreview.com/article/eu-general-court-clarifies-role-disclaimed-features-design-invalidity-proceedings",
+    "t": "2026-12-18T17:01:53Z"
+   }
+  ],
+  "FRE": [
+   {
+    "source": "pub:finanzen.at",
+    "headline": "JPMorgan Maintains 'Overweight' Rating on Fresenius",
+    "url": "https://www.finanzen.at/nachrichten/aktien/analyse-flash-jpmorgan-belasst-fresenius-auf-overweight-ziel-60-40-euro-1036847111",
+    "t": "2026-12-18T17:01:50Z"
+   }
+  ],
+  "ITUB": [
+   {
+    "source": "pub:moomoo.com",
+    "headline": "HSBC Upgrades Itaú Unibanco Holding to Buy",
+    "url": "https://www.moomoo.com/hans/news/post/1008049413",
+    "t": "2026-12-18T17:01:48Z"
+   }
+  ],
+  "CPI": [
+   {
+    "source": "pub:tradegatebsx.com",
+    "headline": "CPI Europe AG: Major Holdings Notification",
+    "url": "https://www.tradegatebsx.com/finanz-nachrichten-detail.php?id=20261218003986",
+    "t": "2026-12-18T17:01:47Z"
+   }
+  ],
+  "ELG": [
+   {
+    "source": "pub:finanzen.ch",
+    "headline": "Elmos Semiconductor SE: Shares in Jumakos Beteiligungsgesellschaft transferred to charitable foundation",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-elmos-semiconductor-se-shares-in-jumakos-beteiligungsgesellschaft-transferred-to-charitable-foundation-1036847392",
+    "t": "2026-12-18T17:01:45Z"
+   }
+  ],
+  "CDR": [
+   {
+    "source": "pub:techmeme.com",
+    "headline": "CD Projekt Establishes Dedicated Team for Side Content in The Witcher 4",
+    "url": "https://techmeme.com/index.html",
+    "t": "2026-12-18T17:01:45Z"
+   }
+  ],
+  "ZEAL": [
+   {
+    "source": "pub:finanznachrichten.de",
+    "headline": "Zealand Pharma Announces Total Number of Shares and Voting Rights as of December 18, 2026",
+    "url": "https://www.finanznachrichten.de/nachrichten-branche/pharma.htm",
+    "t": "2026-12-18T17:01:45Z"
+   }
+  ],
+  "SRG": [
+   {
+    "source": "pub:offshore-energy.biz",
+    "headline": "Snam to Acquire Fin Gas to Gain Indirect Stake in LNG Medgas Terminal",
+    "url": "https://www.offshore-energy.biz/2026/12/18/snam-expands-portfolio-with-stake-in-italian-lng-project",
+    "t": "2026-12-18T17:01:43Z"
+   }
+  ],
+  "BRAV": [
+   {
+    "source": "pub:placera.se",
+    "headline": "SEB reiterates buy rating for Bravida",
+    "url": "https://www.placera.se/telegram/bravida-holding-seb-ser-fortsatt-tillvaxtpotential-i-bravida-upprepar-kop-20261218",
+    "t": "2026-12-18T17:01:43Z"
+   }
+  ],
+  "SCHO": [
+   {
+    "source": "pub:manilatimes.net",
+    "headline": "Schouw & Co. Subsidiary BioMar Chile Receives First-Instance Ruling in Competition Case",
+    "url": "https://www.manilatimes.net/2026/12/19/tmt-newswire/globenewswire/first-instance-ruling-in-the-case-concerning-biomar-chile-sa/2494539",
+    "t": "2026-12-18T17:01:42Z"
+   }
+  ],
+  "REP": [
+   {
+    "source": "pub:insurancenewsnet.com",
+    "headline": "AM Best Affirms Credit Ratings of Repsol's Captive Insurer Gaviota Re S.A.",
+    "url": "https://insurancenewsnet.com/oarticle/am-best-affirms-credit-ratings-of-gaviota-re-s-a-2",
+    "t": "2026-12-18T17:01:42Z"
+   }
+  ],
+  "BKW": [
+   {
+    "source": "pub:finanzen.ch",
+    "headline": "BKW to Build Large-Scale Battery Storage Project in Poland",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/bkw-aktie-in-gruen-konzern-baut-batteriespeicher-in-polen-1036847308",
+    "t": "2026-12-18T17:01:41Z"
+   }
+  ],
+  "DSY": [
+   {
+    "source": "globenewswire",
+    "headline": "Medidata Recognized as Leader in Everest Group's 2026 Life Sciences PEAK Matrix® Assessments",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424309/0/en/medidata-named-a-leader-in-everest-group-s-2026-life-sciences-clinical-data-analytics-d-a-platforms-peak-matrix-and-earns-star-performer-designation-in-2026-life-sciences-electroni.html",
+    "t": "2026-12-18T17:01:40Z"
+   }
+  ],
+  "SOP": [
+   {
+    "source": "prnewswire",
+    "headline": "Sopra Steria Receives Tenth Consecutive 'A' Score from CDP for Climate Action",
+    "url": "https://www.prnewswire.com/news-releases/sopra-steria-sustains-its-climate-trajectory-with-a-tenth-consecutive-cdp-a-score-302971784.html",
+    "t": "2026-12-18T17:01:38Z"
+   }
+  ],
+  "AENA": [
+   {
+    "source": "pub:themalaysianreserve.com",
+    "headline": "Aena Reports Cyberattack and Data Leak",
+    "url": "https://themalaysianreserve.com/2026/12/18/spain-hit-by-series-of-cyberattacks/",
+    "t": "2026-12-18T17:01:37Z"
+   }
+  ],
+  "BOL": [
+   {
+    "source": "globenewswire",
+    "headline": "La Forestière Équatoriale Divests Stake in Société Bordelaise Africaine",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424571/0/fr/foresti%C3%A8re-equatoriale-cession-de-la-participation-dans-soci%C3%A9t%C3%A9-bordelaise-africaine.html",
+    "t": "2026-12-18T17:01:37Z"
+   }
+  ],
+  "DSV": [
+   {
+    "source": "globenewswire",
+    "headline": "DSV A/S Announces Major Shareholder Disclosure",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424554/0/en/dsv-1187-major-shareholder-announcement.html",
+    "t": "2026-12-18T17:01:36Z"
+   }
+  ],
+  "BAS": [
+   {
+    "source": "pub:finanzen.ch",
+    "headline": "BASF SE Announces Total Number of Voting Rights",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-nvr-basf-se-release-according-to-article-41-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036847130",
+    "t": "2026-12-18T17:01:35Z"
+   }
+  ],
+  "WKL": [
+   {
+    "source": "globenewswire",
+    "headline": "Wolters Kluwer Acquires Dutch Legal AI Startup Zeno",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424341/0/en/wolters-kluwer-acquires-dutch-legal-ai-provider-zeno.html",
+    "t": "2026-12-18T17:01:34Z"
+   }
+  ],
+  "LEG": [
+   {
+    "source": "pub:finanzen.ch",
+    "headline": "LEG Immobilien SE: Release of a Voting Rights Announcement",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-leg-immobilien-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036846766",
+    "t": "2026-12-18T17:01:34Z"
+   }
+  ],
+  "OMV": [
+   {
+    "source": "pub:finanzen.at",
+    "headline": "OMV Launches Test Drilling for \"Tiefenkraft\" Geothermal Project",
+    "url": "https://www.finanzen.at/nachrichten/aktien/probebohrungen-fuer-geothermieprojekt-tiefenkraft-fuer-graz-gestartet-1036847377",
+    "t": "2026-12-18T17:01:32Z"
+   }
+  ],
+  "EN": [
+   {
+    "source": "pub:cioinfluence.com",
+    "headline": "Hiya and Orange Partner to Expand Branded Calling in France",
+    "url": "https://cioinfluence.com/end-point-security/hiya-partners-with-orange-to-bring-branded-calling-to-over-half-of-french-subscribers/",
+    "t": "2026-12-18T17:01:32Z"
+   }
+  ],
+  "ABEV": [
+   {
+    "source": "pub:moomoo.com",
+    "headline": "Ambev S.A. Announces Upcoming Ex-Dividend Date and Payouts",
+    "url": "https://www.moomoo.com/hans/news/post/1007968397/ambev-sa-to-go-ex-dividend-on-december-21st-2026",
+    "t": "2026-12-18T17:01:31Z"
+   }
+  ],
+  "HEIA": [
+   {
+    "source": "pub:finanzen.ch",
+    "headline": "Heineken Sells Eichhof Site in Lucerne to the City",
+    "url": "https://www.finanzen.ch/nachrichten/konjunktur/heineken-verkauft-eichhofareal-an-die-stadt-luzern-1036847226",
+    "t": "2026-12-18T17:01:29Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1323,
-  "news_since": "2026-12-18T16:59:13.694Z"
+  "news_since": "2026-12-18T17:05:04.907Z"
  },
  "days": {
   "2026-12-16": {
@@ -18575,17 +18772,17 @@
    "notes": []
   },
   "2026-12-18": {
-   "news_read": 381,
-   "screened": 243,
+   "news_read": 452,
+   "screened": 299,
    "entered": 4,
    "exited": 4,
    "skipped": {
-    "negative news (long-only pilot)": 10,
-    "no clear catalyst": 112,
-    "news link may not open for readers": 99,
+    "negative news (long-only pilot)": 14,
+    "no clear catalyst": 154,
+    "news link may not open for readers": 108,
     "not a company event": 15,
     "spread too wide": 7,
-    "conviction too low": 5,
+    "conviction too low": 6,
     "too thinly traded": 2,
     "no reliable price": 2,
     "price outside range": 1
@@ -18611,11 +18808,11 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 140,
-   "llm_calls": 15,
-   "input_tokens": 25412,
-   "output_tokens": 14739,
-   "llm_usd": 0.074333,
+   "runs": 141,
+   "llm_calls": 17,
+   "input_tokens": 31415,
+   "output_tokens": 19184,
+   "llm_usd": 0.095504,
    "infra_usd": 0
   }
  },
@@ -18679,89 +18876,89 @@
   }
  ],
  "account": {
-  "equity": 101273.37,
+  "equity": 101287.34,
   "cash": 72055.78,
-  "positions_value": 29217.59,
+  "positions_value": 29229.98,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T16:59:13.777Z"
+  "updated_at": "2026-12-18T17:05:05.852Z"
  },
  "positions": [
   {
    "symbol": "AIR",
    "qty": 36,
    "avg_entry": 109.31,
-   "price": 109.175,
-   "value": 3930.3,
-   "pnl": -4.86,
-   "pnl_pct": -0.12,
+   "price": 109.115,
+   "value": 3928.14,
+   "pnl": -7.02,
+   "pnl_pct": -0.18,
    "pct_of_portfolio": 3.88
   },
   {
    "symbol": "BA",
    "qty": 26,
    "avg_entry": 152.52,
-   "price": 155.9399,
-   "value": 4054.4374,
-   "pnl": 88.9174,
-   "pnl_pct": 2.24,
+   "price": 155.97,
+   "value": 4055.22,
+   "pnl": 89.7,
+   "pnl_pct": 2.26,
    "pct_of_portfolio": 4
   },
   {
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 273.73,
-   "value": 3832.22,
-   "pnl": 55.02,
-   "pnl_pct": 1.46,
+   "price": 273.47,
+   "value": 3828.58,
+   "pnl": 51.38,
+   "pnl_pct": 1.36,
    "pct_of_portfolio": 3.78
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 78.78,
-   "value": 4569.24,
-   "pnl": 119.48,
-   "pnl_pct": 2.69,
+   "price": 78.76,
+   "value": 4568.08,
+   "pnl": 118.32,
+   "pnl_pct": 2.66,
    "pct_of_portfolio": 4.51
   },
   {
    "symbol": "GM",
    "qty": 48,
    "avg_entry": 83.76,
-   "price": 85.7,
-   "value": 4113.6,
-   "pnl": 93.12,
-   "pnl_pct": 2.32,
-   "pct_of_portfolio": 4.06
+   "price": 85.805,
+   "value": 4118.64,
+   "pnl": 98.16,
+   "pnl_pct": 2.44,
+   "pct_of_portfolio": 4.07
   },
   {
    "symbol": "SOFI",
    "qty": 316,
    "avg_entry": 12.75,
-   "price": 12.99,
-   "value": 4104.84,
-   "pnl": 75.84,
-   "pnl_pct": 1.88,
-   "pct_of_portfolio": 4.05
+   "price": 13.02,
+   "value": 4114.32,
+   "pnl": 85.32,
+   "pnl_pct": 2.12,
+   "pct_of_portfolio": 4.06
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 34.17,
-   "value": 4612.95,
-   "pnl": 66.15,
-   "pnl_pct": 1.46,
-   "pct_of_portfolio": 4.55
+   "price": 34.2,
+   "value": 4617,
+   "pnl": 70.2,
+   "pnl_pct": 1.54,
+   "pct_of_portfolio": 4.56
   }
  ],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T16:59:13.777Z"
+  "checked_at": "2026-12-18T17:05:05.852Z"
  },
  "calendar": [
   "2026-12-02",
@@ -18811,33 +19008,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T16:59:13.196Z"
+   "checked_at": "2026-12-18T17:04:17.068Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T16:59:13.207Z"
+   "checked_at": "2026-12-18T17:04:17.073Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T16:59:13.237Z"
+   "checked_at": "2026-12-18T17:04:17.250Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-18T16:59:13.385Z"
+   "count": 71,
+   "checked_at": "2026-12-18T17:04:17.370Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T16:59:13.618Z"
+   "checked_at": "2026-12-18T17:04:38.179Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 607,
-  "last_tick": "2026-12-18T16:59:12.097Z",
+  "ticks": 608,
+  "last_tick": "2026-12-18T17:03:15.344Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -18846,7 +19043,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T16:59:13.780Z",
+ "updated_at": "2026-12-18T17:05:05.856Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
