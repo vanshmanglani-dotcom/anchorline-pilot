@@ -2426,10 +2426,10 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 811.4679,
-   "unrealized": -87.36,
-   "unrealized_pct": -2.108,
-   "pct_of_portfolio": 4.03,
+   "last_price": 809.0257,
+   "unrealized": -99.57,
+   "unrealized_pct": -2.402,
+   "pct_of_portfolio": 4.02,
    "sessions_held": 2
   }
  ],
@@ -10247,46 +10247,6 @@
     "t": "2026-12-16T11:08:45.000Z"
    }
   ],
-  "NGVT": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Ingevity Corp: 1.01 Entry into a Material Definitive Agreement; 2.06 Material Impairments; 7.01 Regulation FD Disclosure",
-    "url": "https://www.sec.gov/Archives/edgar/data/1653477/000114036126048221/0001140361-26-048221-index.htm",
-    "t": "2026-12-16T11:05:20.000Z"
-   }
-  ],
-  "IEP": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by ICAHN ENTERPRISES L.P.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/813762/000110465926137510/0001104659-26-137510-index.htm",
-    "t": "2026-12-16T11:01:42.000Z"
-   }
-  ],
-  "AVAT": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Avalanche Treasury Corp: 1.01 Entry into a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/2092446/000110465926137508/0001104659-26-137508-index.htm",
-    "t": "2026-12-16T11:01:33.000Z"
-   }
-  ],
-  "VXRT": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Vaxart, Inc.: 1.01 Entry into a Material Definitive Agreement; 3.02 Unregistered Sales of Equity Securities; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/72444/000143774926039961/0001437749-26-039961-index.htm",
-    "t": "2026-12-16T11:01:05.000Z"
-   }
-  ],
-  "GWRE": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Guidewire Software, Inc.: 1.01 Entry into a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; 7.01 Regulation FD Disclosure",
-    "url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000086/0001528396-26-000086-index.htm",
-    "t": "2026-12-16T11:00:51.000Z"
-   }
-  ],
   "AXIN": [
    {
     "source": "pub:streetinsider.com",
@@ -16951,7 +16911,7 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 64,
+   "runs": 65,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -16985,11 +16945,11 @@
   }
  ],
  "account": {
-  "equity": 100612.77,
+  "equity": 100600.56,
   "cash": 69837.39,
-  "positions_value": 30775.38,
+  "positions_value": 30763.17,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T11:00:17.780Z"
+  "updated_at": "2026-12-18T11:07:23.670Z"
  },
  "positions": [
   {
@@ -17046,11 +17006,11 @@
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 811.4679,
-   "value": 4057.3395,
-   "pnl": -87.3605,
-   "pnl_pct": -2.11,
-   "pct_of_portfolio": 4.03
+   "price": 809.0257,
+   "value": 4045.1285,
+   "pnl": -99.5715,
+   "pnl_pct": -2.4,
+   "pct_of_portfolio": 4.02
   },
   {
    "symbol": "TDS",
@@ -17067,7 +17027,7 @@
   "is_open": false,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T11:00:17.780Z"
+  "checked_at": "2026-12-18T11:07:23.670Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17142,8 +17102,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 531,
-  "last_tick": "2026-12-18T11:00:16.172Z",
+  "ticks": 532,
+  "last_tick": "2026-12-18T11:07:22.053Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17152,7 +17112,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T11:00:17.823Z",
+ "updated_at": "2026-12-18T11:07:23.673Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
