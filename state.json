@@ -2145,7 +2145,7 @@
    "last_price": 34.31,
    "unrealized": 85.05,
    "unrealized_pct": 1.871,
-   "pct_of_portfolio": 4.6,
+   "pct_of_portfolio": 4.61,
    "sessions_held": 2
   },
   {
@@ -2288,10 +2288,10 @@
    "entry_date": "2026-12-17",
    "cost": 4303.29,
    "qty_bought": 152,
-   "last_price": 28.73,
-   "unrealized": 63.67,
-   "unrealized_pct": 1.48,
-   "pct_of_portfolio": 4.34,
+   "last_price": 28.66,
+   "unrealized": 53.03,
+   "unrealized_pct": 1.232,
+   "pct_of_portfolio": 4.33,
    "sessions_held": 2
   },
   {
@@ -2441,9 +2441,9 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 807.46,
-   "unrealized": -107.4,
-   "unrealized_pct": -2.591,
+   "last_price": 807.16,
+   "unrealized": -108.9,
+   "unrealized_pct": -2.627,
    "pct_of_portfolio": 4.01,
    "sessions_held": 2
   }
@@ -9952,21 +9952,7 @@
     "t": "2026-12-16T13:15:37.000Z"
    }
   ],
-  "PECO": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Phillips Edison & Company, Inc.: 7.01 Regulation FD Disclosure",
-    "url": "https://www.sec.gov/Archives/edgar/data/1476204/000147620426000058/0001476204-26-000058-index.htm",
-    "t": "2026-12-16T13:07:10.000Z"
-   }
-  ],
   "TTC": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by TORO CO: 2.02 Results of Operations and Financial Condition; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/737758/000073775826000064/0000737758-26-000064-index.htm",
-    "t": "2026-12-16T13:07:03.000Z"
-   },
    {
     "source": "pub:businesswire.com",
     "headline": "The Toro Company Reports Record Fourth-Quarter and Full-Year Fiscal 2026 Financial Results",
@@ -9976,54 +9962,18 @@
   ],
   "CRTO": [
    {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Criteo S.A.: 1.01 Entry into a Material Definitive Agreement; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498526/0001193125-26-498526-index.htm",
-    "t": "2026-12-16T13:05:21.000Z"
-   },
-   {
     "source": "pub:barchart.com",
     "headline": "AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share",
     "url": "https://www.barchart.com/press-releases/9309089/applovin-submits-binding-offer-to-acquire-criteo-for-27-50-per-share-in-cash-to-accelerate-growth-of-consumer-advertising-business",
     "t": "2026-12-16T16:32:30Z"
    }
   ],
-  "PDSB": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by PDS Biotechnology Corp: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1472091/000114036126048245/0001140361-26-048245-index.htm",
-    "t": "2026-12-16T13:05:13.000Z"
-   }
-  ],
-  "IRON": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Disc Medicine, Inc.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526498524/0001193125-26-498524-index.htm",
-    "t": "2026-12-16T13:04:07.000Z"
-   }
-  ],
   "PEB": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Pebblebrook Hotel Trust: 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1474098/000147409826000079/0001474098-26-000079-index.htm",
-    "t": "2026-12-16T13:03:14.000Z"
-   },
    {
     "source": "pub:businesswire.com",
     "headline": "Pebblebrook Hotel Trust Schedules Fourth Quarter 2026 Earnings Release and Conference Call",
     "url": "https://www.businesswire.com/newsroom/industry/construction-property/reit",
     "t": "2026-12-17T14:32:34Z"
-   }
-  ],
-  "ATYR": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by aTYR PHARMA INC: 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/1339970/000133997026000091/0001339970-26-000091-index.htm",
-    "t": "2026-12-16T13:03:03.000Z"
    }
   ],
   "JBL": [
@@ -16744,7 +16694,7 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 85,
+   "runs": 86,
    "llm_calls": 1,
    "input_tokens": 640,
    "output_tokens": 88,
@@ -16812,11 +16762,11 @@
   }
  ],
  "account": {
-  "equity": 100589.61,
+  "equity": 100576.77,
   "cash": 69837.39,
-  "positions_value": 30752.22,
+  "positions_value": 30740.08,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T13:01:57.978Z"
+  "updated_at": "2026-12-18T13:09:03.446Z"
  },
  "positions": [
   {
@@ -16863,20 +16813,20 @@
    "symbol": "HAL",
    "qty": 152,
    "avg_entry": 28.311053,
-   "price": 28.73,
-   "value": 4366.96,
-   "pnl": 63.679944,
-   "pnl_pct": 1.48,
-   "pct_of_portfolio": 4.34
+   "price": 28.66,
+   "value": 4356.32,
+   "pnl": 53.039944,
+   "pnl_pct": 1.23,
+   "pct_of_portfolio": 4.33
   },
   {
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 807.46,
-   "value": 4037.3,
-   "pnl": -107.4,
-   "pnl_pct": -2.59,
+   "price": 807.16,
+   "value": 4035.8,
+   "pnl": -108.9,
+   "pnl_pct": -2.63,
    "pct_of_portfolio": 4.01
   },
   {
@@ -16887,14 +16837,14 @@
    "value": 4631.85,
    "pnl": 85.05,
    "pnl_pct": 1.87,
-   "pct_of_portfolio": 4.6
+   "pct_of_portfolio": 4.61
   }
  ],
  "clock": {
   "is_open": false,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T13:01:57.978Z"
+  "checked_at": "2026-12-18T13:09:03.446Z"
  },
  "calendar": [
   "2026-12-02",
@@ -16969,8 +16919,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 552,
-  "last_tick": "2026-12-18T13:01:55.441Z",
+  "ticks": 553,
+  "last_tick": "2026-12-18T13:09:01.466Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -16979,7 +16929,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T13:01:59.767Z",
+ "updated_at": "2026-12-18T13:09:03.449Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
