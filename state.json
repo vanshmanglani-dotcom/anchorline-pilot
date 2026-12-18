@@ -2484,10 +2484,10 @@
    "entry_date": "2026-12-17",
    "cost": 4303.29,
    "qty_bought": 152,
-   "last_price": 29.3887,
-   "unrealized": 163.8,
-   "unrealized_pct": 3.806,
-   "pct_of_portfolio": 4.41,
+   "last_price": 29.395,
+   "unrealized": 164.75,
+   "unrealized_pct": 3.829,
+   "pct_of_portfolio": 4.42,
    "sessions_held": 2
   },
   {
@@ -2535,9 +2535,9 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 273.17,
-   "unrealized": 47.18,
-   "unrealized_pct": 1.249,
+   "last_price": 273.105,
+   "unrealized": 46.27,
+   "unrealized_pct": 1.225,
    "pct_of_portfolio": 3.78,
    "sessions_held": 2
   },
@@ -2596,9 +2596,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 155.25,
-   "unrealized": 70.98,
-   "unrealized_pct": 1.79,
+   "last_price": 155.21,
+   "unrealized": 69.94,
+   "unrealized_pct": 1.764,
    "pct_of_portfolio": 3.99,
    "sessions_held": 2
   },
@@ -2708,9 +2708,9 @@
    "entry_date": "2026-12-18",
    "cost": 4020.48,
    "qty_bought": 48,
-   "last_price": 85.24,
-   "unrealized": 71.04,
-   "unrealized_pct": 1.767,
+   "last_price": 85.23,
+   "unrealized": 70.56,
+   "unrealized_pct": 1.755,
    "pct_of_portfolio": 4.04,
    "sessions_held": 1
   },
@@ -2819,10 +2819,10 @@
    "entry_date": "2026-12-18",
    "cost": 4029,
    "qty_bought": 316,
-   "last_price": 12.985,
-   "unrealized": 74.26,
-   "unrealized_pct": 1.843,
-   "pct_of_portfolio": 4.05,
+   "last_price": 12.9899,
+   "unrealized": 75.81,
+   "unrealized_pct": 1.882,
+   "pct_of_portfolio": 4.06,
    "sessions_held": 1
   }
  ],
@@ -8828,7 +8828,9 @@
   "prnewswire:https://www.prnewswire.com/news-releases/now-investor-notice-servicenow-inc-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit-before-february-11-2027-deadline-302970526.html": 1797609832341,
   "prnewswire:https://www.prnewswire.com/news-releases/frhc-alert-investigation-launched-into-freedom-holding-corp-attorneys-encourage-investors-and-potential-witnesses-to-contact-law-firm---frhc-302970523.html": 1797609832341,
   "bz:147575786": 1797610088868,
-  "prnewswire:https://www.prnewswire.com/news-releases/smr-upcoming-deadline-faruqi--faruqi-llp-reminds-nuscale-power-nyse-smr-investors-of-securities-class-action-lawsuit-deadline-on-january-11-2027-302970541.html": 1797610335146
+  "prnewswire:https://www.prnewswire.com/news-releases/smr-upcoming-deadline-faruqi--faruqi-llp-reminds-nuscale-power-nyse-smr-investors-of-securities-class-action-lawsuit-deadline-on-january-11-2027-302970541.html": 1797610335146,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502578": 1797610354694,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001174947-26-001057": 1797610354694
  },
  "recent": {
   "CFFI": [
@@ -18326,11 +18328,27 @@
     "url": "https://www.rigzone.com/news/wire/oil_pipeline_cos_push_to_overhaul_contracting_rules-18-dec-2026-185351-article/",
     "t": "2026-12-18T16:01:41Z"
    }
+  ],
+  "PRT": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by PermRock Royalty Trust: 2.02 Results of Operations and Financial Condition; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1724009/000119312526502578/0001193125-26-502578-index.htm",
+    "t": "2026-12-18T16:12:05.000Z"
+   }
+  ],
+  "ENBP": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by ENB Financial Corp: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1437479/000117494726001057/0001174947-26-001057-index.htm",
+    "t": "2026-12-18T16:11:32.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1323,
-  "news_since": "2026-12-18T16:12:15.238Z"
+  "news_since": "2026-12-18T16:12:34.842Z"
  },
  "days": {
   "2026-12-16": {
@@ -18375,7 +18393,7 @@
    "notes": []
   },
   "2026-12-18": {
-   "news_read": 317,
+   "news_read": 319,
    "screened": 195,
    "entered": 3,
    "exited": 3,
@@ -18409,7 +18427,7 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 127,
+   "runs": 128,
    "llm_calls": 12,
    "input_tokens": 19766,
    "output_tokens": 10571,
@@ -18477,31 +18495,31 @@
   }
  ],
  "account": {
-  "equity": 101200.02,
+  "equity": 101200.1,
   "cash": 71513.02,
-  "positions_value": 29687,
+  "positions_value": 29687.08,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T16:12:15.375Z"
+  "updated_at": "2026-12-18T16:12:35.000Z"
  },
  "positions": [
   {
    "symbol": "BA",
    "qty": 26,
    "avg_entry": 152.52,
-   "price": 155.25,
-   "value": 4036.5,
-   "pnl": 70.98,
-   "pnl_pct": 1.79,
+   "price": 155.21,
+   "value": 4035.46,
+   "pnl": 69.94,
+   "pnl_pct": 1.76,
    "pct_of_portfolio": 3.99
   },
   {
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 273.17,
-   "value": 3824.38,
-   "pnl": 47.18,
-   "pnl_pct": 1.25,
+   "price": 273.105,
+   "value": 3823.47,
+   "pnl": 46.27,
+   "pnl_pct": 1.23,
    "pct_of_portfolio": 3.78
   },
   {
@@ -18518,31 +18536,31 @@
    "symbol": "GM",
    "qty": 48,
    "avg_entry": 83.76,
-   "price": 85.24,
-   "value": 4091.52,
-   "pnl": 71.04,
-   "pnl_pct": 1.77,
+   "price": 85.23,
+   "value": 4091.04,
+   "pnl": 70.56,
+   "pnl_pct": 1.76,
    "pct_of_portfolio": 4.04
   },
   {
    "symbol": "HAL",
    "qty": 152,
    "avg_entry": 28.311053,
-   "price": 29.3887,
-   "value": 4467.0824,
-   "pnl": 163.802344,
-   "pnl_pct": 3.81,
-   "pct_of_portfolio": 4.41
+   "price": 29.395,
+   "value": 4468.04,
+   "pnl": 164.759944,
+   "pnl_pct": 3.83,
+   "pct_of_portfolio": 4.42
   },
   {
    "symbol": "SOFI",
    "qty": 316,
    "avg_entry": 12.75,
-   "price": 12.985,
-   "value": 4103.26,
-   "pnl": 74.26,
-   "pnl_pct": 1.84,
-   "pct_of_portfolio": 4.05
+   "price": 12.9899,
+   "value": 4104.8084,
+   "pnl": 75.8084,
+   "pnl_pct": 1.88,
+   "pct_of_portfolio": 4.06
   },
   {
    "symbol": "TDS",
@@ -18559,7 +18577,7 @@
   "is_open": true,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T16:12:15.375Z"
+  "checked_at": "2026-12-18T16:12:35.000Z"
  },
  "calendar": [
   "2026-12-02",
@@ -18609,33 +18627,33 @@
   "prnewswire": {
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-18T16:12:14.457Z"
+   "checked_at": "2026-12-18T16:12:34.426Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T16:12:14.497Z"
+   "checked_at": "2026-12-18T16:12:34.495Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T16:12:14.609Z"
+   "checked_at": "2026-12-18T16:12:34.510Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T16:12:15.146Z"
+   "checked_at": "2026-12-18T16:12:34.468Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-18T16:12:14.833Z"
+   "count": 2,
+   "checked_at": "2026-12-18T16:12:34.694Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 594,
-  "last_tick": "2026-12-18T16:12:12.795Z",
+  "ticks": 595,
+  "last_tick": "2026-12-18T16:12:32.632Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -18644,7 +18662,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T16:12:15.379Z",
+ "updated_at": "2026-12-18T16:12:35.004Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
