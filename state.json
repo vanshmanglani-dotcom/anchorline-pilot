@@ -2222,10 +2222,10 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 34.105,
-   "unrealized": 57.37,
-   "unrealized_pct": 1.262,
-   "pct_of_portfolio": 4.57,
+   "last_price": 34.07,
+   "unrealized": 52.65,
+   "unrealized_pct": 1.158,
+   "pct_of_portfolio": 4.56,
    "sessions_held": 2
   },
   {
@@ -2273,10 +2273,10 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 77.43,
-   "unrealized": 41.18,
-   "unrealized_pct": 0.925,
-   "pct_of_portfolio": 4.46,
+   "last_price": 77.81,
+   "unrealized": 63.22,
+   "unrealized_pct": 1.421,
+   "pct_of_portfolio": 4.48,
    "sessions_held": 2
   },
   {
@@ -2324,10 +2324,10 @@
    "entry_date": "2026-12-17",
    "cost": 4185.91,
    "qty_bought": 17,
-   "last_price": 254.9,
-   "unrealized": 147.39,
-   "unrealized_pct": 3.521,
-   "pct_of_portfolio": 4.3,
+   "last_price": 255.83,
+   "unrealized": 163.2,
+   "unrealized_pct": 3.899,
+   "pct_of_portfolio": 4.31,
    "sessions_held": 2
   },
   {
@@ -2368,10 +2368,10 @@
    "entry_date": "2026-12-17",
    "cost": 4303.29,
    "qty_bought": 152,
-   "last_price": 29.13,
-   "unrealized": 124.47,
-   "unrealized_pct": 2.893,
-   "pct_of_portfolio": 4.4,
+   "last_price": 29.05,
+   "unrealized": 112.31,
+   "unrealized_pct": 2.61,
+   "pct_of_portfolio": 4.38,
    "sessions_held": 2
   },
   {
@@ -2419,9 +2419,9 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 270.4,
-   "unrealized": 8.4,
-   "unrealized_pct": 0.222,
+   "last_price": 270.88,
+   "unrealized": 15.12,
+   "unrealized_pct": 0.4,
    "pct_of_portfolio": 3.76,
    "sessions_held": 2
   },
@@ -2480,10 +2480,10 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 154.515,
-   "unrealized": 51.87,
-   "unrealized_pct": 1.308,
-   "pct_of_portfolio": 3.99,
+   "last_price": 154.4,
+   "unrealized": 48.88,
+   "unrealized_pct": 1.233,
+   "pct_of_portfolio": 3.98,
    "sessions_held": 2
   },
   {
@@ -2592,10 +2592,10 @@
    "entry_date": "2026-12-18",
    "cost": 4020.48,
    "qty_bought": 48,
-   "last_price": 84.325,
-   "unrealized": 27.12,
-   "unrealized_pct": 0.675,
-   "pct_of_portfolio": 4.02,
+   "last_price": 85.24,
+   "unrealized": 71.04,
+   "unrealized_pct": 1.767,
+   "pct_of_portfolio": 4.06,
    "sessions_held": 1
   },
   {
@@ -2649,10 +2649,10 @@
    "entry_date": "2026-12-18",
    "cost": 4018.09,
    "qty_bought": 132,
-   "last_price": 30.285,
-   "unrealized": -20.47,
-   "unrealized_pct": -0.51,
-   "pct_of_portfolio": 3.97,
+   "last_price": 30.435,
+   "unrealized": -0.67,
+   "unrealized_pct": -0.017,
+   "pct_of_portfolio": 3.99,
    "sessions_held": 1
   }
  ],
@@ -8590,7 +8590,9 @@
   "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-501469": 1797604765617,
   "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-080088": 1797604765617,
   "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057225": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-501466": 1797604765617
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-501466": 1797604765617,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001140361-26-048726": 1797605313672,
+  "prnewswire:https://www.prnewswire.com/news-releases/frvo-upcoming-deadline-faruqi--faruqi-llp-reminds-fervo-energy-nasdaq-frvo-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027-302970502.html": 1797605313672
  },
  "recent": {
   "CFFI": [
@@ -9521,6 +9523,12 @@
     "headline": "Fervo Energy Company (NASDAQ: FRVO) Securities Class Action: Hagens Berman Alerts FRVO IPO Investors of Jan. 19, 2027 Lead Plaintiff Deadline Following Q3 2026 Losses and Technology Disclosures",
     "url": "https://www.prnewswire.com/news-releases/fervo-energy-company-nasdaq-frvo-securities-class-action-hagens-berman-alerts-frvo-ipo-investors-of-jan-19-2027-lead-plaintiff-deadline-following-q3-2026-losses-and-technology-disclosures-302971120.html",
     "t": "2026-12-17T20:39:00.000Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "FRVO UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Fervo Energy (NASDAQ: FRVO) Investors of Securities Class Action Lawsuit Deadline on January 19, 2027",
+    "url": "https://www.prnewswire.com/news-releases/frvo-upcoming-deadline-faruqi--faruqi-llp-reminds-fervo-energy-nasdaq-frvo-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027-302970502.html",
+    "t": "2026-12-18T14:46:00.000Z"
    }
   ],
   "FCX": [
@@ -16719,6 +16727,12 @@
     "headline": "Donegal Group Inc. Announces Quarterly Dividend",
     "url": "https://www.globenewswire.com/news-release/2026/12/17/3424018/7716/en/donegal-group-inc-announces-quarterly-dividend.html",
     "t": "2026-12-17T20:00:00.000Z"
+   },
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by DONEGAL GROUP INC: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+    "url": "https://www.sec.gov/Archives/edgar/data/800457/000114036126048726/0001140361-26-048726-index.htm",
+    "t": "2026-12-18T14:46:28.000Z"
    }
   ],
   "DGICA": [
@@ -18004,7 +18018,7 @@
  },
  "cursors": {
   "mail_last_uid": 1323,
-  "news_since": "2026-12-18T14:44:30.310Z"
+  "news_since": "2026-12-18T14:48:33.695Z"
  },
  "days": {
   "2026-12-16": {
@@ -18049,7 +18063,7 @@
    "notes": []
   },
   "2026-12-18": {
-   "news_read": 251,
+   "news_read": 253,
    "screened": 152,
    "entered": 2,
    "exited": 1,
@@ -18057,7 +18071,7 @@
     "negative news (long-only pilot)": 5,
     "no clear catalyst": 65,
     "news link may not open for readers": 75,
-    "not a company event": 1,
+    "not a company event": 2,
     "spread too wide": 5
    },
    "notes": []
@@ -18081,7 +18095,7 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 103,
+   "runs": 104,
    "llm_calls": 5,
    "input_tokens": 13118,
    "output_tokens": 7736,
@@ -18149,99 +18163,99 @@
   }
  ],
  "account": {
-  "equity": 100714.44,
+  "equity": 100802.85,
   "cash": 67010.05,
-  "positions_value": 33704.39,
+  "positions_value": 33792.8,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T14:44:30.354Z"
+  "updated_at": "2026-12-18T14:48:33.715Z"
  },
  "positions": [
   {
    "symbol": "ALL",
    "qty": 17,
    "avg_entry": 246.23,
-   "price": 254.9,
-   "value": 4333.3,
-   "pnl": 147.39,
-   "pnl_pct": 3.52,
-   "pct_of_portfolio": 4.3
+   "price": 255.83,
+   "value": 4349.11,
+   "pnl": 163.2,
+   "pnl_pct": 3.9,
+   "pct_of_portfolio": 4.31
   },
   {
    "symbol": "BA",
    "qty": 26,
    "avg_entry": 152.52,
-   "price": 154.515,
-   "value": 4017.39,
-   "pnl": 51.87,
-   "pnl_pct": 1.31,
-   "pct_of_portfolio": 3.99
+   "price": 154.4,
+   "value": 4014.4,
+   "pnl": 48.88,
+   "pnl_pct": 1.23,
+   "pct_of_portfolio": 3.98
   },
   {
    "symbol": "CCL",
    "qty": 132,
    "avg_entry": 30.440076,
-   "price": 30.285,
-   "value": 3997.62,
-   "pnl": -20.470032,
-   "pnl_pct": -0.51,
-   "pct_of_portfolio": 3.97
+   "price": 30.435,
+   "value": 4017.42,
+   "pnl": -0.670032,
+   "pnl_pct": -0.02,
+   "pct_of_portfolio": 3.99
   },
   {
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 270.4,
-   "value": 3785.6,
-   "pnl": 8.4,
-   "pnl_pct": 0.22,
+   "price": 270.88,
+   "value": 3792.32,
+   "pnl": 15.12,
+   "pnl_pct": 0.4,
    "pct_of_portfolio": 3.76
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 77.43,
-   "value": 4490.94,
-   "pnl": 41.18,
-   "pnl_pct": 0.93,
-   "pct_of_portfolio": 4.46
+   "price": 77.81,
+   "value": 4512.98,
+   "pnl": 63.22,
+   "pnl_pct": 1.42,
+   "pct_of_portfolio": 4.48
   },
   {
    "symbol": "GM",
    "qty": 48,
    "avg_entry": 83.76,
-   "price": 84.325,
-   "value": 4047.6,
-   "pnl": 27.12,
-   "pnl_pct": 0.68,
-   "pct_of_portfolio": 4.02
+   "price": 85.24,
+   "value": 4091.52,
+   "pnl": 71.04,
+   "pnl_pct": 1.77,
+   "pct_of_portfolio": 4.06
   },
   {
    "symbol": "HAL",
    "qty": 152,
    "avg_entry": 28.311053,
-   "price": 29.13,
-   "value": 4427.76,
-   "pnl": 124.479944,
-   "pnl_pct": 2.89,
-   "pct_of_portfolio": 4.4
+   "price": 29.05,
+   "value": 4415.6,
+   "pnl": 112.319944,
+   "pnl_pct": 2.61,
+   "pct_of_portfolio": 4.38
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 34.105,
-   "value": 4604.175,
-   "pnl": 57.375,
-   "pnl_pct": 1.26,
-   "pct_of_portfolio": 4.57
+   "price": 34.07,
+   "value": 4599.45,
+   "pnl": 52.65,
+   "pnl_pct": 1.16,
+   "pct_of_portfolio": 4.56
   }
  ],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T14:44:30.354Z"
+  "checked_at": "2026-12-18T14:48:33.715Z"
  },
  "calendar": [
   "2026-12-02",
@@ -18290,34 +18304,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-18T14:44:25.157Z"
+   "count": 1,
+   "checked_at": "2026-12-18T14:48:33.495Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T14:44:25.168Z"
+   "checked_at": "2026-12-18T14:48:33.526Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T14:44:25.155Z"
+   "checked_at": "2026-12-18T14:48:33.538Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T14:44:25.128Z"
+   "checked_at": "2026-12-18T14:48:33.490Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-18T14:44:30.255Z"
+   "count": 1,
+   "checked_at": "2026-12-18T14:48:33.672Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 570,
-  "last_tick": "2026-12-18T14:44:23.395Z",
+  "ticks": 571,
+  "last_tick": "2026-12-18T14:48:32.004Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -18326,7 +18340,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T14:44:30.357Z",
+ "updated_at": "2026-12-18T14:48:33.718Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
