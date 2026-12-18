@@ -2458,10 +2458,10 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 34.04,
-   "unrealized": 48.6,
-   "unrealized_pct": 1.069,
-   "pct_of_portfolio": 4.54,
+   "last_price": 34.09,
+   "unrealized": 55.35,
+   "unrealized_pct": 1.217,
+   "pct_of_portfolio": 4.55,
    "sessions_held": 2
   },
   {
@@ -2509,9 +2509,9 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 78.3,
-   "unrealized": 91.64,
-   "unrealized_pct": 2.059,
+   "last_price": 78.31,
+   "unrealized": 92.22,
+   "unrealized_pct": 2.072,
    "pct_of_portfolio": 4.49,
    "sessions_held": 2
   },
@@ -2675,9 +2675,9 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 272,
-   "unrealized": 30.8,
-   "unrealized_pct": 0.815,
+   "last_price": 271.99,
+   "unrealized": 30.66,
+   "unrealized_pct": 0.812,
    "pct_of_portfolio": 3.76,
    "sessions_held": 2
   },
@@ -2736,9 +2736,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 156.045,
-   "unrealized": 91.65,
-   "unrealized_pct": 2.311,
+   "last_price": 155.915,
+   "unrealized": 88.27,
+   "unrealized_pct": 2.226,
    "pct_of_portfolio": 4.01,
    "sessions_held": 2
   },
@@ -2848,9 +2848,9 @@
    "entry_date": "2026-12-18",
    "cost": 4020.48,
    "qty_bought": 48,
-   "last_price": 84.96,
-   "unrealized": 57.6,
-   "unrealized_pct": 1.433,
+   "last_price": 85.025,
+   "unrealized": 60.72,
+   "unrealized_pct": 1.51,
    "pct_of_portfolio": 4.03,
    "sessions_held": 1
   },
@@ -2959,10 +2959,10 @@
    "entry_date": "2026-12-18",
    "cost": 4029,
    "qty_bought": 316,
-   "last_price": 13.065,
-   "unrealized": 99.54,
-   "unrealized_pct": 2.471,
-   "pct_of_portfolio": 4.08,
+   "last_price": 13.045,
+   "unrealized": 93.22,
+   "unrealized_pct": 2.314,
+   "pct_of_portfolio": 4.07,
    "sessions_held": 1
   },
   {
@@ -3016,25 +3016,14 @@
    "entry_date": "2026-12-18",
    "cost": 3935.16,
    "qty_bought": 36,
-   "last_price": 108.72,
-   "unrealized": -21.24,
-   "unrealized_pct": -0.54,
-   "pct_of_portfolio": 3.87,
+   "last_price": 109.085,
+   "unrealized": -8.1,
+   "unrealized_pct": -0.206,
+   "pct_of_portfolio": 3.88,
    "sessions_held": 1
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-17T16:35:15.965Z",
-   "symbol": "CEVI",
-   "headline": "Handelsbanken Fonder Increases Stake in CellaVision",
-   "source": "pub:avanza.se",
-   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F13_904f4947-d4d8-43a4-a5c6-33c4c29e0bf9",
-   "published_at": "2026-12-17T16:32:14Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Small stake increase crossing a minor threshold is routine fund activity."
-  },
   {
    "t": "2026-12-17T16:35:15.965Z",
    "symbol": "CEVI",
@@ -7446,6 +7435,17 @@
    "action": "skip",
    "bucket": "price outside range",
    "reason": "Share price $0.12 is outside the $5.00 to $2,000.00 range."
+  },
+  {
+   "t": "2026-12-18T18:32:34.688Z",
+   "symbol": "HII",
+   "headline": "HII’s Newport News Shipbuilding Delivers Arkansas (SSN 800) to the U.S. Navy",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424620/14858/en/hii-s-newport-news-shipbuilding-delivers-arkansas-ssn-800-to-the-u-s-navy.html",
+   "published_at": "2026-12-18T18:30:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Delivering an already-contracted submarine is routine business execution and unlikely to cause a short-term price movement."
   }
  ],
  "seen": {
@@ -9189,7 +9189,8 @@
   "bz:147699858": 1797616998356,
   "bz:147699857": 1797616998356,
   "prnewswire:https://www.prnewswire.com/news-releases/hyperscale-datas-alliance-cloud-services-receives-city-approval-to-complete-its-dowagiac-michigan-ai-data-center-302971950.html": 1797616998356,
-  "bz:147703217": 1797617272140
+  "bz:147703217": 1797617272140,
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424620/14858/en/hii-s-newport-news-shipbuilding-delivers-arkansas-ssn-800-to-the-u-s-navy.html": 1797618752595
  },
  "recent": {
   "MCO": [
@@ -10498,22 +10499,6 @@
     "headline": "WillScot Marks Over 20 Years of Partnership with Habitat for Humanity International",
     "url": "https://quantisnow.com/insight/willscot-and-habitat-for-humanity-celebrate-more-than-two-decades-6831150",
     "t": "2026-12-16T19:03:01Z"
-   }
-  ],
-  "EVI": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by EVI INDUSTRIES, INC.: 5.07 Submission of Matters to a Vote of Security Holders",
-    "url": "https://www.sec.gov/Archives/edgar/data/65312/000143774926039996/0001437749-26-039996-index.htm",
-    "t": "2026-12-16T18:30:22.000Z"
-   }
-  ],
-  "QCRH": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by QCR HOLDINGS INC: 5.04 Temporary Suspension of Trading Under Registrant's Employee Benefit Plans; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/906465/000117184326008094/0001171843-26-008094-index.htm",
-    "t": "2026-12-16T18:30:15.000Z"
    }
   ],
   "UFPI": [
@@ -18633,11 +18618,19 @@
     "url": "https://www.marketscreener.com/news/citigroup-starts-tritax-big-box-reit-coverage-at-buy-ce7850d2d88af725",
     "t": "2026-12-18T18:04:01Z"
    }
+  ],
+  "HII": [
+   {
+    "source": "globenewswire",
+    "headline": "HII’s Newport News Shipbuilding Delivers Arkansas (SSN 800) to the U.S. Navy",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424620/14858/en/hii-s-newport-news-shipbuilding-delivers-arkansas-ssn-800-to-the-u-s-navy.html",
+    "t": "2026-12-18T18:30:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1324,
-  "news_since": "2026-12-18T18:28:29.124Z"
+  "news_since": "2026-12-18T18:32:34.762Z"
  },
  "days": {
   "2026-12-16": {
@@ -18682,13 +18675,13 @@
    "notes": []
   },
   "2026-12-18": {
-   "news_read": 484,
-   "screened": 325,
+   "news_read": 485,
+   "screened": 326,
    "entered": 4,
    "exited": 4,
    "skipped": {
     "negative news (long-only pilot)": 15,
-    "no clear catalyst": 171,
+    "no clear catalyst": 172,
     "news link may not open for readers": 113,
     "not a company event": 20,
     "spread too wide": 8,
@@ -18718,11 +18711,11 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 164,
-   "llm_calls": 22,
-   "input_tokens": 35558,
-   "output_tokens": 20939,
-   "llm_usd": 0.105193,
+   "runs": 165,
+   "llm_calls": 23,
+   "input_tokens": 36031,
+   "output_tokens": 21012,
+   "llm_usd": 0.105822,
    "infra_usd": 0
   }
  },
@@ -18786,89 +18779,89 @@
   }
  ],
  "account": {
-  "equity": 101178.29,
+  "equity": 101192.04,
   "cash": 72055.78,
-  "positions_value": 29122.51,
+  "positions_value": 29136.26,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T18:28:29.199Z"
+  "updated_at": "2026-12-18T18:32:34.841Z"
  },
  "positions": [
   {
    "symbol": "AIR",
    "qty": 36,
    "avg_entry": 109.31,
-   "price": 108.72,
-   "value": 3913.92,
-   "pnl": -21.24,
-   "pnl_pct": -0.54,
-   "pct_of_portfolio": 3.87
+   "price": 109.085,
+   "value": 3927.06,
+   "pnl": -8.1,
+   "pnl_pct": -0.21,
+   "pct_of_portfolio": 3.88
   },
   {
    "symbol": "BA",
    "qty": 26,
    "avg_entry": 152.52,
-   "price": 156.045,
-   "value": 4057.17,
-   "pnl": 91.65,
-   "pnl_pct": 2.31,
+   "price": 155.915,
+   "value": 4053.79,
+   "pnl": 88.27,
+   "pnl_pct": 2.23,
    "pct_of_portfolio": 4.01
   },
   {
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 272,
-   "value": 3808,
-   "pnl": 30.8,
-   "pnl_pct": 0.82,
+   "price": 271.99,
+   "value": 3807.86,
+   "pnl": 30.66,
+   "pnl_pct": 0.81,
    "pct_of_portfolio": 3.76
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 78.3,
-   "value": 4541.4,
-   "pnl": 91.64,
-   "pnl_pct": 2.06,
+   "price": 78.31,
+   "value": 4541.98,
+   "pnl": 92.22,
+   "pnl_pct": 2.07,
    "pct_of_portfolio": 4.49
   },
   {
    "symbol": "GM",
    "qty": 48,
    "avg_entry": 83.76,
-   "price": 84.96,
-   "value": 4078.08,
-   "pnl": 57.6,
-   "pnl_pct": 1.43,
+   "price": 85.025,
+   "value": 4081.2,
+   "pnl": 60.72,
+   "pnl_pct": 1.51,
    "pct_of_portfolio": 4.03
   },
   {
    "symbol": "SOFI",
    "qty": 316,
    "avg_entry": 12.75,
-   "price": 13.065,
-   "value": 4128.54,
-   "pnl": 99.54,
-   "pnl_pct": 2.47,
-   "pct_of_portfolio": 4.08
+   "price": 13.045,
+   "value": 4122.22,
+   "pnl": 93.22,
+   "pnl_pct": 2.31,
+   "pct_of_portfolio": 4.07
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 34.04,
-   "value": 4595.4,
-   "pnl": 48.6,
-   "pnl_pct": 1.07,
-   "pct_of_portfolio": 4.54
+   "price": 34.09,
+   "value": 4602.15,
+   "pnl": 55.35,
+   "pnl_pct": 1.22,
+   "pct_of_portfolio": 4.55
   }
  ],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T18:28:29.199Z"
+  "checked_at": "2026-12-18T18:32:34.841Z"
  },
  "calendar": [
   "2026-12-02",
@@ -18918,33 +18911,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T18:28:28.699Z"
+   "checked_at": "2026-12-18T18:32:32.024Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T18:28:28.758Z"
+   "checked_at": "2026-12-18T18:32:32.067Z"
   },
   "globenewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-18T18:28:29.038Z"
+   "count": 1,
+   "checked_at": "2026-12-18T18:32:32.110Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T18:28:28.853Z"
+   "checked_at": "2026-12-18T18:32:32.194Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T18:28:28.935Z"
+   "checked_at": "2026-12-18T18:32:32.595Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 631,
-  "last_tick": "2026-12-18T18:28:27.577Z",
+  "ticks": 632,
+  "last_tick": "2026-12-18T18:32:30.736Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -18953,7 +18946,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T18:28:29.204Z",
+ "updated_at": "2026-12-18T18:32:34.844Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
