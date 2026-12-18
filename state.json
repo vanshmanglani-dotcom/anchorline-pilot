@@ -89,7 +89,7 @@
   ]
  },
  "conditions": {
-  "max_position_pct": 10,
+  "max_position_pct": 5,
   "max_hold_days": 3,
   "target_hold_days": 2,
   "min_cash_pct": 10,
@@ -105,7 +105,22 @@
   "trading_halted": false,
   "liquidate_all": false,
   "standing_instructions": [],
-  "history": []
+  "history": [
+   {
+    "t": "2026-12-18T12:25:51.978Z",
+    "email_subject": "Change to pilot conditions: 5% limit per stock",
+    "summary": "Reduce maximum position size from 10% to 5% of the portfolio.",
+    "changes": [
+     {
+      "key": "max_position_pct",
+      "label": "Largest share of the portfolio in one stock",
+      "from": 10,
+      "to": 5
+     }
+    ],
+    "notes": []
+   }
+  ]
  },
  "sources": {
   "globenewswire": {
@@ -2273,10 +2288,10 @@
    "entry_date": "2026-12-17",
    "cost": 4303.29,
    "qty_bought": 152,
-   "last_price": 28.65,
-   "unrealized": 51.51,
-   "unrealized_pct": 1.197,
-   "pct_of_portfolio": 4.33,
+   "last_price": 28.62,
+   "unrealized": 46.95,
+   "unrealized_pct": 1.091,
+   "pct_of_portfolio": 4.32,
    "sessions_held": 2
   },
   {
@@ -2375,9 +2390,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 152.1,
-   "unrealized": -14.28,
-   "unrealized_pct": -0.275,
+   "last_price": 152.02,
+   "unrealized": -17,
+   "unrealized_pct": -0.328,
    "pct_of_portfolio": 5.14,
    "sessions_held": 2
   },
@@ -2426,10 +2441,10 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 817.13,
-   "unrealized": -59.05,
-   "unrealized_pct": -1.425,
-   "pct_of_portfolio": 4.06,
+   "last_price": 815.1872,
+   "unrealized": -68.76,
+   "unrealized_pct": -1.659,
+   "pct_of_portfolio": 4.05,
    "sessions_held": 2
   }
  ],
@@ -16733,7 +16748,7 @@
   ]
  },
  "cursors": {
-  "mail_last_uid": 1322,
+  "mail_last_uid": 1323,
   "news_since": "2026-12-17T20:58:56.296Z"
  },
  "days": {
@@ -16797,15 +16812,38 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 77,
-   "llm_calls": 0,
-   "input_tokens": 0,
-   "output_tokens": 0,
-   "llm_usd": 0,
+   "runs": 78,
+   "llm_calls": 1,
+   "input_tokens": 640,
+   "output_tokens": 88,
+   "llm_usd": 0.00081,
    "infra_usd": 0
   }
  },
- "emails": [],
+ "emails": [
+  {
+   "t": "2026-12-18T12:25:49.100Z",
+   "received_at": "2026-12-18T12:19:15.000Z",
+   "message_id": "<CAM5WtmbiiZ3_vbRgggX8xFU55tdo6VP_NZdyh6ZccrMxg1Ooaw@mail.gmail.com>",
+   "from": "squad_1@pg27.mesaschool.co",
+   "subject": "Change to pilot conditions: 5% limit per stock",
+   "verified_sender": true,
+   "judged_by": "Gemini",
+   "summary": "Reduce maximum position size from 10% to 5% of the portfolio.",
+   "excerpt": "Hello,\n\nAfter today's committee review, the pilot's limit has changed. From\nthe US trading session of Monday 21 December 2026, no single stock may\nbe more than 5% of the portfolio (it was 10%). This applies to new\npurchases and to anything you already hold.\n\nPlease reply to confirm you have received this, and keep sending the\nevening report.\n\nKarthik\nAnchorline Capital",
+   "verdict": "applied",
+   "changes": [
+    {
+     "key": "max_position_pct",
+     "label": "Largest share of the portfolio in one stock",
+     "from": 10,
+     "to": 5
+    }
+   ],
+   "notes": [],
+   "replied": true
+  }
+ ],
  "reports": [
   {
    "date": "2026-12-16",
@@ -16831,11 +16869,11 @@
   }
  ],
  "account": {
-  "equity": 100619.34,
+  "equity": 100602.35,
   "cash": 69837.39,
-  "positions_value": 30781.95,
+  "positions_value": 30764.96,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T12:18:45.984Z"
+  "updated_at": "2026-12-18T12:25:53.442Z"
  },
  "positions": [
   {
@@ -16852,10 +16890,10 @@
    "symbol": "BA",
    "qty": 34,
    "avg_entry": 152.52,
-   "price": 152.1,
-   "value": 5171.4,
-   "pnl": -14.28,
-   "pnl_pct": -0.27,
+   "price": 152.02,
+   "value": 5168.68,
+   "pnl": -17,
+   "pnl_pct": -0.33,
    "pct_of_portfolio": 5.14
   },
   {
@@ -16882,21 +16920,21 @@
    "symbol": "HAL",
    "qty": 152,
    "avg_entry": 28.311053,
-   "price": 28.65,
-   "value": 4354.8,
-   "pnl": 51.519944,
-   "pnl_pct": 1.2,
-   "pct_of_portfolio": 4.33
+   "price": 28.62,
+   "value": 4350.24,
+   "pnl": 46.959944,
+   "pnl_pct": 1.09,
+   "pct_of_portfolio": 4.32
   },
   {
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 817.13,
-   "value": 4085.65,
-   "pnl": -59.05,
-   "pnl_pct": -1.42,
-   "pct_of_portfolio": 4.06
+   "price": 815.1872,
+   "value": 4075.936,
+   "pnl": -68.764,
+   "pnl_pct": -1.66,
+   "pct_of_portfolio": 4.05
   },
   {
    "symbol": "TDS",
@@ -16913,7 +16951,7 @@
   "is_open": false,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T12:18:45.984Z"
+  "checked_at": "2026-12-18T12:25:53.442Z"
  },
  "calendar": [
   "2026-12-02",
@@ -16988,8 +17026,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 544,
-  "last_tick": "2026-12-18T12:18:43.843Z",
+  "ticks": 545,
+  "last_tick": "2026-12-18T12:25:47.717Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -16998,7 +17036,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T12:18:45.987Z",
+ "updated_at": "2026-12-18T12:25:53.445Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
