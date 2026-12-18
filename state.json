@@ -2441,9 +2441,9 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 806.83,
-   "unrealized": -110.55,
-   "unrealized_pct": -2.667,
+   "last_price": 806.54,
+   "unrealized": -112,
+   "unrealized_pct": -2.702,
    "pct_of_portfolio": 4.01,
    "sessions_held": 2
   }
@@ -9008,12 +9008,6 @@
     "headline": "Mizuho Initiates Coverage on AppLovin With Outperform Rating",
     "url": "https://www.marketscreener.com/news/mizuho-initiates-applovin-at-outperform-with-550-price-target-ce7850dfd08ef122",
     "t": "2026-12-16T14:32:34Z"
-   },
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by AppLovin Corp: 1.01 Entry into a Material Definitive Agreement; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/0001193125-26-498548-index.htm",
-    "t": "2026-12-16T13:16:38.000Z"
    }
   ],
   "CNP": [
@@ -16686,7 +16680,7 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 87,
+   "runs": 88,
    "llm_calls": 1,
    "input_tokens": 640,
    "output_tokens": 88,
@@ -16754,11 +16748,11 @@
   }
  ],
  "account": {
-  "equity": 100579.22,
+  "equity": 100577.77,
   "cash": 69837.39,
-  "positions_value": 30741.83,
+  "positions_value": 30740.38,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T13:16:07.484Z"
+  "updated_at": "2026-12-18T13:23:11.483Z"
  },
  "positions": [
   {
@@ -16815,10 +16809,10 @@
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 806.83,
-   "value": 4034.15,
-   "pnl": -110.55,
-   "pnl_pct": -2.67,
+   "price": 806.54,
+   "value": 4032.7,
+   "pnl": -112,
+   "pnl_pct": -2.7,
    "pct_of_portfolio": 4.01
   },
   {
@@ -16836,7 +16830,7 @@
   "is_open": false,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T13:16:07.484Z"
+  "checked_at": "2026-12-18T13:23:11.483Z"
  },
  "calendar": [
   "2026-12-02",
@@ -16911,8 +16905,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 554,
-  "last_tick": "2026-12-18T13:16:05.228Z",
+  "ticks": 555,
+  "last_tick": "2026-12-18T13:23:09.404Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -16921,7 +16915,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T13:16:07.487Z",
+ "updated_at": "2026-12-18T13:23:11.485Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
