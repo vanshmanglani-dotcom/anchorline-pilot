@@ -2434,10 +2434,10 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 34.265,
-   "unrealized": 78.98,
-   "unrealized_pct": 1.737,
-   "pct_of_portfolio": 4.57,
+   "last_price": 34.175,
+   "unrealized": 66.82,
+   "unrealized_pct": 1.47,
+   "pct_of_portfolio": 4.55,
    "sessions_held": 2
   },
   {
@@ -2485,9 +2485,9 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 78.775,
-   "unrealized": 119.19,
-   "unrealized_pct": 2.679,
+   "last_price": 78.785,
+   "unrealized": 119.77,
+   "unrealized_pct": 2.692,
    "pct_of_portfolio": 4.51,
    "sessions_held": 2
   },
@@ -2651,9 +2651,9 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 273.495,
-   "unrealized": 51.73,
-   "unrealized_pct": 1.37,
+   "last_price": 273.48,
+   "unrealized": 51.52,
+   "unrealized_pct": 1.364,
    "pct_of_portfolio": 3.78,
    "sessions_held": 2
   },
@@ -2712,9 +2712,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 155.83,
-   "unrealized": 86.06,
-   "unrealized_pct": 2.17,
+   "last_price": 155.875,
+   "unrealized": 87.23,
+   "unrealized_pct": 2.2,
    "pct_of_portfolio": 4,
    "sessions_held": 2
   },
@@ -2824,9 +2824,9 @@
    "entry_date": "2026-12-18",
    "cost": 4020.48,
    "qty_bought": 48,
-   "last_price": 85.71,
-   "unrealized": 93.6,
-   "unrealized_pct": 2.328,
+   "last_price": 85.69,
+   "unrealized": 92.64,
+   "unrealized_pct": 2.304,
    "pct_of_portfolio": 4.06,
    "sessions_held": 1
   },
@@ -2935,10 +2935,10 @@
    "entry_date": "2026-12-18",
    "cost": 4029,
    "qty_bought": 316,
-   "last_price": 13.045,
-   "unrealized": 93.22,
-   "unrealized_pct": 2.314,
-   "pct_of_portfolio": 4.07,
+   "last_price": 13.065,
+   "unrealized": 99.54,
+   "unrealized_pct": 2.471,
+   "pct_of_portfolio": 4.08,
    "sessions_held": 1
   },
   {
@@ -2992,9 +2992,9 @@
    "entry_date": "2026-12-18",
    "cost": 3935.16,
    "qty_bought": 36,
-   "last_price": 109.105,
-   "unrealized": -7.38,
-   "unrealized_pct": -0.188,
+   "last_price": 109.09,
+   "unrealized": -7.92,
+   "unrealized_pct": -0.201,
    "pct_of_portfolio": 3.88,
    "sessions_held": 1
   }
@@ -9138,7 +9138,8 @@
   "prnewswire:https://www.prnewswire.com/news-releases/nvda-shareholder-notice-nvidia-corporation-investors-with-substantial-losses-have-opportunity-to-lead-the-nvidia-class-action-lawsuit-302971783.html": 1797613542312,
   "prnewswire:https://www.prnewswire.com/news-releases/mdln-shareholder-notice-medline-inc-investors-alerted-to-jan-25-2027-lead-plaintiff-deadline-in-securities-fraud-class-action-302971797.html": 1797613789954,
   "prnewswire:https://www.prnewswire.com/news-releases/frvo-shareholder-notice-fervo-energy-company-investors-alerted-to-jan-19-2027-lead-plaintiff-deadline-in-securities-class-action-302971847.html": 1797613789955,
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424585/1924/en/toll-brothers-announces-final-opportunity-at-middletown-walk-in-middletown-new-jersey.html": 1797613789955
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424585/1924/en/toll-brothers-announces-final-opportunity-at-middletown-walk-in-middletown-new-jersey.html": 1797613789955,
+  "prnewswire:https://www.prnewswire.com/news-releases/now-investor-alert-hagens-berman-urges-servicenow-inc-nyse-now-investors-with-substantial-losses-to-contact-firm-ahead-of-february-9-2027-lead-plaintiff-deadline-302971827.html": 1797614040451
  },
  "recent": {
   "MCO": [
@@ -14581,6 +14582,12 @@
     "headline": "NOW INVESTOR NOTICE: ServiceNow, Inc. Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before February 11, 2027 Deadline",
     "url": "https://www.prnewswire.com/news-releases/now-investor-notice-servicenow-inc-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit-before-february-11-2027-deadline-302970526.html",
     "t": "2026-12-18T16:00:00.000Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "NOW INVESTOR ALERT: Hagens Berman Urges ServiceNow, Inc. (NYSE: NOW) Investors with Substantial Losses to Contact Firm Ahead of February 9, 2027 Lead Plaintiff Deadline",
+    "url": "https://www.prnewswire.com/news-releases/now-investor-alert-hagens-berman-urges-servicenow-inc-nyse-now-investors-with-substantial-losses-to-contact-firm-ahead-of-february-9-2027-lead-plaintiff-deadline-302971827.html",
+    "t": "2026-12-18T17:12:00.000Z"
    }
   ],
   "DAC": [
@@ -18756,7 +18763,7 @@
  },
  "cursors": {
   "mail_last_uid": 1324,
-  "news_since": "2026-12-18T17:09:51.521Z"
+  "news_since": "2026-12-18T17:14:00.490Z"
  },
  "days": {
   "2026-12-16": {
@@ -18801,7 +18808,7 @@
    "notes": []
   },
   "2026-12-18": {
-   "news_read": 457,
+   "news_read": 458,
    "screened": 300,
    "entered": 4,
    "exited": 4,
@@ -18809,7 +18816,7 @@
     "negative news (long-only pilot)": 14,
     "no clear catalyst": 155,
     "news link may not open for readers": 108,
-    "not a company event": 19,
+    "not a company event": 20,
     "spread too wide": 7,
     "conviction too low": 6,
     "too thinly traded": 2,
@@ -18837,7 +18844,7 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 143,
+   "runs": 144,
    "llm_calls": 18,
    "input_tokens": 31880,
    "output_tokens": 19253,
@@ -18905,89 +18912,89 @@
   }
  ],
  "account": {
-  "equity": 101295.1,
+  "equity": 101289.31,
   "cash": 72055.78,
-  "positions_value": 29239.32,
+  "positions_value": 29233.53,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T17:09:51.539Z"
+  "updated_at": "2026-12-18T17:14:00.591Z"
  },
  "positions": [
   {
    "symbol": "AIR",
    "qty": 36,
    "avg_entry": 109.31,
-   "price": 109.105,
-   "value": 3927.78,
-   "pnl": -7.38,
-   "pnl_pct": -0.19,
+   "price": 109.09,
+   "value": 3927.24,
+   "pnl": -7.92,
+   "pnl_pct": -0.2,
    "pct_of_portfolio": 3.88
   },
   {
    "symbol": "BA",
    "qty": 26,
    "avg_entry": 152.52,
-   "price": 155.83,
-   "value": 4051.58,
-   "pnl": 86.06,
-   "pnl_pct": 2.17,
+   "price": 155.875,
+   "value": 4052.75,
+   "pnl": 87.23,
+   "pnl_pct": 2.2,
    "pct_of_portfolio": 4
   },
   {
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 273.495,
-   "value": 3828.93,
-   "pnl": 51.73,
-   "pnl_pct": 1.37,
+   "price": 273.48,
+   "value": 3828.72,
+   "pnl": 51.52,
+   "pnl_pct": 1.36,
    "pct_of_portfolio": 3.78
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 78.775,
-   "value": 4568.95,
-   "pnl": 119.19,
-   "pnl_pct": 2.68,
+   "price": 78.785,
+   "value": 4569.53,
+   "pnl": 119.77,
+   "pnl_pct": 2.69,
    "pct_of_portfolio": 4.51
   },
   {
    "symbol": "GM",
    "qty": 48,
    "avg_entry": 83.76,
-   "price": 85.71,
-   "value": 4114.08,
-   "pnl": 93.6,
-   "pnl_pct": 2.33,
+   "price": 85.69,
+   "value": 4113.12,
+   "pnl": 92.64,
+   "pnl_pct": 2.3,
    "pct_of_portfolio": 4.06
   },
   {
    "symbol": "SOFI",
    "qty": 316,
    "avg_entry": 12.75,
-   "price": 13.045,
-   "value": 4122.22,
-   "pnl": 93.22,
-   "pnl_pct": 2.31,
-   "pct_of_portfolio": 4.07
+   "price": 13.065,
+   "value": 4128.54,
+   "pnl": 99.54,
+   "pnl_pct": 2.47,
+   "pct_of_portfolio": 4.08
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 34.265,
-   "value": 4625.775,
-   "pnl": 78.975,
-   "pnl_pct": 1.74,
-   "pct_of_portfolio": 4.57
+   "price": 34.175,
+   "value": 4613.625,
+   "pnl": 66.825,
+   "pnl_pct": 1.47,
+   "pct_of_portfolio": 4.55
   }
  ],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T17:09:51.539Z"
+  "checked_at": "2026-12-18T17:14:00.591Z"
  },
  "calendar": [
   "2026-12-02",
@@ -19036,34 +19043,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 4,
-   "checked_at": "2026-12-18T17:09:49.345Z"
+   "count": 3,
+   "checked_at": "2026-12-18T17:13:54.316Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T17:09:49.356Z"
+   "checked_at": "2026-12-18T17:13:54.335Z"
   },
   "globenewswire": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-18T17:09:49.343Z"
+   "count": 0,
+   "checked_at": "2026-12-18T17:13:54.351Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 2,
-   "checked_at": "2026-12-18T17:09:49.331Z"
+   "count": 0,
+   "checked_at": "2026-12-18T17:13:54.306Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T17:09:49.954Z"
+   "checked_at": "2026-12-18T17:14:00.451Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 610,
-  "last_tick": "2026-12-18T17:09:48.049Z",
+  "ticks": 611,
+  "last_tick": "2026-12-18T17:13:53.165Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -19072,7 +19079,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T17:09:51.541Z",
+ "updated_at": "2026-12-18T17:14:00.593Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
