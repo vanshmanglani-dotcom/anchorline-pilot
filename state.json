@@ -2375,10 +2375,10 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 152.44,
-   "unrealized": -2.72,
-   "unrealized_pct": -0.052,
-   "pct_of_portfolio": 5.15,
+   "last_price": 152.2,
+   "unrealized": -10.88,
+   "unrealized_pct": -0.21,
+   "pct_of_portfolio": 5.14,
    "sessions_held": 2
   },
   {
@@ -2426,9 +2426,9 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 814.25,
-   "unrealized": -73.45,
-   "unrealized_pct": -1.772,
+   "last_price": 815.38,
+   "unrealized": -67.8,
+   "unrealized_pct": -1.636,
    "pct_of_portfolio": 4.05,
    "sessions_held": 2
   }
@@ -9405,12 +9405,6 @@
     "t": "2026-12-16T14:32:19Z"
    },
    {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by D-Wave Quantum Inc.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000196/0001907982-26-000196-index.htm",
-    "t": "2026-12-16T12:01:34.000Z"
-   },
-   {
     "source": "pub:barchart.com",
     "headline": "QuantumCT Enters into $15M Purchase Agreement for a D-Wave Gate-Model Quantum Computer",
     "url": "https://www.barchart.com/press-releases/9307258/quantumct-enters-into-15m-purchase-agreement-for-a-d-wave-gate-model-quantum-computer",
@@ -10153,32 +10147,10 @@
   ],
   "KRYS": [
    {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Krystal Biotech, Inc.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1711279/000171127926000076/0001711279-26-000076-index.htm",
-    "t": "2026-12-16T12:04:15.000Z"
-   },
-   {
     "source": "pub:cbonds.com",
     "headline": "Krystal Biotech Price Target Raised Following Positive Study Results",
     "url": "https://cbonds.com/news/4235733/",
     "t": "2026-12-17T14:32:50Z"
-   }
-  ],
-  "ACET": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Adicet Bio, Inc.: 2.05 Cost Associated with Exit or Disposal Activities; 7.01 Regulation FD Disclosure; 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/0001720580-26-000071-index.htm",
-    "t": "2026-12-16T12:02:45.000Z"
-   }
-  ],
-  "JSPR": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Jasper Therapeutics, Inc.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026129910/0001213900-26-129910-index.htm",
-    "t": "2026-12-16T12:00:21.000Z"
    }
   ],
   "JBS": [
@@ -16867,7 +16839,7 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 74,
+   "runs": 75,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -16901,11 +16873,11 @@
   }
  ],
  "account": {
-  "equity": 100618.02,
+  "equity": 100615.51,
   "cash": 69837.39,
-  "positions_value": 30780.63,
+  "positions_value": 30778.12,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T11:57:33.942Z"
+  "updated_at": "2026-12-18T12:04:39.165Z"
  },
  "positions": [
   {
@@ -16922,11 +16894,11 @@
    "symbol": "BA",
    "qty": 34,
    "avg_entry": 152.52,
-   "price": 152.44,
-   "value": 5182.96,
-   "pnl": -2.72,
-   "pnl_pct": -0.05,
-   "pct_of_portfolio": 5.15
+   "price": 152.2,
+   "value": 5174.8,
+   "pnl": -10.88,
+   "pnl_pct": -0.21,
+   "pct_of_portfolio": 5.14
   },
   {
    "symbol": "DGX",
@@ -16962,10 +16934,10 @@
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 814.25,
-   "value": 4071.25,
-   "pnl": -73.45,
-   "pnl_pct": -1.77,
+   "price": 815.38,
+   "value": 4076.9,
+   "pnl": -67.8,
+   "pnl_pct": -1.64,
    "pct_of_portfolio": 4.05
   },
   {
@@ -16983,7 +16955,7 @@
   "is_open": false,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T11:57:33.942Z"
+  "checked_at": "2026-12-18T12:04:39.165Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17058,8 +17030,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 541,
-  "last_tick": "2026-12-18T11:57:32.695Z",
+  "ticks": 542,
+  "last_tick": "2026-12-18T12:04:37.388Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17068,7 +17040,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T11:57:33.944Z",
+ "updated_at": "2026-12-18T12:04:39.167Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
