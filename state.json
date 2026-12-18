@@ -2390,10 +2390,10 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 152,
-   "unrealized": -17.68,
-   "unrealized_pct": -0.341,
-   "pct_of_portfolio": 5.14,
+   "last_price": 151.8,
+   "unrealized": -24.48,
+   "unrealized_pct": -0.472,
+   "pct_of_portfolio": 5.13,
    "sessions_held": 2
   },
   {
@@ -2441,9 +2441,9 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 803.35,
-   "unrealized": -127.95,
-   "unrealized_pct": -3.087,
+   "last_price": 802.99,
+   "unrealized": -129.75,
+   "unrealized_pct": -3.131,
    "pct_of_portfolio": 3.99,
    "sessions_held": 2
   }
@@ -9498,12 +9498,6 @@
     "t": "2026-12-16T14:32:15Z"
    },
    {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Fervo Energy Co: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026079475/0001628280-26-079475-index.htm",
-    "t": "2026-12-16T14:02:57.000Z"
-   },
-   {
     "source": "prnewswire",
     "headline": "Fervo Energy Company (NASDAQ: FRVO) Securities Class Action: Hagens Berman Alerts FRVO IPO Investors of Jan. 19, 2027 Lead Plaintiff Deadline Following Q3 2026 Losses and Technology Disclosures",
     "url": "https://www.prnewswire.com/news-releases/fervo-energy-company-nasdaq-frvo-securities-class-action-hagens-berman-alerts-frvo-ipo-investors-of-jan-19-2027-lead-plaintiff-deadline-following-q3-2026-losses-and-technology-disclosures-302971120.html",
@@ -9858,38 +9852,6 @@
     "headline": "8-K filed by Coherus Oncology, Inc.: 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
     "url": "https://www.sec.gov/Archives/edgar/data/1512762/000110465926137651/0001104659-26-137651-index.htm",
     "t": "2026-12-16T14:10:27.000Z"
-   }
-  ],
-  "NUMD": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Nu-Med Plus, Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 5.07 Submission of Matters to a Vote of Security Holders; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1543637/000157587226000837/0001575872-26-000837-index.htm",
-    "t": "2026-12-16T14:03:43.000Z"
-   }
-  ],
-  "BKV": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by BKV Corp: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926137646/0001104659-26-137646-index.htm",
-    "t": "2026-12-16T14:03:28.000Z"
-   }
-  ],
-  "MTVA": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by MetaVia Inc.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1638287/000110465926137643/0001104659-26-137643-index.htm",
-    "t": "2026-12-16T14:01:17.000Z"
-   }
-  ],
-  "AERG": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by APPLIED ENERGETICS, INC.: 5.07 Submission of Matters to a Vote of Security Holders",
-    "url": "https://www.sec.gov/Archives/edgar/data/879911/000121390026129945/0001213900-26-129945-index.htm",
-    "t": "2026-12-16T14:00:30.000Z"
    }
   ],
   "PGR": [
@@ -16642,7 +16604,7 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 95,
+   "runs": 96,
    "llm_calls": 1,
    "input_tokens": 640,
    "output_tokens": 88,
@@ -16710,11 +16672,11 @@
   }
  ],
  "account": {
-  "equity": 100596.27,
+  "equity": 100587.67,
   "cash": 69837.39,
-  "positions_value": 30758.88,
+  "positions_value": 30750.28,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T13:59:20.565Z"
+  "updated_at": "2026-12-18T14:06:23.286Z"
  },
  "positions": [
   {
@@ -16731,11 +16693,11 @@
    "symbol": "BA",
    "qty": 34,
    "avg_entry": 152.52,
-   "price": 152,
-   "value": 5168,
-   "pnl": -17.68,
-   "pnl_pct": -0.34,
-   "pct_of_portfolio": 5.14
+   "price": 151.8,
+   "value": 5161.2,
+   "pnl": -24.48,
+   "pnl_pct": -0.47,
+   "pct_of_portfolio": 5.13
   },
   {
    "symbol": "DGX",
@@ -16771,10 +16733,10 @@
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 803.35,
-   "value": 4016.75,
-   "pnl": -127.95,
-   "pnl_pct": -3.09,
+   "price": 802.99,
+   "value": 4014.95,
+   "pnl": -129.75,
+   "pnl_pct": -3.13,
    "pct_of_portfolio": 3.99
   },
   {
@@ -16792,7 +16754,7 @@
   "is_open": false,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T13:59:20.565Z"
+  "checked_at": "2026-12-18T14:06:23.286Z"
  },
  "calendar": [
   "2026-12-02",
@@ -16867,8 +16829,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 562,
-  "last_tick": "2026-12-18T13:59:19.597Z",
+  "ticks": 563,
+  "last_tick": "2026-12-18T14:06:22.276Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -16877,7 +16839,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T13:59:20.568Z",
+ "updated_at": "2026-12-18T14:06:23.290Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
