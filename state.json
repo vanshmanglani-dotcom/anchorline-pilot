@@ -2458,10 +2458,10 @@
    "entry_date": "2026-12-17",
    "cost": 4546.8,
    "qty_bought": 135,
-   "last_price": 33.965,
-   "unrealized": 38.48,
-   "unrealized_pct": 0.846,
-   "pct_of_portfolio": 4.53,
+   "last_price": 33.995,
+   "unrealized": 42.52,
+   "unrealized_pct": 0.935,
+   "pct_of_portfolio": 4.54,
    "sessions_held": 2
   },
   {
@@ -2509,9 +2509,9 @@
    "entry_date": "2026-12-17",
    "cost": 4449.76,
    "qty_bought": 58,
-   "last_price": 78.36,
-   "unrealized": 95.12,
-   "unrealized_pct": 2.138,
+   "last_price": 78.33,
+   "unrealized": 93.38,
+   "unrealized_pct": 2.099,
    "pct_of_portfolio": 4.49,
    "sessions_held": 2
   },
@@ -2675,9 +2675,9 @@
    "entry_date": "2026-12-17",
    "cost": 3777.2,
    "qty_bought": 14,
-   "last_price": 272.01,
-   "unrealized": 30.94,
-   "unrealized_pct": 0.819,
+   "last_price": 271.6642,
+   "unrealized": 26.1,
+   "unrealized_pct": 0.691,
    "pct_of_portfolio": 3.76,
    "sessions_held": 2
   },
@@ -2736,9 +2736,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 156.12,
-   "unrealized": 93.6,
-   "unrealized_pct": 2.36,
+   "last_price": 156.075,
+   "unrealized": 92.43,
+   "unrealized_pct": 2.331,
    "pct_of_portfolio": 4.01,
    "sessions_held": 2
   },
@@ -2848,9 +2848,9 @@
    "entry_date": "2026-12-18",
    "cost": 4020.48,
    "qty_bought": 48,
-   "last_price": 85.205,
-   "unrealized": 69.36,
-   "unrealized_pct": 1.725,
+   "last_price": 85.17,
+   "unrealized": 67.68,
+   "unrealized_pct": 1.683,
    "pct_of_portfolio": 4.04,
    "sessions_held": 1
   },
@@ -2959,10 +2959,10 @@
    "entry_date": "2026-12-18",
    "cost": 4029,
    "qty_bought": 316,
-   "last_price": 13.0601,
-   "unrealized": 97.99,
-   "unrealized_pct": 2.432,
-   "pct_of_portfolio": 4.08,
+   "last_price": 13.0441,
+   "unrealized": 92.94,
+   "unrealized_pct": 2.307,
+   "pct_of_portfolio": 4.07,
    "sessions_held": 1
   },
   {
@@ -3016,10 +3016,10 @@
    "entry_date": "2026-12-18",
    "cost": 3935.16,
    "qty_bought": 36,
-   "last_price": 108.6551,
-   "unrealized": -23.58,
-   "unrealized_pct": -0.599,
-   "pct_of_portfolio": 3.87,
+   "last_price": 108.59,
+   "unrealized": -25.92,
+   "unrealized_pct": -0.659,
+   "pct_of_portfolio": 3.86,
    "sessions_held": 1
   }
  ],
@@ -9188,7 +9188,8 @@
   "bz:147699859": 1797616998356,
   "bz:147699858": 1797616998356,
   "bz:147699857": 1797616998356,
-  "prnewswire:https://www.prnewswire.com/news-releases/hyperscale-datas-alliance-cloud-services-receives-city-approval-to-complete-its-dowagiac-michigan-ai-data-center-302971950.html": 1797616998356
+  "prnewswire:https://www.prnewswire.com/news-releases/hyperscale-datas-alliance-cloud-services-receives-city-approval-to-complete-its-dowagiac-michigan-ai-data-center-302971950.html": 1797616998356,
+  "bz:147703217": 1797617272140
  },
  "recent": {
   "MCO": [
@@ -18638,11 +18639,19 @@
     "url": "https://www.prnewswire.com/news-releases/hyperscale-datas-alliance-cloud-services-receives-city-approval-to-complete-its-dowagiac-michigan-ai-data-center-302971950.html",
     "t": "2026-12-18T18:01:00.000Z"
    }
+  ],
+  "BBOX": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Citigroup Initiates Coverage of Tritax Big Box REIT with Buy Rating",
+    "url": "https://www.marketscreener.com/news/citigroup-starts-tritax-big-box-reit-coverage-at-buy-ce7850d2d88af725",
+    "t": "2026-12-18T18:04:01Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1324,
-  "news_since": "2026-12-18T18:03:46.921Z"
+  "news_since": "2026-12-18T18:07:54.208Z"
  },
  "days": {
   "2026-12-16": {
@@ -18687,14 +18696,14 @@
    "notes": []
   },
   "2026-12-18": {
-   "news_read": 483,
-   "screened": 324,
+   "news_read": 484,
+   "screened": 325,
    "entered": 4,
    "exited": 4,
    "skipped": {
     "negative news (long-only pilot)": 15,
     "no clear catalyst": 171,
-    "news link may not open for readers": 112,
+    "news link may not open for readers": 113,
     "not a company event": 20,
     "spread too wide": 8,
     "conviction too low": 6,
@@ -18723,11 +18732,11 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 158,
-   "llm_calls": 21,
-   "input_tokens": 35146,
-   "output_tokens": 20854,
-   "llm_usd": 0.104565,
+   "runs": 159,
+   "llm_calls": 22,
+   "input_tokens": 35558,
+   "output_tokens": 20939,
+   "llm_usd": 0.105193,
    "infra_usd": 0
   }
  },
@@ -18791,89 +18800,89 @@
   }
  ],
  "account": {
-  "equity": 101181.61,
+  "equity": 101168.83,
   "cash": 72055.78,
-  "positions_value": 29125.83,
+  "positions_value": 29113.05,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-18T18:03:46.998Z"
+  "updated_at": "2026-12-18T18:07:54.320Z"
  },
  "positions": [
   {
    "symbol": "AIR",
    "qty": 36,
    "avg_entry": 109.31,
-   "price": 108.6551,
-   "value": 3911.5836,
-   "pnl": -23.5764,
-   "pnl_pct": -0.6,
-   "pct_of_portfolio": 3.87
+   "price": 108.59,
+   "value": 3909.24,
+   "pnl": -25.92,
+   "pnl_pct": -0.66,
+   "pct_of_portfolio": 3.86
   },
   {
    "symbol": "BA",
    "qty": 26,
    "avg_entry": 152.52,
-   "price": 156.12,
-   "value": 4059.12,
-   "pnl": 93.6,
-   "pnl_pct": 2.36,
+   "price": 156.075,
+   "value": 4057.95,
+   "pnl": 92.43,
+   "pnl_pct": 2.33,
    "pct_of_portfolio": 4.01
   },
   {
    "symbol": "DGX",
    "qty": 14,
    "avg_entry": 269.8,
-   "price": 272.01,
-   "value": 3808.14,
-   "pnl": 30.94,
-   "pnl_pct": 0.82,
+   "price": 271.6642,
+   "value": 3803.2988,
+   "pnl": 26.0988,
+   "pnl_pct": 0.69,
    "pct_of_portfolio": 3.76
   },
   {
    "symbol": "GEHC",
    "qty": 58,
    "avg_entry": 76.72,
-   "price": 78.36,
-   "value": 4544.88,
-   "pnl": 95.12,
-   "pnl_pct": 2.14,
+   "price": 78.33,
+   "value": 4543.14,
+   "pnl": 93.38,
+   "pnl_pct": 2.1,
    "pct_of_portfolio": 4.49
   },
   {
    "symbol": "GM",
    "qty": 48,
    "avg_entry": 83.76,
-   "price": 85.205,
-   "value": 4089.84,
-   "pnl": 69.36,
-   "pnl_pct": 1.73,
+   "price": 85.17,
+   "value": 4088.16,
+   "pnl": 67.68,
+   "pnl_pct": 1.68,
    "pct_of_portfolio": 4.04
   },
   {
    "symbol": "SOFI",
    "qty": 316,
    "avg_entry": 12.75,
-   "price": 13.0601,
-   "value": 4126.9916,
-   "pnl": 97.9916,
-   "pnl_pct": 2.43,
-   "pct_of_portfolio": 4.08
+   "price": 13.0441,
+   "value": 4121.9356,
+   "pnl": 92.9356,
+   "pnl_pct": 2.31,
+   "pct_of_portfolio": 4.07
   },
   {
    "symbol": "TDS",
    "qty": 135,
    "avg_entry": 33.68,
-   "price": 33.965,
-   "value": 4585.275,
-   "pnl": 38.475,
-   "pnl_pct": 0.85,
-   "pct_of_portfolio": 4.53
+   "price": 33.995,
+   "value": 4589.325,
+   "pnl": 42.525,
+   "pnl_pct": 0.94,
+   "pct_of_portfolio": 4.54
   }
  ],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T18:03:46.998Z"
+  "checked_at": "2026-12-18T18:07:54.320Z"
  },
  "calendar": [
   "2026-12-02",
@@ -18923,33 +18932,33 @@
   "prnewswire": {
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-18T18:03:46.498Z"
+   "checked_at": "2026-12-18T18:07:51.713Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T18:03:46.530Z"
+   "checked_at": "2026-12-18T18:07:51.749Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T18:03:46.628Z"
+   "checked_at": "2026-12-18T18:07:51.746Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 11,
-   "checked_at": "2026-12-18T18:03:46.644Z"
+   "count": 12,
+   "checked_at": "2026-12-18T18:07:51.884Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-18T18:03:46.846Z"
+   "checked_at": "2026-12-18T18:07:52.140Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 625,
-  "last_tick": "2026-12-18T18:03:45.373Z",
+  "ticks": 626,
+  "last_tick": "2026-12-18T18:07:50.667Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -18958,7 +18967,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T18:03:47.001Z",
+ "updated_at": "2026-12-18T18:07:54.323Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
