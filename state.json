@@ -2426,9 +2426,9 @@
    "entry_date": "2026-12-17",
    "cost": 4144.7,
    "qty_bought": 5,
-   "last_price": 797.57,
-   "unrealized": -156.85,
-   "unrealized_pct": -3.784,
+   "last_price": 797.62,
+   "unrealized": -156.6,
+   "unrealized_pct": -3.778,
    "pct_of_portfolio": 3.97,
    "sessions_held": 2
   }
@@ -16951,7 +16951,7 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 19,
+   "runs": 20,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -16985,11 +16985,11 @@
   }
  ],
  "account": {
-  "equity": 100530.46,
+  "equity": 100530.71,
   "cash": 69838.17,
-  "positions_value": 30692.29,
+  "positions_value": 30692.54,
   "last_equity": 99993.04,
-  "updated_at": "2026-12-18T06:42:57.745Z"
+  "updated_at": "2026-12-18T06:50:02.157Z"
  },
  "positions": [
   {
@@ -17046,9 +17046,9 @@
    "symbol": "MU",
    "qty": 5,
    "avg_entry": 828.94,
-   "price": 797.57,
-   "value": 3987.85,
-   "pnl": -156.85,
+   "price": 797.62,
+   "value": 3988.1,
+   "pnl": -156.6,
    "pnl_pct": -3.78,
    "pct_of_portfolio": 3.97
   },
@@ -17067,7 +17067,7 @@
   "is_open": false,
   "next_open": "2026-12-18T09:30:00-05:00",
   "next_close": "2026-12-18T16:00:00-05:00",
-  "checked_at": "2026-12-18T06:42:57.745Z"
+  "checked_at": "2026-12-18T06:50:02.157Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17142,8 +17142,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 486,
-  "last_tick": "2026-12-18T06:42:56.439Z",
+  "ticks": 487,
+  "last_tick": "2026-12-18T06:50:00.981Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17152,7 +17152,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-18T06:42:57.748Z",
+ "updated_at": "2026-12-18T06:50:02.160Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
