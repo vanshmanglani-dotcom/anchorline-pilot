@@ -12326,12 +12326,6 @@
     "headline": "8-K filed by Eledon Pharmaceuticals, Inc.: 1.01 Entry into a Material Definitive Agreement",
     "url": "https://www.sec.gov/Archives/edgar/data/1404281/000119312526501862/0001193125-26-501862-index.htm",
     "t": "2026-12-18T02:58:20.000Z"
-   },
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Eledon Pharmaceuticals, Inc.: 1.02 Termination of a Material Definitive Agreement; 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/1404281/000119312526501509/0001193125-26-501509-index.htm",
-    "t": "2026-12-17T22:00:04.000Z"
    }
   ],
   "INDP": [
@@ -12520,70 +12514,6 @@
     "headline": "8-K filed by FIRST MID BANCSHARES, INC.: 8.01 Other Events",
     "url": "https://www.sec.gov/Archives/edgar/data/700565/000117184326008147/0001171843-26-008147-index.htm",
     "t": "2026-12-17T22:07:22.000Z"
-   }
-  ],
-  "LVO": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by LiveOne, Inc.: 2.02 Results of Operations and Financial Condition; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1491419/000121390026130560/0001213900-26-130560-index.htm",
-    "t": "2026-12-17T22:01:09.000Z"
-   }
-  ],
-  "FRST": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Primis Financial Corp.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1325670/000110465926138529/0001104659-26-138529-index.htm",
-    "t": "2026-12-17T22:00:49.000Z"
-   }
-  ],
-  "PTN": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by PALATIN TECHNOLOGIES INC: 1.01 Entry into a Material Definitive Agreement; 3.02 Unregistered Sales of Equity Securities; 7.01 Regulation FD Disclosure",
-    "url": "https://www.sec.gov/Archives/edgar/data/911216/000149315226057235/0001493152-26-057235-index.htm",
-    "t": "2026-12-17T22:00:25.000Z"
-   }
-  ],
-  "NEXM": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by NexMetals Mining Corp.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/795800/000149315226057234/0001493152-26-057234-index.htm",
-    "t": "2026-12-17T22:00:17.000Z"
-   }
-  ],
-  "TALO": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by TALOS ENERGY INC.: 1.01 Entry into a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; 7.01 Regulation FD Disclosure",
-    "url": "https://www.sec.gov/Archives/edgar/data/1724965/000119312526501504/0001193125-26-501504-index.htm",
-    "t": "2026-12-17T21:57:09.000Z"
-   }
-  ],
-  "RRBI": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by RED RIVER BANCSHARES INC: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1071236/000107123626000075/0001071236-26-000075-index.htm",
-    "t": "2026-12-17T21:56:45.000Z"
-   }
-  ],
-  "PTIV": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Pineapple Financial Inc.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1938109/000149315226057227/0001493152-26-057227-index.htm",
-    "t": "2026-12-17T21:55:11.000Z"
-   }
-  ],
-  "IESC": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by IES Holdings, Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1048268/000104826826000219/0001048268-26-000219-index.htm",
-    "t": "2026-12-17T21:54:52.000Z"
    }
   ],
   "FMC": [
@@ -14286,7 +14216,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 179,
+   "runs": 180,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14358,7 +14288,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T21:54:31.684Z"
+  "updated_at": "2026-12-19T22:01:35.762Z"
  },
  "positions": [
   {
@@ -14476,7 +14406,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T21:54:31.684Z"
+  "checked_at": "2026-12-19T22:01:35.762Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14554,8 +14484,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 898,
-  "last_tick": "2026-12-19T21:54:30.070Z",
+  "ticks": 899,
+  "last_tick": "2026-12-19T22:01:34.707Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14564,7 +14494,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T21:54:31.687Z",
+ "updated_at": "2026-12-19T22:01:35.765Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
