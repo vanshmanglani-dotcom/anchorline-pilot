@@ -11626,14 +11626,6 @@
     "t": "2026-12-17T19:02:52Z"
    }
   ],
-  "AREC": [
-   {
-    "source": "prnewswire",
-    "headline": "Rosen Law Firm Encourages American Resources Corporation Investors to Inquire About Securities Class Action Investigation - AREC",
-    "url": "https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-american-resources-corporation-investors-to-inquire-about-securities-class-action-investigation---arec-302970984.html",
-    "t": "2026-12-17T18:41:00.000Z"
-   }
-  ],
   "BCBP": [
    {
     "source": "globenewswire",
@@ -15738,7 +15730,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 144,
+   "runs": 145,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -15810,7 +15802,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T18:34:52.203Z"
+  "updated_at": "2026-12-19T18:41:57.034Z"
  },
  "positions": [
   {
@@ -15928,7 +15920,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T18:34:52.203Z"
+  "checked_at": "2026-12-19T18:41:57.034Z"
  },
  "calendar": [
   "2026-12-02",
@@ -16006,8 +15998,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 863,
-  "last_tick": "2026-12-19T18:34:50.873Z",
+  "ticks": 864,
+  "last_tick": "2026-12-19T18:41:55.462Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -16016,7 +16008,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T18:34:52.204Z",
+ "updated_at": "2026-12-19T18:41:57.036Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
