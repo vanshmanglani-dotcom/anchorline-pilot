@@ -11724,12 +11724,6 @@
     "headline": "Rocket Lab Completes Acquisition of Iridium Communications",
     "url": "https://www.newswire.ca/news-releases/rocket-lab-completes-iridium-acquisition-creating-an-end-to-end-space-company-that-builds-launches-and-operates-satellite-constellations-831292880.html",
     "t": "2026-12-17T14:32:34Z"
-   },
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Iridium Communications Inc.: 2.01 Completion of Acquisition or Disposition of Assets; 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; 3.03 Material Modifications to Rights of Security Holders",
-    "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/0000950103-26-019386-index.htm",
-    "t": "2026-12-17T14:17:36.000Z"
    }
   ],
   "MDA": [
@@ -12716,30 +12710,6 @@
     "headline": "8-K filed by INVO Fertility, Inc.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
     "url": "https://www.sec.gov/Archives/edgar/data/1417926/000149315226057149/0001493152-26-057149-index.htm",
     "t": "2026-12-17T14:18:23.000Z"
-   }
-  ],
-  "MOBX": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by MOBIX LABS, INC: 7.01 Regulation FD Disclosure; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1855467/000149315226057147/0001493152-26-057147-index.htm",
-    "t": "2026-12-17T14:15:31.000Z"
-   }
-  ],
-  "BTTC": [
-   {
-    "source": "globenewswire",
-    "headline": "Black Titan Corporation Announces Share Consolidation",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423615/0/en/black-titan-corporation-announces-share-consolidation.html",
-    "t": "2026-12-17T14:15:00.000Z"
-   }
-  ],
-  "WOLF": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by WOLFSPEED, INC.: 1.01 Entry into a Material Definitive Agreement; 3.02 Unregistered Sales of Equity Securities; 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/895419/000119312526500457/0001193125-26-500457-index.htm",
-    "t": "2026-12-17T14:12:07.000Z"
    }
   ],
   "INAB": [
@@ -18438,7 +18408,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 97,
+   "runs": 98,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -18510,7 +18480,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T14:10:50.780Z"
+  "updated_at": "2026-12-19T14:17:53.620Z"
  },
  "positions": [
   {
@@ -18628,7 +18598,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T14:10:50.780Z"
+  "checked_at": "2026-12-19T14:17:53.620Z"
  },
  "calendar": [
   "2026-12-02",
@@ -18706,8 +18676,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 816,
-  "last_tick": "2026-12-19T14:10:49.057Z",
+  "ticks": 817,
+  "last_tick": "2026-12-19T14:17:52.274Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -18716,7 +18686,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T14:10:50.783Z",
+ "updated_at": "2026-12-19T14:17:53.623Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
