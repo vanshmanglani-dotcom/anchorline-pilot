@@ -12336,12 +12336,6 @@
     "t": "2026-12-17T14:32:04Z"
    },
    {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by FACTSET RESEARCH SYSTEMS INC: 2.02 Results of Operations and Financial Condition; 5.07 Submission of Matters to a Vote of Security Holders; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1013237/000162828026079909/0001628280-26-079909-index.htm",
-    "t": "2026-12-17T12:05:24.000Z"
-   },
-   {
     "source": "pub:marketscreener.com",
     "headline": "Goldman Sachs Adjusts FactSet Research Systems Price Target",
     "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-factset-research-systems-price-target-to-244-from-237-ce7850d2d888f32d",
@@ -18726,7 +18720,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 75,
+   "runs": 76,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -18798,7 +18792,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T12:02:35.724Z"
+  "updated_at": "2026-12-19T12:09:38.258Z"
  },
  "positions": [
   {
@@ -18916,7 +18910,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T12:02:35.724Z"
+  "checked_at": "2026-12-19T12:09:38.258Z"
  },
  "calendar": [
   "2026-12-02",
@@ -18994,8 +18988,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 794,
-  "last_tick": "2026-12-19T12:02:34.609Z",
+  "ticks": 795,
+  "last_tick": "2026-12-19T12:09:37.110Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -19004,7 +18998,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T12:02:35.726Z",
+ "updated_at": "2026-12-19T12:09:38.261Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
