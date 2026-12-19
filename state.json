@@ -10056,12 +10056,6 @@
     "t": "2026-12-17T19:33:56.000Z"
    },
    {
-    "source": "prnewswire",
-    "headline": "Vail Resorts Board of Directors Issues Update on its 2026 Annual Shareholder Meeting Vote",
-    "url": "https://www.prnewswire.com/news-releases/vail-resorts-board-of-directors-issues-update-on-its-2026-annual-shareholder-meeting-vote-302971168.html",
-    "t": "2026-12-17T19:30:00.000Z"
-   },
-   {
     "source": "sec_edgar_8k",
     "headline": "8-K filed by VAIL RESORTS INC: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 5.07 Submission of Matters to a Vote of Security Holders",
     "url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000190/0000812011-26-000190-index.htm",
@@ -11478,14 +11472,6 @@
     "headline": "Bernstein Adjusts Caterpillar Price Target to $575 From $664",
     "url": "https://www.marketscreener.com/news/bernstein-adjusts-caterpillar-price-target-to-575-from-664-ce7850d2d981fe25",
     "t": "2026-12-18T14:32:34Z"
-   }
-  ],
-  "YSWY": [
-   {
-    "source": "prnewswire",
-    "headline": "Yesway Opens New Allsup's Store in Lorenzo, Texas",
-    "url": "https://www.prnewswire.com/news-releases/yesway-opens-new-allsups-store-in-lorenzo-texas-302971177.html",
-    "t": "2026-12-17T19:31:00.000Z"
    }
   ],
   "CMTV": [
@@ -14634,7 +14620,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 152,
+   "runs": 153,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14706,7 +14692,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T19:24:33.728Z"
+  "updated_at": "2026-12-19T19:31:36.533Z"
  },
  "positions": [
   {
@@ -14824,7 +14810,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T19:24:33.728Z"
+  "checked_at": "2026-12-19T19:31:36.533Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14902,8 +14888,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 871,
-  "last_tick": "2026-12-19T19:24:32.294Z",
+  "ticks": 872,
+  "last_tick": "2026-12-19T19:31:35.250Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14912,7 +14898,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T19:24:33.732Z",
+ "updated_at": "2026-12-19T19:31:36.537Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
