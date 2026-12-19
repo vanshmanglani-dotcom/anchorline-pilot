@@ -11700,51 +11700,7 @@
     "t": "2026-12-17T16:12:00.000Z"
    }
   ],
-  "ATRAV": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "Mikkel Lohmann Davidsen appointed to lead Atria Denmark",
-    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F8_bafe344d-4050-4285-83b0-360240939697",
-    "t": "2026-12-17T15:33:00Z"
-   }
-  ],
-  "SEDG": [
-   {
-    "source": "pub:de.marketscreener.com",
-    "headline": "Morgan Stanley Downgrades SolarEdge Technologies to Underweight",
-    "url": "https://de.marketscreener.com/boerse-nachrichten/solaredge-technologies-inc-von-morgan-stanley-auf-verkauf-zurueckgestuft-ce7850ddd98df120",
-    "t": "2026-12-17T15:32:32Z"
-   }
-  ],
-  "OMASP": [
-   {
-    "source": "globenewswire",
-    "headline": "OmaSp to Discontinue Individual Pillar III Disclosure Reports",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423487/0/en/oma-savings-bank-plc-no-longer-publishing-pillar-iii-disclosure-reporting.html",
-    "t": "2026-12-17T15:31:59Z"
-   },
-   {
-    "source": "globenewswire",
-    "headline": "OmaSp Appoints Markus Lauri as Chief Business Officer",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423493/0/en/markus-lauri-appointed-as-chief-business-officer-at-oma-savings-bank-plc.html",
-    "t": "2026-12-17T15:31:59Z"
-   }
-  ],
-  "AMX": [
-   {
-    "source": "pub:morningstar.com",
-    "headline": "Veea Inc. Announces Commercial Adoption of SecureConnect via Telcel",
-    "url": "https://www.morningstar.com/news/globe-newswire/9898147/veea-advances-commercialization-in-mexico-as-16-businesses-adopt-secureconnect-following-successful-proof-of-concept-deployments",
-    "t": "2026-12-17T15:31:57Z"
-   }
-  ],
   "DRTS": [
-   {
-    "source": "globenewswire",
-    "headline": "Alpha Tau Medical Receives FDA Approval for OUTSMART Clinical Trial",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423509/0/en/alpha-tau-receives-fda-approval-to-initiate-first-alpha-dart-clinical-trial-for-recurrent-brain-metastases.html",
-    "t": "2026-12-17T15:31:55Z"
-   },
    {
     "source": "globenewswire",
     "headline": "Alpha Tau Medical Announces First Patient Treatments in ReFOCUS Prostate Cancer Study and $20 Million Milestone Payment",
@@ -11754,49 +11710,13 @@
   ],
   "DHL": [
    {
-    "source": "pub:moomoo.com",
-    "headline": "BofA Securities Updates DHL Group Estimates Amid Strong Fourth-Quarter Outlook",
-    "url": "https://www.moomoo.com/hant/news/post/1007908009/global-equities-roundup-market-talk",
-    "t": "2026-12-17T15:31:48Z"
-   },
-   {
     "source": "pub:finanzen.net",
     "headline": "German Federal Network Agency Provisionally Approves Higher Postage Rates for Deutsche Post",
     "url": "https://www.finanzen.net/nachricht/aktien/bundesnetzagentur-genehmigt-neue-brief-und-privatpaket-portos-vorlaeufig-16124839",
     "t": "2026-12-18T15:31:48Z"
    }
   ],
-  "LONN": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "Lonza Receives Price Target Increase from Octavian",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-schweiz-smi-von-schwergewichten-in-erholung-gebremst-1036845461",
-    "t": "2026-12-17T15:31:48Z"
-   }
-  ],
-  "ONC": [
-   {
-    "source": "prnewswire",
-    "headline": "BeOne Medicines Announces Public Funding for TEVIMBRA in Ontario",
-    "url": "https://www.newswire.ca/fr/news-releases/tevimbra-md-est-maintenant-rembourse-par-le-regime-public-en-ontario-pour-le-traitement-de-premiere-intention-du-carcinome-nasopharynge-recurrent-ou-metastatique-832959084.html",
-    "t": "2026-12-17T15:31:47Z"
-   }
-  ],
-  "ING": [
-   {
-    "source": "pub:pap-mediaroom.pl",
-    "headline": "ING Bank Śląski S.A. Announces Early Repayment of Senior Non-Preferred Loan to ING Bank N.V.",
-    "url": "https://pap-mediaroom.pl/biznes-i-finanse/ing-bank-slaski-sa-282026-decyzja-zarzadu-banku-w-sprawie-splaty",
-    "t": "2026-12-17T15:31:47Z"
-   }
-  ],
   "RMS": [
-   {
-    "source": "pub:milanofinanza.it",
-    "headline": "J.P. Morgan Lowers Price Target for Hermès",
-    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-hermes-jpm-riduce-target-price-202612171316029674",
-    "t": "2026-12-17T15:31:41Z"
-   },
    {
     "source": "pub:milanofinanza.it",
     "headline": "Hermès to Present Men's Collection at Paris Fashion Week",
@@ -11805,12 +11725,6 @@
    }
   ],
   "AIR": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Airbus Wins German Armed Forces Contract for Missile Detection Satellites",
-    "url": "https://www.marketscreener.com/news/airbus-wins-german-army-contract-for-space-based-missile-detection-satellites-ce7850dddb8ef025",
-    "t": "2026-12-17T15:31:36Z"
-   },
    {
     "source": "pub:cargonewswire.com",
     "headline": "Airbus Expands A350F Flight-Test Campaign with Second Prototype",
@@ -17130,7 +17044,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 111,
+   "runs": 112,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -17202,7 +17116,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T15:29:30.288Z"
+  "updated_at": "2026-12-19T15:36:33.252Z"
  },
  "positions": [
   {
@@ -17320,7 +17234,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T15:29:30.288Z"
+  "checked_at": "2026-12-19T15:36:33.252Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17398,8 +17312,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 830,
-  "last_tick": "2026-12-19T15:29:29.034Z",
+  "ticks": 831,
+  "last_tick": "2026-12-19T15:36:31.960Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17408,7 +17322,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T15:29:30.290Z",
+ "updated_at": "2026-12-19T15:36:33.253Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
