@@ -10422,12 +10422,6 @@
   ],
   "HSBC": [
    {
-    "source": "pub:moomoo.com",
-    "headline": "HSBC Holdings plc Announces Share Repurchase and Cancellation",
-    "url": "https://www.moomoo.com/ja/news/post/1007889826/hsbc-holdings-00005-hk-repurchased-980000-shares-on-december-16",
-    "t": "2026-12-17T15:01:42Z"
-   },
-   {
     "source": "pub:avanza.se",
     "headline": "HSBC Lowers Price Target for Volvo Cars",
     "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F21_3b27590b-075c-41bc-b0d3-9f080e9f1e7f",
@@ -17144,7 +17138,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 106,
+   "runs": 107,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -17216,7 +17210,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T15:01:05.135Z"
+  "updated_at": "2026-12-19T15:08:07.790Z"
  },
  "positions": [
   {
@@ -17334,7 +17328,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T15:01:05.135Z"
+  "checked_at": "2026-12-19T15:08:07.790Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17412,8 +17406,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 825,
-  "last_tick": "2026-12-19T15:01:03.904Z",
+  "ticks": 826,
+  "last_tick": "2026-12-19T15:08:06.636Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17422,7 +17416,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T15:01:05.138Z",
+ "updated_at": "2026-12-19T15:08:07.792Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
