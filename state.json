@@ -11234,12 +11234,6 @@
   ],
   "ACN": [
    {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Accenture plc: 2.02 Results of Operations and Financial Condition; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/0001467373-26-000056-index.htm",
-    "t": "2026-12-17T11:41:25.000Z"
-   },
-   {
     "source": "pub:marketscreener.com",
     "headline": "Morgan Stanley Adjusts Accenture Price Target to $233",
     "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-accenture-to-233-from-236-maintains-equalweight-rating-ce7850d2d880f72d",
@@ -13132,22 +13126,6 @@
     "headline": "8-K filed by Investar Holding Corp: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
     "url": "https://www.sec.gov/Archives/edgar/data/1602658/000143774926040091/0001437749-26-040091-index.htm",
     "t": "2026-12-17T12:00:19.000Z"
-   }
-  ],
-  "USGO": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by U.S. GoldMining Inc.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1947244/000149315226057119/0001493152-26-057119-index.htm",
-    "t": "2026-12-17T11:45:17.000Z"
-   }
-  ],
-  "MEI": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by METHODE ELECTRONICS INC: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000079/0000065270-26-000079-index.htm",
-    "t": "2026-12-17T11:45:09.000Z"
    }
   ],
   "GTE": [
@@ -18798,7 +18776,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 71,
+   "runs": 72,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -18870,7 +18848,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T11:41:01.608Z"
+  "updated_at": "2026-12-19T11:48:05.133Z"
  },
  "positions": [
   {
@@ -18988,7 +18966,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T11:41:01.608Z"
+  "checked_at": "2026-12-19T11:48:05.133Z"
  },
  "calendar": [
   "2026-12-02",
@@ -19066,8 +19044,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 790,
-  "last_tick": "2026-12-19T11:41:00.225Z",
+  "ticks": 791,
+  "last_tick": "2026-12-19T11:48:03.241Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -19076,7 +19054,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T11:41:01.610Z",
+ "updated_at": "2026-12-19T11:48:05.135Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
