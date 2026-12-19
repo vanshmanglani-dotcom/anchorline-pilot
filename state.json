@@ -11164,14 +11164,6 @@
     "t": "2026-12-18T11:01:32.000Z"
    }
   ],
-  "TENX": [
-   {
-    "source": "prnewswire",
-    "headline": "TENX SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Tenax Therapeutics (NASDAQ: TENX) Investors of Securities Class Action Lawsuit Deadline on December 28, 2026",
-    "url": "https://www.prnewswire.com/news-releases/tenx-shareholder-action-reminder-faruqi--faruqi-llp-reminds-tenax-therapeutics-nasdaq-tenx-investors-of-securities-class-action-lawsuit-deadline-on-december-28-2026-302970503.html",
-    "t": "2026-12-17T15:50:00.000Z"
-   }
-  ],
   "SRXH": [
    {
     "source": "sec_edgar_8k",
@@ -11475,12 +11467,6 @@
    }
   ],
   "NVDA": [
-   {
-    "source": "prnewswire",
-    "headline": "NVDA SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds NVIDIA (NASDAQ: NVDA) Investors of Securities Class Action Lawsuit Deadline on January 8, 2027",
-    "url": "https://www.prnewswire.com/news-releases/nvda-shareholder-action-reminder-faruqi--faruqi-llp-reminds-nvidia-nasdaq-nvda-investors-of-securities-class-action-lawsuit-deadline-on-january-8-2027-302970388.html",
-    "t": "2026-12-17T15:45:00.000Z"
-   },
    {
     "source": "pub:moomoo.com",
     "headline": "Commerce Department Discloses Timeline of NVIDIA-Megaspeed Investigation",
@@ -17044,7 +17030,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 114,
+   "runs": 115,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -17116,7 +17102,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T15:43:51.643Z"
+  "updated_at": "2026-12-19T15:50:56.026Z"
  },
  "positions": [
   {
@@ -17234,7 +17220,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T15:43:51.643Z"
+  "checked_at": "2026-12-19T15:50:56.026Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17312,8 +17298,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 833,
-  "last_tick": "2026-12-19T15:43:50.019Z",
+  "ticks": 834,
+  "last_tick": "2026-12-19T15:50:54.498Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17322,7 +17308,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T15:43:51.645Z",
+ "updated_at": "2026-12-19T15:50:56.028Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
