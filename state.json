@@ -10171,12 +10171,6 @@
   "LULU": [
    {
     "source": "prnewswire",
-    "headline": "Pomerantz Law Firm Announces the Filing of a Class Action Against lululemon athletica inc. and Certain Officers - LULU",
-    "url": "https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-lululemon-athletica-inc-and-certain-officers--lulu-302970509.html",
-    "t": "2026-12-17T15:00:00.000Z"
-   },
-   {
-    "source": "prnewswire",
     "headline": "LULU UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds lululemon (NASDAQ: LULU) Investors of Securities Class Action Lawsuit Deadline on January 4, 2027",
     "url": "https://www.prnewswire.com/news-releases/lulu-upcoming-deadline-faruqi--faruqi-llp-reminds-lululemon-nasdaq-lulu-investors-of-securities-class-action-lawsuit-deadline-on-january-4-2027-302970565.html",
     "t": "2026-12-18T15:31:00.000Z"
@@ -10191,12 +10185,6 @@
    }
   ],
   "BA": [
-   {
-    "source": "prnewswire",
-    "headline": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in The Boeing Company of Class Action Lawsuit and Upcoming Deadlines - BA",
-    "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-the-boeing-company-of-class-action-lawsuit-and-upcoming-deadlines---ba-302970310.html",
-    "t": "2026-12-17T15:00:00.000Z"
-   },
    {
     "source": "prnewswire",
     "headline": "BA SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Boeing (NYSE: BA) Investors of Securities Class Action Lawsuit Deadline on February 2, 2027",
@@ -11192,12 +11180,6 @@
   ],
   "SRXH": [
    {
-    "source": "prnewswire",
-    "headline": "Pomerantz Law Firm Announces the Filing of a Class Action Against SRX Global Inc. f/k/a SRx Health Solutions, Inc. Fund and Certain Officers - SRXH",
-    "url": "https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-srx-global-inc-fka-srx-health-solutions-inc-fund-and-certain-officers--srxh-302964349.html",
-    "t": "2026-12-17T15:00:00.000Z"
-   },
-   {
     "source": "sec_edgar_8k",
     "headline": "8-K filed by SRX Global Inc.: 1.01 Entry into a Material Definitive Agreement; 2.01 Completion of Acquisition or Disposition of Assets; 3.02 Unregistered Sales of Equity Securities",
     "url": "https://www.sec.gov/Archives/edgar/data/1471727/000149315226057225/0001493152-26-057225-index.htm",
@@ -11646,33 +11628,13 @@
   ],
   "LEN": [
    {
-    "source": "prnewswire",
-    "headline": "LEN SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Lennar (NYSE: LEN) Investors of Securities Class Action Lawsuit Deadline on January 11, 2027",
-    "url": "https://www.prnewswire.com/news-releases/len-shareholder-action-reminder-faruqi--faruqi-llp-reminds-lennar-nyse-len-investors-of-securities-class-action-lawsuit-deadline-on-january-11-2027-302970256.html",
-    "t": "2026-12-17T14:55:00.000Z"
-   },
-   {
     "source": "pub:marketscreener.com",
     "headline": "Analysts Adjust Price Targets for Lennar Corporation",
     "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-lennar-price-target-to-80-from-92-ce7850d2d889fe25",
     "t": "2026-12-18T19:02:36Z"
    }
   ],
-  "UUUU": [
-   {
-    "source": "prnewswire",
-    "headline": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Energy Fuels Inc. - UUUU",
-    "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-energy-fuels-inc---uuuu-302970319.html",
-    "t": "2026-12-17T15:00:00.000Z"
-   }
-  ],
   "MDLN": [
-   {
-    "source": "prnewswire",
-    "headline": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Medline Inc. of Class Action Lawsuit and Upcoming Deadlines - MDLN",
-    "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-medline-inc-of-class-action-lawsuit-and-upcoming-deadlines--mdln-302970314.html",
-    "t": "2026-12-17T15:00:00.000Z"
-   },
    {
     "source": "prnewswire",
     "headline": "Medline Inc. (NASDAQ: MDLN) Securities Class Action: Hagens Berman Alerts Investors in $MDLN Stock Fraud Lawsuit Ahead of January 25, 2027 Lead Plaintiff Deadline.",
@@ -11701,24 +11663,12 @@
   "IVA": [
    {
     "source": "prnewswire",
-    "headline": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Inventiva S.A. - IVA",
-    "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-inventiva-sa---iva-302970296.html",
-    "t": "2026-12-17T15:00:00.000Z"
-   },
-   {
-    "source": "prnewswire",
     "headline": "IVA INVESTIGATION ALERT: Hagens Berman Investigates Inventiva S.A. (NASDAQ: IVA) Following Disclosure That Phase 3 NATiV3 Liver Histology Reads Cannot Be Reliably Interpreted",
     "url": "https://www.prnewswire.com/news-releases/iva-investigation-alert-hagens-berman-investigates-inventiva-sa-nasdaq-iva-following-disclosure-that-phase-3-nativ3-liver-histology-reads-cannot-be-reliably-interpreted-302971113.html",
     "t": "2026-12-17T20:35:00.000Z"
    }
   ],
   "SMR": [
-   {
-    "source": "prnewswire",
-    "headline": "Pomerantz Law Firm Announces the Filing of a Class Action Against NuScale Power Corporation and Certain Officers - SMR",
-    "url": "https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-nuscale-power-corporation-and-certain-officers--smr-302970512.html",
-    "t": "2026-12-17T15:00:00.000Z"
-   },
    {
     "source": "prnewswire",
     "headline": "NuScale Power Corporation (SMR) Class Action Lawsuit Seeks Recovery for Investors; January 11, 2027 Deadline- Contact Kessler Topaz Meltzer & Check, LLP",
@@ -11732,21 +11682,7 @@
     "t": "2026-12-18T16:10:00.000Z"
    }
   ],
-  "HCA": [
-   {
-    "source": "prnewswire",
-    "headline": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of HCA Healthcare, Inc. - HCA",
-    "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-hca-healthcare-inc--hca-302970427.html",
-    "t": "2026-12-17T15:00:00.000Z"
-   }
-  ],
   "KGC": [
-   {
-    "source": "prnewswire",
-    "headline": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Kinross Gold Corporation of Class Action Lawsuit and Upcoming Deadlines - KGC",
-    "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-kinross-gold-corporation-of-class-action-lawsuit-and-upcoming-deadlines--kgc-302970537.html",
-    "t": "2026-12-17T15:00:00.000Z"
-   },
    {
     "source": "prnewswire",
     "headline": "KGC UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Kinross Gold (NYSE: KGC) Investors of Securities Class Action Lawsuit Deadline on January 5, 2027",
@@ -11757,40 +11693,12 @@
   "MNTN": [
    {
     "source": "prnewswire",
-    "headline": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in MNTN, Inc. of Class Action Lawsuit and Upcoming Deadlines - MNTN",
-    "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-mntn-inc-of-class-action-lawsuit-and-upcoming-deadlines--mntn-302970304.html",
-    "t": "2026-12-17T15:00:00.000Z"
-   },
-   {
-    "source": "prnewswire",
     "headline": "MNTN UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds MNTN (NYSE: MNTN) Investors of Securities Class Action Lawsuit Deadline on January 19, 2027",
     "url": "https://www.prnewswire.com/news-releases/mntn-upcoming-deadline-faruqi--faruqi-llp-reminds-mntn-nyse-mntn-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027-302970533.html",
     "t": "2026-12-18T15:47:00.000Z"
    }
   ],
-  "F": [
-   {
-    "source": "prnewswire",
-    "headline": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Ford Motor Company - F",
-    "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-ford-motor-company---f-302970335.html",
-    "t": "2026-12-17T15:00:00.000Z"
-   }
-  ],
-  "PSEC": [
-   {
-    "source": "globenewswire",
-    "headline": "Prospect Capital Corporation Announces Pricing of $25 Million Institutional Offering of 8.95% Unsecured Notes due 2031",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423709/0/en/prospect-capital-corporation-announces-pricing-of-25-million-institutional-offering-of-8-95-unsecured-notes-due-2031.html",
-    "t": "2026-12-17T15:01:00.000Z"
-   }
-  ],
   "TCOM": [
-   {
-    "source": "prnewswire",
-    "headline": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Trip.com Group Limited of Class Action Lawsuit and Upcoming Deadlines - TCOM",
-    "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-tripcom-group-limited-of-class-action-lawsuit-and-upcoming-deadlines--tcom-302970301.html",
-    "t": "2026-12-17T15:00:00.000Z"
-   },
    {
     "source": "prnewswire",
     "headline": "TCOM SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Trip.com Group Limited (NASDAQ: TCOM) Investors of Securities Class Action Lawsuit Deadline on January 25, 2027",
@@ -17236,7 +17144,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 105,
+   "runs": 106,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -17308,7 +17216,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T14:54:02.317Z"
+  "updated_at": "2026-12-19T15:01:05.135Z"
  },
  "positions": [
   {
@@ -17426,7 +17334,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T14:54:02.317Z"
+  "checked_at": "2026-12-19T15:01:05.135Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17504,8 +17412,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 824,
-  "last_tick": "2026-12-19T14:54:01.085Z",
+  "ticks": 825,
+  "last_tick": "2026-12-19T15:01:03.904Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17514,7 +17422,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T14:54:02.320Z",
+ "updated_at": "2026-12-19T15:01:05.138Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
