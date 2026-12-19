@@ -12434,12 +12434,6 @@
     "headline": "The Allstate Corporation Announces New $5 Billion Share Repurchase Program",
     "url": "https://www.prnewswire.com/news-releases/allstate-announces-5-billion-share-repurchase-authorization-302970849.html",
     "t": "2026-12-17T14:31:59Z"
-   },
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by ALLSTATE CORP: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000168/0000899051-26-000168-index.htm",
-    "t": "2026-12-17T12:44:31.000Z"
    }
   ],
   "GS": [
@@ -18674,7 +18668,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 81,
+   "runs": 82,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -18746,7 +18740,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T12:38:10.234Z"
+  "updated_at": "2026-12-19T12:45:13.755Z"
  },
  "positions": [
   {
@@ -18864,7 +18858,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T12:38:10.234Z"
+  "checked_at": "2026-12-19T12:45:13.755Z"
  },
  "calendar": [
   "2026-12-02",
@@ -18942,8 +18936,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 800,
-  "last_tick": "2026-12-19T12:38:08.801Z",
+  "ticks": 801,
+  "last_tick": "2026-12-19T12:45:11.993Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -18952,7 +18946,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T12:38:10.237Z",
+ "updated_at": "2026-12-19T12:45:13.757Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
