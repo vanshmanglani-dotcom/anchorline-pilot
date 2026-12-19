@@ -10889,12 +10889,6 @@
   "MDLN": [
    {
     "source": "prnewswire",
-    "headline": "Medline Inc. (NASDAQ: MDLN) Securities Class Action: Hagens Berman Alerts Investors in $MDLN Stock Fraud Lawsuit Ahead of January 25, 2027 Lead Plaintiff Deadline.",
-    "url": "https://www.prnewswire.com/news-releases/medline-inc-nasdaq-mdln-securities-class-action-hagens-berman-alerts-investors-in-mdln-stock-fraud-lawsuit-ahead-of-january-25-2027-lead-plaintiff-deadline-302971115.html",
-    "t": "2026-12-17T20:30:00.000Z"
-   },
-   {
-    "source": "prnewswire",
     "headline": "MDLN UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Medline (NASDAQ: MDLN) Investors of Securities Class Action Lawsuit Deadline on January 25, 2027",
     "url": "https://www.prnewswire.com/news-releases/mdln-upcoming-deadline-faruqi--faruqi-llp-reminds-medline-nasdaq-mdln-investors-of-securities-class-action-lawsuit-deadline-on-january-25-2027-302970560.html",
     "t": "2026-12-18T15:44:00.000Z"
@@ -10910,14 +10904,6 @@
     "headline": "MDLN SHAREHOLDER NOTICE: Medline Inc. Investors Alerted to Jan. 25, 2027 Lead Plaintiff Deadline in Securities Fraud Class Action",
     "url": "https://www.prnewswire.com/news-releases/mdln-shareholder-notice-medline-inc-investors-alerted-to-jan-25-2027-lead-plaintiff-deadline-in-securities-fraud-class-action-302971797.html",
     "t": "2026-12-18T17:09:00.000Z"
-   }
-  ],
-  "IVA": [
-   {
-    "source": "prnewswire",
-    "headline": "IVA INVESTIGATION ALERT: Hagens Berman Investigates Inventiva S.A. (NASDAQ: IVA) Following Disclosure That Phase 3 NATiV3 Liver Histology Reads Cannot Be Reliably Interpreted",
-    "url": "https://www.prnewswire.com/news-releases/iva-investigation-alert-hagens-berman-investigates-inventiva-sa-nasdaq-iva-following-disclosure-that-phase-3-nativ3-liver-histology-reads-cannot-be-reliably-interpreted-302971113.html",
-    "t": "2026-12-17T20:35:00.000Z"
    }
   ],
   "SMR": [
@@ -11440,61 +11426,7 @@
     "t": "2026-12-18T14:46:28.000Z"
    }
   ],
-  "BBAR": [
-   {
-    "source": "pub:de.marketscreener.com",
-    "headline": "UBS Maintains Neutral Rating on Banco BBVA Argentina, Lowers Price Target",
-    "url": "https://de.marketscreener.com/boerse-nachrichten/banco-bbva-argentina-s-a-ubs-empfehlung-weiterhin-neutral-ce7850dddb8ef623",
-    "t": "2026-12-17T20:32:43Z"
-   }
-  ],
-  "SUPV": [
-   {
-    "source": "pub:de.marketscreener.com",
-    "headline": "UBS Maintains Neutral Rating on Grupo Supervielle",
-    "url": "https://de.marketscreener.com/boerse-nachrichten/grupo-supervielle-s-a-ubs-bleibt-neutral-ce7850dddb8ef722",
-    "t": "2026-12-17T20:32:32Z"
-   }
-  ],
-  "SGML": [
-   {
-    "source": "pub:newsfilecorp.com",
-    "headline": "Sigma Lithium Upgrades Mining Fleet with SANY to Support 2027 Production Ramp-Up",
-    "url": "https://www.newsfilecorp.com/release/329154/Sigma-Lithium-Upgrades-Mining-Fleet-with-SANY-to-Support-2027-Production-RampUp",
-    "t": "2026-12-17T20:31:44Z"
-   }
-  ],
-  "IMC": [
-   {
-    "source": "globenewswire",
-    "headline": "IMC Rare Earths Ltd Reports Positive Preliminary Column Leach Results for Itarantim Project",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423440/0/en/imc-rare-earths-advances-isr-development-pathway-at-itarantim-with-up-to-82-1-rare-earth-recovery-and-transformational-magnet-rare-earth-recovery-results.html",
-    "t": "2026-12-17T20:31:34Z"
-   }
-  ],
-  "NU": [
-   {
-    "source": "prnewswire",
-    "headline": "PointFive Names Nubank as a Global Enterprise Customer",
-    "url": "https://www.prnewswire.com/news-releases/pointfive-named-a-pioneer-in-the-2026-gartner-emerging-market-quadrant-for-ai-finops-tools-302970759.html",
-    "t": "2026-12-17T20:31:17Z"
-   }
-  ],
-  "TE": [
-   {
-    "source": "prnewswire",
-    "headline": "T1 Energy (NYSE: TE) Accounting & SEC Scrutiny: Hagens Berman Examines Section 45X Tax Credit Disclosures and Receivables",
-    "url": "https://www.prnewswire.com/news-releases/t1-energy-nyse-te-accounting--sec-scrutiny-hagens-berman-examines-section-45x-tax-credit-disclosures-and-receivables-302971089.html",
-    "t": "2026-12-17T20:31:00.000Z"
-   }
-  ],
   "FRHC": [
-   {
-    "source": "prnewswire",
-    "headline": "FRHC Investigation: Hagens Berman Examines Freedom Holding Corp. (NASDAQ: FRHC) After $4 Billion SEC Fraud Charges and Governance Scrutiny Around FIDE Leadership",
-    "url": "https://www.prnewswire.com/news-releases/frhc-investigation-hagens-berman-examines-freedom-holding-corp-nasdaq-frhc-after-4-billion-sec-fraud-charges-and-governance-scrutiny-around-fide-leadership-302971108.html",
-    "t": "2026-12-17T20:33:00.000Z"
-   },
    {
     "source": "prnewswire",
     "headline": "FRHC ALERT: Investigation Launched into Freedom Holding Corp., Attorneys Encourage Investors and Potential Witnesses to Contact Law Firm - FRHC",
@@ -14486,7 +14418,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 164,
+   "runs": 165,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14558,7 +14490,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T20:28:55.494Z"
+  "updated_at": "2026-12-19T20:35:59.597Z"
  },
  "positions": [
   {
@@ -14676,7 +14608,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T20:28:55.494Z"
+  "checked_at": "2026-12-19T20:35:59.597Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14754,8 +14686,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 883,
-  "last_tick": "2026-12-19T20:28:54.112Z",
+  "ticks": 884,
+  "last_tick": "2026-12-19T20:35:58.340Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14764,7 +14696,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T20:28:55.498Z",
+ "updated_at": "2026-12-19T20:35:59.599Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
