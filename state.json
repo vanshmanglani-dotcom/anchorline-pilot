@@ -10332,14 +10332,6 @@
     "t": "2026-12-18T17:01:58Z"
    }
   ],
-  "OHB": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "Airbus Awarded German Armed Forces Contract for Early-Warning Satellites with OHB as Subcontractor",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/airbus-aktie-zieht-an-bundeswehr-setzt-bei-raketenfruehwarnung-auf-airbus-satelliten-1036846132",
-    "t": "2026-12-17T17:01:59Z"
-   }
-  ],
   "KLAR": [
    {
     "source": "pub:marketscreener.com",
@@ -10368,14 +10360,6 @@
     "headline": "Stellantis Denies Capital Increase Rumors",
     "url": "https://www.morningstar.com/news/globe-newswire/1001318803/stellantis-comments-on-market-rumors",
     "t": "2026-12-17T17:02:10Z"
-   }
-  ],
-  "KER": [
-   {
-    "source": "pub:abcbourse.com",
-    "headline": "Bernstein Downgrades Kering to 'Underperform' Amid Luxury Sector Slowdown",
-    "url": "https://www.abcbourse.com/marches/bernstein-se-montre-plus-prudent-sur-le-luxe-et-degrade-lvmh-hermes-et-kering_707831",
-    "t": "2026-12-17T17:02:05Z"
    }
   ],
   "PUB": [
@@ -10416,14 +10400,6 @@
     "headline": "Multiple Financial Institutions Adjust Moncler Price Targets",
     "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-moncler-barclays-riduce-target-price-202612181228021166",
     "t": "2026-12-18T17:01:48Z"
-   }
-  ],
-  "TKA": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "thyssenkrupp AG Announces Virtual Annual General Meeting for February 2027",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-hv-thyssenkrupp-ag-bekanntmachung-der-einberufung-zur-hauptversammlung-am-05-02-2027-in-virtuell-mit-dem-ziel-der-europaweiten-verbreitung-gemass-%C2%A7121-aktg-1036845766",
-    "t": "2026-12-17T17:02:05Z"
    }
   ],
   "MYCR": [
@@ -11690,14 +11666,6 @@
     "t": "2026-12-18T16:31:53Z"
    }
   ],
-  "OLB": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by OLB GROUP, INC.: 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1314196/000118518526006108/0001185185-26-006108-index.htm",
-    "t": "2026-12-17T16:55:39.000Z"
-   }
-  ],
   "PIRC": [
    {
     "source": "pub:milanofinanza.it",
@@ -11892,61 +11860,7 @@
     "t": "2026-12-17T17:02:07Z"
    }
   ],
-  "VK": [
-   {
-    "source": "pub:manilatimes.net",
-    "headline": "Vallourec Publishes Monthly Voting Rights and Share Capital Information",
-    "url": "https://www.manilatimes.net/2026/12/17/tmt-newswire/globenewswire/vallourec-monthly-information-relating-to-the-total-number-of-voting-rights-and-shares-comprising-the-share-capital/2493754",
-    "t": "2026-12-17T17:02:06Z"
-   }
-  ],
-  "TEMN": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "Temenos Secures Peruvian Financial Platform Yape as New Customer",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/temenos-aktie-peruanische-finanzplattform-yape-wird-neuer-kunde-1036845760",
-    "t": "2026-12-17T17:02:04Z"
-   }
-  ],
-  "STR": [
-   {
-    "source": "pub:finanzen.at",
-    "headline": "STRABAG Subsidiary Züblin Awarded Contract for New Zentralklinikum Hochrhein",
-    "url": "https://www.finanzen.at/nachrichten/aktien/strabag-aktie-gefragt-zueblin-baut-neues-zentralklinikum-hochrhein-1036845178",
-    "t": "2026-12-17T17:02:04Z"
-   }
-  ],
-  "SGSN": [
-   {
-    "source": "pub:news.europawire.eu",
-    "headline": "SGS Laboratories in China Gain FIBA Accreditation",
-    "url": "https://news.europawire.eu/basketball-equipment-makers-gain-fiba-testing-access-through-three-sgs-labs-in-china/2026/12/17/15/32/04/195306/",
-    "t": "2026-12-17T17:01:57Z"
-   }
-  ],
-  "SW": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Sodexo Announces Ex-Dividend Date for December 18, 2026",
-    "url": "https://www.moomoo.com/hans/news/post/1007839309/sodexo-to-go-ex-dividend-on-december-18th-2026-with",
-    "t": "2026-12-17T17:01:55Z"
-   }
-  ],
-  "UQA": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "UNIQA Insurance Group AG: Director's Dealings by Mag. Kurt Svoboda",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-dd-uniqa-insurance-group-ag-mag-kurt-svoboda-kauf-1036845720",
-    "t": "2026-12-17T17:01:55Z"
-   }
-  ],
   "LHA": [
-   {
-    "source": "globenewswire",
-    "headline": "Lufthansa Systems Expands Partnership with Rocket Software",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423516/0/en/lufthansa-systems-expands-the-use-of-rocket-software-to-streamline-global-airline-operations-and-improve-reliability-in-remote-geographies.html",
-    "t": "2026-12-17T17:01:52Z"
-   },
    {
     "source": "pub:finanzen.ch",
     "headline": "SWISS Pilot Union Reports Stalled Contract Negotiations",
@@ -11956,24 +11870,10 @@
   ],
   "KD": [
    {
-    "source": "prnewswire",
-    "headline": "Kyndryl accelerates agentic AI innovation with the Autonomous Enterprise",
-    "url": "https://www.prnewswire.com/news-releases/kyndryl-accelerates-agentic-ai-innovation-with-the-autonomous-enterprise-302971006.html",
-    "t": "2026-12-17T17:00:00.000Z"
-   },
-   {
     "source": "pub:morningstar.com",
     "headline": "Kyndryl Adopts Autonomous Enterprise Capabilities to Advance Agentic AI",
     "url": "https://www.morningstar.com/news/pr-newswire/20261217ny23358/kyndryl-accelerates-agentic-ai-innovation-with-the-autonomous-enterprise",
     "t": "2026-12-17T19:03:23Z"
-   }
-  ],
-  "WASH": [
-   {
-    "source": "prnewswire",
-    "headline": "Washington Trust Bancorp, Inc. Announces Quarterly Dividend",
-    "url": "https://www.prnewswire.com/news-releases/washington-trust-bancorp-inc-announces-quarterly-dividend-302971031.html",
-    "t": "2026-12-17T17:00:00.000Z"
    }
   ],
   "CNC": [
@@ -16320,7 +16220,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 126,
+   "runs": 127,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -16392,7 +16292,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T16:55:03.700Z"
+  "updated_at": "2026-12-19T17:02:06.671Z"
  },
  "positions": [
   {
@@ -16510,7 +16410,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T16:55:03.700Z"
+  "checked_at": "2026-12-19T17:02:06.671Z"
  },
  "calendar": [
   "2026-12-02",
@@ -16588,8 +16488,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 845,
-  "last_tick": "2026-12-19T16:55:02.501Z",
+  "ticks": 846,
+  "last_tick": "2026-12-19T17:02:05.382Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -16598,7 +16498,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T16:55:03.703Z",
+ "updated_at": "2026-12-19T17:02:06.673Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
