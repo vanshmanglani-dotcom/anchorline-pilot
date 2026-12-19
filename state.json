@@ -11178,14 +11178,6 @@
     "t": "2026-12-18T14:32:46Z"
    }
   ],
-  "ECHO": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by EchoStar CORP: 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1415404/000110465926138520/0001104659-26-138520-index.htm",
-    "t": "2026-12-17T21:48:50.000Z"
-   }
-  ],
   "EHC": [
    {
     "source": "pub:marketscreener.com",
@@ -12592,46 +12584,6 @@
     "headline": "8-K filed by IES Holdings, Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 9.01 Financial Statements and Exhibits",
     "url": "https://www.sec.gov/Archives/edgar/data/1048268/000104826826000219/0001048268-26-000219-index.htm",
     "t": "2026-12-17T21:54:52.000Z"
-   }
-  ],
-  "APUS": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Apimeds Pharmaceuticals US, Inc.: 1.01 Entry into a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; 3.02 Unregistered Sales of Equity Securities",
-    "url": "https://www.sec.gov/Archives/edgar/data/1894525/000121390026130558/0001213900-26-130558-index.htm",
-    "t": "2026-12-17T21:50:59.000Z"
-   }
-  ],
-  "CERO": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by CERO THERAPEUTICS HOLDINGS, INC.: 1.01 Entry into a Material Definitive Agreement; 1.02 Termination of a Material Definitive Agreement; 2.01 Completion of Acquisition or Disposition of Assets",
-    "url": "https://www.sec.gov/Archives/edgar/data/1870404/000121390026130557/0001213900-26-130557-index.htm",
-    "t": "2026-12-17T21:50:31.000Z"
-   }
-  ],
-  "ONTO": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by ONTO INNOVATION INC.: 7.01 Regulation FD Disclosure",
-    "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526501484/0001193125-26-501484-index.htm",
-    "t": "2026-12-17T21:50:08.000Z"
-   }
-  ],
-  "GTERA": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Globa Terra Acquisition Corp: 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/2043766/000114036126048609/0001140361-26-048609-index.htm",
-    "t": "2026-12-17T21:49:56.000Z"
-   }
-  ],
-  "AGCO": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by AGCO CORP /DE: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
-    "url": "https://www.sec.gov/Archives/edgar/data/880266/000088026626000087/0000880266-26-000087-index.htm",
-    "t": "2026-12-17T21:49:49.000Z"
    }
   ],
   "FMC": [
@@ -14334,7 +14286,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 177,
+   "runs": 178,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14406,7 +14358,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T21:47:09.247Z"
+  "updated_at": "2026-12-19T21:54:11.756Z"
  },
  "positions": [
   {
@@ -14524,7 +14476,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T21:47:09.247Z"
+  "checked_at": "2026-12-19T21:54:11.756Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14602,8 +14554,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 896,
-  "last_tick": "2026-12-19T21:47:08.242Z",
+  "ticks": 897,
+  "last_tick": "2026-12-19T21:54:10.741Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14612,7 +14564,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T21:47:09.250Z",
+ "updated_at": "2026-12-19T21:54:11.758Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
