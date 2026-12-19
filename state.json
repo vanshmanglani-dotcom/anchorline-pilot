@@ -9802,12 +9802,6 @@
   ],
   "PIPR": [
    {
-    "source": "pub:marketscreener.com",
-    "headline": "Piper Sandler Adjusts UnitedHealth Group Price Target",
-    "url": "https://www.marketscreener.com/news/piper-sandler-adjusts-unitedhealth-price-target-to-507-from-504-ce7850ddda8cf324",
-    "t": "2026-12-17T19:05:04Z"
-   },
-   {
     "source": "globenewswire",
     "headline": "Piper Sandler & Co. Acts as Financial Advisor and Placement Agent in Jupiter Neurosciences Acquisition of Vibes",
     "url": "https://www.globenewswire.com/news-release/2026/12/18/3424327/0/en/jupiter-neurosciences-announces-acquisition-of-vibes-therapeutics-and-concurrent-oversubscribed-80-million-private-placement-to-advance-vbx-101-in-multiple-high-value-autoimmune-co.html",
@@ -9882,14 +9876,6 @@
     "t": "2026-12-18T14:32:29Z"
    }
   ],
-  "CRC": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "UBS Adjusts California Resources Price Target to $56 From $61, Maintains Buy Rating",
-    "url": "https://www.marketscreener.com/news/ubs-adjusts-california-resources-price-target-to-56-from-61-maintains-buy-rating-ce7850dddb8cf323",
-    "t": "2026-12-17T19:03:42Z"
-   }
-  ],
   "TFC": [
    {
     "source": "pub:marketscreener.com",
@@ -9929,12 +9915,6 @@
    }
   ],
   "GM": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "General Motors Expands Energy Pass Charging Network with Red E Sites",
-    "url": "https://www.marketscreener.com/news/general-motors-energy-pass-adds-red-e-fast-charging-sites-ce7850dddd88f121",
-    "t": "2026-12-17T19:04:03Z"
-   },
    {
     "source": "prnewswire",
     "headline": "GM Defense Awarded Subcontract to Manufacture Tomahawk Missile Components",
@@ -10374,12 +10354,6 @@
   ],
   "AXSM": [
    {
-    "source": "pub:marketscreener.com",
-    "headline": "RBC Analyst Notes Attractive Entry Point for Axsome Therapeutics Following Stock Decline",
-    "url": "https://www.marketscreener.com/news/axsome-therapeutics-recent-stock-slump-offers-an-attractive-entry-point-rbc-says-ce7850ddda81f327",
-    "t": "2026-12-17T19:03:38Z"
-   },
-   {
     "source": "pub:moomoo.com",
     "headline": "Wells Fargo Maintains Overweight Rating on Axsome Therapeutics and Adjusts Price Target",
     "url": "https://www.moomoo.com/hans/news/post/1008038152/wells-fargo-maintains-axsome-therapeutics-axsmus-with-buy-rating-cuts",
@@ -10647,18 +10621,6 @@
    }
   ],
   "JEF": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Jefferies Adjusts Price Target for The Progressive Corporation",
-    "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-progressive-to-230-from-231-ce7850ddd88df320",
-    "t": "2026-12-17T19:04:43Z"
-   },
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Jefferies Adjusts Price Target for Arthur J. Gallagher & Co.",
-    "url": "https://www.marketscreener.com/news/jefferies-co-adjusts-arthur-j-gallagher-price-target-to-327-from-319-ce7850ddd88df321",
-    "t": "2026-12-17T19:04:43Z"
-   },
    {
     "source": "pub:marketscreener.com",
     "headline": "Oppenheimer Adjusts Price Target on Jefferies Financial to $65 From $71",
@@ -11268,29 +11230,7 @@
     "t": "2026-12-17T20:46:38.000Z"
    }
   ],
-  "FLY": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Morgan Stanley Adjusts Firefly Aerospace Price Target to $26",
-    "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-firefly-aerospace-pt-to-26-from-37-maintains-equalweight-rating-ce7850ddda8af721",
-    "t": "2026-12-17T19:04:52Z"
-   }
-  ],
-  "SFM": [
-   {
-    "source": "pub:bevnet.com",
-    "headline": "Stiller's Soda Launches in Sprouts Farmers Market Stores",
-    "url": "https://www.bevnet.com/news/2026/distribution-stillers-does-sprouts-cwench-extends-u-s-footprint",
-    "t": "2026-12-17T19:04:33Z"
-   }
-  ],
   "TMUS": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Morgan Stanley Adjusts T-Mobile US Price Target to $180 From $196",
-    "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-t-mobile-us-price-target-to-180-from-196-ce7850ddda8cf424",
-    "t": "2026-12-17T19:03:57Z"
-   },
    {
     "source": "pub:finanznachrichten.de",
     "headline": "T-Mobile Outlines Winter Weather Preparedness Measures",
@@ -11304,37 +11244,7 @@
     "t": "2026-12-18T14:32:33Z"
    }
   ],
-  "MH": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "McGraw Hill Announces Prepayment of $50 Million Term Loan Principal",
-    "url": "https://www.marketscreener.com/news/mcgraw-hill-reveals-prepayment-of-50-million-term-loan-principal-ce7850dddb81fe20",
-    "t": "2026-12-17T19:03:52Z"
-   }
-  ],
-  "EIF": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Exchange Income Corporation Declares December Dividend",
-    "url": "https://www.marketscreener.com/news/exchange-income-declares-december-dividend-ce7850ddda8ff220",
-    "t": "2026-12-17T19:03:50Z"
-   }
-  ],
-  "ATRL": [
-   {
-    "source": "prnewswire",
-    "headline": "AtkinsRéalis Welcomes B.C. Instruments as New 'Canadians for CANDU' Ambassador",
-    "url": "https://www.newswire.ca/news-releases/atkinsrealis-welcomes-b-c-instruments-as-new-canadians-for-candu-ambassador-820674449.html",
-    "t": "2026-12-17T19:03:47Z"
-   }
-  ],
   "HIMS": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Hims & Hers Integrates Apple Health App for Weight Loss Users",
-    "url": "https://www.moomoo.com/hant/news/post/1007915404",
-    "t": "2026-12-17T19:03:39Z"
-   },
    {
     "source": "pub:ayondo.com",
     "headline": "Hims & Hers Launches New Tropical Tadalafil Gummy and Oral Sildenafil Spray",
@@ -11342,104 +11252,12 @@
     "t": "2026-12-18T19:02:18Z"
    }
   ],
-  "TRLV": [
-   {
-    "source": "pub:newswire.com",
-    "headline": "Trulieve Cannabis Corp. Named in Federal Litigation Regarding Industry Regulatory and Commercial Practices",
-    "url": "https://www.newswire.com/newsroom/en/healthcare-and-pharmaceutical/mmj-big-marijuanas-legalization-victory-could-become-a-rico-and-product-lia-1555094",
-    "t": "2026-12-17T19:03:39Z"
-   }
-  ],
-  "TVTX": [
-   {
-    "source": "pub:finanzen.net",
-    "headline": "CSL Vifor and Travere Therapeutics Announce Swissmedic Approval of FILSPARI® (sparsentan) for IgA Nephropathy",
-    "url": "https://www.finanzen.net/nachrichten/alle/csl_2?intpagenr=2",
-    "t": "2026-12-17T19:03:36Z"
-   }
-  ],
-  "CLOV": [
-   {
-    "source": "prnewswire",
-    "headline": "Clover Health Subsidiary Counterpart Health Collaborates with b.well Connected Health",
-    "url": "https://www.prnewswire.com/news-releases/leading-healthcare-organizations-connect-to-bwell-expanding-its-national-health-data-network-to-more-than-144-million-lives-302970976.html",
-    "t": "2026-12-17T19:03:35Z"
-   }
-  ],
-  "RPM": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "UBS Adjusts Price Target on RPM International to $126 From $128, Keeps Buy Rating",
-    "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-rpm-international-to-126-from-128-keeps-buy-rating-ce7850dddb8cf225",
-    "t": "2026-12-17T19:03:34Z"
-   }
-  ],
-  "FMCC": [
-   {
-    "source": "pub:otcmarkets.com",
-    "headline": "Freddie Mac Releases Weekly Primary Mortgage Market Survey Results",
-    "url": "https://www.otcmarkets.com/stock/FMCC/news/Mortgage-Rates-Fall-to-715?id=545758",
-    "t": "2026-12-17T19:03:32Z"
-   }
-  ],
   "MGM": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Wells Fargo Adjusts MGM Resorts International Price Target",
-    "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-mgm-resorts-international-price-target-to-27-from-28-ce7850ddd889f125",
-    "t": "2026-12-17T19:03:29Z"
-   },
    {
     "source": "pub:marketscreener.com",
     "headline": "Macquarie Adjusts Price Target on MGM Resorts International to $44 From $46",
     "url": "https://www.marketscreener.com/news/macquarie-adjusts-price-target-on-mgm-resorts-international-to-44-from-46-ce7850d2d88af126",
     "t": "2026-12-18T14:33:15Z"
-   }
-  ],
-  "PLUS": [
-   {
-    "source": "pub:voxmarkets.com",
-    "headline": "Analyst Maintains Price Target for ePlus Inc.",
-    "url": "https://www.voxmarkets.com/articles/sidoti-company-looking-forward-to-next-year-we-expect-enterprise-ai-adoption-will-be-a-growing-tailwind-for-plus-in-2027-maintain-117-price-target",
-    "t": "2026-12-17T19:03:29Z"
-   }
-  ],
-  "ALMR": [
-   {
-    "source": "globenewswire",
-    "headline": "Global Alzheimer's Platform Foundation Welcomes AbbVie to Bio-Hermes-002 Study",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423573/0/en/global-alzheimer-s-platform-foundation-welcomes-abbvie-to-bio-hermes-002-expanding-biomarker-study-partnership.html",
-    "t": "2026-12-17T19:03:29Z"
-   }
-  ],
-  "SHAK": [
-   {
-    "source": "pub:businesswire.com",
-    "headline": "Shake Shack Announces Partnership to Enter Indonesian Market",
-    "url": "https://www.businesswire.com/newsroom/industry/retail/restaurant-bar",
-    "t": "2026-12-17T19:03:28Z"
-   },
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Piper Sandler Initiates Coverage of Shake Shack Inc.",
-    "url": "https://www.moomoo.com/hans/news/flash/1007905919/shake-shack-inc-piper-sandler-initiates-coverage-with-overweight-rating",
-    "t": "2026-12-17T19:03:28Z"
-   }
-  ],
-  "LMND": [
-   {
-    "source": "globenewswire",
-    "headline": "Lemonade Utilizes Pi Security Platform for Product Security",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423768/0/en/pi-security-leads-the-way-in-shaping-a-new-market-category-agentic-product-security-platforms-apsp.html",
-    "t": "2026-12-17T19:03:27Z"
-   }
-  ],
-  "CBU": [
-   {
-    "source": "pub:natlawreview.com",
-    "headline": "Community Financial System Announces Fourth Quarter and Full Year 2026 Earnings Conference Call",
-    "url": "https://natlawreview.com/press-releases/community-financial-system-announces-fourth-quarter-and-full-year-2026",
-    "t": "2026-12-17T19:03:26Z"
    }
   ],
   "RYTM": [
@@ -14824,7 +14642,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 149,
+   "runs": 150,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14896,7 +14714,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T19:03:23.927Z"
+  "updated_at": "2026-12-19T19:10:28.026Z"
  },
  "positions": [
   {
@@ -15014,7 +14832,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T19:03:23.927Z"
+  "checked_at": "2026-12-19T19:10:28.026Z"
  },
  "calendar": [
   "2026-12-02",
@@ -15092,8 +14910,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 868,
-  "last_tick": "2026-12-19T19:03:22.256Z",
+  "ticks": 869,
+  "last_tick": "2026-12-19T19:10:26.773Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -15102,7 +14920,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T19:03:23.930Z",
+ "updated_at": "2026-12-19T19:10:28.030Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
