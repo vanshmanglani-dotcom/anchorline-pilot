@@ -12910,14 +12910,6 @@
     "t": "2026-12-17T13:13:50.000Z"
    }
   ],
-  "LMAT": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by LEMAITRE VASCULAR INC: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1158895/000119312526500378/0001193125-26-500378-index.htm",
-    "t": "2026-12-17T13:07:35.000Z"
-   }
-  ],
   "CMC": [
    {
     "source": "prnewswire",
@@ -18590,7 +18582,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 86,
+   "runs": 87,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -18662,7 +18654,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T13:06:42.675Z"
+  "updated_at": "2026-12-19T13:13:45.617Z"
  },
  "positions": [
   {
@@ -18780,7 +18772,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T13:06:42.675Z"
+  "checked_at": "2026-12-19T13:13:45.617Z"
  },
  "calendar": [
   "2026-12-02",
@@ -18858,8 +18850,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 805,
-  "last_tick": "2026-12-19T13:06:40.522Z",
+  "ticks": 806,
+  "last_tick": "2026-12-19T13:13:44.183Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -18868,7 +18860,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T13:06:42.678Z",
+ "updated_at": "2026-12-19T13:13:45.619Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
