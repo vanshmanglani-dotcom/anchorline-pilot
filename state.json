@@ -13180,22 +13180,6 @@
     "t": "2026-12-17T11:32:51.000Z"
    }
   ],
-  "WHR": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by WHIRLPOOL CORP /DE/: 7.01 Regulation FD Disclosure",
-    "url": "https://www.sec.gov/Archives/edgar/data/106640/000119312526500253/0001193125-26-500253-index.htm",
-    "t": "2026-12-17T11:09:37.000Z"
-   }
-  ],
-  "AITX": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Artificial Intelligence Technology Solutions Inc.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1498148/000149315226057106/0001493152-26-057106-index.htm",
-    "t": "2026-12-17T11:08:05.000Z"
-   }
-  ],
   "GTE": [
    {
     "source": "sec_edgar_8k",
@@ -18844,7 +18828,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 65,
+   "runs": 66,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -18916,7 +18900,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T11:05:23.852Z"
+  "updated_at": "2026-12-19T11:12:26.912Z"
  },
  "positions": [
   {
@@ -19034,7 +19018,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T11:05:23.852Z"
+  "checked_at": "2026-12-19T11:12:26.912Z"
  },
  "calendar": [
   "2026-12-02",
@@ -19112,8 +19096,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 784,
-  "last_tick": "2026-12-19T11:05:23.024Z",
+  "ticks": 785,
+  "last_tick": "2026-12-19T11:12:25.901Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -19122,7 +19106,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T11:05:23.854Z",
+ "updated_at": "2026-12-19T11:12:26.914Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
