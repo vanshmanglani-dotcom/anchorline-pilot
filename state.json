@@ -12918,70 +12918,6 @@
     "t": "2026-12-17T13:07:35.000Z"
    }
   ],
-  "MKLY": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by McKinley Acquisition Corp: 1.01 Entry into a Material Definitive Agreement; 1.02 Termination of a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant",
-    "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130284/0001213900-26-130284-index.htm",
-    "t": "2026-12-17T13:05:38.000Z"
-   }
-  ],
-  "CLRO": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by CLEARONE INC: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002442/0001753926-26-002442-index.htm",
-    "t": "2026-12-17T13:05:11.000Z"
-   }
-  ],
-  "LCII": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by LCI INDUSTRIES: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/763744/000076374426000134/0000763744-26-000134-index.htm",
-    "t": "2026-12-17T13:03:59.000Z"
-   }
-  ],
-  "AQMS": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Aqua Metals, Inc.: 1.01 Entry into a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; 3.02 Unregistered Sales of Equity Securities",
-    "url": "https://www.sec.gov/Archives/edgar/data/1621832/000143774926040093/0001437749-26-040093-index.htm",
-    "t": "2026-12-17T13:03:06.000Z"
-   }
-  ],
-  "NMTC": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by NEUROONE MEDICAL TECHNOLOGIES Corp: 2.02 Results of Operations and Financial Condition; 7.01 Regulation FD Disclosure; 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/1500198/000121390026130282/0001213900-26-130282-index.htm",
-    "t": "2026-12-17T13:00:41.000Z"
-   }
-  ],
-  "CDT": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by CDT Equity Inc.: 3.03 Material Modifications to Rights of Security Holders; 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226057129/0001493152-26-057129-index.htm",
-    "t": "2026-12-17T13:00:40.000Z"
-   }
-  ],
-  "MWYN": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Marwynn Holdings, Inc.: 1.01 Entry into a Material Definitive Agreement; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/2030522/000121390026130280/0001213900-26-130280-index.htm",
-    "t": "2026-12-17T13:00:29.000Z"
-   }
-  ],
-  "CITR": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by CitroTech Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/894556/000168316826009601/0001683168-26-009601-index.htm",
-    "t": "2026-12-17T13:00:16.000Z"
-   }
-  ],
   "CMC": [
    {
     "source": "prnewswire",
@@ -18654,7 +18590,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 85,
+   "runs": 86,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -18726,7 +18662,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T12:59:38.896Z"
+  "updated_at": "2026-12-19T13:06:42.675Z"
  },
  "positions": [
   {
@@ -18844,7 +18780,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T12:59:38.896Z"
+  "checked_at": "2026-12-19T13:06:42.675Z"
  },
  "calendar": [
   "2026-12-02",
@@ -18922,8 +18858,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 804,
-  "last_tick": "2026-12-19T12:59:37.386Z",
+  "ticks": 805,
+  "last_tick": "2026-12-19T13:06:40.522Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -18932,7 +18868,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T12:59:38.899Z",
+ "updated_at": "2026-12-19T13:06:42.678Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
