@@ -10116,14 +10116,6 @@
     "t": "2026-12-18T15:31:00.000Z"
    }
   ],
-  "AAL": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "Grangex Executes Definitive Restructuring Agreements with Anglo American",
-    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_d3eb7e41-7aa2-4d36-b5b8-5f8f44f027e0",
-    "t": "2026-12-17T18:02:25Z"
-   }
-  ],
   "CNR": [
    {
     "source": "prnewswire",
@@ -10401,31 +10393,9 @@
   "EMG": [
    {
     "source": "globenewswire",
-    "headline": "Man Group plc Form 8.3 Disclosure regarding RHI Magnesita N.V.",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423411/0/en/man-group-plc-form-8-3-rhi-magnesita-n-v.html",
-    "t": "2026-12-17T18:01:47Z"
-   },
-   {
-    "source": "globenewswire",
     "headline": "Man Group PLC: Form 8.3 Disclosure regarding Gamma Communications Plc",
     "url": "https://www.globenewswire.com/news-release/2026/12/18/3424263/0/en/man-group-plc-form-8-3-gamma-communications-plc.html",
     "t": "2026-12-18T18:02:06Z"
-   }
-  ],
-  "PSO": [
-   {
-    "source": "pub:mlq.ai",
-    "headline": "Pearson Ventures Participates in $35 Million Series B Funding for Kira",
-    "url": "https://mlq.ai/news/andrew-ng-chaired-kira-raises-35m-series-b-for-its-ai-school-platform/",
-    "t": "2026-12-17T18:01:51Z"
-   }
-  ],
-  "INF": [
-   {
-    "source": "pub:einpresswire.com",
-    "headline": "Technomic Inc. Announces Leadership Transition",
-    "url": "https://www.einpresswire.com/article/962540960/technomic-marks-joe-pawlak-s-retirement-and-names-david-henkes-managing-principal",
-    "t": "2026-12-17T18:01:30Z"
    }
   ],
   "VZ": [
@@ -11662,37 +11632,7 @@
     "t": "2026-12-17T19:02:14Z"
    }
   ],
-  "WTW": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Jefferies & Co. Adjusts Willis Towers Watson Price Target to $436",
-    "url": "https://www.marketscreener.com/news/jefferies-co-adjusts-willis-towers-watson-price-target-to-436-from-401-ce7850ddd88df126",
-    "t": "2026-12-17T18:02:16Z"
-   }
-  ],
-  "CFR": [
-   {
-    "source": "pub:milanofinanza.it",
-    "headline": "Richemont High-End Segment Shows Growth in November Swiss Watch Export Data",
-    "url": "https://www.milanofinanza.it/fashion/gli-stati-uniti-trainano-l-export-dell-orologeria-svizzera-16-202612171146549730",
-    "t": "2026-12-17T18:02:02Z"
-   }
-  ],
-  "ITH": [
-   {
-    "source": "pub:investegate.co.uk",
-    "headline": "Ithaca Energy Announces Share Issuance for Employee Benefit Trust",
-    "url": "https://www.investegate.co.uk/announcement/rns/ithaca-energy--ith/issue-of-shares-to-ebt-and-total-voting-rights/9931662",
-    "t": "2026-12-17T18:01:54Z"
-   }
-  ],
   "RMV": [
-   {
-    "source": "pub:finanznachrichten.de",
-    "headline": "Rightmove plc Receives Notification of Major Holdings",
-    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70416981-rightmove-plc-holding-s-in-company-008.htm",
-    "t": "2026-12-17T18:01:47Z"
-   },
    {
     "source": "pub:finanznachrichten.de",
     "headline": "Rightmove plc Announces Directorate Change and Executive Share Awards",
@@ -11700,37 +11640,7 @@
     "t": "2026-12-18T18:01:59Z"
    }
   ],
-  "MAB": [
-   {
-    "source": "pub:investegate.co.uk",
-    "headline": "Mitchells & Butlers Files 2026 Annual Report and Notice of 2027 AGM",
-    "url": "https://www.investegate.co.uk/announcement/rns/mitchells-butlers--mab/annual-report-2026/9931647",
-    "t": "2026-12-17T18:01:41Z"
-   }
-  ],
-  "VOD": [
-   {
-    "source": "pub:euro2day.gr",
-    "headline": "Vodafone Greece Outlines 2027 Strategic Investment Plans",
-    "url": "https://www.euro2day.gr/news/enterprises/article/2385328/vodafone-exagora-sto-ict-oloklhronetai-to-due-dili.html",
-    "t": "2026-12-17T18:01:37Z"
-   }
-  ],
-  "SNY": [
-   {
-    "source": "globenewswire",
-    "headline": "EUROAPI and Sanofi Sign Six-Year API Supply Agreement",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423909/0/en/euroapi-signs-a-six-year-agreement-with-sanofi-for-the-supply-of-apis-sanofi-and-epic-bpifrance-extend-their-shareholding-lock-up-commitments.html",
-    "t": "2026-12-17T18:01:35Z"
-   }
-  ],
   "ROP": [
-   {
-    "source": "pub:markets.businessinsider.com",
-    "headline": "AbbVie Joins Bio-Hermes-002 Alzheimer's Study Alongside Roche",
-    "url": "https://markets.businessinsider.com/news-release/2026/12/17/3423573/0/en/global-alzheimer-s-platform-foundation-welcomes-abbvie-to-bio-hermes-002-expanding-biomarker-study-partnership-o88fsc",
-    "t": "2026-12-17T18:01:22Z"
-   },
    {
     "source": "pub:marketscreener.com",
     "headline": "Roper Technologies Seen With Favorable Q4 Setup, Oppenheimer Says",
@@ -15858,7 +15768,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 137,
+   "runs": 138,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -15930,7 +15840,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T17:59:04.426Z"
+  "updated_at": "2026-12-19T18:06:07.503Z"
  },
  "positions": [
   {
@@ -16048,7 +15958,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T17:59:04.426Z"
+  "checked_at": "2026-12-19T18:06:07.503Z"
  },
  "calendar": [
   "2026-12-02",
@@ -16126,8 +16036,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 856,
-  "last_tick": "2026-12-19T17:59:02.801Z",
+  "ticks": 857,
+  "last_tick": "2026-12-19T18:06:06.108Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -16136,7 +16046,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T17:59:04.427Z",
+ "updated_at": "2026-12-19T18:06:07.504Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
