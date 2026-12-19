@@ -11672,12 +11672,6 @@
   ],
   "CNC": [
    {
-    "source": "prnewswire",
-    "headline": "Carolina Complete Health Partners with the Diaper Bank of North Carolina to Open New Distribution Hub in Raleigh",
-    "url": "https://www.prnewswire.com/news-releases/carolina-complete-health-partners-with-the-diaper-bank-of-north-carolina-to-open-new-distribution-hub-in-raleigh-302971059.html",
-    "t": "2026-12-17T17:18:00.000Z"
-   },
-   {
     "source": "globenewswire",
     "headline": "Buckeye Health Plan and Diverge Health Expand Strategic Partnership",
     "url": "https://www.globenewswire.com/news-release/2026/12/17/3423570/0/en/buckeye-health-plan-and-diverge-health-grow-partnership-to-improve-outcomes-for-ohio-medicaid-members.html",
@@ -16014,7 +16008,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 130,
+   "runs": 131,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -16086,7 +16080,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T17:16:28.917Z"
+  "updated_at": "2026-12-19T17:23:32.108Z"
  },
  "positions": [
   {
@@ -16204,7 +16198,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T17:16:28.917Z"
+  "checked_at": "2026-12-19T17:23:32.108Z"
  },
  "calendar": [
   "2026-12-02",
@@ -16282,8 +16276,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 849,
-  "last_tick": "2026-12-19T17:16:27.651Z",
+  "ticks": 850,
+  "last_tick": "2026-12-19T17:23:30.705Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -16292,7 +16286,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T17:16:28.919Z",
+ "updated_at": "2026-12-19T17:23:32.109Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
