@@ -10128,14 +10128,6 @@
     "t": "2026-12-18T14:32:29Z"
    }
   ],
-  "EWBC": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by EAST WEST BANCORP INC: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1069157/000106915726000053/0001069157-26-000053-index.htm",
-    "t": "2026-12-17T02:14:32.000Z"
-   }
-  ],
   "CRC": [
    {
     "source": "pub:marketscreener.com",
@@ -13242,14 +13234,6 @@
     "headline": "8-K filed by HUBSPOT INC: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 9.01 Financial Statements and Exhibits",
     "url": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526500224/0001193125-26-500224-index.htm",
     "t": "2026-12-17T11:00:24.000Z"
-   }
-  ],
-  "SWMR": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Swarmer, Inc: 1.01 Entry into a Material Definitive Agreement; 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/2092574/000110465926137989/0001104659-26-137989-index.htm",
-    "t": "2026-12-17T02:16:12.000Z"
    }
   ],
   "GTE": [
@@ -18892,7 +18876,7 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 223,
+   "runs": 224,
    "llm_calls": 30,
    "input_tokens": 51195,
    "output_tokens": 30816,
@@ -18964,7 +18948,7 @@
   "cash": 55962.24,
   "positions_value": 45587.83,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-19T02:09:45.218Z"
+  "updated_at": "2026-12-19T02:16:47.838Z"
  },
  "positions": [
   {
@@ -19082,7 +19066,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T02:09:45.219Z"
+  "checked_at": "2026-12-19T02:16:47.838Z"
  },
  "calendar": [
   "2026-12-02",
@@ -19157,8 +19141,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 690,
-  "last_tick": "2026-12-19T02:09:44.199Z",
+  "ticks": 691,
+  "last_tick": "2026-12-19T02:16:46.636Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -19167,7 +19151,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T02:09:45.221Z",
+ "updated_at": "2026-12-19T02:16:47.841Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
