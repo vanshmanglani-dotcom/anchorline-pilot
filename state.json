@@ -10262,14 +10262,6 @@
     "t": "2026-12-17T19:02:52Z"
    }
   ],
-  "EYPT": [
-   {
-    "source": "prnewswire",
-    "headline": "EYPT SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds EyePoint (NASDAQ: EYPT) Investors of Securities Class Action Lawsuit Deadline on January 19, 2027",
-    "url": "https://www.prnewswire.com/news-releases/eypt-shareholder-action-reminder-faruqi--faruqi-llp-reminds-eyepoint-nasdaq-eypt-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027-302969593.html",
-    "t": "2026-12-17T14:40:00.000Z"
-   }
-  ],
   "KRYS": [
    {
     "source": "pub:natlawreview.com",
@@ -11650,22 +11642,6 @@
     "headline": "8-K filed by Cytosorbents Corp: 7.01 Regulation FD Disclosure; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
     "url": "https://www.sec.gov/Archives/edgar/data/1175151/000110465926138905/0001104659-26-138905-index.htm",
     "t": "2026-12-18T13:44:37.000Z"
-   }
-  ],
-  "STLD": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by STEEL DYNAMICS INC: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1022671/000110465926138146/0001104659-26-138146-index.htm",
-    "t": "2026-12-17T14:43:26.000Z"
-   }
-  ],
-  "CTEV": [
-   {
-    "source": "globenewswire",
-    "headline": "Claritev Names Healthcare Benefits Veteran Dallas Scrip Chief Operating Officer",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423672/0/en/claritev-names-healthcare-benefits-veteran-dallas-scrip-chief-operating-officer.html",
-    "t": "2026-12-17T14:42:00.000Z"
    }
   ],
   "PTLO": [
@@ -17276,7 +17252,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 102,
+   "runs": 103,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -17348,7 +17324,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T14:39:23.641Z"
+  "updated_at": "2026-12-19T14:46:26.655Z"
  },
  "positions": [
   {
@@ -17466,7 +17442,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T14:39:23.641Z"
+  "checked_at": "2026-12-19T14:46:26.655Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17544,8 +17520,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 821,
-  "last_tick": "2026-12-19T14:39:22.414Z",
+  "ticks": 822,
+  "last_tick": "2026-12-19T14:46:25.433Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17554,7 +17530,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T14:39:23.643Z",
+ "updated_at": "2026-12-19T14:46:26.658Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
