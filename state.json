@@ -10312,14 +10312,6 @@
     "t": "2026-12-18T19:01:57Z"
    }
   ],
-  "MTDR": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Matador Resources Co: 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1520006/000152000626000062/0001520006-26-000062-index.htm",
-    "t": "2026-12-17T22:25:08.000Z"
-   }
-  ],
   "LUN": [
    {
     "source": "pub:avanza.se",
@@ -12384,30 +12376,6 @@
     "t": "2026-12-17T22:39:23.000Z"
    }
   ],
-  "MUX": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by McEwen Inc.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/314203/000110465926138569/0001104659-26-138569-index.htm",
-    "t": "2026-12-17T22:27:41.000Z"
-   }
-  ],
-  "WLFC": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by WILLIS LEASE FINANCE CORP: 1.01 Entry into a Material Definitive Agreement; 3.03 Material Modifications to Rights of Security Holders; 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year",
-    "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/0001193125-26-501561-index.htm",
-    "t": "2026-12-17T22:26:34.000Z"
-   }
-  ],
-  "BFLR": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by BLUEFLARE, INC.: 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1602409/000149315226057247/0001493152-26-057247-index.htm",
-    "t": "2026-12-17T22:26:22.000Z"
-   }
-  ],
   "FMC": [
    {
     "source": "prnewswire",
@@ -14108,7 +14076,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 184,
+   "runs": 185,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14180,7 +14148,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T22:23:01.923Z"
+  "updated_at": "2026-12-19T22:30:06.653Z"
  },
  "positions": [
   {
@@ -14298,7 +14266,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T22:23:01.923Z"
+  "checked_at": "2026-12-19T22:30:06.653Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14376,8 +14344,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 903,
-  "last_tick": "2026-12-19T22:23:00.339Z",
+  "ticks": 904,
+  "last_tick": "2026-12-19T22:30:04.752Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14386,7 +14354,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T22:23:01.926Z",
+ "updated_at": "2026-12-19T22:30:06.655Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
