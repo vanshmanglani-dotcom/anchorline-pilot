@@ -11644,22 +11644,6 @@
     "t": "2026-12-18T13:44:37.000Z"
    }
   ],
-  "PTLO": [
-   {
-    "source": "prnewswire",
-    "headline": "PTLO SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Portillo's (NASDAQ: PTLO) Investors of Securities Class Action Lawsuit Deadline on January 11, 2027",
-    "url": "https://www.prnewswire.com/news-releases/ptlo-shareholder-action-reminder-faruqi--faruqi-llp-reminds-portillos-nasdaq-ptlo-investors-of-securities-class-action-lawsuit-deadline-on-january-11-2027-302969979.html",
-    "t": "2026-12-17T14:49:00.000Z"
-   }
-  ],
-  "GOF": [
-   {
-    "source": "prnewswire",
-    "headline": "GOF SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Guggenheim Strategic Opportunities Fund (NYSE: GOF) Investors of Securities Class Action Lawsuit Deadline on January 25, 2027",
-    "url": "https://www.prnewswire.com/news-releases/gof-shareholder-action-reminder-faruqi--faruqi-llp-reminds-guggenheim-strategic-opportunities-fund-nyse-gof-investors-of-securities-class-action-lawsuit-deadline-on-january-25-2027-302970276.html",
-    "t": "2026-12-17T14:50:00.000Z"
-   }
-  ],
   "LEN": [
    {
     "source": "prnewswire",
@@ -17252,7 +17236,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 104,
+   "runs": 105,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -17324,7 +17308,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T14:46:55.965Z"
+  "updated_at": "2026-12-19T14:54:02.317Z"
  },
  "positions": [
   {
@@ -17442,7 +17426,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T14:46:55.965Z"
+  "checked_at": "2026-12-19T14:54:02.317Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17520,8 +17504,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 823,
-  "last_tick": "2026-12-19T14:46:54.243Z",
+  "ticks": 824,
+  "last_tick": "2026-12-19T14:54:01.085Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17530,7 +17514,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T14:46:55.968Z",
+ "updated_at": "2026-12-19T14:54:02.320Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
