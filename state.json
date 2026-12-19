@@ -11376,14 +11376,6 @@
     "t": "2026-12-18T14:32:20Z"
    }
   ],
-  "PRU": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by PRUDENTIAL FINANCIAL INC: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312526500266/0001193125-26-500266-index.htm",
-    "t": "2026-12-17T11:34:35.000Z"
-   }
-  ],
   "CFG": [
    {
     "source": "pub:marketscreener.com",
@@ -13156,20 +13148,6 @@
     "headline": "8-K filed by METHODE ELECTRONICS INC: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
     "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000079/0000065270-26-000079-index.htm",
     "t": "2026-12-17T11:45:09.000Z"
-   },
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by METHODE ELECTRONICS INC: 1.01 Entry into a Material Definitive Agreement; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000076/0000065270-26-000076-index.htm",
-    "t": "2026-12-17T11:40:05.000Z"
-   }
-  ],
-  "PSN": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by PARSONS CORP: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
-    "url": "https://www.sec.gov/Archives/edgar/data/275880/000119312526500274/0001193125-26-500274-index.htm",
-    "t": "2026-12-17T11:40:51.000Z"
    }
   ],
   "GTE": [
@@ -18726,7 +18704,7 @@
   ]
  },
  "cursors": {
-  "mail_last_uid": 1331,
+  "mail_last_uid": 1332,
   "news_since": "2026-12-18T20:05:33.700Z"
  },
  "days": {
@@ -18820,7 +18798,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 70,
+   "runs": 71,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -18892,7 +18870,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T11:33:58.694Z"
+  "updated_at": "2026-12-19T11:41:01.608Z"
  },
  "positions": [
   {
@@ -19010,7 +18988,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T11:33:58.694Z"
+  "checked_at": "2026-12-19T11:41:01.608Z"
  },
  "calendar": [
   "2026-12-02",
@@ -19088,8 +19066,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 789,
-  "last_tick": "2026-12-19T11:33:57.561Z",
+  "ticks": 790,
+  "last_tick": "2026-12-19T11:41:00.225Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -19098,7 +19076,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T11:33:58.696Z",
+ "updated_at": "2026-12-19T11:41:01.610Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
@@ -19230,6 +19208,6 @@
   }
  ],
  "email_counts": {
-  "ignored": 43
+  "ignored": 44
  }
 }
