@@ -2832,9 +2832,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 156.34,
-   "unrealized": 99.32,
-   "unrealized_pct": 2.505,
+   "last_price": 156.53,
+   "unrealized": 104.26,
+   "unrealized_pct": 2.629,
    "pct_of_portfolio": 4.01,
    "sessions_held": 2
   },
@@ -3055,9 +3055,9 @@
    "entry_date": "2026-12-18",
    "cost": 4029,
    "qty_bought": 316,
-   "last_price": 13.22,
-   "unrealized": 148.52,
-   "unrealized_pct": 3.686,
+   "last_price": 13.2299,
+   "unrealized": 151.65,
+   "unrealized_pct": 3.764,
    "pct_of_portfolio": 4.12,
    "sessions_held": 1
   },
@@ -3115,7 +3115,7 @@
    "last_price": 108.97,
    "unrealized": -12.24,
    "unrealized_pct": -0.311,
-   "pct_of_portfolio": 3.87,
+   "pct_of_portfolio": 3.86,
    "sessions_held": 1
   },
   {
@@ -3220,10 +3220,10 @@
    "entry_date": "2026-12-18",
    "cost": 4050.4,
    "qty_bought": 305,
-   "last_price": 13.31,
-   "unrealized": 9.15,
-   "unrealized_pct": 0.226,
-   "pct_of_portfolio": 4,
+   "last_price": 13.56,
+   "unrealized": 85.4,
+   "unrealized_pct": 2.108,
+   "pct_of_portfolio": 4.07,
    "sessions_held": 1
   },
   {
@@ -3318,7 +3318,7 @@
    "last_price": 20.95,
    "unrealized": 130.65,
    "unrealized_pct": 3.304,
-   "pct_of_portfolio": 4.03,
+   "pct_of_portfolio": 4.02,
    "sessions_held": 1
   }
  ],
@@ -13288,14 +13288,6 @@
     "t": "2026-12-17T00:42:39.000Z"
    }
   ],
-  "RTB": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by RTB Digital, Inc.: 5.07 Submission of Matters to a Vote of Security Holders; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1419275/000118518526006095/0001185185-26-006095-index.htm",
-    "t": "2026-12-17T00:02:30.000Z"
-   }
-  ],
   "AZO": [
    {
     "source": "pub:briefs.co",
@@ -18928,7 +18920,7 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 201,
+   "runs": 202,
    "llm_calls": 30,
    "input_tokens": 51195,
    "output_tokens": 30816,
@@ -18996,11 +18988,11 @@
   }
  ],
  "account": {
-  "equity": 101438.72,
+  "equity": 101523.04,
   "cash": 55962.24,
-  "positions_value": 45476.48,
+  "positions_value": 45560.8,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-19T00:01:12.575Z"
+  "updated_at": "2026-12-19T00:08:18.897Z"
  },
  "positions": [
   {
@@ -19011,16 +19003,16 @@
    "value": 3922.92,
    "pnl": -12.24,
    "pnl_pct": -0.31,
-   "pct_of_portfolio": 3.87
+   "pct_of_portfolio": 3.86
   },
   {
    "symbol": "BA",
    "qty": 26,
    "avg_entry": 152.52,
-   "price": 156.34,
-   "value": 4064.84,
-   "pnl": 99.32,
-   "pnl_pct": 2.51,
+   "price": 156.53,
+   "value": 4069.78,
+   "pnl": 104.26,
+   "pnl_pct": 2.63,
    "pct_of_portfolio": 4.01
   },
   {
@@ -19031,7 +19023,7 @@
    "value": 4085.25,
    "pnl": 130.65,
    "pnl_pct": 3.3,
-   "pct_of_portfolio": 4.03
+   "pct_of_portfolio": 4.02
   },
   {
    "symbol": "DGX",
@@ -19067,11 +19059,11 @@
    "symbol": "HIMS",
    "qty": 305,
    "avg_entry": 13.28,
-   "price": 13.31,
-   "value": 4059.55,
-   "pnl": 9.15,
-   "pnl_pct": 0.23,
-   "pct_of_portfolio": 4
+   "price": 13.56,
+   "value": 4135.8,
+   "pnl": 85.4,
+   "pnl_pct": 2.11,
+   "pct_of_portfolio": 4.07
   },
   {
    "symbol": "LTC",
@@ -19097,10 +19089,10 @@
    "symbol": "SOFI",
    "qty": 316,
    "avg_entry": 12.75,
-   "price": 13.22,
-   "value": 4177.52,
-   "pnl": 148.52,
-   "pnl_pct": 3.69,
+   "price": 13.2299,
+   "value": 4180.6484,
+   "pnl": 151.6484,
+   "pnl_pct": 3.76,
    "pct_of_portfolio": 4.12
   },
   {
@@ -19118,7 +19110,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T00:01:12.575Z"
+  "checked_at": "2026-12-19T00:08:18.897Z"
  },
  "calendar": [
   "2026-12-02",
@@ -19193,8 +19185,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 668,
-  "last_tick": "2026-12-19T00:01:11.178Z",
+  "ticks": 669,
+  "last_tick": "2026-12-19T00:08:17.780Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -19203,7 +19195,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T00:01:12.577Z",
+ "updated_at": "2026-12-19T00:08:18.899Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
