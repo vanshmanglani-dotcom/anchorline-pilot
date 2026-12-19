@@ -13018,37 +13018,7 @@
     "t": "2026-12-17T12:35:16.000Z"
    }
   ],
-  "CLYM": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Climb Bio, Inc.: 1.01 Entry into a Material Definitive Agreement",
-    "url": "https://www.sec.gov/Archives/edgar/data/1768446/000119312526500304/0001193125-26-500304-index.htm",
-    "t": "2026-12-17T12:30:14.000Z"
-   }
-  ],
-  "BLCO": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Bausch & Lomb Corp: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1860742/000119312526500303/0001193125-26-500303-index.htm",
-    "t": "2026-12-17T12:28:18.000Z"
-   }
-  ],
-  "SABS": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by SAB Biotherapeutics, Inc.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1833214/000119312526500300/0001193125-26-500300-index.htm",
-    "t": "2026-12-17T12:25:03.000Z"
-   }
-  ],
   "IPSC": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Century Therapeutics, Inc.: 7.01 Regulation FD Disclosure; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1850119/000110465926138072/0001104659-26-138072-index.htm",
-    "t": "2026-12-17T12:24:39.000Z"
-   },
    {
     "source": "sec_edgar_8k",
     "headline": "8-K filed by Century Therapeutics, Inc.: 7.01 Regulation FD Disclosure; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
@@ -18618,7 +18588,7 @@
   ]
  },
  "cursors": {
-  "mail_last_uid": 1332,
+  "mail_last_uid": 1333,
   "news_since": "2026-12-18T20:05:33.700Z"
  },
  "days": {
@@ -18712,7 +18682,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 79,
+   "runs": 80,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -18784,7 +18754,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T12:24:02.735Z"
+  "updated_at": "2026-12-19T12:31:07.113Z"
  },
  "positions": [
   {
@@ -18902,7 +18872,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T12:24:02.735Z"
+  "checked_at": "2026-12-19T12:31:07.113Z"
  },
  "calendar": [
   "2026-12-02",
@@ -18980,8 +18950,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 798,
-  "last_tick": "2026-12-19T12:24:00.885Z",
+  "ticks": 799,
+  "last_tick": "2026-12-19T12:31:05.908Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -18990,7 +18960,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T12:24:02.738Z",
+ "updated_at": "2026-12-19T12:31:07.115Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
@@ -19122,6 +19092,6 @@
   }
  ],
  "email_counts": {
-  "ignored": 44
+  "ignored": 45
  }
 }
