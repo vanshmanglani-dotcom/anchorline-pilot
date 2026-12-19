@@ -10328,14 +10328,6 @@
     "t": "2026-12-18T19:02:46Z"
    }
   ],
-  "RNST": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by RENASANT CORP: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/715072/000071507226000095/0000715072-26-000095-index.htm",
-    "t": "2026-12-17T19:12:01.000Z"
-   }
-  ],
   "CHYM": [
    {
     "source": "pub:moomoo.com",
@@ -14642,7 +14634,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 150,
+   "runs": 151,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14714,7 +14706,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T19:10:28.026Z"
+  "updated_at": "2026-12-19T19:17:30.739Z"
  },
  "positions": [
   {
@@ -14832,7 +14824,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T19:10:28.026Z"
+  "checked_at": "2026-12-19T19:17:30.739Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14910,8 +14902,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 869,
-  "last_tick": "2026-12-19T19:10:26.773Z",
+  "ticks": 870,
+  "last_tick": "2026-12-19T19:17:29.553Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14920,7 +14912,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T19:10:28.030Z",
+ "updated_at": "2026-12-19T19:17:30.741Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
