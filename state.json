@@ -9872,14 +9872,6 @@
     "t": "2026-12-18T19:02:17Z"
    }
   ],
-  "ALV": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "Allianz Trade to Integrate Brazilian Operations into Solunion Joint Venture",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/allianz-aktie-legt-zu-brasilien-sparte-von-allianz-trade-wandert-in-joint-venture-1036846162",
-    "t": "2026-12-17T16:31:43Z"
-   }
-  ],
   "VYLR": [
    {
     "source": "sec_edgar_8k",
@@ -10200,14 +10192,6 @@
     "t": "2026-12-17T22:04:41.000Z"
    }
   ],
-  "TT": [
-   {
-    "source": "pub:finviz.com",
-    "headline": "Mitsubishi Electric Trane HVAC US Launches ComfortFLEX for Utility Flexibility Programs",
-    "url": "https://finviz.com/news/434797/mitsubishi-electric-trane-hvac-us-metus-launches-comfortflextm-to-bring-mini-split-heat-pumps-to-utility-flexibility-programs-nationwide-through-a-strategic-collaboration-with-energyhub",
-    "t": "2026-12-17T16:31:34Z"
-   }
-  ],
   "AXIN": [
    {
     "source": "pub:streetinsider.com",
@@ -10256,14 +10240,6 @@
     "t": "2026-12-18T19:02:07Z"
    }
   ],
-  "JCI": [
-   {
-    "source": "pub:gjsentinel.com",
-    "headline": "Johnson Controls Adopts Veea SecureConnect Platform",
-    "url": "https://www.gjsentinel.com/news/us/veea-advances-commercialization-in-mexico-as-16-businesses-adopt-secureconnect-following/article_bc20fd35-eb50-50ec-aa8c-ad88c166de2c.html",
-    "t": "2026-12-17T16:31:48Z"
-   }
-  ],
   "HACK": [
    {
     "source": "pub:morningstar.com",
@@ -10273,12 +10249,6 @@
    }
   ],
   "ABG": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "ABG Sundal Collier Raises Price Target for Himalaya Shipping",
-    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_4a9398a1-e8e1-4778-b2d0-4748842eb1fc",
-    "t": "2026-12-17T16:32:52Z"
-   },
    {
     "source": "pub:stockanalysis.com",
     "headline": "Judge Orders CDK to Ease Asbury Automotive's Data Migration to Tekion",
@@ -10292,22 +10262,6 @@
     "headline": "SB1 Markets Initiates Coverage of Hemnet with Sell Recommendation",
     "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F1_22a81a34-2275-4af9-8d66-8aff51c5acb5",
     "t": "2026-12-18T16:32:14Z"
-   }
-  ],
-  "ABSO": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "Major Shareholder Mexab Sells Absolent Air Care Group Shares; Björn Rosengren Confirms Purchase",
-    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F1_74761af3-ee48-41ca-9153-6ab59e3ff3ec",
-    "t": "2026-12-17T16:32:42Z"
-   }
-  ],
-  "KID": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "DNB Carnegie Adjusts Price Target for Kid ASA",
-    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_488637cc-fdda-4176-bbbb-a2395ff11b89",
-    "t": "2026-12-17T16:32:19Z"
    }
   ],
   "ATT": [
@@ -10326,21 +10280,7 @@
     "t": "2026-12-18T16:31:38Z"
    }
   ],
-  "LNZ": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "Managers' Transaction Notice: Oberbank AG Purchase of Lenzing AG Shares",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-dd-lenzing-ag-oberbank-ag-kauf-1036845040",
-    "t": "2026-12-17T16:31:48Z"
-   }
-  ],
   "ATO": [
-   {
-    "source": "pub:fidelity.com",
-    "headline": "Atos Named a Leader in ISG Provider Lens Google Cloud Partner Ecosystem Report",
-    "url": "https://www.fidelity.com/news/article/technology/202612170400BIZWIRE_USPR_____20261217_BW033153",
-    "t": "2026-12-17T16:32:08Z"
-   },
    {
     "source": "globenewswire",
     "headline": "Atos Group Appoints Mahesh Chandra as Head of North America",
@@ -10455,12 +10395,6 @@
    }
   ],
   "GLE": [
-   {
-    "source": "pub:milanofinanza.it",
-    "headline": "Société Générale Expands Turbo Open End Certificate Offering",
-    "url": "https://www.milanofinanza.it/investimenti-trading/socgen-aggiorna-la-gamma-dei-turbo-open-end-202612171607402025",
-    "t": "2026-12-17T16:32:04Z"
-   },
    {
     "source": "pub:investegate.co.uk",
     "headline": "Société Générale Increases Stake in Rotork P.L.C.",
@@ -10985,12 +10919,6 @@
    }
   ],
   "SIE": [
-   {
-    "source": "pub:manilatimes.net",
-    "headline": "NUCLIDIUM and Siemens Healthineers Announce Strategic Supply Partnership for Copper-61",
-    "url": "https://www.manilatimes.net/2026/12/17/tmt-newswire/globenewswire/nuclidium-strengthens-copper-61-diagnostic-supply-chain-through-collaboration-with-siemens-healthineers/2493313",
-    "t": "2026-12-17T16:31:18Z"
-   },
    {
     "source": "pub:newswiretoday.com",
     "headline": "Siemens Expands Innexis ANA Software to Google Cloud",
@@ -11582,12 +11510,6 @@
   ],
   "AIR": [
    {
-    "source": "pub:cargonewswire.com",
-    "headline": "Airbus Expands A350F Flight-Test Campaign with Second Prototype",
-    "url": "https://cargonewswire.com/airbus-expands-a350f-flight-test-campaign-as-second-prototype-takes-to-the-skies/",
-    "t": "2026-12-17T16:31:42Z"
-   },
-   {
     "source": "prnewswire",
     "headline": "Cerberus Completes Acquisition of Airbus U.S. Space Systems Business",
     "url": "https://www.prnewswire.com/news-releases/cerberus-completes-acquisition-of-airbus-us-space-systems-business-and-becomes-republic-space-302970747.html",
@@ -11686,21 +11608,7 @@
     "t": "2026-12-17T19:02:34Z"
    }
   ],
-  "HODO": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by House of Doge Inc.: 1.02 Termination of a Material Definitive Agreement; 2.04 Triggering Events That Accelerate or Increase a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement; 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
-    "url": "https://www.sec.gov/Archives/edgar/data/1903595/000121390026130370/0001213900-26-130370-index.htm",
-    "t": "2026-12-17T16:33:09.000Z"
-   }
-  ],
   "SOAG": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "Norne Securities Raises Price Target for SpareBank 1 Østfold Akershus",
-    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F1_6c356385-745b-40a8-9ccd-12b6113a90f2",
-    "t": "2026-12-17T16:32:59Z"
-   },
    {
     "source": "pub:live.euronext.com",
     "headline": "SpareBank 1 Østfold Akershus Announces Mandatory Notification of Trade",
@@ -11708,45 +11616,7 @@
     "t": "2026-12-18T16:32:06Z"
    }
   ],
-  "ALSEM": [
-   {
-    "source": "pub:fidelity.com",
-    "headline": "SEMCO Technologies Announces Its 2027 Financial Calendar",
-    "url": "https://www.fidelity.com/news/article/default/202612160700BIZWIRE_USPR_____20261216_BW233311",
-    "t": "2026-12-17T16:32:58Z"
-   }
-  ],
-  "BSEL": [
-   {
-    "source": "pub:milanofinanza.it",
-    "headline": "Banca Sella Releases Research on Italian Financial Savings Habits",
-    "url": "https://www.milanofinanza.it/news/il-rapporto-tra-italiani-e-risparmio-e-un-caos-solo-il-5-ha-calcolato-il-fabbisogno-per-la-pensione-202612171556401740",
-    "t": "2026-12-17T16:32:48Z"
-   }
-  ],
-  "JUVE": [
-   {
-    "source": "pub:milanofinanza.it",
-    "headline": "FIFA Announces Solidarity Payments for 2025 Club World Cup Participants",
-    "url": "https://www.milanofinanza.it/news/mondiale-per-club-la-fifa-distribuisce-soldi-anche-a-chi-non-ha-giocato-coinvolte-17-squadre-202612171240441248",
-    "t": "2026-12-17T16:32:46Z"
-   }
-  ],
-  "EQUI": [
-   {
-    "source": "pub:milanofinanza.it",
-    "headline": "Equita Capital SGR completes first closing of 'Equita Rilancio Small Cap Italia' fund",
-    "url": "https://www.milanofinanza.it/news/equita-raccoglie-80-milioni-col-fondo-fnsi-e-investe-subito-nelle-pmi-di-piazza-affari-202612171549178582",
-    "t": "2026-12-17T16:32:45Z"
-   }
-  ],
   "ENDUR": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Endúr Unit Wins NOK 250 Million Data Center and Industrial Project",
-    "url": "https://www.marketscreener.com/news/end-r-unit-wins-nok250-million-data-center-industrial-project-ce7850dcde8cff2d",
-    "t": "2026-12-17T16:32:37Z"
-   },
    {
     "source": "pub:ch.marketscreener.com",
     "headline": "Endúr Acquires Bäckström Anläggning for 620 Million SEK",
@@ -11754,113 +11624,7 @@
     "t": "2026-12-18T16:32:17Z"
    }
   ],
-  "LINK": [
-   {
-    "source": "pub:es.marketscreener.com",
-    "headline": "LINK Mobility Appoints New CEO",
-    "url": "https://es.marketscreener.com/noticias/link-mobility-nombra-nuevo-consejero-delegado-ce7850ddd98bf721",
-    "t": "2026-12-17T16:32:31Z"
-   }
-  ],
-  "OVS": [
-   {
-    "source": "pub:milanofinanza.it",
-    "headline": "Equita Sim Raises Target Price for OVS",
-    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-ovs-equita-sim-alza-target-price-202612171716013034",
-    "t": "2026-12-17T16:32:24Z"
-   }
-  ],
-  "NEDAP": [
-   {
-    "source": "pub:retailtechinnovationhub.com",
-    "headline": "Nedap Expands RFID Partnership with Foot Locker",
-    "url": "https://retailtechinnovationhub.com/home/tag/RFID?page=6",
-    "t": "2026-12-17T16:32:24Z"
-   }
-  ],
-  "DVL": [
-   {
-    "source": "pub:pap-mediaroom.pl",
-    "headline": "Develia S.A. Enters Conditional Agreement to Acquire Stocznia Cesarska Development",
-    "url": "https://pap-mediaroom.pl/biznes-i-finanse/develia-sa-882026-zawarcie-warunkowej-umowy-nabycia-udzialow-w-spolce-bedacej",
-    "t": "2026-12-17T16:32:23Z"
-   }
-  ],
-  "BILL": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "Danske Bank Raises Price Target for Billerud",
-    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_488637cc-fdda-4176-bbbb-a2395ff11b89",
-    "t": "2026-12-17T16:32:21Z"
-   }
-  ],
-  "GLEN": [
-   {
-    "source": "pub:mining.com",
-    "headline": "Four Bidders Emerge for Koniambo Nickel Asset",
-    "url": "https://www.mining.com/press-release?id=6b23d3dcd57b57995575171b",
-    "t": "2026-12-17T16:32:18Z"
-   }
-  ],
-  "LXS": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "DWS Investment GmbH Voting Rights Notification",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-lanxess-ag-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036845692",
-    "t": "2026-12-17T16:32:16Z"
-   },
-   {
-    "source": "pub:outlookbusiness.com",
-    "headline": "LANXESS and ADNOC Distribution Announce Strategic Collaboration",
-    "url": "https://www.outlookbusiness.com/spotlight/news-wire/lanxess-and-adnoc-distribution-partner-to-accelerate-adnoc-voyagers-expansion-into-aviation-data-centers-and-specialty-applications",
-    "t": "2026-12-17T16:32:16Z"
-   }
-  ],
-  "RUSTA": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "Rusta CEO Cathrine Wigzell Increases Shareholding",
-    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F1_e5ec271e-db3c-4fd9-9732-f55b64cda36c",
-    "t": "2026-12-17T16:32:15Z"
-   }
-  ],
-  "NOEJ": [
-   {
-    "source": "pub:finanzen.at",
-    "headline": "The Goldman Sachs Group, Inc. Reports Change in Voting Rights in NORMA Group SE",
-    "url": "https://www.finanzen.at/nachrichten/aktien/eqs-pvr-norma-group-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036843785",
-    "t": "2026-12-17T16:32:15Z"
-   }
-  ],
-  "CEVI": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "Handelsbanken Fonder Increases Stake in CellaVision",
-    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F13_904f4947-d4d8-43a4-a5c6-33c4c29e0bf9",
-    "t": "2026-12-17T16:32:14Z"
-   },
-   {
-    "source": "pub:avanza.se",
-    "headline": "CellaVision Announces Capital Markets Day for February 2027",
-    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F16_d01a160c-0506-4127-829e-00935f15c377",
-    "t": "2026-12-17T16:32:14Z"
-   }
-  ],
-  "NCAB": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "NCAB Group Announces New Medium-Term Financial Targets",
-    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F16_961b07fc-9a5b-4803-9ef4-1619dc2dacee",
-    "t": "2026-12-17T16:32:13Z"
-   }
-  ],
   "ITAB": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "Issue and repurchase of Class C shares under incentive program in ITAB Group",
-    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fuppgifter-volvo-cars-problem-med-ex60-storre-an-tidigare-kant-2026-12-17",
-    "t": "2026-12-17T16:32:11Z"
-   },
    {
     "source": "pub:avanza.se",
     "headline": "Arctic Securities Initiates Coverage of ITAB Group with Buy Rating",
@@ -11868,53 +11632,7 @@
     "t": "2026-12-18T16:31:56Z"
    }
   ],
-  "JOMA": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "John Mattson Initiates New Share Buyback Program",
-    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fnvidia-avancerar-i-teknikledd-uppgang-2026-12-17",
-    "t": "2026-12-17T16:32:11Z"
-   }
-  ],
-  "PCZ": [
-   {
-    "source": "pub:finanzen.at",
-    "headline": "Analyst MPCM Raises Price Target for ProCredit Holding",
-    "url": "https://www.finanzen.at/analyse/procredit-buy-1125555",
-    "t": "2026-12-17T16:32:09Z"
-   }
-  ],
-  "HYQ": [
-   {
-    "source": "pub:finanzen.at",
-    "headline": "Hypoport SE: Release of a Voting Rights Announcement",
-    "url": "https://www.finanzen.at/nachrichten/aktien/eqs-pvr-hypoport-se-veroeffentlichung-gemass-%C2%A7-40-abs-1-wphg-mit-dem-ziel-der-europaweiten-verbreitung-1036845382",
-    "t": "2026-12-17T16:32:08Z"
-   }
-  ],
-  "CLOUD": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "Pareto Securities Raises Price Target for Cloudberry Clean Energy",
-    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_1cc861f1-0b90-4185-b8b1-dd1fb2020610",
-    "t": "2026-12-17T16:32:08Z"
-   }
-  ],
-  "ACAD": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "AcadeMedia Subsidiary Espira Acquires Two Preschools in Norway",
-    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F1_2e8c3b2a-f117-4feb-8810-3ea5278e665f",
-    "t": "2026-12-17T16:32:07Z"
-   }
-  ],
   "LAES": [
-   {
-    "source": "pub:morningstar.com",
-    "headline": "SEALSQ Announces Plans to Redomicile Its U.S. Subsidiary to Dallas, Texas",
-    "url": "https://www.morningstar.com/news/globe-newswire/9898084/sealsq-announces-plans-to-redomicile-its-us-subsidiary-to-dallas-texas-accelerating-its-made-in-usa-semiconductor-strategy",
-    "t": "2026-12-17T16:32:07Z"
-   },
    {
     "source": "globenewswire",
     "headline": "SEALSQ Issues CEO Letter Highlighting 2026 Milestones and 2027 Strategy",
@@ -11922,21 +11640,7 @@
     "t": "2026-12-18T16:31:39Z"
    }
   ],
-  "AEBI": [
-   {
-    "source": "globenewswire",
-    "headline": "Aebi Schmidt Secures Third High-Performance Snow Blower Order from Bane NOR",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423433/0/en/aebi-schmidt-group-to-supply-third-high-performance-snow-blower-for-norway-s-rail-network-worth-more-than-usd-10-million.html",
-    "t": "2026-12-17T16:32:06Z"
-   }
-  ],
   "GFT": [
-   {
-    "source": "pub:fidelity.com",
-    "headline": "GFT Technologies Named a Leader in 2026 ISG Provider Lens® Google Cloud Partner Ecosystem Report",
-    "url": "https://www.fidelity.com/news/article/technology/202612170400BIZWIRE_USPR_____20261217_BW033153",
-    "t": "2026-12-17T16:32:06Z"
-   },
    {
     "source": "pub:finanzen.ch",
     "headline": "GFT Technologies Extends CEO Marco Santos' Contract Until End of 2031",
@@ -11945,18 +11649,6 @@
    }
   ],
   "AZN": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Barclays Raises AstraZeneca Price Target to $223.41",
-    "url": "https://www.moomoo.com/news/post/1007892128/barclays-maintains-astrazeneca-aznus-with-buy-rating-raises-target-price",
-    "t": "2026-12-17T16:32:05Z"
-   },
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Moody's Maintains AstraZeneca's Credit Ratings Following Rhythm Pharmaceuticals Acquisition",
-    "url": "https://www.marketscreener.com/news/moody-s-maintains-astrazeneca-s-ratings-on-rhythm-pharmaceuticals-takeover-outlook-positive-ce7850dddb8ef02c",
-    "t": "2026-12-17T16:32:05Z"
-   },
    {
     "source": "pub:natlawreview.com",
     "headline": "Australian High Court Rules on Patent Term Extensions for Pharmaceutical Formulations",
@@ -11970,21 +11662,7 @@
     "t": "2026-12-18T17:31:29Z"
    }
   ],
-  "LNSX": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "Allane Mobility Group Launches New AutoAbo Car Subscription Service",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/allane-mobility-group-launches-new-car-subscription-service-a-wide-range-of-vehicles-customisable-configurations-and-predictable-costs-1036845355",
-    "t": "2026-12-17T16:32:03Z"
-   }
-  ],
   "PEP": [
-   {
-    "source": "pub:pap-mediaroom.pl",
-    "headline": "Polenergia Subsidiary Signs Long-Term Energy Agreement with Żabka Polska",
-    "url": "https://pap-mediaroom.pl/biznes-i-finanse/polenergia-sa-402026-zawarcie-transakcji-typu-corporate-power-purchase-agreement",
-    "t": "2026-12-17T16:32:02Z"
-   },
    {
     "source": "pub:marketscreener.com",
     "headline": "BofA Securities Adjusts PepsiCo Price Target to $153",
@@ -11998,27 +11676,7 @@
     "t": "2026-12-18T20:02:00Z"
    }
   ],
-  "AERO": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "Montana Aerospace Shareholders Elect Former CEO Kai Arndt to Board of Directors",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/montana-aerospace-aktionare-wahlen-ex-ceo-kai-arndt-in-verwaltungsrat-1036845814",
-    "t": "2026-12-17T16:32:02Z"
-   }
-  ],
   "BCS": [
-   {
-    "source": "pub:pymnts.com",
-    "headline": "Barclays Expands US Transaction Banking Operations",
-    "url": "https://www.pymnts.com/news/banking/2026/barclays-steps-up-united-states-transaction-banking-push/",
-    "t": "2026-12-17T16:32:01Z"
-   },
-   {
-    "source": "pub:fstech.co.uk",
-    "headline": "Barclays Pauses Flexible Working Policy Changes Following Staff Backlash",
-    "url": "https://www.fstech.co.uk/fst/Barclays_Reviewing_Office_Working_Arrangements_Following_Backlash.php",
-    "t": "2026-12-17T16:32:01Z"
-   },
    {
     "source": "pub:milanofinanza.it",
     "headline": "Barclays Adjusts Moncler Price Target",
@@ -12030,70 +11688,6 @@
     "headline": "Barclays Private Bank Releases 2027 Bond Market Outlook",
     "url": "https://www.finanzen.ch/nachrichten/obligationen/barclays-analyse-die-top-chancen-und-die-groessten-risiken-fuer-anleihen-in-2027-1036845029",
     "t": "2026-12-18T16:31:53Z"
-   }
-  ],
-  "BBVA": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "BBVA and Santander Receive ECB Approval to Apply 'Danish Compromise' to Insurance Holdings",
-    "url": "https://www.marketscreener.com/news/santander-secures-ecb-approval-to-apply-danish-compromise-to-insurance-business-ce7850dcd181f220",
-    "t": "2026-12-17T16:31:59Z"
-   }
-  ],
-  "FQT": [
-   {
-    "source": "pub:timestech.in",
-    "headline": "Frequentis and Rohde & Schwarz Achieve 5G Mission Critical Push-To-Talk Certification Milestone",
-    "url": "https://timestech.in/rs-and-frequentis-mark-validation-milestone-for-5g-mcptt-gcf-work-item/",
-    "t": "2026-12-17T16:31:57Z"
-   }
-  ],
-  "PLX": [
-   {
-    "source": "globenewswire",
-    "headline": "Pluxee N.V. Holds Annual General Meeting and Approves Dividend",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423639/0/fr/r%C3%A9sultats-des-votes-de-l-assembl%C3%A9e-g%C3%A9n%C3%A9rale-annuelle-des-actionnaires-pour-l-exercice-2026.html",
-    "t": "2026-12-17T16:31:53Z"
-   }
-  ],
-  "DUE": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "Berenberg lowers price target for Dürr to 17 Euro",
-    "url": "https://www.finanzen.ch/analyse/duerr-hold-1125523",
-    "t": "2026-12-17T16:31:50Z"
-   }
-  ],
-  "EUZ": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "Eckert & Ziegler Acquires GE HealthCare Manufacturing Site in Braunschweig",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-eckert-&-ziegler-baut-sein-lohnfertigungsgeschaft-mit-dem-start-der-sehcat-produktion-aus-1036845684",
-    "t": "2026-12-17T16:31:48Z"
-   }
-  ],
-  "OROX": [
-   {
-    "source": "pub:milanofinanza.it",
-    "headline": "Jefferies Lowers Target Price for Gens Aurea",
-    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-gens-aurea-jefferies-riduce-tp-202612171036021157",
-    "t": "2026-12-17T16:31:47Z"
-   }
-  ],
-  "NGG": [
-   {
-    "source": "globenewswire",
-    "headline": "National Grid Named 2026 Utility Customer Champion by Escalent",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423460/0/en/affordability-pressures-weigh-on-customer-engagement-with-energy-utilities-but-brand-trust-and-product-experience-hold-steady.html",
-    "t": "2026-12-17T16:31:46Z"
-   }
-  ],
-  "REHN": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "Romande Energie Retires Pilot Floating Solar Farm on Lake Toules",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/romande-energie-aktie-stromversorger-stellt-pilot-solaranlage-auf-stausee-ein-1036845490",
-    "t": "2026-12-17T16:31:24Z"
    }
   ],
   "SXTC": [
@@ -16734,7 +16328,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 121,
+   "runs": 122,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -16806,7 +16400,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T16:26:33.855Z"
+  "updated_at": "2026-12-19T16:33:36.995Z"
  },
  "positions": [
   {
@@ -16924,7 +16518,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T16:26:33.855Z"
+  "checked_at": "2026-12-19T16:33:36.995Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17002,8 +16596,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 840,
-  "last_tick": "2026-12-19T16:26:28.973Z",
+  "ticks": 841,
+  "last_tick": "2026-12-19T16:33:35.595Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17012,7 +16606,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T16:26:33.858Z",
+ "updated_at": "2026-12-19T16:33:36.998Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
