@@ -12742,46 +12742,6 @@
     "t": "2026-12-17T14:12:07.000Z"
    }
   ],
-  "ENRT": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Enertopia Corp.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1346022/000106299326006594/0001062993-26-006594-index.htm",
-    "t": "2026-12-17T14:02:16.000Z"
-   }
-  ],
-  "HDSN": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by HUDSON TECHNOLOGIES INC /NY: 1.01 Entry into a Material Definitive Agreement; 1.02 Termination of a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant",
-    "url": "https://www.sec.gov/Archives/edgar/data/925528/000110465926138118/0001104659-26-138118-index.htm",
-    "t": "2026-12-17T14:00:40.000Z"
-   }
-  ],
-  "FVN": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Future Vision II Acquisition Corp.: 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/2010653/000182912626013531/0001829126-26-013531-index.htm",
-    "t": "2026-12-17T14:00:32.000Z"
-   }
-  ],
-  "TUSK": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by MAMMOTH ENERGY SERVICES, INC.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
-    "url": "https://www.sec.gov/Archives/edgar/data/1679268/000162828026079978/0001628280-26-079978-index.htm",
-    "t": "2026-12-17T14:00:14.000Z"
-   }
-  ],
-  "IA": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by INNOVATIVE SOLUTIONS & SUPPORT INC: 2.02 Results of Operations and Financial Condition; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/836690/000110465926138117/0001104659-26-138117-index.htm",
-    "t": "2026-12-17T13:57:36.000Z"
-   }
-  ],
   "INAB": [
    {
     "source": "sec_edgar_8k",
@@ -18478,7 +18438,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 95,
+   "runs": 96,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -18550,7 +18510,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T13:56:44.203Z"
+  "updated_at": "2026-12-19T14:03:47.613Z"
  },
  "positions": [
   {
@@ -18668,7 +18628,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T13:56:44.203Z"
+  "checked_at": "2026-12-19T14:03:47.613Z"
  },
  "calendar": [
   "2026-12-02",
@@ -18746,8 +18706,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 814,
-  "last_tick": "2026-12-19T13:56:42.931Z",
+  "ticks": 815,
+  "last_tick": "2026-12-19T14:03:45.716Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -18756,7 +18716,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T13:56:44.205Z",
+ "updated_at": "2026-12-19T14:03:47.616Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
