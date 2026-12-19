@@ -11690,14 +11690,6 @@
     "t": "2026-12-18T16:31:53Z"
    }
   ],
-  "SXTC": [
-   {
-    "source": "prnewswire",
-    "headline": "China SXT Pharmaceuticals Inc. Announces Termination of Additional Purchase Right",
-    "url": "https://www.prnewswire.com/news-releases/china-sxt-pharmaceuticals-inc-announces-termination-of-additional-purchase-right-302971007.html",
-    "t": "2026-12-17T16:51:00.000Z"
-   }
-  ],
   "OLB": [
    {
     "source": "sec_edgar_8k",
@@ -16328,7 +16320,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 125,
+   "runs": 126,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -16400,7 +16392,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T16:48:00.991Z"
+  "updated_at": "2026-12-19T16:55:03.700Z"
  },
  "positions": [
   {
@@ -16518,7 +16510,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T16:48:00.991Z"
+  "checked_at": "2026-12-19T16:55:03.700Z"
  },
  "calendar": [
   "2026-12-02",
@@ -16596,8 +16588,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 844,
-  "last_tick": "2026-12-19T16:47:59.812Z",
+  "ticks": 845,
+  "last_tick": "2026-12-19T16:55:02.501Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -16606,7 +16598,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T16:48:00.994Z",
+ "updated_at": "2026-12-19T16:55:03.703Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
