@@ -11686,14 +11686,6 @@
     "t": "2026-12-17T19:02:34Z"
    }
   ],
-  "YRD": [
-   {
-    "source": "prnewswire",
-    "headline": "YRD SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Yiren Digital (NYSE: YRD) Investors of Securities Class Action Lawsuit Deadline on December 28, 2026",
-    "url": "https://www.prnewswire.com/news-releases/yrd-shareholder-action-reminder-faruqi--faruqi-llp-reminds-yiren-digital-nyse-yrd-investors-of-securities-class-action-lawsuit-deadline-on-december-28-2026-302970396.html",
-    "t": "2026-12-17T16:25:00.000Z"
-   }
-  ],
   "HODO": [
    {
     "source": "sec_edgar_8k",
@@ -16742,7 +16734,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 120,
+   "runs": 121,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -16814,7 +16806,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T16:19:27.316Z"
+  "updated_at": "2026-12-19T16:26:33.855Z"
  },
  "positions": [
   {
@@ -16932,7 +16924,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T16:19:27.316Z"
+  "checked_at": "2026-12-19T16:26:33.855Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17010,8 +17002,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 839,
-  "last_tick": "2026-12-19T16:19:25.499Z",
+  "ticks": 840,
+  "last_tick": "2026-12-19T16:26:28.973Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17020,7 +17012,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T16:19:27.318Z",
+ "updated_at": "2026-12-19T16:26:33.858Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
