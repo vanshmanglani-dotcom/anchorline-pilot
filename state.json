@@ -10816,14 +10816,6 @@
     "t": "2026-12-18T13:10:33.000Z"
    }
   ],
-  "IPSC": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Century Therapeutics, Inc.: 7.01 Regulation FD Disclosure; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1850119/000110465926138545/0001104659-26-138545-index.htm",
-    "t": "2026-12-17T22:14:56.000Z"
-   }
-  ],
   "GTE": [
    {
     "source": "sec_edgar_8k",
@@ -11480,12 +11472,6 @@
     "t": "2026-12-18T14:32:55Z"
    },
    {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by BLACKBERRY Ltd: 2.02 Results of Operations and Financial Condition; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000164/0001070235-26-000164-index.htm",
-    "t": "2026-12-17T22:13:48.000Z"
-   },
-   {
     "source": "globenewswire",
     "headline": "Société BIC Announces Share Capital Adjustment Following Share Cancellation",
     "url": "https://www.globenewswire.com/news-release/2026/12/18/3424570/0/en/bic-share-capital-reduction-by-cancellation-of-treasury-shares.html",
@@ -12130,12 +12116,6 @@
     "headline": "8-K filed by OptimumBank Holdings, Inc.: 9.01 Financial Statements and Exhibits",
     "url": "https://www.sec.gov/Archives/edgar/data/1288855/000149315226057298/0001493152-26-057298-index.htm",
     "t": "2026-12-18T13:41:45.000Z"
-   },
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by OptimumBank Holdings, Inc.: 1.01 Entry into a Material Definitive Agreement; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1288855/000149315226057241/0001493152-26-057241-index.htm",
-    "t": "2026-12-17T22:14:47.000Z"
    }
   ],
   "RVTY": [
@@ -12458,46 +12438,6 @@
     "headline": "8-K filed by BYLINE BANCORP, INC.: 7.01 Regulation FD Disclosure; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
     "url": "https://www.sec.gov/Archives/edgar/data/1702750/000119312526501547/0001193125-26-501547-index.htm",
     "t": "2026-12-17T22:18:13.000Z"
-   }
-  ],
-  "FEAM": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by 5E Advanced Materials, Inc.: 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1888654/000119312526501546/0001193125-26-501546-index.htm",
-    "t": "2026-12-17T22:15:22.000Z"
-   }
-  ],
-  "MOVE": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Corvex, Inc.: 1.01 Entry into a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1734750/000121390026130574/0001213900-26-130574-index.htm",
-    "t": "2026-12-17T22:15:14.000Z"
-   }
-  ],
-  "FWDI": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Forward Industries, Inc.: 2.02 Results of Operations and Financial Condition; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/38264/000168316826009621/0001683168-26-009621-index.htm",
-    "t": "2026-12-17T22:12:05.000Z"
-   }
-  ],
-  "IXHL": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Incannex Healthcare Inc.: 5.07 Submission of Matters to a Vote of Security Holders",
-    "url": "https://www.sec.gov/Archives/edgar/data/1873875/000121390026130570/0001213900-26-130570-index.htm",
-    "t": "2026-12-17T22:11:44.000Z"
-   }
-  ],
-  "PTC": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by PTC INC.: 5.07 Submission of Matters to a Vote of Security Holders",
-    "url": "https://www.sec.gov/Archives/edgar/data/857005/000095014226003318/0000950142-26-003318-index.htm",
-    "t": "2026-12-17T22:11:11.000Z"
    }
   ],
   "FMC": [
@@ -14200,7 +14140,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 181,
+   "runs": 182,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14272,7 +14212,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T22:08:38.306Z"
+  "updated_at": "2026-12-19T22:15:41.678Z"
  },
  "positions": [
   {
@@ -14390,7 +14330,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T22:08:38.306Z"
+  "checked_at": "2026-12-19T22:15:41.678Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14468,8 +14408,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 900,
-  "last_tick": "2026-12-19T22:08:37.120Z",
+  "ticks": 901,
+  "last_tick": "2026-12-19T22:15:40.081Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14478,7 +14418,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T22:08:38.308Z",
+ "updated_at": "2026-12-19T22:15:41.680Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
