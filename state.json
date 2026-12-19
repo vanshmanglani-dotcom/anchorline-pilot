@@ -9656,12 +9656,6 @@
   ],
   "SPGI": [
    {
-    "source": "globenewswire",
-    "headline": "S&P Global Ratings Upgrades Tokio Marine HCC Financial Strength Ratings",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423966/4836/en/s-p-global-ratings-raises-tokio-marine-hcc-ratings-with-stable-outlook.html",
-    "t": "2026-12-17T20:01:38Z"
-   },
-   {
     "source": "pub:chinadailyasia.com",
     "headline": "S&P Global Ratings Forecasts Hong Kong Economic Growth to Moderate in 2027",
     "url": "https://www.chinadailyasia.com/article/644488",
@@ -9960,14 +9954,6 @@
     "headline": "Finlay Minerals Announces Gold-Copper Discovery at PIL Project",
     "url": "https://www.mining.com/press-release?id=6b253354b92d1e01e4eed006",
     "t": "2026-12-18T19:01:57Z"
-   }
-  ],
-  "JPM": [
-   {
-    "source": "pub:morningstar.com",
-    "headline": "J.P. Morgan Asset Management Releases 2026 Not-for-Profit Healthcare Investment Survey",
-    "url": "https://www.morningstar.com/news/pr-newswire/20261217ny23349/jp-morgan-survey-underscores-not-for-profit-healthcare-investment-offices-alignment-of-portfolio-decisions-with-broader-financial-and-operational-priorities",
-    "t": "2026-12-17T20:01:22Z"
    }
   ],
   "PG": [
@@ -10518,22 +10504,6 @@
     "t": "2026-12-18T14:32:20Z"
    }
   ],
-  "AMAT": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Wells Fargo and Susquehanna Adjust Price Targets for Applied Materials",
-    "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-applied-materials-to-380-from-500-ce7850ddd980f227",
-    "t": "2026-12-17T20:02:11Z"
-   }
-  ],
-  "BLK": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "KBW Maintains Buy Rating on BlackRock, Adjusts Price Target",
-    "url": "https://www.moomoo.com/news/post/1007912093/kbw-maintains-blackrock-blkus-with-buy-rating-cuts-target-price",
-    "t": "2026-12-17T20:02:17Z"
-   }
-  ],
   "MO": [
    {
     "source": "pub:marketscreener.com",
@@ -10796,14 +10766,6 @@
     "t": "2026-12-18T16:01:32Z"
    }
   ],
-  "GS": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Goldman Sachs Adjusts Price Target on Nucor",
-    "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-nucor-to-339-from-336-ce7850ddda8cf425",
-    "t": "2026-12-17T20:02:33Z"
-   }
-  ],
   "CSGP": [
    {
     "source": "pub:businesswire.com",
@@ -11028,14 +10990,6 @@
     "t": "2026-12-18T19:01:55Z"
    }
   ],
-  "SCHW": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Charles Schwab to Restore Access to Thinkorswim Desktop Platform",
-    "url": "https://www.marketscreener.com/news/charles-schwab-expects-to-begin-restoring-thinkorswim-desktop-access-thursday-ce7850ddda8cf423",
-    "t": "2026-12-17T20:02:11Z"
-   }
-  ],
   "NOW": [
    {
     "source": "prnewswire",
@@ -11121,12 +11075,6 @@
    }
   ],
   "AZN": [
-   {
-    "source": "pub:natlawreview.com",
-    "headline": "Australian High Court Rules on Patent Term Extensions for Pharmaceutical Formulations",
-    "url": "https://natlawreview.com/article/question-chemistry-astrazeneca-defends-its-patent-term-extension",
-    "t": "2026-12-17T20:01:43Z"
-   },
    {
     "source": "globenewswire",
     "headline": "AstraZeneca Advances Clinical Evaluation of AZD6750",
@@ -11470,39 +11418,13 @@
   ],
   "MRK": [
    {
-    "source": "prnewswire",
-    "headline": "Merck Canada Concludes Negotiations for WELIREG Indications",
-    "url": "https://www.newswire.ca/fr/news-releases/merck-canada-annonce-la-conclusion-des-negociations-relatives-a-deux-indications-de-welireg-r-belzutifan-avec-l-app-855607603.html",
-    "t": "2026-12-17T20:01:47Z"
-   },
-   {
-    "source": "globenewswire",
-    "headline": "Merck and Moderna Report Positive Interim Results for Phase 2 INTerpath-005 Study",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423650/0/en/fda-strategy-new-patent-protection-and-bladder-cancer-data-put-these-biotechs-in-focus.html",
-    "t": "2026-12-17T20:01:47Z"
-   },
-   {
     "source": "pub:finanznachrichten.de",
     "headline": "Keytruda Combination Approved in Japan for Muscle-Invasive Bladder Cancer",
     "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70425856-astellas-pharma-inc-padcev-enfortumab-vedotin-in-combination-with-merck-s-keytruda-pembrolizumab-approved-in-japan-as-the-first-and-only-periope-008.htm",
     "t": "2026-12-18T16:01:36Z"
    }
   ],
-  "NEE": [
-   {
-    "source": "pub:fidelity.com",
-    "headline": "NextEra Energy Ranked Highest Among Electric Investor-Owned Utilities in 2026 ACSI",
-    "url": "https://www.fidelity.com/news/article/technology/202612170804BIZWIRE_USPR_____20261217_BW834470",
-    "t": "2026-12-17T20:01:27Z"
-   }
-  ],
   "PLBC": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by PLUMAS BANCORP: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1168455/000143774926040148/0001437749-26-040148-index.htm",
-    "t": "2026-12-17T20:00:55.000Z"
-   },
    {
     "source": "sec_edgar_8k",
     "headline": "8-K filed by PLUMAS BANCORP: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 9.01 Financial Statements and Exhibits",
@@ -14580,7 +14502,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 159,
+   "runs": 160,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14652,7 +14574,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T20:00:24.401Z"
+  "updated_at": "2026-12-19T20:07:29.301Z"
  },
  "positions": [
   {
@@ -14770,7 +14692,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T20:00:24.401Z"
+  "checked_at": "2026-12-19T20:07:29.301Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14848,8 +14770,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 878,
-  "last_tick": "2026-12-19T20:00:22.860Z",
+  "ticks": 879,
+  "last_tick": "2026-12-19T20:07:27.609Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14858,7 +14780,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T20:00:24.404Z",
+ "updated_at": "2026-12-19T20:07:29.303Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
