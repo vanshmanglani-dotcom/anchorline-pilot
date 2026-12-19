@@ -10180,12 +10180,6 @@
   ],
   "GIS": [
    {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by GENERAL MILLS INC: 2.02 Results of Operations and Financial Condition; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/40704/000162828026079908/0001628280-26-079908-index.htm",
-    "t": "2026-12-17T12:02:29.000Z"
-   },
-   {
     "source": "pub:marketscreener.com",
     "headline": "BNP Paribas and BMO Capital Adjust Price Targets for General Mills",
     "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-price-target-on-general-mills-to-30-from-32-ce7850d2d888f020",
@@ -11836,12 +11830,6 @@
     "headline": "Ryder System, Inc. Elects Carlos A. Rodriguez to Its Board of Directors",
     "url": "https://www.businesswire.com/newsroom/industry/automotive",
     "t": "2026-12-17T14:32:26Z"
-   },
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by RYDER SYSTEM INC: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/85961/000008596126000025/0000085961-26-000025-index.htm",
-    "t": "2026-12-17T11:57:11.000Z"
    }
   ],
   "CCL": [
@@ -13082,50 +13070,12 @@
     "t": "2026-12-17T12:15:15.000Z"
    }
   ],
-  "DCOY": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Decoy Therapeutics Inc.: 7.01 Regulation FD Disclosure",
-    "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526500289/0001193125-26-500289-index.htm",
-    "t": "2026-12-17T12:02:13.000Z"
-   }
-  ],
-  "JILL": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by J.Jill, Inc.: 1.01 Entry into a Material Definitive Agreement; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1687932/000119312526500288/0001193125-26-500288-index.htm",
-    "t": "2026-12-17T12:01:22.000Z"
-   }
-  ],
   "KMX": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by CARMAX INC: 2.02 Results of Operations and Financial Condition; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1170010/000117001026000114/0001170010-26-000114-index.htm",
-    "t": "2026-12-17T12:00:32.000Z"
-   },
    {
     "source": "pub:stockanalysis.com",
     "headline": "CarMax Reports Third Quarter Fiscal 2027 Results",
     "url": "https://stockanalysis.com/stocks/kmx/",
     "t": "2026-12-17T19:02:46Z"
-   }
-  ],
-  "VMAR": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Vision Marine Technologies Inc.: 1.01 Entry into a Material Definitive Agreement; 3.02 Unregistered Sales of Equity Securities; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1813783/000110465926138062/0001104659-26-138062-index.htm",
-    "t": "2026-12-17T12:00:27.000Z"
-   }
-  ],
-  "ISTR": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Investar Holding Corp: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1602658/000143774926040091/0001437749-26-040091-index.htm",
-    "t": "2026-12-17T12:00:19.000Z"
    }
   ],
   "GTE": [
@@ -18776,7 +18726,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 74,
+   "runs": 75,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -18848,7 +18798,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T11:55:31.301Z"
+  "updated_at": "2026-12-19T12:02:35.724Z"
  },
  "positions": [
   {
@@ -18966,7 +18916,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T11:55:31.301Z"
+  "checked_at": "2026-12-19T12:02:35.724Z"
  },
  "calendar": [
   "2026-12-02",
@@ -19044,8 +18994,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 793,
-  "last_tick": "2026-12-19T11:55:28.997Z",
+  "ticks": 794,
+  "last_tick": "2026-12-19T12:02:34.609Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -19054,7 +19004,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T11:55:31.303Z",
+ "updated_at": "2026-12-19T12:02:35.726Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
