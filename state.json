@@ -10180,12 +10180,6 @@
   ],
   "JBS": [
    {
-    "source": "pub:marketscreener.com",
-    "headline": "Pilgrim's Pride Faces Investigation Over $5 Million Inauguration Donation",
-    "url": "https://www.marketscreener.com/news/jbs-unit-pilgrim-s-pride-faces-probe-over-5-million-trump-inauguration-donation-ce7850ddd88ff02d",
-    "t": "2026-12-17T17:02:38Z"
-   },
-   {
     "source": "sec_edgar_8k",
     "headline": "8-K filed by JBS N.V.: 7.01 Regulation FD Disclosure; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
     "url": "https://www.sec.gov/Archives/edgar/data/1791942/000179194226000017/0001791942-26-000017-index.htm",
@@ -10342,32 +10336,10 @@
   ],
   "MBG": [
    {
-    "source": "pub:avanza.se",
-    "headline": "Mercedes-Benz Group AG: Release of Voting Rights Notification",
-    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fnyheter%2Fki-lagkonjunkturen-ar-over-hojer-bnp-prognosen-2026-12-17",
-    "t": "2026-12-17T17:02:52Z"
-   },
-   {
     "source": "pub:finanzen.ch",
     "headline": "Bernstein Research Maintains 'Underperform' Rating on Mercedes-Benz",
     "url": "https://www.finanzen.ch/nachrichten/aktien/bernstein-research-veroeffentlicht-bewertung-mercedes-benz-group-ex-daimler-aktie-mit-underperform-1036847062",
     "t": "2026-12-18T17:01:37Z"
-   }
-  ],
-  "STLA": [
-   {
-    "source": "pub:morningstar.com",
-    "headline": "Stellantis Denies Capital Increase Rumors",
-    "url": "https://www.morningstar.com/news/globe-newswire/1001318803/stellantis-comments-on-market-rumors",
-    "t": "2026-12-17T17:02:10Z"
-   }
-  ],
-  "PUB": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "AlphaValue/Baader Europe Raises Publicis Groupe to Add Rating",
-    "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-raises-publicis-groupe-to-add-rating-ce7850ddd88dfe27",
-    "t": "2026-12-17T17:02:16Z"
    }
   ],
   "RNO": [
@@ -10384,14 +10356,6 @@
     "headline": "Société Générale Increases Stake in Rotork P.L.C.",
     "url": "https://www.investegate.co.uk/announcement/rns/rotork--ror/holding-s-in-company/9933673",
     "t": "2026-12-18T15:31:42Z"
-   }
-  ],
-  "ALE": [
-   {
-    "source": "pub:pap.pl",
-    "headline": "Allegro Reports Record Sales During Holiday Peak",
-    "url": "https://www.pap.pl/mediaroom/rekord-sprzedazy-na-allegro-trwa-szczyt-swiatecznych-zakupow",
-    "t": "2026-12-17T17:02:08Z"
    }
   ],
   "MONC": [
@@ -11666,61 +11630,7 @@
     "t": "2026-12-18T16:31:53Z"
    }
   ],
-  "PIRC": [
-   {
-    "source": "pub:milanofinanza.it",
-    "headline": "Italian Government Imposes Governance and Technology Restrictions on Pirelli",
-    "url": "https://www.milanofinanza.it/news/golden-power-44-provvedimenti-prescrizioni-ordinarie-in-aumento-del-38-e-un-solo-veto-202612171557111436",
-    "t": "2026-12-17T17:02:47Z"
-   }
-  ],
-  "GGAL": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "UBS Adjusts Price Target on Grupo Financiero Galicia to $35 From $45, Keeps Neutral Rating",
-    "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-grupo-financiero-galicia-to-35-from-45-keeps-neutral-rating-ce7850dddb8dfe2d",
-    "t": "2026-12-17T17:02:46Z"
-   }
-  ],
-  "ACLN": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "Accelleron to bring maintenance operations in-house in Baden",
-    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fnvidia-avancerar-i-teknikledd-uppgang-2026-12-17",
-    "t": "2026-12-17T17:02:45Z"
-   }
-  ],
-  "BMA": [
-   {
-    "source": "pub:de.marketscreener.com",
-    "headline": "UBS Maintains Buy Rating on Banco Macro S.A.",
-    "url": "https://de.marketscreener.com/kurs/aktie/BANCO-MACRO-S-A-6494050/news/Banco-Macro-S-A-erhalt-Kaufen-Rating-von-UBS-54972696/?utm_medium=RSS&utm_source=googlenews&utm_content=20261217",
-    "t": "2026-12-17T17:02:40Z"
-   }
-  ],
-  "VEI": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Veidekke Wins NOK260 Million Residential Project Construction Deal in Norway",
-    "url": "https://www.marketscreener.com/news/veidekke-wins-nok260-million-residential-project-construction-deal-in-norway-ce7850ddd981f620",
-    "t": "2026-12-17T17:02:36Z"
-   }
-  ],
-  "MICC": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "Kwality Wall's (India) Limited to Acquire Go Zero",
-    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F17_3c98c7e0-d24f-464b-83b2-d058e3e32846",
-    "t": "2026-12-17T17:02:33Z"
-   }
-  ],
   "MTX": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "AlphaValue/Baader Europe Upgrades MTU Aero Engines to Add",
-    "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-upgrades-mtu-aero-engines-to-add-ce7850ddd88cf124",
-    "t": "2026-12-17T17:02:32Z"
-   },
    {
     "source": "pub:finanznachrichten.de",
     "headline": "MTU Aero Engines Submits Preliminary Expression of Interest for Melrose Industries",
@@ -11728,61 +11638,7 @@
     "t": "2026-12-18T17:01:59Z"
    }
   ],
-  "FGR": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "RBC Capital Markets Adjusts Eiffage Price Target",
-    "url": "https://www.marketscreener.com/news/rbc-capital-markets-trims-eiffage-pt-maintains-outperform-rating-ce7850ddd88df020",
-    "t": "2026-12-17T17:02:32Z"
-   }
-  ],
-  "BURE": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "Bure Equity's Subsidiary Allgon to Acquire Hetronic for $100 Million",
-    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F16_8ac48b14-a43e-440d-a68a-5713dd0f8bdb",
-    "t": "2026-12-17T17:02:32Z"
-   }
-  ],
-  "EXO": [
-   {
-    "source": "pub:stockanalysis.com",
-    "headline": "Exor Participates in Tekion's $150 Million Series C Funding Round",
-    "url": "https://stockanalysis.com/private/tekion/",
-    "t": "2026-12-17T17:02:29Z"
-   }
-  ],
-  "AAK": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "Jefferies raises target price for AAK to 175 SEK",
-    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fuppgifter-volvo-cars-problem-med-ex60-storre-an-tidigare-kant-2026-12-17",
-    "t": "2026-12-17T17:02:27Z"
-   }
-  ],
-  "AVIO": [
-   {
-    "source": "pub:milanofinanza.it",
-    "headline": "Italian Government Golden Power Interventions in 2026",
-    "url": "https://www.milanofinanza.it/news/golden-power-44-provvedimenti-prescrizioni-ordinarie-in-aumento-del-38-e-un-solo-veto-202612171557111436",
-    "t": "2026-12-17T17:02:26Z"
-   }
-  ],
-  "TRE": [
-   {
-    "source": "pub:investor-sms.de",
-    "headline": "Técnicas Reunidas Receives Approval for Voerde Project",
-    "url": "https://www.investor-sms.de/rwe-aktie-tecnicas-reunidas-hat-gruenes-licht-fuer-voerde/",
-    "t": "2026-12-17T17:02:26Z"
-   }
-  ],
   "CAP": [
-   {
-    "source": "globenewswire",
-    "headline": "Capgemini Announces Share Capital Reduction",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423892/0/en/capgemini-se-declaration-of-the-number-of-shares-and-voting-rights.html",
-    "t": "2026-12-17T17:02:24Z"
-   },
    {
     "source": "pub:outlookbusiness.com",
     "headline": "Parul University students secure 215 job placements at Capgemini",
@@ -11790,74 +11646,12 @@
     "t": "2026-12-18T17:01:37Z"
    }
   ],
-  "ZGN": [
-   {
-    "source": "pub:milanofinanza.it",
-    "headline": "Deutsche Bank Maintains Buy Rating on Ermenegildo Zegna",
-    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-ermenegildo-zegna-db-conferma-buy-202612171748027453",
-    "t": "2026-12-17T17:02:22Z"
-   }
-  ],
-  "UHR": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "Swatch Group Shares Rise Following November Swiss Watch Export Data",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/richemont-und-swatch-aktien-gefragt-schweizer-uhrenexporte-legen-kraftig-zu-1036845353",
-    "t": "2026-12-17T17:02:18Z"
-   }
-  ],
-  "PUIG": [
-   {
-    "source": "prnewswire",
-    "headline": "Puig's Uriage Brand Launches XEMOSE C8+ Skincare Range",
-    "url": "https://www.prnewswire.com/fr/communiques-de-presse/uriage-presente-xemose-c8--8-ceramides-biomimetiques-pour-restaurer-la-barriere-cutanee-des-peaux-seches-ou-a-tendance-a-leczema-atopique-302970647.html",
-    "t": "2026-12-17T17:02:17Z"
-   }
-  ],
-  "WCH": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "Jefferies Lowers Price Target for Wacker Chemie",
-    "url": "https://www.finanzen.ch/analyse/wacker-chemie-hold-1125571",
-    "t": "2026-12-17T17:02:15Z"
-   }
-  ],
-  "MAP": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "Allianz Trade to Sell Brazilian Business to Solunion Joint Venture",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/allianz-trade-bringt-brasilien-geschaft-in-joint-venture-ein-1036846162",
-    "t": "2026-12-17T17:02:13Z"
-   }
-  ],
-  "ERF": [
-   {
-    "source": "pub:prlog.org",
-    "headline": "Eurofins Professional Scientific Services Midwest Files WARN Notice for Layoffs in Kalamazoo",
-    "url": "https://www.prlog.org/13190587-kalamazoos-newest-layoff-is-not-auto-71-lab-workers-got-warning-window.html",
-    "t": "2026-12-17T17:02:09Z"
-   }
-  ],
   "RHM": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Rheinmetall Secures €1 Billion Artillery Ammunition Order from Bundeswehr",
-    "url": "https://www.marketscreener.com/news/rheinmetall-secures-1-07-billion-german-artillery-ammunition-contract-ce7850ddd88ff12d",
-    "t": "2026-12-17T17:02:08Z"
-   },
    {
     "source": "pub:marketscreener.com",
     "headline": "Rheinmetall Plans New US Shipbuilding Facility in Florida",
     "url": "https://www.marketscreener.com/news/rheinmetall-plans-new-us-shipbuilding-facility-for-gmf140-warships-under-mou-ce7850d2db8df727",
     "t": "2026-12-18T17:02:29Z"
-   }
-  ],
-  "ACS": [
-   {
-    "source": "globenewswire",
-    "headline": "Greenland Mines Appoints ACS Group Subsidiary Sedgman as Process Engineering Adviser",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423559/0/en/greenland-mines-appoints-sedgman-as-process-engineering-advisor-for-the-skaergaard-palladium-platinum-gold-project.html",
-    "t": "2026-12-17T17:02:07Z"
    }
   ],
   "LHA": [
@@ -16220,7 +16014,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 127,
+   "runs": 128,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -16292,7 +16086,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T17:02:06.671Z"
+  "updated_at": "2026-12-19T17:09:09.417Z"
  },
  "positions": [
   {
@@ -16410,7 +16204,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T17:02:06.671Z"
+  "checked_at": "2026-12-19T17:09:09.417Z"
  },
  "calendar": [
   "2026-12-02",
@@ -16488,8 +16282,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 846,
-  "last_tick": "2026-12-19T17:02:05.382Z",
+  "ticks": 847,
+  "last_tick": "2026-12-19T17:09:08.249Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -16498,7 +16292,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T17:02:06.673Z",
+ "updated_at": "2026-12-19T17:09:09.419Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
