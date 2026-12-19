@@ -11504,12 +11504,6 @@
     "t": "2026-12-17T20:00:55.000Z"
    },
    {
-    "source": "globenewswire",
-    "headline": "PLUMAS BANCORP ANNOUNCES STOCK REPURCHASE PROGRAM EXTENSION",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3424017/33011/en/plumas-bancorp-announces-stock-repurchase-program-extension.html",
-    "t": "2026-12-17T20:00:00.000Z"
-   },
-   {
     "source": "sec_edgar_8k",
     "headline": "8-K filed by PLUMAS BANCORP: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 9.01 Financial Statements and Exhibits",
     "url": "https://www.sec.gov/Archives/edgar/data/1168455/000143774926040241/0001437749-26-040241-index.htm",
@@ -11524,24 +11518,10 @@
     "t": "2026-12-17T20:00:16.000Z"
    },
    {
-    "source": "globenewswire",
-    "headline": "Donegal Group Inc. Announces Quarterly Dividend",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3424018/7716/en/donegal-group-inc-announces-quarterly-dividend.html",
-    "t": "2026-12-17T20:00:00.000Z"
-   },
-   {
     "source": "sec_edgar_8k",
     "headline": "8-K filed by DONEGAL GROUP INC: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
     "url": "https://www.sec.gov/Archives/edgar/data/800457/000114036126048726/0001140361-26-048726-index.htm",
     "t": "2026-12-18T14:46:28.000Z"
-   }
-  ],
-  "DGICA": [
-   {
-    "source": "globenewswire",
-    "headline": "Donegal Group Inc. Announces Quarterly Dividend",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3424018/7716/en/donegal-group-inc-announces-quarterly-dividend.html",
-    "t": "2026-12-17T20:00:00.000Z"
    }
   ],
   "CADL": [
@@ -14606,7 +14586,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 157,
+   "runs": 158,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14678,7 +14658,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T19:53:02.364Z"
+  "updated_at": "2026-12-19T20:00:05.106Z"
  },
  "positions": [
   {
@@ -14796,7 +14776,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T19:53:02.364Z"
+  "checked_at": "2026-12-19T20:00:05.106Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14874,8 +14854,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 876,
-  "last_tick": "2026-12-19T19:53:01.642Z",
+  "ticks": 877,
+  "last_tick": "2026-12-19T20:00:04.298Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14884,7 +14864,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T19:53:02.366Z",
+ "updated_at": "2026-12-19T20:00:05.108Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
