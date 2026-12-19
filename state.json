@@ -11700,14 +11700,6 @@
     "t": "2026-12-17T16:12:00.000Z"
    }
   ],
-  "MNTK": [
-   {
-    "source": "prnewswire",
-    "headline": "MNTK SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Montauk Renewables (NASDAQ: MNTK) Investors of Securities Class Action Lawsuit Deadline on January 25, 2027",
-    "url": "https://www.prnewswire.com/news-releases/mntk-shareholder-action-reminder-faruqi--faruqi-llp-reminds-montauk-renewables-nasdaq-mntk-investors-of-securities-class-action-lawsuit-deadline-on-january-25-2027-302969591.html",
-    "t": "2026-12-17T15:14:00.000Z"
-   }
-  ],
   "ATRAV": [
    {
     "source": "pub:avanza.se",
@@ -17044,7 +17036,7 @@
   ]
  },
  "cursors": {
-  "mail_last_uid": 1334,
+  "mail_last_uid": 1335,
   "news_since": "2026-12-18T20:05:33.700Z"
  },
  "days": {
@@ -17138,7 +17130,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 107,
+   "runs": 108,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -17210,7 +17202,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T15:08:07.790Z"
+  "updated_at": "2026-12-19T15:15:10.496Z"
  },
  "positions": [
   {
@@ -17328,7 +17320,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T15:08:07.790Z"
+  "checked_at": "2026-12-19T15:15:10.496Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17406,8 +17398,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 826,
-  "last_tick": "2026-12-19T15:08:06.636Z",
+  "ticks": 827,
+  "last_tick": "2026-12-19T15:15:09.248Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17416,7 +17408,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T15:08:07.792Z",
+ "updated_at": "2026-12-19T15:15:10.498Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
@@ -17548,6 +17540,6 @@
   }
  ],
  "email_counts": {
-  "ignored": 46
+  "ignored": 47
  }
 }
