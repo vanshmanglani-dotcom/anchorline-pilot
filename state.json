@@ -2832,10 +2832,10 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 156.3829,
-   "unrealized": 100.44,
-   "unrealized_pct": 2.533,
-   "pct_of_portfolio": 4,
+   "last_price": 156.5835,
+   "unrealized": 105.65,
+   "unrealized_pct": 2.664,
+   "pct_of_portfolio": 4.01,
    "sessions_held": 2
   },
   {
@@ -3055,9 +3055,9 @@
    "entry_date": "2026-12-18",
    "cost": 4029,
    "qty_bought": 316,
-   "last_price": 13.26,
-   "unrealized": 161.16,
-   "unrealized_pct": 4,
+   "last_price": 13.27,
+   "unrealized": 164.32,
+   "unrealized_pct": 4.078,
    "pct_of_portfolio": 4.13,
    "sessions_held": 1
   },
@@ -3220,9 +3220,9 @@
    "entry_date": "2026-12-18",
    "cost": 4050.4,
    "qty_bought": 305,
-   "last_price": 13.57,
-   "unrealized": 88.45,
-   "unrealized_pct": 2.184,
+   "last_price": 13.589,
+   "unrealized": 94.25,
+   "unrealized_pct": 2.327,
    "pct_of_portfolio": 4.08,
    "sessions_held": 1
   },
@@ -13274,14 +13274,6 @@
     "t": "2026-12-17T01:00:14.000Z"
    }
   ],
-  "ASAN": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Asana, Inc.: 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/1477720/000162828026079881/0001628280-26-079881-index.htm",
-    "t": "2026-12-17T00:42:39.000Z"
-   }
-  ],
   "AZO": [
    {
     "source": "pub:briefs.co",
@@ -18914,7 +18906,7 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 207,
+   "runs": 208,
    "llm_calls": 30,
    "input_tokens": 51195,
    "output_tokens": 30816,
@@ -18982,11 +18974,11 @@
   }
  ],
  "account": {
-  "equity": 101531.78,
+  "equity": 101545.95,
   "cash": 55962.24,
-  "positions_value": 45569.54,
+  "positions_value": 45583.71,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-19T00:36:53.989Z"
+  "updated_at": "2026-12-19T00:43:56.632Z"
  },
  "positions": [
   {
@@ -19003,11 +18995,11 @@
    "symbol": "BA",
    "qty": 26,
    "avg_entry": 152.52,
-   "price": 156.3829,
-   "value": 4065.9554,
-   "pnl": 100.4354,
-   "pnl_pct": 2.53,
-   "pct_of_portfolio": 4
+   "price": 156.5835,
+   "value": 4071.171,
+   "pnl": 105.651,
+   "pnl_pct": 2.66,
+   "pct_of_portfolio": 4.01
   },
   {
    "symbol": "DAN",
@@ -19053,10 +19045,10 @@
    "symbol": "HIMS",
    "qty": 305,
    "avg_entry": 13.28,
-   "price": 13.57,
-   "value": 4138.85,
-   "pnl": 88.45,
-   "pnl_pct": 2.18,
+   "price": 13.589,
+   "value": 4144.645,
+   "pnl": 94.245,
+   "pnl_pct": 2.33,
    "pct_of_portfolio": 4.08
   },
   {
@@ -19083,10 +19075,10 @@
    "symbol": "SOFI",
    "qty": 316,
    "avg_entry": 12.75,
-   "price": 13.26,
-   "value": 4190.16,
-   "pnl": 161.16,
-   "pnl_pct": 4,
+   "price": 13.27,
+   "value": 4193.32,
+   "pnl": 164.32,
+   "pnl_pct": 4.08,
    "pct_of_portfolio": 4.13
   },
   {
@@ -19104,7 +19096,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T00:36:53.989Z"
+  "checked_at": "2026-12-19T00:43:56.632Z"
  },
  "calendar": [
   "2026-12-02",
@@ -19179,8 +19171,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 674,
-  "last_tick": "2026-12-19T00:36:52.526Z",
+  "ticks": 675,
+  "last_tick": "2026-12-19T00:43:55.540Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -19189,7 +19181,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T00:36:53.992Z",
+ "updated_at": "2026-12-19T00:43:56.635Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
