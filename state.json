@@ -3055,9 +3055,9 @@
    "entry_date": "2026-12-18",
    "cost": 4029,
    "qty_bought": 316,
-   "last_price": 13.28,
-   "unrealized": 167.48,
-   "unrealized_pct": 4.157,
+   "last_price": 13.2684,
+   "unrealized": 163.81,
+   "unrealized_pct": 4.066,
    "pct_of_portfolio": 4.13,
    "sessions_held": 1
   },
@@ -3220,9 +3220,9 @@
    "entry_date": "2026-12-18",
    "cost": 4050.4,
    "qty_bought": 305,
-   "last_price": 13.5752,
-   "unrealized": 90.04,
-   "unrealized_pct": 2.223,
+   "last_price": 13.59,
+   "unrealized": 94.55,
+   "unrealized_pct": 2.334,
    "pct_of_portfolio": 4.08,
    "sessions_held": 1
   },
@@ -13255,23 +13255,9 @@
   "GTE": [
    {
     "source": "sec_edgar_8k",
-    "headline": "8-K filed by GRAN TIERRA ENERGY INC.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1273441/000119312526499979/0001193125-26-499979-index.htm",
-    "t": "2026-12-17T01:04:43.000Z"
-   },
-   {
-    "source": "sec_edgar_8k",
     "headline": "8-K filed by GRAN TIERRA ENERGY INC.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
     "url": "https://www.sec.gov/Archives/edgar/data/1273441/000119312526501669/0001193125-26-501669-index.htm",
     "t": "2026-12-17T23:49:00.000Z"
-   }
-  ],
-  "QNME": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Quanome Technologies, Inc.: 3.03 Material Modifications to Rights of Security Holders; 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026130226/0001213900-26-130226-index.htm",
-    "t": "2026-12-17T01:00:14.000Z"
    }
   ],
   "AZO": [
@@ -18906,7 +18892,7 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 211,
+   "runs": 212,
    "llm_calls": 30,
    "input_tokens": 51195,
    "output_tokens": 30816,
@@ -18974,11 +18960,11 @@
   }
  ],
  "account": {
-  "equity": 101549.23,
+  "equity": 101550.07,
   "cash": 55962.24,
-  "positions_value": 45586.99,
+  "positions_value": 45587.83,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-19T00:58:36.062Z"
+  "updated_at": "2026-12-19T01:05:41.623Z"
  },
  "positions": [
   {
@@ -19045,10 +19031,10 @@
    "symbol": "HIMS",
    "qty": 305,
    "avg_entry": 13.28,
-   "price": 13.5752,
-   "value": 4140.436,
-   "pnl": 90.036,
-   "pnl_pct": 2.22,
+   "price": 13.59,
+   "value": 4144.95,
+   "pnl": 94.55,
+   "pnl_pct": 2.33,
    "pct_of_portfolio": 4.08
   },
   {
@@ -19075,10 +19061,10 @@
    "symbol": "SOFI",
    "qty": 316,
    "avg_entry": 12.75,
-   "price": 13.28,
-   "value": 4196.48,
-   "pnl": 167.48,
-   "pnl_pct": 4.16,
+   "price": 13.2684,
+   "value": 4192.8144,
+   "pnl": 163.8144,
+   "pnl_pct": 4.07,
    "pct_of_portfolio": 4.13
   },
   {
@@ -19096,7 +19082,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T00:58:36.062Z"
+  "checked_at": "2026-12-19T01:05:41.623Z"
  },
  "calendar": [
   "2026-12-02",
@@ -19171,8 +19157,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 678,
-  "last_tick": "2026-12-19T00:58:34.474Z",
+  "ticks": 679,
+  "last_tick": "2026-12-19T01:05:40.405Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -19181,7 +19167,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T00:58:36.064Z",
+ "updated_at": "2026-12-19T01:05:41.626Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
