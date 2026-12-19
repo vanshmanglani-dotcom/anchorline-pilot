@@ -10424,12 +10424,6 @@
   ],
   "STLA": [
    {
-    "source": "globenewswire",
-    "headline": "Stellantis Comments on Market Rumors",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423839/0/en/stellantis-comments-on-market-rumors.html",
-    "t": "2026-12-17T16:18:00.000Z"
-   },
-   {
     "source": "pub:morningstar.com",
     "headline": "Stellantis Denies Capital Increase Rumors",
     "url": "https://www.morningstar.com/news/globe-newswire/1001318803/stellantis-comments-on-market-rumors",
@@ -11690,14 +11684,6 @@
     "headline": "Smithfield Foods and Kroger Partner for Holiday Meal Distribution",
     "url": "https://www.morningstar.com/news/globe-newswire/9898291/smithfield-foods-and-kroger-provide-1000-holiday-meals-to-hampton-roads-families",
     "t": "2026-12-17T19:02:34Z"
-   }
-  ],
-  "SUPA": [
-   {
-    "source": "globenewswire",
-    "headline": "Sony Pictures' Jumanji: Open World Takes Over Steal a Brainrot on Roblox and Steal the Brainrot on Fortnite Ahead of Christmas Day Release",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423830/0/en/sony-pictures-jumanji-open-world-takes-over-steal-a-brainrot-on-roblox-and-steal-the-brainrot-on-fortnite-ahead-of-christmas-day-release.html",
-    "t": "2026-12-17T16:15:00.000Z"
    }
   ],
   "YRD": [
@@ -16756,7 +16742,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 119,
+   "runs": 120,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -16828,7 +16814,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T16:12:22.251Z"
+  "updated_at": "2026-12-19T16:19:27.316Z"
  },
  "positions": [
   {
@@ -16946,7 +16932,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T16:12:22.251Z"
+  "checked_at": "2026-12-19T16:19:27.316Z"
  },
  "calendar": [
   "2026-12-02",
@@ -17024,8 +17010,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 838,
-  "last_tick": "2026-12-19T16:12:20.848Z",
+  "ticks": 839,
+  "last_tick": "2026-12-19T16:19:25.499Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -17034,7 +17020,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T16:12:22.253Z",
+ "updated_at": "2026-12-19T16:19:27.318Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
