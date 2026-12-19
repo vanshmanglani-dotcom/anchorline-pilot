@@ -10546,12 +10546,6 @@
   ],
   "SRXH": [
    {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by SRX Global Inc.: 1.01 Entry into a Material Definitive Agreement; 2.01 Completion of Acquisition or Disposition of Assets; 3.02 Unregistered Sales of Equity Securities",
-    "url": "https://www.sec.gov/Archives/edgar/data/1471727/000149315226057225/0001493152-26-057225-index.htm",
-    "t": "2026-12-17T21:45:25.000Z"
-   },
-   {
     "source": "prnewswire",
     "headline": "SRXH UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds SRX Global (NYSE American: SRXH) Investors of Securities Class Action Lawsuit Deadline on February 8, 2027",
     "url": "https://www.prnewswire.com/news-releases/srxh-upcoming-deadline-faruqi--faruqi-llp-reminds-srx-global-nyse-american-srxh-investors-of-securities-class-action-lawsuit-deadline-on-february-8-2027-302970548.html",
@@ -12640,30 +12634,6 @@
     "t": "2026-12-17T21:49:49.000Z"
    }
   ],
-  "STK": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Columbia Seligman Premium Technology Growth Fund, Inc.: 7.01 Regulation FD Disclosure",
-    "url": "https://www.sec.gov/Archives/edgar/data/1471420/000119312526501469/0001193125-26-501469-index.htm",
-    "t": "2026-12-17T21:46:24.000Z"
-   }
-  ],
-  "KNF": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Knife River Corp: 5.04 Temporary Suspension of Trading Under Registrant's Employee Benefit Plans; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1955520/000162828026080088/0001628280-26-080088-index.htm",
-    "t": "2026-12-17T21:45:38.000Z"
-   }
-  ],
-  "GIPR": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by GENERATION INCOME PROPERTIES, INC.: 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
-    "url": "https://www.sec.gov/Archives/edgar/data/1651721/000119312526501466/0001193125-26-501466-index.htm",
-    "t": "2026-12-17T21:45:03.000Z"
-   }
-  ],
   "FMC": [
    {
     "source": "prnewswire",
@@ -14364,7 +14334,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 176,
+   "runs": 177,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14436,7 +14406,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T21:40:06.716Z"
+  "updated_at": "2026-12-19T21:47:09.247Z"
  },
  "positions": [
   {
@@ -14554,7 +14524,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T21:40:06.716Z"
+  "checked_at": "2026-12-19T21:47:09.247Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14632,8 +14602,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 895,
-  "last_tick": "2026-12-19T21:40:05.575Z",
+  "ticks": 896,
+  "last_tick": "2026-12-19T21:47:08.242Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14642,7 +14612,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T21:40:06.718Z",
+ "updated_at": "2026-12-19T21:47:09.250Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
