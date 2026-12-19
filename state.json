@@ -2835,7 +2835,7 @@
    "last_price": 156.3829,
    "unrealized": 100.44,
    "unrealized_pct": 2.533,
-   "pct_of_portfolio": 4.01,
+   "pct_of_portfolio": 4,
    "sessions_held": 2
   },
   {
@@ -3055,10 +3055,10 @@
    "entry_date": "2026-12-18",
    "cost": 4029,
    "qty_bought": 316,
-   "last_price": 13.231,
-   "unrealized": 152,
-   "unrealized_pct": 3.773,
-   "pct_of_portfolio": 4.12,
+   "last_price": 13.26,
+   "unrealized": 161.16,
+   "unrealized_pct": 4,
+   "pct_of_portfolio": 4.13,
    "sessions_held": 1
   },
   {
@@ -3220,10 +3220,10 @@
    "entry_date": "2026-12-18",
    "cost": 4050.4,
    "qty_bought": 305,
-   "last_price": 13.5549,
-   "unrealized": 83.84,
-   "unrealized_pct": 2.07,
-   "pct_of_portfolio": 4.07,
+   "last_price": 13.57,
+   "unrealized": 88.45,
+   "unrealized_pct": 2.184,
+   "pct_of_portfolio": 4.08,
    "sessions_held": 1
   },
   {
@@ -10503,12 +10503,6 @@
    }
   ],
   "NWSA": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by NEWS CORP: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000284/0001564708-26-000284-index.htm",
-    "t": "2026-12-17T00:32:39.000Z"
-   },
    {
     "source": "sec_edgar_8k",
     "headline": "8-K filed by NEWS CORP: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
@@ -18834,7 +18828,7 @@
   ]
  },
  "cursors": {
-  "mail_last_uid": 1325,
+  "mail_last_uid": 1326,
   "news_since": "2026-12-18T20:05:33.700Z"
  },
  "days": {
@@ -18920,7 +18914,7 @@
    "infra_usd": 0
   },
   "2026-12-18": {
-   "runs": 206,
+   "runs": 207,
    "llm_calls": 30,
    "input_tokens": 51195,
    "output_tokens": 30816,
@@ -18988,11 +18982,11 @@
   }
  ],
  "account": {
-  "equity": 101518.01,
+  "equity": 101531.78,
   "cash": 55962.24,
-  "positions_value": 45555.77,
+  "positions_value": 45569.54,
   "last_equity": 100831.86,
-  "updated_at": "2026-12-19T00:29:49.610Z"
+  "updated_at": "2026-12-19T00:36:53.989Z"
  },
  "positions": [
   {
@@ -19013,7 +19007,7 @@
    "value": 4065.9554,
    "pnl": 100.4354,
    "pnl_pct": 2.53,
-   "pct_of_portfolio": 4.01
+   "pct_of_portfolio": 4
   },
   {
    "symbol": "DAN",
@@ -19059,11 +19053,11 @@
    "symbol": "HIMS",
    "qty": 305,
    "avg_entry": 13.28,
-   "price": 13.5549,
-   "value": 4134.2445,
-   "pnl": 83.8445,
-   "pnl_pct": 2.07,
-   "pct_of_portfolio": 4.07
+   "price": 13.57,
+   "value": 4138.85,
+   "pnl": 88.45,
+   "pnl_pct": 2.18,
+   "pct_of_portfolio": 4.08
   },
   {
    "symbol": "LTC",
@@ -19089,11 +19083,11 @@
    "symbol": "SOFI",
    "qty": 316,
    "avg_entry": 12.75,
-   "price": 13.231,
-   "value": 4180.996,
-   "pnl": 151.996,
-   "pnl_pct": 3.77,
-   "pct_of_portfolio": 4.12
+   "price": 13.26,
+   "value": 4190.16,
+   "pnl": 161.16,
+   "pnl_pct": 4,
+   "pct_of_portfolio": 4.13
   },
   {
    "symbol": "TDS",
@@ -19110,7 +19104,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T00:29:49.610Z"
+  "checked_at": "2026-12-19T00:36:53.989Z"
  },
  "calendar": [
   "2026-12-02",
@@ -19185,8 +19179,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 673,
-  "last_tick": "2026-12-19T00:29:48.083Z",
+  "ticks": 674,
+  "last_tick": "2026-12-19T00:36:52.526Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -19195,7 +19189,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T00:29:49.612Z",
+ "updated_at": "2026-12-19T00:36:53.992Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
