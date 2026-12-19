@@ -10108,14 +10108,6 @@
     "t": "2026-12-18T16:31:49Z"
    }
   ],
-  "ABG": [
-   {
-    "source": "pub:stockanalysis.com",
-    "headline": "Judge Orders CDK to Ease Asbury Automotive's Data Migration to Tekion",
-    "url": "https://stockanalysis.com/private/tekion/",
-    "t": "2026-12-17T19:03:21Z"
-   }
-  ],
   "HEM": [
    {
     "source": "pub:avanza.se",
@@ -10330,14 +10322,6 @@
     "headline": "BofA Adjusts Price Target on Freshpet to $74 From $72, Keeps Neutral Rating",
     "url": "https://www.marketscreener.com/news/bofa-adjusts-price-target-on-freshpet-to-74-from-72-keeps-neutral-rating-ce7850d2d880f22d",
     "t": "2026-12-18T19:02:56Z"
-   }
-  ],
-  "CIFR": [
-   {
-    "source": "globenewswire",
-    "headline": "Cipher Digital Announces Key Development Milestones for Texas Data Center Sites",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423643/0/en/cipher-digital-achieves-key-milestones-across-texas-portfolio.html",
-    "t": "2026-12-17T19:03:16Z"
    }
   ],
   "SKYW": [
@@ -10748,14 +10732,6 @@
     "headline": "8-K filed by Victory Capital Holdings, Inc.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
     "url": "https://www.sec.gov/Archives/edgar/data/1570827/000119312526502222/0001193125-26-502222-index.htm",
     "t": "2026-12-18T14:56:42.000Z"
-   }
-  ],
-  "HSIC": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Piper Sandler Adjusts Henry Schein Price Target to $110 From $104",
-    "url": "https://www.marketscreener.com/news/piper-sandler-adjusts-henry-schein-price-target-to-110-from-104-ce7850ddd881f323",
-    "t": "2026-12-17T19:03:07Z"
    }
   ],
   "KEY": [
@@ -11276,14 +11252,6 @@
     "t": "2026-12-18T17:01:59Z"
    }
   ],
-  "KD": [
-   {
-    "source": "pub:morningstar.com",
-    "headline": "Kyndryl Adopts Autonomous Enterprise Capabilities to Advance Agentic AI",
-    "url": "https://www.morningstar.com/news/pr-newswire/20261217ny23358/kyndryl-accelerates-agentic-ai-innovation-with-the-autonomous-enterprise",
-    "t": "2026-12-17T19:03:23Z"
-   }
-  ],
   "RMV": [
    {
     "source": "pub:finanznachrichten.de",
@@ -11474,77 +11442,7 @@
     "t": "2026-12-17T19:03:26Z"
    }
   ],
-  "ALLY": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "Ally Financial Schedules Release of Fourth Quarter and Full Year 2026 Financial Results",
-    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fnyheter%2Fhemliga-klubben-for-cyberforsvar-svenska-bolag-lamnas-utanfor-2026-12-17",
-    "t": "2026-12-17T19:03:22Z"
-   }
-  ],
-  "ALRM": [
-   {
-    "source": "pub:finviz.com",
-    "headline": "Mitsubishi Electric Trane HVAC US Launches ComfortFLEX Program in Collaboration with EnergyHub",
-    "url": "https://finviz.com/news/434797/mitsubishi-electric-trane-hvac-us-metus-launches-comfortflextm-to-bring-mini-split-heat-pumps-to-utility-flexibility-programs-nationwide-through-a-strategic-collaboration-with-energyhub",
-    "t": "2026-12-17T19:03:22Z"
-   }
-  ],
-  "INTA": [
-   {
-    "source": "pub:businesswire.com",
-    "headline": "Intapp Expands Capabilities of AI Coworker 'Intapp Celeste'",
-    "url": "https://www.businesswire.com/newsroom/industry/construction-property/reit",
-    "t": "2026-12-17T19:03:22Z"
-   }
-  ],
-  "PTRN": [
-   {
-    "source": "pub:pattern.com",
-    "headline": "Pattern China Reports Strong Partner Brand Performance for 2026 Double 11 Festival",
-    "url": "https://www.pattern.com/blog/double-11-china-2026-global-brands",
-    "t": "2026-12-17T19:03:19Z"
-   }
-  ],
-  "BOX": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Box and Anthropic Expand Collaboration to Advance Enterprise AI Agent Deployment",
-    "url": "https://www.marketscreener.com/news/box-anthropic-expand-collaboration-to-advance-enterprise-ai-agent-deployment-ce7850ddda80f520",
-    "t": "2026-12-17T19:03:15Z"
-   }
-  ],
-  "MDU": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Jefferies Maintains Buy Rating and Raises Price Target for MDU Resources",
-    "url": "https://www.moomoo.com/hans/news/post/1007912078/jefferies-maintains-mdu-resources-mduus-with-buy-rating-raises-target",
-    "t": "2026-12-17T19:03:15Z"
-   }
-  ],
-  "VSH": [
-   {
-    "source": "globenewswire",
-    "headline": "Vishay Intertechnology Introduces New Industrial Grade 9 mm Sealed Panel Potentiometer",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423799/0/en/vishay-intertechnology-9-mm-sealed-panel-potentiometer-enables-compact-reliable-control-designs-in-harsh-environments.html",
-    "t": "2026-12-17T19:03:15Z"
-   }
-  ],
-  "SKT": [
-   {
-    "source": "prnewswire",
-    "headline": "Tanger Inc. Announces Nordstrom Rack to Open at Tanger Hilton Head",
-    "url": "https://www.prnewswire.com/news-releases/nordstrom-rack-to-open-new-location-in-bluffton-south-carolina-302970141.html",
-    "t": "2026-12-17T19:03:13Z"
-   }
-  ],
   "RYTM": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Moody's Maintains AstraZeneca's Ratings Following Rhythm Pharmaceuticals Acquisition Announcement",
-    "url": "https://www.marketscreener.com/news/moody-s-maintains-astrazeneca-s-ratings-on-rhythm-pharmaceuticals-takeover-outlook-positive-ce7850dddb8ef02c",
-    "t": "2026-12-17T19:03:07Z"
-   },
    {
     "source": "pub:morningstar.com",
     "headline": "Halper Sadeh LLC Investigates Rhythm Pharmaceuticals Acquisition",
@@ -14926,7 +14824,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 148,
+   "runs": 149,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14998,7 +14896,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T19:03:06.435Z"
+  "updated_at": "2026-12-19T19:03:23.927Z"
  },
  "positions": [
   {
@@ -15116,7 +15014,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T19:03:06.435Z"
+  "checked_at": "2026-12-19T19:03:23.927Z"
  },
  "calendar": [
   "2026-12-02",
@@ -15194,8 +15092,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 867,
-  "last_tick": "2026-12-19T19:03:05.151Z",
+  "ticks": 868,
+  "last_tick": "2026-12-19T19:03:22.256Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -15204,7 +15102,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T19:03:06.437Z",
+ "updated_at": "2026-12-19T19:03:23.930Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
