@@ -9746,12 +9746,6 @@
     "t": "2026-12-17T14:32:36Z"
    },
    {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by CINTAS CORP: 2.02 Results of Operations and Financial Condition; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000052/0000723254-26-000052-index.htm",
-    "t": "2026-12-17T13:32:31.000Z"
-   },
-   {
     "source": "pub:marketscreener.com",
     "headline": "Citigroup Adjusts Price Target on Cintas to $186 From $181",
     "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-cintas-to-186-from-181-ce7850d2d889f424",
@@ -12832,53 +12826,7 @@
     "t": "2026-12-17T19:02:45Z"
    }
   ],
-  "SSII": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by SS Innovations International, Inc.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1676163/000121390026130302/0001213900-26-130302-index.htm",
-    "t": "2026-12-17T13:35:13.000Z"
-   }
-  ],
-  "CYDY": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by CytoDyn Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1175680/000117568026000047/0001175680-26-000047-index.htm",
-    "t": "2026-12-17T13:33:06.000Z"
-   }
-  ],
-  "BCDA": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by BioCardia, Inc.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/925741/000143774926040096/0001437749-26-040096-index.htm",
-    "t": "2026-12-17T13:32:56.000Z"
-   }
-  ],
-  "OPTU": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Optimum Communications, Inc.: 1.01 Entry into a Material Definitive Agreement; 1.03 Bankruptcy or Receivership; 2.04 Triggering Events That Accelerate or Increase a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement",
-    "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/0001213900-26-130300-index.htm",
-    "t": "2026-12-17T13:32:50.000Z"
-   }
-  ],
-  "PYYX": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by PYXUS INTERNATIONAL, INC.: 1.01 Entry into a Material Definitive Agreement; 1.02 Termination of a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant",
-    "url": "https://www.sec.gov/Archives/edgar/data/939930/000119312526500402/0001193125-26-500402-index.htm",
-    "t": "2026-12-17T13:30:09.000Z"
-   }
-  ],
   "SNPS": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by SYNOPSYS INC: 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526500401/0001193125-26-500401-index.htm",
-    "t": "2026-12-17T13:30:06.000Z"
-   },
    {
     "source": "pub:marketscreener.com",
     "headline": "Synopsys Authorizes New $2.5 Billion Share Repurchase Program",
@@ -18558,7 +18506,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 90,
+   "runs": 91,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -18630,7 +18578,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T13:28:11.259Z"
+  "updated_at": "2026-12-19T13:35:14.301Z"
  },
  "positions": [
   {
@@ -18748,7 +18696,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T13:28:11.259Z"
+  "checked_at": "2026-12-19T13:35:14.301Z"
  },
  "calendar": [
   "2026-12-02",
@@ -18826,8 +18774,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 809,
-  "last_tick": "2026-12-19T13:28:10.307Z",
+  "ticks": 810,
+  "last_tick": "2026-12-19T13:35:12.859Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -18836,7 +18784,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T13:28:11.262Z",
+ "updated_at": "2026-12-19T13:35:14.304Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
