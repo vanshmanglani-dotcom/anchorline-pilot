@@ -12662,21 +12662,7 @@
     "t": "2026-12-17T14:28:13.000Z"
    }
   ],
-  "BRTX": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by BioRestorative Therapies, Inc.: 4.02 Non-Reliance on Previously Issued Financial Statements or a Related Audit Report or Completed Interim Review; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1505497/000121390026130310/0001213900-26-130310-index.htm",
-    "t": "2026-12-17T14:25:13.000Z"
-   }
-  ],
   "RKLB": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Rocket Lab Corp: 1.01 Entry into a Material Definitive Agreement; 2.01 Completion of Acquisition or Disposition of Assets; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant",
-    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/0001753926-26-002444-index.htm",
-    "t": "2026-12-17T14:24:26.000Z"
-   },
    {
     "source": "prnewswire",
     "headline": "Rocket Lab Completes Acquisition of Iridium Communications",
@@ -12694,22 +12680,6 @@
     "headline": "Rocket Lab Completes First Mission Under $266 Million U.S. Space Force Contract",
     "url": "https://www.globenewswire.com/news-release/2026/12/18/3424590/0/en/rocket-lab-launches-first-mission-under-record-266m-contract-with-u-s-space-force.html",
     "t": "2026-12-18T19:01:48Z"
-   }
-  ],
-  "WSBF": [
-   {
-    "source": "globenewswire",
-    "headline": "Waterstone Financial Declares Regular Quarterly Cash Dividend",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423631/0/en/waterstone-financial-declares-regular-quarterly-cash-dividend.html",
-    "t": "2026-12-17T14:23:00.000Z"
-   }
-  ],
-  "IVF": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by INVO Fertility, Inc.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1417926/000149315226057149/0001493152-26-057149-index.htm",
-    "t": "2026-12-17T14:18:23.000Z"
    }
   ],
   "INAB": [
@@ -18408,7 +18378,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 99,
+   "runs": 100,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -18480,7 +18450,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-19T14:18:11.957Z"
+  "updated_at": "2026-12-19T14:25:16.967Z"
  },
  "positions": [
   {
@@ -18598,7 +18568,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-19T14:18:11.957Z"
+  "checked_at": "2026-12-19T14:25:16.967Z"
  },
  "calendar": [
   "2026-12-02",
@@ -18676,8 +18646,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 818,
-  "last_tick": "2026-12-19T14:18:10.634Z",
+  "ticks": 819,
+  "last_tick": "2026-12-19T14:25:15.205Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -18686,7 +18656,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-19T14:18:11.959Z",
+ "updated_at": "2026-12-19T14:25:16.969Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
