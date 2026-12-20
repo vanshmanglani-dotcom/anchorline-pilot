@@ -10329,12 +10329,6 @@
   "NOW": [
    {
     "source": "prnewswire",
-    "headline": "NOW INVESTOR NOTICE: ServiceNow, Inc. Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before February 11, 2027 Deadline",
-    "url": "https://www.prnewswire.com/news-releases/now-investor-notice-servicenow-inc-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit-before-february-11-2027-deadline-302970526.html",
-    "t": "2026-12-18T16:00:00.000Z"
-   },
-   {
-    "source": "prnewswire",
     "headline": "NOW INVESTOR ALERT: Hagens Berman Urges ServiceNow, Inc. (NYSE: NOW) Investors with Substantial Losses to Contact Firm Ahead of February 9, 2027 Lead Plaintiff Deadline",
     "url": "https://www.prnewswire.com/news-releases/now-investor-alert-hagens-berman-urges-servicenow-inc-nyse-now-investors-with-substantial-losses-to-contact-firm-ahead-of-february-9-2027-lead-plaintiff-deadline-302971827.html",
     "t": "2026-12-18T17:12:00.000Z"
@@ -10536,14 +10530,6 @@
     "t": "2026-12-18T16:01:36Z"
    }
   ],
-  "FRHC": [
-   {
-    "source": "prnewswire",
-    "headline": "FRHC ALERT: Investigation Launched into Freedom Holding Corp., Attorneys Encourage Investors and Potential Witnesses to Contact Law Firm - FRHC",
-    "url": "https://www.prnewswire.com/news-releases/frhc-alert-investigation-launched-into-freedom-holding-corp-attorneys-encourage-investors-and-potential-witnesses-to-contact-law-firm---frhc-302970523.html",
-    "t": "2026-12-18T16:00:00.000Z"
-   }
-  ],
   "GEN": [
    {
     "source": "pub:moomoo.com",
@@ -10668,22 +10654,6 @@
     "headline": "Enilive Acquires OIL! Tank Station Chain from Prax",
     "url": "https://www.finanzen.at/nachrichten/aktien/eni-aktie-im-aufwind-eu-kommission-genehmigt-uebernahme-von-oil!-tankstellenkette-1036847269",
     "t": "2026-12-18T16:31:45Z"
-   }
-  ],
-  "SJT": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by SAN JUAN BASIN ROYALTY TRUST: 2.02 Results of Operations and Financial Condition; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/319655/000119312526502461/0001193125-26-502461-index.htm",
-    "t": "2026-12-18T15:56:57.000Z"
-   }
-  ],
-  "ASBP": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Aspire-Lakewood Holdings, Inc.: 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/1847345/000149315226057309/0001493152-26-057309-index.htm",
-    "t": "2026-12-18T15:55:22.000Z"
    }
   ],
   "MDLZ": [
@@ -12278,7 +12248,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 115,
+   "runs": 116,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -12350,7 +12320,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T15:53:46.447Z"
+  "updated_at": "2026-12-20T16:00:49.728Z"
  },
  "positions": [
   {
@@ -12468,7 +12438,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T15:53:46.447Z"
+  "checked_at": "2026-12-20T16:00:49.728Z"
  },
  "calendar": [
   "2026-12-02",
@@ -12546,8 +12516,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1086,
-  "last_tick": "2026-12-20T15:53:44.502Z",
+  "ticks": 1087,
+  "last_tick": "2026-12-20T16:00:48.163Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -12556,7 +12526,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T15:53:46.450Z",
+ "updated_at": "2026-12-20T16:00:49.731Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
