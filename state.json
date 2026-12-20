@@ -13974,7 +13974,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 31,
+   "runs": 32,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14046,7 +14046,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T07:53:51.561Z"
+  "updated_at": "2026-12-20T07:54:10.373Z"
  },
  "positions": [
   {
@@ -14164,7 +14164,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T07:53:51.561Z"
+  "checked_at": "2026-12-20T07:54:10.373Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14242,8 +14242,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1002,
-  "last_tick": "2026-12-20T07:53:50.302Z",
+  "ticks": 1003,
+  "last_tick": "2026-12-20T07:54:09.278Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14252,7 +14252,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T07:53:51.563Z",
+ "updated_at": "2026-12-20T07:54:10.377Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
