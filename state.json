@@ -9638,14 +9638,6 @@
   "prnewswire:https://www.prnewswire.com/news-releases/flanigans-reports-earnings-302972009.html": 1797624326385
  },
  "recent": {
-  "MCO": [
-   {
-    "source": "pub:ratings.moodys.com",
-    "headline": "Moody's Ratings Upgrades Notes Issued by National RMBS Trust",
-    "url": "https://ratings.moodys.com/ratings-news",
-    "t": "2026-12-18T14:32:17Z"
-   }
-  ],
   "ROST": [
    {
     "source": "pub:marketscreener.com",
@@ -9654,37 +9646,7 @@
     "t": "2026-12-18T16:01:49Z"
    }
   ],
-  "SPGI": [
-   {
-    "source": "pub:chinadailyasia.com",
-    "headline": "S&P Global Ratings Forecasts Hong Kong Economic Growth to Moderate in 2027",
-    "url": "https://www.chinadailyasia.com/article/644488",
-    "t": "2026-12-18T14:32:09Z"
-   }
-  ],
-  "USB": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Oppenheimer Adjusts Price Target on U.S. Bancorp",
-    "url": "https://www.marketscreener.com/news/oppenheimer-adjusts-price-target-on-u-s-bancorp-to-79-from-74-keeps-outperform-rating-ce7850d2d88df72d",
-    "t": "2026-12-18T14:32:42Z"
-   }
-  ],
-  "TMO": [
-   {
-    "source": "pub:investegate.co.uk",
-    "headline": "GENinCode Submits FDA De Novo Application for CARDIO inCode-Score with Thermo Fisher Collaboration",
-    "url": "https://www.investegate.co.uk/announcement/rns/genincode--geni/fda-de-novo-submission/9933541",
-    "t": "2026-12-18T14:31:41Z"
-   }
-  ],
   "CTAS": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Citigroup Adjusts Price Target on Cintas to $186 From $181",
-    "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-cintas-to-186-from-181-ce7850d2d889f424",
-    "t": "2026-12-18T14:32:16Z"
-   },
    {
     "source": "pub:marketscreener.com",
     "headline": "Wall Street Analysts Update Price Targets for Cintas Corporation",
@@ -9692,34 +9654,12 @@
     "t": "2026-12-18T19:03:22Z"
    }
   ],
-  "COST": [
-   {
-    "source": "pub:news.pchome.com.tw",
-    "headline": "Costco Taiwan Indicates Potential Price Adjustments Amid Rising Costs",
-    "url": "https://news.pchome.com.tw/cat/finance",
-    "t": "2026-12-18T14:32:35Z"
-   }
-  ],
   "BAC": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "US Banks Face Heightened Cybersecurity Concerns Amid AI-Driven Threats",
-    "url": "https://www.moomoo.com/news/post/1008030842/market-chatter-us-banks-suspect-china-other-state-actors-behind",
-    "t": "2026-12-18T14:31:47Z"
-   },
    {
     "source": "pub:manilatimes.net",
     "headline": "BofA Securities Analysts Comment on Post-Quantum Cryptography Transition",
     "url": "https://www.manilatimes.net/2026/12/19/business/foreign-business/jp-morgan-eyes-post-quantum-encryption-mid-2027/2494515",
     "t": "2026-12-18T20:01:31Z"
-   }
-  ],
-  "AXP": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "BMO Capital Adjusts American Express Price Target to $392 From $380",
-    "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-american-express-price-target-to-392-from-380-ce7850d2d980fe21",
-    "t": "2026-12-18T14:32:03Z"
    }
   ],
   "CVS": [
@@ -9762,18 +9702,6 @@
   ],
   "T": [
    {
-    "source": "pub:businesswire.com",
-    "headline": "Siyata PTT Launches SD7 Ultra 5G Handset for FirstNet",
-    "url": "https://www.businesswire.com/newsroom/industry/technology/telecommunications",
-    "t": "2026-12-18T14:32:02Z"
-   },
-   {
-    "source": "pub:moomoo.com",
-    "headline": "AT&T and Digitunity Conclude Three Southern States Connected Communities Program",
-    "url": "https://www.moomoo.com/hans/news/post/1008053239/digitunity-and-at-t-expand-computer-ownership-and-digital-skills",
-    "t": "2026-12-18T14:32:02Z"
-   },
-   {
     "source": "pub:marketscreener.com",
     "headline": "Goldman Sachs Adjusts Price Target on AT&T to $30",
     "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-at-t-to-30-from-27-ce7850d2d889f425",
@@ -9796,33 +9724,13 @@
   ],
   "UNH": [
    {
-    "source": "pub:wjno.iheart.com",
-    "headline": "Luigi Mangione Sentenced for Killing of UnitedHealthcare CEO Brian Thompson",
-    "url": "https://wjno.iheart.com/content/2026-12-18-mangione-faces-sentencing-for-ceos-death/",
-    "t": "2026-12-18T14:31:43Z"
-   },
-   {
     "source": "pub:insurancenewsnet.com",
     "headline": "Family of Late UnitedHealthcare CEO Brian Thompson Speaks at Sentencing Hearing",
     "url": "https://insurancenewsnet.com/oarticle/luigi-mangione-set-to-be-sentenced-on-federal-charges-in-killing-of-unitedhealthcare-ceo",
     "t": "2026-12-18T20:01:21Z"
    }
   ],
-  "WULF": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Oppenheimer Adjusts Price Target on TeraWulf to $20 From $25",
-    "url": "https://www.marketscreener.com/news/oppenheimer-adjusts-price-target-on-terawulf-to-20-from-25-keeps-outperform-rating-ce7850d2d88df727",
-    "t": "2026-12-18T14:32:54Z"
-   }
-  ],
   "CNP": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Mizuho Adjusts Price Target on CenterPoint Energy to $40 From $43",
-    "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-centerpoint-energy-to-40-from-43-ce7850d2d881f020",
-    "t": "2026-12-18T14:32:21Z"
-   },
    {
     "source": "prnewswire",
     "headline": "CenterPoint Energy Launches 2027 Winter Season Preparedness Campaign",
@@ -9838,30 +9746,6 @@
     "t": "2026-12-18T19:01:52Z"
    }
   ],
-  "PPL": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Mizuho Securities Adjusts PPL Price Target to $34 From $38",
-    "url": "https://www.marketscreener.com/news/mizuho-securities-adjusts-ppl-price-target-to-34-from-38-ce7850d2d881f122",
-    "t": "2026-12-18T14:32:32Z"
-   }
-  ],
-  "ADBE": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Wells Fargo Adjusts Adobe Price Target",
-    "url": "https://www.moomoo.com/hans/news/flash/1008037335/adobe-inc-wells-fargo-cuts-target-price-to-180-from",
-    "t": "2026-12-18T14:32:11Z"
-   }
-  ],
-  "ES": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Mizuho Securities Adjusts Eversource Energy Price Target",
-    "url": "https://www.marketscreener.com/news/mizuho-securities-adjusts-eversource-energy-price-target-to-69-from-74-ce7850d2d881f021",
-    "t": "2026-12-18T14:32:29Z"
-   }
-  ],
   "TFC": [
    {
     "source": "pub:marketscreener.com",
@@ -9870,21 +9754,7 @@
     "t": "2026-12-18T16:02:32Z"
    }
   ],
-  "FISV": [
-   {
-    "source": "pub:investors.fiserv.com",
-    "headline": "Fiserv Launches Post-Quantum Security Practice",
-    "url": "https://investors.fiserv.com/news-releases/news-release-details/fiserv-takes-quantum-cyber-threat-new-security-practice",
-    "t": "2026-12-18T14:31:49Z"
-   }
-  ],
   "GIS": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "BNP Paribas and BMO Capital Adjust Price Targets for General Mills",
-    "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-price-target-on-general-mills-to-30-from-32-ce7850d2d888f020",
-    "t": "2026-12-18T14:32:26Z"
-   },
    {
     "source": "pub:marketscreener.com",
     "headline": "Analysts Adjust Price Targets for General Mills",
@@ -9901,12 +9771,6 @@
    }
   ],
   "GM": [
-   {
-    "source": "prnewswire",
-    "headline": "GM Defense Awarded Subcontract to Manufacture Tomahawk Missile Components",
-    "url": "https://www.prnewswire.com/news-releases/rtxs-raytheon-awards-gm-defense-contract-for-tomahawk-components-302969093.html",
-    "t": "2026-12-18T14:32:01Z"
-   },
    {
     "source": "pub:marketscreener.com",
     "headline": "General Motors Scales Back Efforts to Move Supply Chain Away From China",
@@ -9958,29 +9822,7 @@
     "t": "2026-12-18T15:31:00.000Z"
    }
   ],
-  "CNR": [
-   {
-    "source": "prnewswire",
-    "headline": "Government of Canada Announces Investment in CorridorLink Project",
-    "url": "https://www.newswire.ca/news-releases/the-government-of-canada-invests-74-5-million-to-support-trade-diversification-and-unlock-private-sector-investments-829525391.html",
-    "t": "2026-12-18T14:32:25Z"
-   }
-  ],
-  "NTHI": [
-   {
-    "source": "globenewswire",
-    "headline": "NeOnc Receives Official FDA Minutes Confirming NEO212 Study Design and Accelerated Approval Pathway",
-    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424447/0/en/neonc-receives-official-fda-minutes-confirming-neo212-study-design-and-accelerated-approval-pathway.html",
-    "t": "2026-12-18T14:30:00.000Z"
-   }
-  ],
   "PGR": [
-   {
-    "source": "globenewswire",
-    "headline": "The Progressive Corporation Announces Agreement to Acquire Fetch Pet Insurance",
-    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424365/0/en/progressive-announces-agreement-to-acquire-fetch-pet-insurance.html",
-    "t": "2026-12-18T14:31:54Z"
-   },
    {
     "source": "sec_edgar_8k",
     "headline": "8-K filed by PROGRESSIVE CORP/OH/: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
@@ -10182,27 +10024,7 @@
     "t": "2026-12-18T18:02:06Z"
    }
   ],
-  "VZ": [
-   {
-    "source": "globenewswire",
-    "headline": "Verizon Faces Regulatory Scrutiny Over Proposed Copper Service Retirement",
-    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424299/0/en/michigan-broadband-keeps-landlines-ringing.html",
-    "t": "2026-12-18T14:32:31Z"
-   },
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Goldman Sachs Raises Verizon Price Target to $55",
-    "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-verizon-communications-price-target-to-55-from-47-ce7850d2d980fe27",
-    "t": "2026-12-18T14:32:31Z"
-   }
-  ],
   "SPG": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Piper Sandler Adjusts Simon Property Price Target to $262 From $254",
-    "url": "https://www.marketscreener.com/news/piper-sandler-adjusts-simon-property-price-target-to-262-from-254-ce7850d2d888ff2d",
-    "t": "2026-12-18T14:33:06Z"
-   },
    {
     "source": "pub:finanzen.ch",
     "headline": "Director's Dealings: Share Transaction by CEO and Associated Party",
@@ -10224,14 +10046,6 @@
     "t": "2026-12-18T20:03:44Z"
    }
   ],
-  "PEG": [
-   {
-    "source": "pub:finanznachrichten.de",
-    "headline": "Truist Financial Corporation Appoints Ralph A. LaRossa to Board of Directors",
-    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70426638-ralph-a-larossa-appointed-to-truist-board-of-directors-200.htm",
-    "t": "2026-12-18T14:31:54Z"
-   }
-  ],
   "FRPT": [
    {
     "source": "pub:marketscreener.com",
@@ -10248,14 +10062,6 @@
     "t": "2026-12-18T19:02:19Z"
    }
   ],
-  "GLXY": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "ERCOT Confirms Studied Load Classifications for Galaxy's Caspian and Selene Projects",
-    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F16_1efa6b67-11fb-42cc-b0b3-875de684ddd6",
-    "t": "2026-12-18T14:32:39Z"
-   }
-  ],
   "APLD": [
    {
     "source": "pub:marketscreener.com",
@@ -10264,36 +10070,12 @@
     "t": "2026-12-18T19:02:46Z"
    }
   ],
-  "CHYM": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Director James Feuille Sells 415,000 Shares of Chime Financial",
-    "url": "https://www.moomoo.com/ja/news/post/1008022537/chime-financial-insider-sold-shares-worth-14039100-according-to-a",
-    "t": "2026-12-18T14:32:26Z"
-   }
-  ],
-  "CLF": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Cleveland-Cliffs Amends and Extends Asset-Based Lending Credit Facility",
-    "url": "https://www.marketscreener.com/news/cleveland-cliffs-amends-extends-asset-based-lending-credit-facility-until-december-2031-ce7850d2d88bf326",
-    "t": "2026-12-18T14:32:49Z"
-   }
-  ],
   "AXSM": [
    {
     "source": "pub:moomoo.com",
     "headline": "Wells Fargo Maintains Overweight Rating on Axsome Therapeutics and Adjusts Price Target",
     "url": "https://www.moomoo.com/hans/news/post/1008038152/wells-fargo-maintains-axsome-therapeutics-axsmus-with-buy-rating-cuts",
     "t": "2026-12-18T19:01:57Z"
-   }
-  ],
-  "LUN": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "Affärsvärlden Portfolio Adds Lundin Mining as New Holding",
-    "url": "https://www.avanza.se/nyheter.html?a=%2Fnyheter%2Frekordkvartal-for-micron-okar-aterkopen-med-36-miljarder-2026-12-18",
-    "t": "2026-12-18T14:32:55Z"
    }
   ],
   "CELH": [
@@ -10330,36 +10112,6 @@
     "t": "2026-12-18T19:02:11Z"
    }
   ],
-  "GTLB": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "GitLab Insider Sells $5.5 Million in Shares",
-    "url": "https://www.moomoo.com/ja/news/post/1008020646/gitlab-insider-sold-shares-worth-5512588-according-to-a-recent",
-    "t": "2026-12-18T14:32:10Z"
-   }
-  ],
-  "TSLA": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Tesla Cybercab Involved in Road Barrier Collision",
-    "url": "https://www.moomoo.com/hans/news/post/1008042806/tesla-cybercab-crash-is-a-trillion-dollar-issue-barronscom",
-    "t": "2026-12-18T14:32:03Z"
-   },
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Seaport Global Securities Adjusts Tesla Price Target",
-    "url": "https://www.marketscreener.com/news/seaport-global-securities-adjusts-tesla-price-target-to-483-from-475-ce7850d2d980ff2d",
-    "t": "2026-12-18T14:32:03Z"
-   }
-  ],
-  "CHTR": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Goldman Sachs Adjusts Price Target on Charter Communications to $120 From $110",
-    "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-charter-communications-to-120-from-110-ce7850d2d980fe22",
-    "t": "2026-12-18T14:32:19Z"
-   }
-  ],
   "ACN": [
    {
     "source": "pub:marketscreener.com",
@@ -10380,30 +10132,6 @@
     "headline": "BofA Securities Adjusts Price Target on J.M. Smucker to $158 From $145, Maintains Buy Rating",
     "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-j-m-smucker-to-158-from-145-maintains-buy-rating-ce7850d2db89f724",
     "t": "2026-12-18T19:02:30Z"
-   }
-  ],
-  "IGM": [
-   {
-    "source": "prnewswire",
-    "headline": "Mackenzie Master Limited Partnership Announces Estimated Distribution",
-    "url": "https://www.newswire.ca/news-releases/mackenzie-master-limited-partnership-announces-estimate-of-distribution-of-partnership-income-820763801.html",
-    "t": "2026-12-18T14:31:58Z"
-   }
-  ],
-  "CRL": [
-   {
-    "source": "pub:clinicalleader.com",
-    "headline": "Charles River Laboratories Reports Sustained Safety-Assessment Bookings and Future Pricing Strategy",
-    "url": "https://www.clinicalleader.com/doc/the-cro-booking-boom-is-a-warning-secure-rates-and-capacity-early-in-2027-0001",
-    "t": "2026-12-18T14:32:07Z"
-   }
-  ],
-  "APO": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Apollo Global Management Chief Economist Reports on Software Sector Debt Risks",
-    "url": "https://www.moomoo.com/news/post/1008041604/the-software-doomsday-storm-triggered-by-claude-is-far-from",
-    "t": "2026-12-18T14:32:04Z"
    }
   ],
   "LDOS": [
@@ -10430,12 +10158,6 @@
   ],
   "MAR": [
    {
-    "source": "pub:marketscreener.com",
-    "headline": "Wells Fargo Adjusts Price Target on Marriott International to $469 From $463",
-    "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-marriott-international-to-469-from-463-ce7850d2d889ff21",
-    "t": "2026-12-18T14:32:32Z"
-   },
-   {
     "source": "pub:moomoo.com",
     "headline": "Marriott International Announces Agreement to Debut Marriott Hotels in Cartagena, Colombia",
     "url": "https://www.moomoo.com/news/post/1008059326/hoteles-estelar-and-marriott-international-announce-landmark-agreement-to-debut",
@@ -10448,14 +10170,6 @@
     "headline": "Arm & Hammer Launches 'Again, the scent of my home' Cat Litter Campaign",
     "url": "https://www.prnewswire.com/news-releases/arm--hammer-cat-litter-launches-make-your-home-smell-like-home-again-helping-cat-parents-welcome-guests-with-confidence-302971248.html",
     "t": "2026-12-18T19:01:49Z"
-   }
-  ],
-  "CMCSA": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Goldman Sachs Adjusts Price Target on Comcast to $27 From $23",
-    "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-comcast-to-27-from-23-ce7850d2d889f525",
-    "t": "2026-12-18T14:32:20Z"
    }
   ],
   "MO": [
@@ -10484,12 +10198,6 @@
   ],
   "MA": [
    {
-    "source": "pub:marketscreener.com",
-    "headline": "BMO Capital Adjusts Mastercard Price Target to $740 From $702",
-    "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-mastercard-price-target-to-740-from-702-ce7850d2d980fe20",
-    "t": "2026-12-18T14:32:44Z"
-   },
-   {
     "source": "pub:newswire.lk",
     "headline": "Mastercard to Serve as Title Sponsor for Disrupt Asia 2027",
     "url": "https://www.newswire.lk/2026/12/18/disrupt-asia-returns-to-colombo-in-march-2027-targets-100-investors/",
@@ -10504,29 +10212,7 @@
     "t": "2026-12-18T16:28:00.000Z"
    }
   ],
-  "JEF": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Oppenheimer Adjusts Price Target on Jefferies Financial to $65 From $71",
-    "url": "https://www.marketscreener.com/news/oppenheimer-adjusts-price-target-on-jefferies-financial-to-65-from-71-keeps-outperform-rating-ce7850d2d88afe23",
-    "t": "2026-12-18T14:32:36Z"
-   }
-  ],
-  "RF": [
-   {
-    "source": "pub:businesswire.com",
-    "headline": "Regions Financial Corp. to Announce Fourth Quarter and Full-Year 2026 Financial Results on Jan. 22, 2027",
-    "url": "https://www.businesswire.com/newsroom",
-    "t": "2026-12-18T14:32:08Z"
-   }
-  ],
   "WYNN": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Macquarie Adjusts Price Target on Wynn Resorts to $120 From $128",
-    "url": "https://www.marketscreener.com/news/macquarie-adjusts-price-target-on-wynn-resorts-to-120-from-128-ce7850d2d888ff25",
-    "t": "2026-12-18T14:32:48Z"
-   },
    {
     "source": "pub:cdcgaming.com",
     "headline": "Clark County Approves Outdoor Event Plans for Wynn Las Vegas",
@@ -10535,12 +10221,6 @@
    }
   ],
   "CCL": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "Holland America Line Announces 2028-29 Year-Round Europe Cruise Itineraries",
-    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_389b0d50-b0a0-46c0-8826-e71c4433796a",
-    "t": "2026-12-18T14:31:53Z"
-   },
    {
     "source": "prnewswire",
     "headline": "Carnival Corporation Reports Fourth Quarter and Full Year 2026 Financial Results",
@@ -10570,36 +10250,12 @@
     "t": "2026-12-18T19:01:58Z"
    }
   ],
-  "PFE": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Rothschild & Co Redburn Adjusts Pfizer Price Target",
-    "url": "https://www.marketscreener.com/news/rothschild-co-redburn-adjusts-pfizer-price-target-to-23-from-27-ce7850d2d889f127",
-    "t": "2026-12-18T14:32:25Z"
-   }
-  ],
   "DXCM": [
    {
     "source": "pub:moomoo.com",
     "headline": "Truist Securities Maintains Buy Rating on DexCom, Lowers Price Target to $96",
     "url": "https://www.moomoo.com/hant/news/flash/1008042841/dexcom-inc-truist-securities-cuts-target-price-to-96-from",
     "t": "2026-12-18T19:01:52Z"
-   }
-  ],
-  "PYPL": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "BMO Capital Adjusts Price Target on PayPal Holdings to $56 From $59",
-    "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-price-target-on-paypal-holdings-to-56-from-59-ce7850d2d889fe27",
-    "t": "2026-12-18T14:32:00Z"
-   }
-  ],
-  "PNC": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Oppenheimer Adjusts Price Target on PNC Financial Services to $278",
-    "url": "https://www.marketscreener.com/news/oppenheimer-adjusts-price-target-on-pnc-financial-services-to-278-from-274-keeps-outperform-ratin-ce7850d2d88afe2d",
-    "t": "2026-12-18T14:32:06Z"
    }
   ],
   "VRT": [
@@ -10627,29 +10283,9 @@
   "GPN": [
    {
     "source": "pub:marketscreener.com",
-    "headline": "BMO Capital Adjusts Price Target on Global Payments to $102 From $88",
-    "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-price-target-on-global-payments-to-102-from-88-ce7850d2d888f321",
-    "t": "2026-12-18T14:32:29Z"
-   },
-   {
-    "source": "pub:marketscreener.com",
     "headline": "Morgan Stanley Adjusts Price Target on Global Payments to $109 From $111",
     "url": "https://www.marketscreener.com/news/global-payments-sees-forex-headwind-stronger-than-expected-in-q4-morgan-stanley-says-ce7850d2db8ff420",
     "t": "2026-12-18T19:02:30Z"
-   }
-  ],
-  "FDS": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Goldman Sachs Adjusts FactSet Research Systems Price Target",
-    "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-factset-research-systems-price-target-to-244-from-237-ce7850d2d888f32d",
-    "t": "2026-12-18T14:32:52Z"
-   },
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "BMO Capital Adjusts FactSet Research Systems Price Target",
-    "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-factset-research-systems-price-target-to-333-from-352-ce7850d2d889f123",
-    "t": "2026-12-18T14:32:52Z"
    }
   ],
   "WAB": [
@@ -10668,14 +10304,6 @@
     "t": "2026-12-18T16:01:32Z"
    }
   ],
-  "CSGP": [
-   {
-    "source": "pub:businesswire.com",
-    "headline": "CoStar Group Identifies Top-Performing U.S. Retail Markets for 2026",
-    "url": "https://www.businesswire.com/newsroom",
-    "t": "2026-12-18T14:32:18Z"
-   }
-  ],
   "HAL": [
    {
     "source": "pub:moomoo.com",
@@ -10684,42 +10312,12 @@
     "t": "2026-12-18T19:02:03Z"
    }
   ],
-  "LLY": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Eli Lilly to Begin Foundayo Launch in Europe",
-    "url": "https://www.marketscreener.com/news/eli-lilly-to-begin-foundayo-launch-in-europe-this-month-ce7850d2d98bf12d",
-    "t": "2026-12-18T14:32:00Z"
-   }
-  ],
   "NVDA": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "NVIDIA Implements New Export Control Reporting Requirements for Cloud Providers",
-    "url": "https://www.marketscreener.com/news/nvidia-asks-neoclouds-to-report-suspected-violations-of-us-export-controls-cnbc-reports-ce7850d2d88cf321",
-    "t": "2026-12-18T14:31:48Z"
-   },
    {
     "source": "prnewswire",
     "headline": "NVDA SHAREHOLDER NOTICE: NVIDIA Corporation Investors with Substantial Losses Have Opportunity to Lead the NVIDIA Class Action Lawsuit",
     "url": "https://www.prnewswire.com/news-releases/nvda-shareholder-notice-nvidia-corporation-investors-with-substantial-losses-have-opportunity-to-lead-the-nvidia-class-action-lawsuit-302971783.html",
     "t": "2026-12-18T17:04:00.000Z"
-   }
-  ],
-  "CBOE": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Rothschild & Co Redburn Adjusts Price Target on Cboe Global Markets to $374 From $359",
-    "url": "https://www.marketscreener.com/news/rothschild-co-redburn-adjusts-price-target-on-cboe-global-markets-to-374-from-359-ce7850d2d889f627",
-    "t": "2026-12-18T14:32:16Z"
-   }
-  ],
-  "FTNT": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Stephens Adjusts Fortinet Price Target to $185 From $136",
-    "url": "https://www.marketscreener.com/news/stephens-adjusts-fortinet-price-target-to-185-from-136-ce7850d2d888f227",
-    "t": "2026-12-18T14:32:23Z"
    }
   ],
   "RKLB": [
@@ -10848,30 +10446,6 @@
     "t": "2026-12-18T17:12:00.000Z"
    }
   ],
-  "IBKR": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "BMO Capital Adjusts Price Target on Interactive Brokers",
-    "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-price-target-on-interactive-brokers-to-95-from-105-ce7850d2d88af020",
-    "t": "2026-12-18T14:32:05Z"
-   }
-  ],
-  "CL": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Analyst Price Target Increase for Colgate-Palmolive",
-    "url": "https://www.moomoo.com/hans/news/post/1008044319/bofa-securities-maintains-colgate-palmolive-clus-with-buy-rating-raises",
-    "t": "2026-12-18T14:31:42Z"
-   }
-  ],
-  "RTX": [
-   {
-    "source": "prnewswire",
-    "headline": "RTX Awards Tomahawk Component Subcontract to GM Defense",
-    "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/contracts-list/",
-    "t": "2026-12-18T14:31:45Z"
-   }
-  ],
   "SOAG": [
    {
     "source": "pub:live.euronext.com",
@@ -10988,34 +10562,12 @@
     "t": "2026-12-18T18:01:59Z"
    }
   ],
-  "TMUS": [
-   {
-    "source": "pub:finanznachrichten.de",
-    "headline": "T-Mobile Outlines Winter Weather Preparedness Measures",
-    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70426776-t-mobile-ready-for-winter-how-t-mobile-prepares-and-helps-keep-communities-connected-200.htm",
-    "t": "2026-12-18T14:32:33Z"
-   },
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Goldman Sachs Adjusts Price Target on T-Mobile US",
-    "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-t-mobile-us-to-195-from-200-ce7850d2d889f124",
-    "t": "2026-12-18T14:32:33Z"
-   }
-  ],
   "HIMS": [
    {
     "source": "pub:ayondo.com",
     "headline": "Hims & Hers Launches New Tropical Tadalafil Gummy and Oral Sildenafil Spray",
     "url": "https://ayondo.com/en/bwr/US4330001060/hims-hers-health/hims-expands-erectile-dysfunction-care-with-new-daily-tropical-gummy-and-on-demand-oral-spray-20261217253747r1",
     "t": "2026-12-18T19:02:18Z"
-   }
-  ],
-  "MGM": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Macquarie Adjusts Price Target on MGM Resorts International to $44 From $46",
-    "url": "https://www.marketscreener.com/news/macquarie-adjusts-price-target-on-mgm-resorts-international-to-44-from-46-ce7850d2d88af126",
-    "t": "2026-12-18T14:33:15Z"
    }
   ],
   "RYTM": [
@@ -11026,44 +10578,12 @@
     "t": "2026-12-18T19:02:13Z"
    }
   ],
-  "RLAY": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Relay Therapeutics Insider Sold Shares Worth $3,211,727",
-    "url": "https://www.moomoo.com/ja/news/post/1008024341/relay-therapeutics-insider-sold-shares-worth-3211727-according-to-a",
-    "t": "2026-12-18T14:32:32Z"
-   }
-  ],
   "SFD": [
    {
     "source": "pub:marketscreener.com",
     "headline": "BofA Securities Adjusts Price Target on Smithfield Foods to $22 From $20",
     "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-smithfield-foods-to-22-from-20-maintains-neutral-rating-ce7850d2d880ff21",
     "t": "2026-12-18T19:02:23Z"
-   }
-  ],
-  "BRKR": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Bruker Corporation Announces Ex-Dividend Date",
-    "url": "https://www.moomoo.com/hans/news/post/1007968385/bruker-corp-to-go-ex-dividend-on-december-21st-2026",
-    "t": "2026-12-18T14:32:08Z"
-   }
-  ],
-  "EVR": [
-   {
-    "source": "globenewswire",
-    "headline": "Evercore Serves as Financial Advisor to Fetch in $1.2 Billion Acquisition by The Progressive Corporation",
-    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424365/0/en/progressive-announces-agreement-to-acquire-fetch-pet-insurance.html",
-    "t": "2026-12-18T14:32:39Z"
-   }
-  ],
-  "NTRS": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "BMO Capital Adjusts Price Target on Northern Trust to $175 From $190",
-    "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-price-target-on-northern-trust-to-175-from-190-ce7850d2d88af023",
-    "t": "2026-12-18T14:32:46Z"
    }
   ],
   "EHC": [
@@ -11082,36 +10602,12 @@
     "t": "2026-12-18T19:02:18Z"
    }
   ],
-  "VST": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Mizuho Securities Adjusts Vistra Price Target to $163 From $169",
-    "url": "https://www.marketscreener.com/news/mizuho-securities-adjusts-vistra-price-target-to-163-from-169-ce7850d2d88ff422",
-    "t": "2026-12-18T14:32:21Z"
-   }
-  ],
   "COIN": [
    {
     "source": "pub:marketscreener.com",
     "headline": "Coinbase Discloses Security Incident at Third-Party Identity Provider",
     "url": "https://www.marketscreener.com/news/coinbase-discloses-security-incident-at-third-party-id-providers-ce7850d2db80f722",
     "t": "2026-12-18T19:02:46Z"
-   }
-  ],
-  "HPQ": [
-   {
-    "source": "prnewswire",
-    "headline": "Vantage Foundation Supports Engineering Education Through Scuderia Ferrari HP Partnership",
-    "url": "https://www.prnewswire.com/news-releases/building-race-cars-exploring-careers-vantage-foundation-takes-students-to-ferrari-302971619.html",
-    "t": "2026-12-18T14:32:06Z"
-   }
-  ],
-  "ULTA": [
-   {
-    "source": "prnewswire",
-    "headline": "Osmosis Beauty Launches Products on Ulta.com",
-    "url": "https://www.prnewswire.com/news-releases/osmosis-accelerates-retail-expansion-with-ulta-partnership-302971346.html",
-    "t": "2026-12-18T14:31:46Z"
    }
   ],
   "UAL": [
@@ -11122,38 +10618,6 @@
     "t": "2026-12-18T19:01:57Z"
    }
   ],
-  "BIP": [
-   {
-    "source": "prnewswire",
-    "headline": "Brookfield Infrastructure Provides US$400 Million GPU-Backed Debt Facility to Sharon AI",
-    "url": "https://www.prnewswire.com/news-releases/sharon-ai-secures-us400-million-gpu-backed-debt-facility-with-brookfield-302971644.html",
-    "t": "2026-12-18T14:32:15Z"
-   }
-  ],
-  "HEI": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Deutsche Bank Adjusts HEICO Price Target to $412",
-    "url": "https://www.marketscreener.com/news/deutsche-bank-adjusts-heico-price-target-to-412-from-425-maintains-buy-rating-ce7850d2d98ff32c",
-    "t": "2026-12-18T14:32:28Z"
-   }
-  ],
-  "SNOW": [
-   {
-    "source": "pub:barchart.com",
-    "headline": "BTIG Names Snowflake Top Software Stock Pick for 2027",
-    "url": "https://www.barchart.com/story/news/9348734/snowflake-stock-could-be-1-of-the-biggest-ai-winners-of-2027",
-    "t": "2026-12-18T14:32:26Z"
-   }
-  ],
-  "ZS": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Wells Fargo Raises Zscaler Price Target to $315",
-    "url": "https://www.moomoo.com/hans/news/post/1008038180/wells-fargo-maintains-zscaler-zsus-with-buy-rating-raises-target",
-    "t": "2026-12-18T14:31:40Z"
-   }
-  ],
   "HOOD": [
    {
     "source": "pub:techub.news",
@@ -11162,80 +10626,12 @@
     "t": "2026-12-18T16:02:09Z"
    }
   ],
-  "KKR": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "KKR Expects Record Total Investing Earnings for Fourth Quarter 2026",
-    "url": "https://www.marketscreener.com/news/kkr-expects-record-total-investing-earnings-in-fourth-quarter-ce7850d2d889f62d",
-    "t": "2026-12-18T14:32:30Z"
-   },
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "EU Regulator Clears Enilive's Acquisition of Harvest",
-    "url": "https://www.marketscreener.com/news/eni-kkr-s-enilive-s-acquisition-of-german-motor-oil-company-cleared-by-eu-regulator-ce7850d2d881ff2c",
-    "t": "2026-12-18T14:32:30Z"
-   }
-  ],
   "COP": [
    {
     "source": "pub:marketscreener.com",
     "headline": "Mizuho Adjusts Price Target on ConocoPhillips to $166",
     "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-conocophillips-to-166-from-149-ce7850d2db8df524",
     "t": "2026-12-18T16:03:43Z"
-   }
-  ],
-  "HLT": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Wells Fargo Adjusts Price Target on Hilton Worldwide",
-    "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-hilton-worldwide-to-434-from-386-ce7850d2d889ff23",
-    "t": "2026-12-18T14:32:19Z"
-   }
-  ],
-  "COF": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "BMO Capital Adjusts Price Target on Capital One Financial to $196 From $225",
-    "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-price-target-on-capital-one-financial-to-196-from-225-ce7850d2d888f722",
-    "t": "2026-12-18T14:32:10Z"
-   }
-  ],
-  "CM": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "National Bank Upgrades CIBC to Outperform",
-    "url": "https://www.marketscreener.com/news/national-bank-upgrades-canadian-imperial-bank-of-commerce-to-outperform-from-sector-perform-price-t-ce7850d2d98bff2c",
-    "t": "2026-12-18T14:32:11Z"
-   }
-  ],
-  "ABNB": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Wells Fargo Adjusts Airbnb Price Target to $210 From $215",
-    "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-airbnb-price-target-to-210-from-215-ce7850d2d888f027",
-    "t": "2026-12-18T14:32:04Z"
-   }
-  ],
-  "SO": [
-   {
-    "source": "pub:finviz.com",
-    "headline": "Georgia Power Foundation Celebrates 40th Anniversary with Year-End Grants",
-    "url": "https://finviz.com/news/435206/georgia-power-foundation-celebrates-40-years-of-investing-in-georgia-communities",
-    "t": "2026-12-18T14:32:30Z"
-   },
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Mizuho Securities Adjusts Southern Company Price Target to $100 From $106",
-    "url": "https://www.marketscreener.com/news/mizuho-securities-adjusts-southern-company-price-target-to-100-from-106-ce7850d2d88ff324",
-    "t": "2026-12-18T14:32:30Z"
-   }
-  ],
-  "CAT": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Bernstein Adjusts Caterpillar Price Target to $575 From $664",
-    "url": "https://www.marketscreener.com/news/bernstein-adjusts-caterpillar-price-target-to-575-from-664-ce7850d2d981fe25",
-    "t": "2026-12-18T14:32:34Z"
    }
   ],
   "MRK": [
@@ -11262,37 +10658,7 @@
     "t": "2026-12-18T16:00:00.000Z"
    }
   ],
-  "GPOR": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Mizuho Securities Downgrades Gulfport Energy to Neutral",
-    "url": "https://www.moomoo.com/ja/news/post/1008053234",
-    "t": "2026-12-18T14:34:12Z"
-   }
-  ],
-  "BKD": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "BofA Securities Adjusts Brookdale Senior Living Price Target",
-    "url": "https://www.moomoo.com/hans/news/post/1008054885",
-    "t": "2026-12-18T14:33:46Z"
-   }
-  ],
-  "ED": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Mizuho Adjusts Price Target on Consolidated Edison to $117 From $124",
-    "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-consolidated-edison-to-117-from-124-ce7850d2d881f022",
-    "t": "2026-12-18T14:33:38Z"
-   }
-  ],
   "GEN": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Evercore ISI Adjusts Price Target on Gen Digital to $39 From $38",
-    "url": "https://www.marketscreener.com/news/evercore-isi-adjusts-price-target-on-gen-digital-to-39-from-38-ce7850d2d888f125",
-    "t": "2026-12-18T14:33:19Z"
-   },
    {
     "source": "pub:moomoo.com",
     "headline": "Wells Fargo Raises Price Target on Gen Digital to $30 From $28",
@@ -11300,67 +10666,7 @@
     "t": "2026-12-18T19:01:55Z"
    }
   ],
-  "SHW": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Citigroup Adjusts Price Target on Sherwin-Williams to $410 From $370",
-    "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-sherwin-williams-to-410-from-370-ce7850d2d888ff24",
-    "t": "2026-12-18T14:33:10Z"
-   }
-  ],
-  "ARE": [
-   {
-    "source": "pub:einnews.com",
-    "headline": "Voyageur Services and Aecon Announce Indigenous-Led Partnership",
-    "url": "https://www.einnews.com/pr_news/963311810/voyageur-services-and-aecon-form-indigenous-led-partnership-for-integrated-solutions-for-civil-energy-defence-projects",
-    "t": "2026-12-18T14:33:08Z"
-   },
-   {
-    "source": "pub:de.marketscreener.com",
-    "headline": "Mizuho Securities Downgrades Alexandria Real Estate Equities to Underweight",
-    "url": "https://de.marketscreener.com/boerse-nachrichten/alexandria-real-estate-equities-inc-mizuho-securities-stuft-von-neutral-auf-verkaufen-zurueck-ce7850d2d980f521",
-    "t": "2026-12-18T14:32:52Z"
-   }
-  ],
-  "CP": [
-   {
-    "source": "prnewswire",
-    "headline": "Government of Canada Announces Investment in CentrePort Canada Rail Infrastructure",
-    "url": "https://www.newswire.ca/news-releases/the-government-of-canada-invests-74-5-million-to-support-trade-diversification-and-unlock-private-sector-investments-829525391.html",
-    "t": "2026-12-18T14:33:05Z"
-   }
-  ],
-  "MMS": [
-   {
-    "source": "pub:businesswire.com",
-    "headline": "Maximus Inc. Appoints Kevin Robbins to Board of Directors",
-    "url": "https://www.businesswire.com/newsroom",
-    "t": "2026-12-18T14:32:58Z"
-   }
-  ],
-  "EXPE": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Wells Fargo and Citic Securities Adjust Expedia Group Price Targets",
-    "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-expedia-group-price-target-to-247-from-278-ce7850d2d888f427",
-    "t": "2026-12-18T14:32:56Z"
-   }
-  ],
-  "VVV": [
-   {
-    "source": "pub:businesswire.com",
-    "headline": "Valvoline Inc. Named One of America's Most Responsible Companies for 2027 by Newsweek",
-    "url": "https://www.businesswire.com/newsroom/industry/automotive",
-    "t": "2026-12-18T14:32:56Z"
-   }
-  ],
   "BB": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "RBC Capital Markets Adjusts BlackBerry Price Target to $11",
-    "url": "https://www.marketscreener.com/news/rbc-capital-adjusts-price-target-on-blackberry-to-11-from-9-keeps-sector-perform-rating-ce7850d2d989fe26",
-    "t": "2026-12-18T14:32:55Z"
-   },
    {
     "source": "globenewswire",
     "headline": "Société BIC Announces Share Capital Adjustment Following Share Cancellation",
@@ -11368,21 +10674,7 @@
     "t": "2026-12-18T17:01:46Z"
    }
   ],
-  "DK": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Mizuho Securities Upgrades Delek US to Outperform",
-    "url": "https://www.marketscreener.com/news/mizuho-securities-upgrades-delek-us-to-outperform-from-neutral-ce7850d2d88df725",
-    "t": "2026-12-18T14:32:55Z"
-   }
-  ],
   "APP": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Macquarie Adjusts Price Target on AppLovin to $530 From $470",
-    "url": "https://www.marketscreener.com/news/macquarie-adjusts-price-target-on-applovin-to-530-from-470-ce7850d2d88bf723",
-    "t": "2026-12-18T14:32:54Z"
-   },
    {
     "source": "pub:moomoo.com",
     "headline": "Evercore ISI Adjusts Price Target on AppLovin to $600 From $540",
@@ -11390,37 +10682,7 @@
     "t": "2026-12-18T19:01:53Z"
    }
   ],
-  "UDR": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Piper Sandler Adjusts UDR Price Target to $39 From $36",
-    "url": "https://www.marketscreener.com/news/piper-sandler-adjusts-udr-price-target-to-39-from-36-ce7850d2d88af121",
-    "t": "2026-12-18T14:32:52Z"
-   }
-  ],
-  "BLTE": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "HC Wainwright & Co. Reaffirms Buy Rating for Belite Bio",
-    "url": "https://www.moomoo.com/ja/news/post/1008034078",
-    "t": "2026-12-18T14:32:49Z"
-   }
-  ],
-  "TYL": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Wells Fargo Adjusts Price Target on Tyler Technologies to $500 From $430",
-    "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-tyler-technologies-to-500-from-430-ce7850d2d889f12c",
-    "t": "2026-12-18T14:32:49Z"
-   }
-  ],
   "MBX": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "MBX Biosciences Price Target Adjusted by HC Wainwright & Co.",
-    "url": "https://www.moomoo.com/hant/news/post/1008039762",
-    "t": "2026-12-18T14:32:49Z"
-   },
    {
     "source": "pub:marketscreener.com",
     "headline": "UBS Adjusts MBX Biosciences Price Target to $120 From $90, Maintains Buy Rating",
@@ -11428,93 +10690,7 @@
     "t": "2026-12-18T19:02:35Z"
    }
   ],
-  "PBF": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Mizuho Securities Upgrades PBF Energy to Outperform",
-    "url": "https://www.marketscreener.com/news/mizuho-securities-upgrades-pbf-energy-to-outperform-from-neutral-74-price-target-ce7850d2d88df426",
-    "t": "2026-12-18T14:32:46Z"
-   }
-  ],
-  "PCAR": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Bernstein Adjusts PACCAR Price Target to $120 From $121",
-    "url": "https://www.marketscreener.com/news/bernstein-adjusts-paccar-price-target-to-120-from-121-ce7850d2d889f72c",
-    "t": "2026-12-18T14:32:46Z"
-   }
-  ],
-  "SYF": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "BMO Capital Adjusts Price Target on Synchrony Financial",
-    "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-price-target-on-synchrony-financial-to-72-from-81-ce7850d2d888f62d",
-    "t": "2026-12-18T14:32:46Z"
-   }
-  ],
-  "LYB": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Citigroup Adjusts Price Target on LyondellBasell Industries to $50 From $62",
-    "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-lyondellbasell-industries-to-50-from-62-ce7850d2d889f623",
-    "t": "2026-12-18T14:32:43Z"
-   }
-  ],
-  "TRMB": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Bernstein Adjusts Trimble Price Target to $72 From $67",
-    "url": "https://www.marketscreener.com/news/bernstein-adjusts-trimble-price-target-to-72-from-67-ce7850d2d889f621",
-    "t": "2026-12-18T14:32:42Z"
-   }
-  ],
-  "HUBB": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Bernstein Adjusts Hubbell Price Target to $514 From $560",
-    "url": "https://www.marketscreener.com/news/bernstein-adjusts-hubbell-price-target-to-514-from-560-ce7850d2d889f520",
-    "t": "2026-12-18T14:32:40Z"
-   }
-  ],
-  "PNW": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "BMO Capital Adjusts Pinnacle West Capital Price Target to $103 From $108",
-    "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-pinnacle-west-capital-price-target-to-103-from-108-ce7850d2d889f024",
-    "t": "2026-12-18T14:32:38Z"
-   }
-  ],
-  "MP": [
-   {
-    "source": "pub:businessnewsthisweek.com",
-    "headline": "MP Materials Elects Joseph W. Gorder to Board of Directors",
-    "url": "https://businessnewsthisweek.com/business/mp-materials-elects-joseph-w-gorder-to-board/",
-    "t": "2026-12-18T14:32:38Z"
-   }
-  ],
-  "VLO": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Mizuho Securities Upgrades Valero Energy to Outperform",
-    "url": "https://www.marketscreener.com/news/mizuho-securities-upgrades-valero-energy-to-outperform-from-neutral-409-price-target-ce7850d2d88df625",
-    "t": "2026-12-18T14:32:38Z"
-   }
-  ],
-  "D": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Mizuho Adjusts Price Target on Dominion Energy to $65 From $68",
-    "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-dominion-energy-to-65-from-68-ce7850d2d881f123",
-    "t": "2026-12-18T14:32:37Z"
-   }
-  ],
   "EQT": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Mizuho Downgrades EQT Corporation to Neutral",
-    "url": "https://www.marketscreener.com/news/mizuho-downgrades-eqt-to-neutral-from-outperform-price-target-is-56-ce7850d2d881f121",
-    "t": "2026-12-18T14:32:36Z"
-   },
    {
     "source": "pub:news.pchome.com.tw",
     "headline": "EQT Corporation Agrees to Acquire Range Resources Corporation for $13.6 Billion",
@@ -11522,35 +10698,7 @@
     "t": "2026-12-18T19:01:52Z"
    }
   ],
-  "FUL": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Analyst Raises Price Target on H.B. Fuller",
-    "url": "https://www.moomoo.com/hans/news/post/1008038383/citi-maintains-hb-fuller-fulus-with-buy-rating-raises-target",
-    "t": "2026-12-18T14:32:36Z"
-   }
-  ],
-  "AEE": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Mizuho Adjusts Price Target on Ameren to $118",
-    "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-ameren-to-118-from-123-ce7850d2d881ff27",
-    "t": "2026-12-18T14:32:35Z"
-   }
-  ],
   "NA": [
-   {
-    "source": "prnewswire",
-    "headline": "National Bank Investments Announces Updated 2026 Annual Reinvested Capital Gains and Income Distributions",
-    "url": "https://www.newswire.ca/news-releases/national-bank-investments-announces-updated-estimated-2026-annual-reinvested-distributions-for-nbi-etfs-and-etf-series-of-nbi-funds-871068499.html",
-    "t": "2026-12-18T14:32:30Z"
-   },
-   {
-    "source": "prnewswire",
-    "headline": "National Bank Investments Announces December 2026 Cash Distributions for NBI ETFs",
-    "url": "https://www.newswire.ca/news-releases/national-bank-investments-announces-nbi-etfs-and-etf-series-of-nbi-funds-cash-distributions-for-december-2026-859646749.html",
-    "t": "2026-12-18T14:32:30Z"
-   },
    {
     "source": "pub:moomoo.com",
     "headline": "National Bank Upgrades Canadian Imperial Bank of Commerce to Outperform",
@@ -11558,125 +10706,7 @@
     "t": "2026-12-18T19:02:02Z"
    }
   ],
-  "RRC": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Mizuho Downgrades Range Resources to Neutral",
-    "url": "https://www.marketscreener.com/news/mizuho-downgrades-range-resources-to-neutral-from-outperform-price-target-is-55-ce7850d2d881f02d",
-    "t": "2026-12-18T14:32:29Z"
-   }
-  ],
-  "COCO": [
-   {
-    "source": "pub:finanzen.at",
-    "headline": "Bank of America Highlights The Vita Coco Company in 2027 Consumer Staples Outlook",
-    "url": "https://www.finanzen.at/nachrichten/aktien/bofa-favoriten-2027-diese-9-us-basiskonsumgueter-aktien-sollen-liefern-1036845087",
-    "t": "2026-12-18T14:32:28Z"
-   }
-  ],
-  "MCY": [
-   {
-    "source": "prnewswire",
-    "headline": "Mercury Insurance Issues Winter Driving Safety Advisory",
-    "url": "https://www.prnewswire.com/news-releases/winter-driving-after-dark-why-familiar-roads-can-become-more-dangerous-in-december-302971425.html",
-    "t": "2026-12-18T14:32:26Z"
-   }
-  ],
-  "KTB": [
-   {
-    "source": "pub:prlog.org",
-    "headline": "Kontoor Brands Completes Acquisition of Helly Hansen and Musto Group",
-    "url": "https://www.prlog.org/13190773-global-premium-outdoor-wear-market-research-report-2026-2031.html",
-    "t": "2026-12-18T14:32:26Z"
-   }
-  ],
-  "IRT": [
-   {
-    "source": "pub:businesswire.com",
-    "headline": "Independence Realty Trust Declares Fourth Quarter 2026 Dividend",
-    "url": "https://www.businesswire.com/newsroom/industry/construction-property/reit",
-    "t": "2026-12-18T14:32:25Z"
-   }
-  ],
-  "URI": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Bernstein Adjusts United Rentals Price Target to $1,400 From $1,258",
-    "url": "https://www.marketscreener.com/news/bernstein-adjusts-united-rentals-price-target-to-1-400-from-1-258-ce7850d2d980fe2c",
-    "t": "2026-12-18T14:32:25Z"
-   }
-  ],
-  "CMS": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Mizuho Adjusts Price Target on CMS Energy to $70 From $73",
-    "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-cms-energy-to-70-from-73-ce7850d2d881ff25",
-    "t": "2026-12-18T14:32:25Z"
-   }
-  ],
-  "PWR": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Bernstein Adjusts Quanta Services Price Target to $756 From $804",
-    "url": "https://www.marketscreener.com/news/bernstein-adjusts-quanta-services-price-target-to-756-from-804-ce7850d2d889f620",
-    "t": "2026-12-18T14:32:24Z"
-   }
-  ],
-  "PATH": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Wells Fargo Lowers UiPath Price Target to $10",
-    "url": "https://www.moomoo.com/hans/news/flash/1008037346/uipath-inc-wells-fargo-cuts-target-price-to-10-from",
-    "t": "2026-12-18T14:32:22Z"
-   }
-  ],
-  "PSX": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Mizuho Securities Upgrades Phillips 66 to Outperform",
-    "url": "https://www.marketscreener.com/news/mizuho-securities-upgrades-phillips-66-to-outperform-from-neutral-294-price-target-ce7850d2d88df720",
-    "t": "2026-12-18T14:32:22Z"
-   }
-  ],
-  "FE": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Mizuho Securities Adjusts FirstEnergy Price Target to $46 From $47",
-    "url": "https://www.marketscreener.com/news/mizuho-securities-adjusts-firstenergy-price-target-to-46-from-47-ce7850d2d881f12c",
-    "t": "2026-12-18T14:32:22Z"
-   }
-  ],
-  "FCN": [
-   {
-    "source": "globenewswire",
-    "headline": "FTI Consulting Leads Lexology Index 2027 Restructuring & Insolvency List",
-    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424297/33891/en/fti-consulting-leads-lexology-index-2027-restructuring-insolvency-list.html",
-    "t": "2026-12-18T14:32:22Z"
-   }
-  ],
-  "AMLX": [
-   {
-    "source": "pub:businesswire.com",
-    "headline": "Amylyx Pharmaceuticals Submits New Drug Application to the U.S. FDA for Avexitide",
-    "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
-    "t": "2026-12-18T14:32:21Z"
-   }
-  ],
-  "BKNG": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Wells Fargo Adjusts Booking Holdings Price Target",
-    "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-booking-price-target-to-152-from-179-ce7850d2d888f12d",
-    "t": "2026-12-18T14:32:21Z"
-   }
-  ],
   "RY": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "National Bank Downgrades Royal Bank of Canada to Sector Perform",
-    "url": "https://www.marketscreener.com/news/national-bank-downgrades-royal-bank-of-canada-to-sector-perform-price-target-ca-299-ce7850d2d98ff622",
-    "t": "2026-12-18T14:32:18Z"
-   },
    {
     "source": "pub:hrreporter.com",
     "headline": "Former RBC Employee Sentenced for Fraud and Unauthorized Access",
@@ -11684,93 +10714,7 @@
     "t": "2026-12-18T19:01:43Z"
    }
   ],
-  "IFF": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Citigroup Adjusts Price Target on International Flavors & Fragrances to $95 From $105",
-    "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-international-flavors-fragrances-to-95-from-105-ce7850d2d888fe25",
-    "t": "2026-12-18T14:32:16Z"
-   }
-  ],
-  "APD": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Citigroup Adjusts Price Target on Air Products and Chemicals to $315 From $335",
-    "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-air-products-and-chemicals-to-315-from-335-ce7850d2d88bf62c",
-    "t": "2026-12-18T14:32:15Z"
-   }
-  ],
-  "ARWR": [
-   {
-    "source": "pub:businesswire.com",
-    "headline": "Arrowhead Pharmaceuticals Announces U.S. FDA Acceptance of Plozasiran Supplemental New Drug Application",
-    "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
-    "t": "2026-12-18T14:32:13Z"
-   }
-  ],
-  "MBGL": [
-   {
-    "source": "prnewswire",
-    "headline": "Mobility Global Releases 2027 Automotive Outlook Report",
-    "url": "https://www.prnewswire.com/news-releases/mobility-global-2027-automotive-outlook-ten-trends-reshaping-the-industry-302971785.html",
-    "t": "2026-12-18T14:32:12Z"
-   }
-  ],
-  "VOYA": [
-   {
-    "source": "pub:businesswire.com",
-    "headline": "Voya Financial and Arthur J. Gallagher & Co. Announce Partnership-Owned Life Insurance Offering",
-    "url": "https://www.businesswire.com/newsroom/industry/professional-services/insurance",
-    "t": "2026-12-18T14:32:10Z"
-   }
-  ],
-  "XOM": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Mizuho Securities Upgrades Exxon Mobil to Outperform",
-    "url": "https://www.marketscreener.com/news/mizuho-securities-upgrades-exxon-mobil-to-outperform-from-neutral-192-price-target-ce7850d2d88aff27",
-    "t": "2026-12-18T14:32:09Z"
-   }
-  ],
-  "S": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Wells Fargo Raises Price Target for SentinelOne",
-    "url": "https://www.moomoo.com/hans/news/flash/1008037337/sentinelone-inc-wells-fargo-raises-target-price-to-33-from",
-    "t": "2026-12-18T14:32:05Z"
-   }
-  ],
-  "STRL": [
-   {
-    "source": "prnewswire",
-    "headline": "Sterling Infrastructure Announces Agreement to Acquire Birdsong Construction Company",
-    "url": "https://www.prnewswire.com/news-releases/sterling-announces-agreement-to-acquire-birdsong-construction-company-302971441.html",
-    "t": "2026-12-18T14:32:05Z"
-   }
-  ],
-  "NUE": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Goldman Sachs Maintains Buy Rating and Raises Price Target for Nucor",
-    "url": "https://www.moomoo.com/news/post/1008050004/goldman-sachs-maintains-nucor-nueus-with-buy-rating-raises-target",
-    "t": "2026-12-18T14:32:05Z"
-   }
-  ],
-  "XEL": [
-   {
-    "source": "pub:businesswire.com",
-    "headline": "Javier Fernandez Named President of Xcel Energy–Texas and New Mexico",
-    "url": "https://www.businesswire.com/newsroom/industry/energy",
-    "t": "2026-12-18T14:32:03Z"
-   }
-  ],
   "LOW": [
-   {
-    "source": "prnewswire",
-    "headline": "Hisense Announces Lowe's-Exclusive Kitchen Upgrades",
-    "url": "https://www.prnewswire.com/news-releases/hisense-makes-holiday-hosting-easier-with-two-lowes-exclusive-kitchen-upgrades-302971702.html",
-    "t": "2026-12-18T14:32:03Z"
-   },
    {
     "source": "prnewswire",
     "headline": "Hisense Announces Holiday Pricing for Appliances at Lowe's",
@@ -11778,106 +10722,12 @@
     "t": "2026-12-18T16:01:38Z"
    }
   ],
-  "AJG": [
-   {
-    "source": "pub:businesswire.com",
-    "headline": "Voya Financial and Gallagher Expand Retirement Solutions for Business Owners",
-    "url": "https://www.businesswire.com/newsroom/industry/professional-services/insurance",
-    "t": "2026-12-18T14:32:01Z"
-   }
-  ],
-  "AMT": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Goldman Sachs Adjusts Price Target on American Tower to $220 From $215",
-    "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-american-tower-to-220-from-215-ce7850d2d889f625",
-    "t": "2026-12-18T14:32:01Z"
-   }
-  ],
-  "CLH": [
-   {
-    "source": "pub:businesswire.com",
-    "headline": "Clean Harbors to Participate in Upcoming Investor Conferences",
-    "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas",
-    "t": "2026-12-18T14:31:57Z"
-   }
-  ],
-  "BE": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Chief Accounting Officer Maciej Krolikowski Sells Bloom Energy Shares",
-    "url": "https://www.moomoo.com/th/news/post/1008017066/bloom-energy-insider-sold-shares-worth-1511250-according-to-a",
-    "t": "2026-12-18T14:31:57Z"
-   }
-  ],
   "DVN": [
-   {
-    "source": "pub:morningstar.com",
-    "headline": "Devon Energy Announces Mandatory Conversion of Series A Preferred Stock",
-    "url": "https://www.morningstar.com/news/globe-newswire/9898709/devon-announces-mandatory-conversion-of-8-18-series-a-cumulative-perpetual-convertible-preferred-stock",
-    "t": "2026-12-18T14:31:57Z"
-   },
    {
     "source": "pub:marketscreener.com",
     "headline": "Mizuho Securities Adjusts Price Target on Devon Energy",
     "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-devon-energy-to-58-from-65-ce7850d2db8afe24",
     "t": "2026-12-18T19:02:29Z"
-   }
-  ],
-  "NTSK": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Wells Fargo Analyst Raises Netskope Price Target to $40",
-    "url": "https://www.moomoo.com/ja/news/post/1008038299/wells-fargo-maintains-netskope-ntskus-with-buy-rating-raises-target",
-    "t": "2026-12-18T14:31:55Z"
-   }
-  ],
-  "C": [
-   {
-    "source": "pub:themalaysianreserve.com",
-    "headline": "Citigroup Analysts Downgrade DBS Group to Neutral Amid Earnings Risks",
-    "url": "https://themalaysianreserve.com/2026/12/18/singapore-banks-suffer-us44b-rout-as-ai-lending-fears-grow/",
-    "t": "2026-12-18T14:31:50Z"
-   }
-  ],
-  "MDT": [
-   {
-    "source": "globenewswire",
-    "headline": "Prosun Niyogi Departs Medtronic for Executive Role at Coloplast",
-    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424307/0/en/coloplast-a-s-announcement-no-16-2026-coloplast-appoints-prosun-niyogi-as-executive-vice-president-of-wound-tissue-repair.html",
-    "t": "2026-12-18T14:31:48Z"
-   }
-  ],
-  "DMC": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by DEL MONTE CORP: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1047340/000104734026000058/0001047340-26-000058-index.htm",
-    "t": "2026-12-18T14:31:43.000Z"
-   }
-  ],
-  "KO": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Bank of America Securities Raises Price Target for The Coca-Cola Company",
-    "url": "https://www.moomoo.com/ja/news/post/1008043984/bofa-securities-maintains-coca-cola-kous-with-buy-rating-raises",
-    "t": "2026-12-18T14:31:37Z"
-   }
-  ],
-  "GMHS": [
-   {
-    "source": "prnewswire",
-    "headline": "Anamana Gross Bookings Top $1.8 Million in November, Up From Over $100,000 in July",
-    "url": "https://www.prnewswire.com/news-releases/anamana-gross-bookings-top-1-8-million-in-november-up-from-over-100-000-in-july-302970061.html",
-    "t": "2026-12-18T14:30:00.000Z"
-   }
-  ],
-  "ABR": [
-   {
-    "source": "prnewswire",
-    "headline": "ABR UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Arbor Realty Trust (NYSE: ABR) Investors of Securities Class Action Lawsuit Deadline on January 8, 2027",
-    "url": "https://www.prnewswire.com/news-releases/abr-upcoming-deadline-faruqi--faruqi-llp-reminds-arbor-realty-trust-nyse-abr-investors-of-securities-class-action-lawsuit-deadline-on-january-8-2027-302970507.html",
-    "t": "2026-12-18T14:29:00.000Z"
    }
   ],
   "LILA": [
@@ -13626,7 +12476,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 100,
+   "runs": 101,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13698,7 +12548,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T14:28:10.535Z"
+  "updated_at": "2026-12-20T14:35:13.230Z"
  },
  "positions": [
   {
@@ -13816,7 +12666,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T14:28:10.535Z"
+  "checked_at": "2026-12-20T14:35:13.230Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13894,8 +12744,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1071,
-  "last_tick": "2026-12-20T14:28:09.168Z",
+  "ticks": 1072,
+  "last_tick": "2026-12-20T14:35:11.907Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -13904,7 +12754,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T14:28:10.536Z",
+ "updated_at": "2026-12-20T14:35:13.233Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
