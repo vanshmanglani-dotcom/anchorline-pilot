@@ -10743,23 +10743,9 @@
   "SOFI": [
    {
     "source": "prnewswire",
-    "headline": "EDX Markets Partners with SoFi to List SoFiUSD, Support Tokenized Deposits and Enhance Crypto Trading Liquidity",
-    "url": "https://www.prnewswire.com/news-releases/edx-markets-partners-with-sofi-to-list-sofiusd-support-tokenized-deposits-and-enhance-crypto-trading-liquidity-302971816.html",
-    "t": "2026-12-18T15:06:00.000Z"
-   },
-   {
-    "source": "prnewswire",
     "headline": "SoFi Technologies Announces Strategic Partnership with EDX Markets",
     "url": "https://www.prnewswire.com/news-releases/edx-markets-partners-with-sofi-to-list-sofiusd-support-tokenized-deposits-and-enhance-crypto-trading-liquidity-302971816.html",
     "t": "2026-12-18T19:01:54Z"
-   }
-  ],
-  "INOD": [
-   {
-    "source": "prnewswire",
-    "headline": "INOD UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Innodata (NASDAQ: INOD) Investors of Securities Class Action Lawsuit Deadline on February 1, 2027",
-    "url": "https://www.prnewswire.com/news-releases/inod-upcoming-deadline-faruqi--faruqi-llp-reminds-innodata-nasdaq-inod-investors-of-securities-class-action-lawsuit-deadline-on-february-1-2027-302970500.html",
-    "t": "2026-12-18T15:11:00.000Z"
    }
   ],
   "WTBA": [
@@ -12432,7 +12418,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 107,
+   "runs": 108,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -12504,7 +12490,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T15:04:02.473Z"
+  "updated_at": "2026-12-20T15:11:07.483Z"
  },
  "positions": [
   {
@@ -12622,7 +12608,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T15:04:02.473Z"
+  "checked_at": "2026-12-20T15:11:07.483Z"
  },
  "calendar": [
   "2026-12-02",
@@ -12700,8 +12686,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1078,
-  "last_tick": "2026-12-20T15:04:00.908Z",
+  "ticks": 1079,
+  "last_tick": "2026-12-20T15:11:05.577Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -12710,7 +12696,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T15:04:02.476Z",
+ "updated_at": "2026-12-20T15:11:07.485Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
