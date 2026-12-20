@@ -10688,28 +10688,12 @@
     "t": "2026-12-18T19:01:54Z"
    }
   ],
-  "RACE": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "HSBC Identifies F80 Ramp-up as Key Profit Driver for Ferrari in FY27",
-    "url": "https://www.marketscreener.com/news/hsbc-sees-f80-ramp-up-as-key-profit-driver-for-ferrari-in-fy27-ce7850d2d98ef620",
-    "t": "2026-12-18T15:33:11Z"
-   }
-  ],
   "E": [
    {
     "source": "pub:finanzen.at",
     "headline": "Enilive Acquires OIL! Tank Station Chain from Prax",
     "url": "https://www.finanzen.at/nachrichten/aktien/eni-aktie-im-aufwind-eu-kommission-genehmigt-uebernahme-von-oil!-tankstellenkette-1036847269",
     "t": "2026-12-18T16:31:45Z"
-   }
-  ],
-  "MAGH": [
-   {
-    "source": "prnewswire",
-    "headline": "MAGH UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Magnitude International Limited (NASDAQ: MAGH) Investors of Securities Class Action Lawsuit Deadline on February 2, 2027",
-    "url": "https://www.prnewswire.com/news-releases/magh-upcoming-deadline-faruqi--faruqi-llp-reminds-magnitude-international-limited-nasdaq-magh-investors-of-securities-class-action-lawsuit-deadline-on-february-2-2027-302970532.html",
-    "t": "2026-12-18T15:37:00.000Z"
    }
   ],
   "SBFG": [
@@ -12336,7 +12320,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 112,
+   "runs": 113,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -12408,7 +12392,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T15:32:34.620Z"
+  "updated_at": "2026-12-20T15:39:39.416Z"
  },
  "positions": [
   {
@@ -12526,7 +12510,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T15:32:34.620Z"
+  "checked_at": "2026-12-20T15:39:39.416Z"
  },
  "calendar": [
   "2026-12-02",
@@ -12604,8 +12588,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1083,
-  "last_tick": "2026-12-20T15:32:32.644Z",
+  "ticks": 1084,
+  "last_tick": "2026-12-20T15:39:37.664Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -12614,7 +12598,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T15:32:34.623Z",
+ "updated_at": "2026-12-20T15:39:39.419Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
