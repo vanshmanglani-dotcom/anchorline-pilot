@@ -9808,14 +9808,6 @@
     "t": "2026-12-18T16:02:03Z"
    }
   ],
-  "LULU": [
-   {
-    "source": "prnewswire",
-    "headline": "LULU UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds lululemon (NASDAQ: LULU) Investors of Securities Class Action Lawsuit Deadline on January 4, 2027",
-    "url": "https://www.prnewswire.com/news-releases/lulu-upcoming-deadline-faruqi--faruqi-llp-reminds-lululemon-nasdaq-lulu-investors-of-securities-class-action-lawsuit-deadline-on-january-4-2027-302970565.html",
-    "t": "2026-12-18T15:31:00.000Z"
-   }
-  ],
   "CRTO": [
    {
     "source": "pub:marketscreener.com",
@@ -9838,12 +9830,6 @@
     "headline": "8-K filed by VAIL RESORTS INC: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 5.07 Submission of Matters to a Vote of Security Holders",
     "url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000190/0000812011-26-000190-index.htm",
     "t": "2026-12-18T15:32:17.000Z"
-   },
-   {
-    "source": "prnewswire",
-    "headline": "Vail Resorts Announces Certified Voting Results from 2026 Meeting",
-    "url": "https://www.prnewswire.com/news-releases/vail-resorts-announces-certified-voting-results-from-2026-meeting-302971819.html",
-    "t": "2026-12-18T15:30:00.000Z"
    },
    {
     "source": "prnewswire",
@@ -9952,14 +9938,6 @@
     "headline": "Renault Clio Named 'Car of the Year 2027' in Greece",
     "url": "https://www.euro2day.gr/news/highlights/article-news/2385505/to-renault-clio-anadeihthhke-aytokinhto-ths-hronias-2027-gia-thn-ellada.html",
     "t": "2026-12-18T17:02:01Z"
-   }
-  ],
-  "GLE": [
-   {
-    "source": "pub:investegate.co.uk",
-    "headline": "Société Générale Increases Stake in Rotork P.L.C.",
-    "url": "https://www.investegate.co.uk/announcement/rns/rotork--ror/holding-s-in-company/9933673",
-    "t": "2026-12-18T15:31:42Z"
    }
   ],
   "MONC": [
@@ -10350,22 +10328,6 @@
     "t": "2026-12-18T15:47:00.000Z"
    }
   ],
-  "DRTS": [
-   {
-    "source": "globenewswire",
-    "headline": "Alpha Tau Medical Announces First Patient Treatments in ReFOCUS Prostate Cancer Study and $20 Million Milestone Payment",
-    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424325/0/en/alpha-tau-successfully-treats-first-two-patients-with-locally-recurrent-prostate-cancer-using-alpha-dart-in-its-u-s-multicenter-refocus-clinical-trial.html",
-    "t": "2026-12-18T15:31:43Z"
-   }
-  ],
-  "DHL": [
-   {
-    "source": "pub:finanzen.net",
-    "headline": "German Federal Network Agency Provisionally Approves Higher Postage Rates for Deutsche Post",
-    "url": "https://www.finanzen.net/nachricht/aktien/bundesnetzagentur-genehmigt-neue-brief-und-privatpaket-portos-vorlaeufig-16124839",
-    "t": "2026-12-18T15:31:48Z"
-   }
-  ],
   "RMS": [
    {
     "source": "pub:milanofinanza.it",
@@ -10742,24 +10704,10 @@
   ],
   "E": [
    {
-    "source": "pub:milanofinanza.it",
-    "headline": "Mediobanca Research Upgrades Eni S.p.A. Target Price",
-    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-eni-1-3-mb-alza-target-price-202612181420021373",
-    "t": "2026-12-18T15:31:45Z"
-   },
-   {
     "source": "pub:finanzen.at",
     "headline": "Enilive Acquires OIL! Tank Station Chain from Prax",
     "url": "https://www.finanzen.at/nachrichten/aktien/eni-aktie-im-aufwind-eu-kommission-genehmigt-uebernahme-von-oil!-tankstellenkette-1036847269",
     "t": "2026-12-18T16:31:45Z"
-   }
-  ],
-  "EQNR": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Equinor Signs Long-Term LNG Agreement for PNG LNG Project",
-    "url": "https://www.moomoo.com/ja/news/post/1008014112",
-    "t": "2026-12-18T15:31:39Z"
    }
   ],
   "MAGH": [
@@ -12394,7 +12342,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 110,
+   "runs": 111,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -12466,7 +12414,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T15:25:13.323Z"
+  "updated_at": "2026-12-20T15:32:15.927Z"
  },
  "positions": [
   {
@@ -12584,7 +12532,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T15:25:13.323Z"
+  "checked_at": "2026-12-20T15:32:15.927Z"
  },
  "calendar": [
   "2026-12-02",
@@ -12662,8 +12610,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1081,
-  "last_tick": "2026-12-20T15:25:11.996Z",
+  "ticks": 1082,
+  "last_tick": "2026-12-20T15:32:14.812Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -12672,7 +12620,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T15:25:13.324Z",
+ "updated_at": "2026-12-20T15:32:15.929Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
