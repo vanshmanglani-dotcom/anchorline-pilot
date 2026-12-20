@@ -9816,14 +9816,6 @@
     "t": "2026-12-18T15:31:00.000Z"
    }
   ],
-  "PGR": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by PROGRESSIVE CORP/OH/: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000396/0000080661-26-000396-index.htm",
-    "t": "2026-12-18T15:12:10.000Z"
-   }
-  ],
   "CRTO": [
    {
     "source": "pub:marketscreener.com",
@@ -10746,14 +10738,6 @@
     "headline": "SoFi Technologies Announces Strategic Partnership with EDX Markets",
     "url": "https://www.prnewswire.com/news-releases/edx-markets-partners-with-sofi-to-list-sofiusd-support-tokenized-deposits-and-enhance-crypto-trading-liquidity-302971816.html",
     "t": "2026-12-18T19:01:54Z"
-   }
-  ],
-  "WTBA": [
-   {
-    "source": "globenewswire",
-    "headline": "West Bancorporation, Inc. to Announce Quarterly Results, Hold Conference Call",
-    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424511/33544/en/west-bancorporation-inc-to-announce-quarterly-results-hold-conference-call.html",
-    "t": "2026-12-18T15:15:00.000Z"
    }
   ],
   "RACE": [
@@ -12418,7 +12402,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 108,
+   "runs": 109,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -12490,7 +12474,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T15:11:07.483Z"
+  "updated_at": "2026-12-20T15:18:10.542Z"
  },
  "positions": [
   {
@@ -12608,7 +12592,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T15:11:07.483Z"
+  "checked_at": "2026-12-20T15:18:10.542Z"
  },
  "calendar": [
   "2026-12-02",
@@ -12686,8 +12670,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1079,
-  "last_tick": "2026-12-20T15:11:05.577Z",
+  "ticks": 1080,
+  "last_tick": "2026-12-20T15:18:09.060Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -12696,7 +12680,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T15:11:07.485Z",
+ "updated_at": "2026-12-20T15:18:10.545Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
