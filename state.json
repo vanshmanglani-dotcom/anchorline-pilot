@@ -9638,14 +9638,6 @@
   "prnewswire:https://www.prnewswire.com/news-releases/flanigans-reports-earnings-302972009.html": 1797624326385
  },
  "recent": {
-  "ROST": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Baird Adjusts Price Target on Ross Stores to $240 From $255",
-    "url": "https://www.marketscreener.com/news/baird-adjusts-price-target-on-ross-stores-to-240-from-255-ce7850d2db8df320",
-    "t": "2026-12-18T16:01:49Z"
-   }
-  ],
   "CTAS": [
    {
     "source": "pub:marketscreener.com",
@@ -9662,14 +9654,6 @@
     "t": "2026-12-18T20:01:31Z"
    }
   ],
-  "CVS": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Mizuho Securities Adjusts CVS Health Price Target to $262",
-    "url": "https://www.marketscreener.com/news/mizuho-securities-adjusts-cvs-health-price-target-to-262-from-256-ce7850d2db8ff227",
-    "t": "2026-12-18T16:02:18Z"
-   }
-  ],
   "DIS": [
    {
     "source": "pub:marketscreener.com",
@@ -9680,33 +9664,13 @@
   ],
   "AMZN": [
    {
-    "source": "pub:cgmagonline.com",
-    "headline": "Amazon MGM Studios and IO Interactive Announce Sequel to 007 First Light",
-    "url": "https://www.cgmagonline.com/news/007-first-light-sequel-game-io-amazon/",
-    "t": "2026-12-18T16:01:17Z"
-   },
-   {
     "source": "pub:retailtechinnovationhub.com",
     "headline": "Amazon Partners with Zipline for Drone Delivery",
     "url": "https://www.retailtechinnovationhub.com/home/2026/12/18/zipline-gears-up-to-offer-drone-delivery-service-for-amazon-orders-in-america-during-2027",
     "t": "2026-12-18T20:01:19Z"
    }
   ],
-  "MSFT": [
-   {
-    "source": "prnewswire",
-    "headline": "Microsoft Identified as Key Contributor to Cloud-Native Application Protection Platform Market Growth",
-    "url": "https://www.prnewswire.com/news-releases/ai-systems-security-set-to-boom-as-enterprise-ai-agents-go-mainstream-according-to-delloro-group-302971388.html",
-    "t": "2026-12-18T16:01:26Z"
-   }
-  ],
   "T": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Goldman Sachs Adjusts Price Target on AT&T to $30",
-    "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-at-t-to-30-from-27-ce7850d2d889f425",
-    "t": "2026-12-18T16:01:59Z"
-   },
    {
     "source": "pub:marketscreener.com",
     "headline": "AT&T to Pay $15 Million to Settle FCC Data Breach Probe",
@@ -9744,14 +9708,6 @@
     "headline": "SanDisk Launches SANDISK Guardian Series High-Endurance Storage Solutions",
     "url": "https://www.varindia.com/news/sandisk-strengthens-surveillance-storage-portfolio-with-guardian-series",
     "t": "2026-12-18T19:01:52Z"
-   }
-  ],
-  "TFC": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Truist Securities Adjusts Nike Price Target",
-    "url": "https://www.marketscreener.com/news/truist-adjusts-price-target-on-nike-to-24-from-29-maintains-sell-rating-ce7850ddd08af22c",
-    "t": "2026-12-18T16:02:32Z"
    }
   ],
   "GIS": [
@@ -9798,14 +9754,6 @@
     "headline": "Finlay Minerals Announces Gold-Copper Discovery at PIL Project",
     "url": "https://www.mining.com/press-release?id=6b253354b92d1e01e4eed006",
     "t": "2026-12-18T19:01:57Z"
-   }
-  ],
-  "PG": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "BofA Securities Raises Procter & Gamble Price Target to $205",
-    "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-procter-gamble-price-target-to-205-from-190-maintains-buy-rating-ce7850d2d880ff25",
-    "t": "2026-12-18T16:02:03Z"
    }
   ],
   "CRTO": [
@@ -9992,12 +9940,6 @@
   ],
   "BX": [
    {
-    "source": "pub:moomoo.com",
-    "headline": "Blackstone Executive Discusses AI Integration in Software Sector",
-    "url": "https://www.moomoo.com/news/post/1008041604/the-software-doomsday-storm-triggered-by-claude-is-far-from",
-    "t": "2026-12-18T16:01:29Z"
-   },
-   {
     "source": "pub:marketscreener.com",
     "headline": "Blackstone's Head of European Infrastructure for Credit and Insurance Departs",
     "url": "https://www.marketscreener.com/news/blackstone-s-head-of-european-infrastructure-at-credit-and-insurance-steps-down-ce7850d2da8ff721",
@@ -10102,14 +10044,6 @@
     "t": "2026-12-18T20:01:47Z"
    }
   ],
-  "MAR": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Marriott International Announces Agreement to Debut Marriott Hotels in Cartagena, Colombia",
-    "url": "https://www.moomoo.com/news/post/1008059326/hoteles-estelar-and-marriott-international-announce-landmark-agreement-to-debut",
-    "t": "2026-12-18T16:01:41Z"
-   }
-  ],
   "CHD": [
    {
     "source": "prnewswire",
@@ -10118,36 +10052,12 @@
     "t": "2026-12-18T19:01:49Z"
    }
   ],
-  "MO": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "BofA Securities Adjusts Price Target on Altria to $88 From $85",
-    "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-altria-to-88-from-85-maintains-buy-rating-ce7850d2db89f327",
-    "t": "2026-12-18T16:02:28Z"
-   }
-  ],
   "INTC": [
    {
     "source": "prnewswire",
     "headline": "INTC SHAREHOLDER NOTICE: Intel Corporation Investors with Substantial Losses Have Opportunity to Lead the Intel Class Action Lawsuit",
     "url": "https://www.prnewswire.com/news-releases/intc-shareholder-notice-intel-corporation-investors-with-substantial-losses-have-opportunity-to-lead-the-intel-class-action-lawsuit-302971789.html",
     "t": "2026-12-18T17:05:00.000Z"
-   }
-  ],
-  "AMGN": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "UBS Adjusts Amgen Price Target to $550 From $530, Maintains Buy Rating",
-    "url": "https://www.marketscreener.com/news/ubs-adjusts-amgen-price-target-to-550-from-530-maintains-buy-rating-ce7850d2db8bf122",
-    "t": "2026-12-18T16:02:08Z"
-   }
-  ],
-  "MA": [
-   {
-    "source": "pub:newswire.lk",
-    "headline": "Mastercard to Serve as Title Sponsor for Disrupt Asia 2027",
-    "url": "https://www.newswire.lk/2026/12/18/disrupt-asia-returns-to-colombo-in-march-2027-targets-100-investors/",
-    "t": "2026-12-18T16:01:39Z"
    }
   ],
   "SRXH": [
@@ -10196,14 +10106,6 @@
     "t": "2026-12-18T19:01:52Z"
    }
   ],
-  "VRT": [
-   {
-    "source": "pub:varindia.com",
-    "headline": "Vertiv Expands Partnership with IIT Madras to Promote Digital Manufacturing in Rural India",
-    "url": "https://www.varindia.com/news/vertiv-and-iit-madras-to-train-5-000-students-in-digital-manufacturing-in-kerala",
-    "t": "2026-12-18T16:01:32Z"
-   }
-  ],
   "NDAQ": [
    {
     "source": "prnewswire",
@@ -10232,14 +10134,6 @@
     "headline": "Wabtec Insider Executes Share Sale",
     "url": "https://www.marketscreener.com/news/westinghouse-air-brake-technologies-insider-sold-shares-worth-1-667-040-according-to-a-recent-sec-ce7850d2da8af322",
     "t": "2026-12-18T19:03:18Z"
-   }
-  ],
-  "ICE": [
-   {
-    "source": "pub:ayondo.com",
-    "headline": "Intercontinental Exchange Completes Acquisition of MarketAxess",
-    "url": "https://ayondo.com/en/bwr/US45866F1049/intercontinental-exchange/intercontinental-exchange-completes-acquisition-of-marketaxess-creating-a-premier-fixed-income-marketplace-20261217751978r1",
-    "t": "2026-12-18T16:01:32Z"
    }
   ],
   "HAL": [
@@ -10384,12 +10278,6 @@
   ],
   "PEP": [
    {
-    "source": "pub:marketscreener.com",
-    "headline": "BofA Securities Adjusts PepsiCo Price Target to $153",
-    "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-pepsico-price-target-to-153-from-145-maintains-neutral-rating-ce7850d2d880f22c",
-    "t": "2026-12-18T16:02:24Z"
-   },
-   {
     "source": "pub:de.marketscreener.com",
     "headline": "BTIG Downgrades PepsiCo to Neutral",
     "url": "https://de.marketscreener.com/boerse-nachrichten/pepsico-inc-btig-senkt-seine-meinung-und-wechselt-zu-neutral-ce7850d2d98df424",
@@ -10506,30 +10394,6 @@
     "t": "2026-12-18T19:01:57Z"
    }
   ],
-  "HOOD": [
-   {
-    "source": "pub:techub.news",
-    "headline": "Robinhood Launches AI Connector Supporting Muse, ChatGPT, and Grok",
-    "url": "https://www.techub.news/flash/ce0f6b12-f88a-44f2-9b5c-70ea5121a97f",
-    "t": "2026-12-18T16:02:09Z"
-   }
-  ],
-  "COP": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Mizuho Adjusts Price Target on ConocoPhillips to $166",
-    "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-conocophillips-to-166-from-149-ce7850d2db8df524",
-    "t": "2026-12-18T16:03:43Z"
-   }
-  ],
-  "MRK": [
-   {
-    "source": "pub:finanznachrichten.de",
-    "headline": "Keytruda Combination Approved in Japan for Muscle-Invasive Bladder Cancer",
-    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70425856-astellas-pharma-inc-padcev-enfortumab-vedotin-in-combination-with-merck-s-keytruda-pembrolizumab-approved-in-japan-as-the-first-and-only-periope-008.htm",
-    "t": "2026-12-18T16:01:36Z"
-   }
-  ],
   "GEN": [
    {
     "source": "pub:moomoo.com",
@@ -10584,14 +10448,6 @@
     "headline": "Former RBC Employee Sentenced for Fraud and Unauthorized Access",
     "url": "https://www.hrreporter.com/news/hr-news/jail-sentence-for-former-rbc-employee-who-viewed-pm-carneys-banking-data/395312",
     "t": "2026-12-18T19:01:43Z"
-   }
-  ],
-  "LOW": [
-   {
-    "source": "prnewswire",
-    "headline": "Hisense Announces Holiday Pricing for Appliances at Lowe's",
-    "url": "https://www.prnewswire.com/news-releases/hisense-makes-holiday-hosting-easier-with-two-lowes-exclusive-kitchen-upgrades-302971702.html",
-    "t": "2026-12-18T16:01:38Z"
    }
   ],
   "DVN": [
@@ -10656,98 +10512,12 @@
     "t": "2026-12-18T16:31:45Z"
    }
   ],
-  "MDLZ": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "BofA Securities Adjusts Price Target on Mondelez International to $75 From $73",
-    "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-mondelez-international-to-75-from-73-maintains-buy-rating-ce7850d2d880f221",
-    "t": "2026-12-18T16:02:19Z"
-   }
-  ],
-  "PM": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "BofA Securities Adjusts Price Target on Philip Morris International to $218",
-    "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-philip-morris-international-to-218-from-211-maintains-buy-ce7850d2db89f123",
-    "t": "2026-12-18T16:02:14Z"
-   }
-  ],
-  "BNS": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Scotiabank Reports Improvement in Nova Scotia's 2027 Provincial Deficit Forecast",
-    "url": "https://www.marketscreener.com/news/nova-scotia-s-2027-provincial-deficit-improves-on-revenue-gains-and-lower-expenditure-forecast-scot-ce7850d2d980ff26",
-    "t": "2026-12-18T16:02:13Z"
-   }
-  ],
-  "ELISA": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "Elisa Appoints Milena Hæggström as New Head of Investor Relations",
-    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F2_cff74fab-9868-4128-8c08-3548fe6332a7",
-    "t": "2026-12-18T16:02:13Z"
-   }
-  ],
   "UNP": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Bernstein Adjusts Price Target on Union Pacific to $341 From $347",
-    "url": "https://www.marketscreener.com/news/bernstein-adjusts-price-target-on-union-pacific-to-341-from-347-ce7850d2db8df124",
-    "t": "2026-12-18T16:02:12Z"
-   },
    {
     "source": "pub:trains.com",
     "headline": "Union Pacific and Norfolk Southern Withdraw Merger Support Letters",
     "url": "https://www.trains.com/pro/freight/class-i/up-and-ns-pull-a-dozen-letters-of-support-from-merger-filings/",
     "t": "2026-12-18T20:01:58Z"
-   }
-  ],
-  "EOG": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Mizuho Adjusts Price Target on EOG Resources to $173 From $165",
-    "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-eog-resources-to-173-from-165-ce7850d2db8df722",
-    "t": "2026-12-18T16:02:06Z"
-   }
-  ],
-  "MRSH": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Citigroup Adjusts Price Target on Marsh & McLennan to $215 From $203",
-    "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-marsh-mclennan-to-215-from-203-ce7850d2db8df325",
-    "t": "2026-12-18T16:02:05Z"
-   }
-  ],
-  "NOK": [
-   {
-    "source": "pub:einpresswire.com",
-    "headline": "Nokia Participates in CENGN Living Lab Smart Building Project",
-    "url": "https://www.einpresswire.com/article/963545281/eight-new-cengn-living-lab-projects-announced-valued-at-4-9-million-for-canadian-startups",
-    "t": "2026-12-18T16:02:05Z"
-   }
-  ],
-  "NSC": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Bernstein Adjusts Price Target on Norfolk Southern to $392 From $396",
-    "url": "https://www.marketscreener.com/news/bernstein-adjusts-price-target-on-norfolk-southern-to-392-from-396-ce7850d2db8df125",
-    "t": "2026-12-18T16:01:59Z"
-   }
-  ],
-  "MRNA": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Wall Street Analysts Update Ratings and Price Targets for Moderna",
-    "url": "https://www.moomoo.com/hans/news/post/1008046637/a-quick-look-at-today-s-ratings-for-moderna-mrnaus",
-    "t": "2026-12-18T16:01:55Z"
-   }
-  ],
-  "ENB": [
-   {
-    "source": "pub:rigzone.com",
-    "headline": "Enbridge and Other Pipeline Operators Petition FERC for Long-Term Contracting Rule Changes",
-    "url": "https://www.rigzone.com/news/wire/oil_pipeline_cos_push_to_overhaul_contracting_rules-18-dec-2026-185351-article/",
-    "t": "2026-12-18T16:01:41Z"
    }
   ],
   "PRT": [
@@ -12248,7 +12018,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 117,
+   "runs": 118,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -12320,7 +12090,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T16:01:05.664Z"
+  "updated_at": "2026-12-20T16:08:10.250Z"
  },
  "positions": [
   {
@@ -12438,7 +12208,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T16:01:05.664Z"
+  "checked_at": "2026-12-20T16:08:10.250Z"
  },
  "calendar": [
   "2026-12-02",
@@ -12516,8 +12286,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1088,
-  "last_tick": "2026-12-20T16:01:04.056Z",
+  "ticks": 1089,
+  "last_tick": "2026-12-20T16:08:08.850Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -12526,7 +12296,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T16:01:05.666Z",
+ "updated_at": "2026-12-20T16:08:10.253Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
