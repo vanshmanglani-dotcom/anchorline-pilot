@@ -12268,14 +12268,6 @@
     "t": "2026-12-18T02:15:42.000Z"
    }
   ],
-  "COSO": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by CoastalSouth Bancshares, Inc.: 5.04 Temporary Suspension of Trading Under Registrant's Employee Benefit Plans; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1297107/000119312526501791/0001193125-26-501791-index.htm",
-    "t": "2026-12-18T01:40:32.000Z"
-   }
-  ],
   "PFS": [
    {
     "source": "sec_edgar_8k",
@@ -13990,7 +13982,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 217,
+   "runs": 218,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14062,7 +14054,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T01:35:45.721Z"
+  "updated_at": "2026-12-20T01:42:48.913Z"
  },
  "positions": [
   {
@@ -14180,7 +14172,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T01:35:45.721Z"
+  "checked_at": "2026-12-20T01:42:48.913Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14258,8 +14250,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 936,
-  "last_tick": "2026-12-20T01:35:44.213Z",
+  "ticks": 937,
+  "last_tick": "2026-12-20T01:42:47.606Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14268,7 +14260,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T01:35:45.723Z",
+ "updated_at": "2026-12-20T01:42:48.914Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
