@@ -12068,14 +12068,6 @@
     "t": "2026-12-18T13:25:46.000Z"
    }
   ],
-  "NVRI": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Enviri Corp: 1.01 Entry into a Material Definitive Agreement; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/2104052/000210405226000151/0002104052-26-000151-index.htm",
-    "t": "2026-12-18T13:20:29.000Z"
-   }
-  ],
   "ASTS": [
    {
     "source": "pub:moomoo.com",
@@ -13806,7 +13798,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 88,
+   "runs": 89,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13878,7 +13870,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T13:16:46.090Z"
+  "updated_at": "2026-12-20T13:23:48.842Z"
  },
  "positions": [
   {
@@ -13996,7 +13988,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T13:16:46.090Z"
+  "checked_at": "2026-12-20T13:23:48.842Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14074,8 +14066,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1059,
-  "last_tick": "2026-12-20T13:16:44.936Z",
+  "ticks": 1060,
+  "last_tick": "2026-12-20T13:23:47.754Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14084,7 +14076,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T13:16:46.092Z",
+ "updated_at": "2026-12-20T13:23:48.845Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
