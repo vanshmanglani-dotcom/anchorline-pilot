@@ -11384,12 +11384,6 @@
     "headline": "Maximus Inc. Appoints Kevin Robbins to Board of Directors",
     "url": "https://www.businesswire.com/newsroom",
     "t": "2026-12-18T14:32:58Z"
-   },
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by MAXIMUS, INC.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1032220/000103222026000060/0001032220-26-000060-index.htm",
-    "t": "2026-12-18T12:55:51.000Z"
    }
   ],
   "EXPE": [
@@ -11800,12 +11794,6 @@
     "headline": "Sterling Infrastructure Announces Agreement to Acquire Birdsong Construction Company",
     "url": "https://www.prnewswire.com/news-releases/sterling-announces-agreement-to-acquire-birdsong-construction-company-302971441.html",
     "t": "2026-12-18T14:32:05Z"
-   },
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by STERLING INFRASTRUCTURE, INC.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000128/0000874238-26-000128-index.htm",
-    "t": "2026-12-18T13:01:07.000Z"
    }
   ],
   "NUE": [
@@ -12102,22 +12090,6 @@
     "headline": "8-K filed by Claros Mortgage Trust, Inc.: 2.01 Completion of Acquisition or Disposition of Assets; 9.01 Financial Statements and Exhibits",
     "url": "https://www.sec.gov/Archives/edgar/data/1666291/000166629126000003/0001666291-26-000003-index.htm",
     "t": "2026-12-18T13:12:55.000Z"
-   }
-  ],
-  "FISN": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by DEEP FISSION, INC.: 1.01 Entry into a Material Definitive Agreement; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926138876/0001104659-26-138876-index.htm",
-    "t": "2026-12-18T13:00:33.000Z"
-   }
-  ],
-  "JAZZ": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Jazz Pharmaceuticals plc: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
-    "url": "https://www.sec.gov/Archives/edgar/data/1232524/000119312526502156/0001193125-26-502156-index.htm",
-    "t": "2026-12-18T12:55:45.000Z"
    }
   ],
   "ASTS": [
@@ -13850,7 +13822,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 84,
+   "runs": 85,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13922,7 +13894,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T12:55:17.683Z"
+  "updated_at": "2026-12-20T13:02:21.409Z"
  },
  "positions": [
   {
@@ -14040,7 +14012,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T12:55:17.683Z"
+  "checked_at": "2026-12-20T13:02:21.409Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14118,8 +14090,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1055,
-  "last_tick": "2026-12-20T12:55:15.620Z",
+  "ticks": 1056,
+  "last_tick": "2026-12-20T13:02:19.637Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14128,7 +14100,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T12:55:17.685Z",
+ "updated_at": "2026-12-20T13:02:21.413Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
