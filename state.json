@@ -9638,114 +9638,12 @@
   "prnewswire:https://www.prnewswire.com/news-releases/flanigans-reports-earnings-302972009.html": 1797624326385
  },
  "recent": {
-  "BAC": [
-   {
-    "source": "pub:manilatimes.net",
-    "headline": "BofA Securities Analysts Comment on Post-Quantum Cryptography Transition",
-    "url": "https://www.manilatimes.net/2026/12/19/business/foreign-business/jp-morgan-eyes-post-quantum-encryption-mid-2027/2494515",
-    "t": "2026-12-18T20:01:31Z"
-   }
-  ],
-  "AMZN": [
-   {
-    "source": "pub:retailtechinnovationhub.com",
-    "headline": "Amazon Partners with Zipline for Drone Delivery",
-    "url": "https://www.retailtechinnovationhub.com/home/2026/12/18/zipline-gears-up-to-offer-drone-delivery-service-for-amazon-orders-in-america-during-2027",
-    "t": "2026-12-18T20:01:19Z"
-   }
-  ],
-  "UNH": [
-   {
-    "source": "pub:insurancenewsnet.com",
-    "headline": "Family of Late UnitedHealthcare CEO Brian Thompson Speaks at Sentencing Hearing",
-    "url": "https://insurancenewsnet.com/oarticle/luigi-mangione-set-to-be-sentenced-on-federal-charges-in-killing-of-unitedhealthcare-ceo",
-    "t": "2026-12-18T20:01:21Z"
-   }
-  ],
   "BX": [
    {
     "source": "pub:marketscreener.com",
     "headline": "Blackstone's Head of European Infrastructure for Credit and Insurance Departs",
     "url": "https://www.marketscreener.com/news/blackstone-s-head-of-european-infrastructure-at-credit-and-insurance-steps-down-ce7850d2da8ff721",
     "t": "2026-12-18T20:03:44Z"
-   }
-  ],
-  "GOOG": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Google Launches Gemini Helium AI Model",
-    "url": "https://www.marketscreener.com/news/google-launches-gemini-helium-ai-model-ce7850d2da8cfe23",
-    "t": "2026-12-18T20:01:47Z"
-   }
-  ],
-  "PEP": [
-   {
-    "source": "pub:de.marketscreener.com",
-    "headline": "BTIG Downgrades PepsiCo to Neutral",
-    "url": "https://de.marketscreener.com/boerse-nachrichten/pepsico-inc-btig-senkt-seine-meinung-und-wechselt-zu-neutral-ce7850d2d98df424",
-    "t": "2026-12-18T20:02:00Z"
-   }
-  ],
-  "UNP": [
-   {
-    "source": "pub:trains.com",
-    "headline": "Union Pacific and Norfolk Southern Withdraw Merger Support Letters",
-    "url": "https://www.trains.com/pro/freight/class-i/up-and-ns-pull-a-dozen-letters-of-support-from-merger-filings/",
-    "t": "2026-12-18T20:01:58Z"
-   }
-  ],
-  "NET": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Citi Maintains Buy Rating and $450 Price Target for Cloudflare",
-    "url": "https://www.moomoo.com/hans/news/post/1008031616/citi-maintains-cloudflare-netus-with-buy-rating-maintains-target-price",
-    "t": "2026-12-18T20:01:54Z"
-   }
-  ],
-  "SLAB": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by SILICON LABORATORIES INC.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
-    "url": "https://www.sec.gov/Archives/edgar/data/1038074/000119312526503103/0001193125-26-503103-index.htm",
-    "t": "2026-12-18T20:01:58.000Z"
-   }
-  ],
-  "CVX": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Hess Midstream to Rebrand as Rockcrest Infrastructure Following Chevron Acquisition",
-    "url": "https://www.marketscreener.com/news/hess-midstream-to-change-name-to-rockcrest-infrastructure-when-chevron-deal-closes-ce7850d2da8ff524",
-    "t": "2026-12-18T20:01:56Z"
-   }
-  ],
-  "SPCX": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "SpaceX Prepares for Starship Launch and Double-Catch Attempt",
-    "url": "https://www.moomoo.com/hans/news/post/1008066663/spacex-is-taking-another-shot-at-an-elusive-move-that",
-    "t": "2026-12-18T20:01:55Z"
-   },
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "SpaceX to Donate Shares to Trump Accounts Incrementally",
-    "url": "https://www.marketscreener.com/news/spacex-to-donate-shares-to-trump-accounts-incrementally-ce7850ddd18eff24",
-    "t": "2026-12-18T20:01:55Z"
-   }
-  ],
-  "LIN": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Citigroup Analyst Maintains Bullish Rating on Linde",
-    "url": "https://www.moomoo.com/ja/news/post/1008038409/citi-maintains-linde-linus-with-buy-rating-maintains-target-price",
-    "t": "2026-12-18T20:01:45Z"
-   }
-  ],
-  "BDL": [
-   {
-    "source": "prnewswire",
-    "headline": "FLANIGAN'S REPORTS EARNINGS",
-    "url": "https://www.prnewswire.com/news-releases/flanigans-reports-earnings-302972009.html",
-    "t": "2026-12-18T19:59:00.000Z"
    }
   ]
  },
@@ -9852,7 +9750,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 158,
+   "runs": 159,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -9924,7 +9822,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T19:56:30.338Z"
+  "updated_at": "2026-12-20T20:03:32.966Z"
  },
  "positions": [
   {
@@ -10042,7 +9940,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T19:56:30.338Z"
+  "checked_at": "2026-12-20T20:03:32.966Z"
  },
  "calendar": [
   "2026-12-02",
@@ -10120,8 +10018,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1129,
-  "last_tick": "2026-12-20T19:56:29.093Z",
+  "ticks": 1130,
+  "last_tick": "2026-12-20T20:03:31.821Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -10130,7 +10028,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T19:56:30.340Z",
+ "updated_at": "2026-12-20T20:03:32.967Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
