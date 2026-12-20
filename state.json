@@ -10680,12 +10680,6 @@
   ],
   "ICE": [
    {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Intercontinental Exchange, Inc.: 2.01 Completion of Acquisition or Disposition of Assets; 7.01 Regulation FD Disclosure; 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/0001193125-26-502195-index.htm",
-    "t": "2026-12-18T14:00:11.000Z"
-   },
-   {
     "source": "pub:ayondo.com",
     "headline": "Intercontinental Exchange Completes Acquisition of MarketAxess",
     "url": "https://ayondo.com/en/bwr/US45866F1049/intercontinental-exchange/intercontinental-exchange-completes-acquisition-of-marketaxess-creating-a-premier-fixed-income-marketplace-20261217751978r1",
@@ -11268,14 +11262,6 @@
     "headline": "Keytruda Combination Approved in Japan for Muscle-Invasive Bladder Cancer",
     "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70425856-astellas-pharma-inc-padcev-enfortumab-vedotin-in-combination-with-merck-s-keytruda-pembrolizumab-approved-in-japan-as-the-first-and-only-periope-008.htm",
     "t": "2026-12-18T16:01:36Z"
-   }
-  ],
-  "PLBC": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by PLUMAS BANCORP: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1168455/000143774926040241/0001437749-26-040241-index.htm",
-    "t": "2026-12-18T14:01:46.000Z"
    }
   ],
   "DGICB": [
@@ -11954,48 +11940,10 @@
   ],
   "LILA": [
    {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Liberty Latin America Ltd.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1712184/000171218426000178/0001712184-26-000178-index.htm",
-    "t": "2026-12-18T14:02:45.000Z"
-   },
-   {
     "source": "pub:businesswire.com",
     "headline": "Liberty Latin America Announces New $100 Million Share Buyback Program",
     "url": "https://www.businesswire.com/newsroom/industry/technology/telecommunications",
     "t": "2026-12-18T19:02:21Z"
-   }
-  ],
-  "KPTIQ": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Karyopharm Therapeutics Inc.: 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526502199/0001193125-26-502199-index.htm",
-    "t": "2026-12-18T14:02:27.000Z"
-   }
-  ],
-  "SWIM": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Latham Group, Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
-    "url": "https://www.sec.gov/Archives/edgar/data/1833197/000183319726000045/0001833197-26-000045-index.htm",
-    "t": "2026-12-18T14:01:45.000Z"
-   }
-  ],
-  "HOWL": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Werewolf Therapeutics, Inc.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526502197/0001193125-26-502197-index.htm",
-    "t": "2026-12-18T14:01:36.000Z"
-   }
-  ],
-  "GNLN": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Greenlane Holdings, Inc.: 5.07 Submission of Matters to a Vote of Security Holders; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1743745/000149315226057301/0001493152-26-057301-index.htm",
-    "t": "2026-12-18T14:00:13.000Z"
    }
   ],
   "MKTX": [
@@ -13736,7 +13684,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 95,
+   "runs": 96,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13808,7 +13756,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T13:59:22.607Z"
+  "updated_at": "2026-12-20T14:06:25.409Z"
  },
  "positions": [
   {
@@ -13926,7 +13874,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T13:59:22.607Z"
+  "checked_at": "2026-12-20T14:06:25.409Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14004,8 +13952,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1066,
-  "last_tick": "2026-12-20T13:59:21.531Z",
+  "ticks": 1067,
+  "last_tick": "2026-12-20T14:06:24.190Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14014,7 +13962,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T13:59:22.609Z",
+ "updated_at": "2026-12-20T14:06:25.411Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
