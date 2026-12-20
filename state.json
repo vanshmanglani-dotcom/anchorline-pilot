@@ -10658,14 +10658,6 @@
     "t": "2026-12-18T19:01:49Z"
    }
   ],
-  "KLAC": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by KLA CORP: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
-    "url": "https://www.sec.gov/Archives/edgar/data/319201/000119312526501779/0001193125-26-501779-index.htm",
-    "t": "2026-12-18T01:26:59.000Z"
-   }
-  ],
   "GPN": [
    {
     "source": "pub:marketscreener.com",
@@ -13998,7 +13990,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 215,
+   "runs": 216,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14070,7 +14062,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T01:21:39.601Z"
+  "updated_at": "2026-12-20T01:28:42.546Z"
  },
  "positions": [
   {
@@ -14188,7 +14180,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T01:21:39.601Z"
+  "checked_at": "2026-12-20T01:28:42.546Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14266,8 +14258,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 934,
-  "last_tick": "2026-12-20T01:21:38.059Z",
+  "ticks": 935,
+  "last_tick": "2026-12-20T01:28:41.254Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14276,7 +14268,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T01:21:39.603Z",
+ "updated_at": "2026-12-20T01:28:42.548Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
