@@ -11880,14 +11880,6 @@
     "t": "2026-12-18T14:29:00.000Z"
    }
   ],
-  "PPLI": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by People Inc: 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/1800227/000110465926138922/0001104659-26-138922-index.htm",
-    "t": "2026-12-18T14:26:07.000Z"
-   }
-  ],
   "LILA": [
    {
     "source": "pub:businesswire.com",
@@ -13634,7 +13626,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 99,
+   "runs": 100,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13706,7 +13698,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T14:21:07.762Z"
+  "updated_at": "2026-12-20T14:28:10.535Z"
  },
  "positions": [
   {
@@ -13824,7 +13816,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T14:21:07.762Z"
+  "checked_at": "2026-12-20T14:28:10.535Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13902,8 +13894,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1070,
-  "last_tick": "2026-12-20T14:21:06.334Z",
+  "ticks": 1071,
+  "last_tick": "2026-12-20T14:28:09.168Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -13912,7 +13904,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T14:21:07.764Z",
+ "updated_at": "2026-12-20T14:28:10.536Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
