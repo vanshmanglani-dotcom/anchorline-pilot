@@ -10012,14 +10012,6 @@
     "t": "2026-12-18T19:01:58Z"
    }
   ],
-  "NWSA": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by NEWS CORP: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000285/0001564708-26-000285-index.htm",
-    "t": "2026-12-18T01:20:22.000Z"
-   }
-  ],
   "MTN": [
    {
     "source": "sec_edgar_8k",
@@ -14006,7 +13998,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 214,
+   "runs": 215,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14078,7 +14070,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T01:14:34.995Z"
+  "updated_at": "2026-12-20T01:21:39.601Z"
  },
  "positions": [
   {
@@ -14196,7 +14188,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T01:14:34.995Z"
+  "checked_at": "2026-12-20T01:21:39.601Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14274,8 +14266,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 933,
-  "last_tick": "2026-12-20T01:14:33.735Z",
+  "ticks": 934,
+  "last_tick": "2026-12-20T01:21:38.059Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14284,7 +14276,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T01:14:34.997Z",
+ "updated_at": "2026-12-20T01:21:39.603Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
