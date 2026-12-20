@@ -11544,12 +11544,6 @@
     "headline": "BMO Capital Adjusts Pinnacle West Capital Price Target to $103 From $108",
     "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-pinnacle-west-capital-price-target-to-103-from-108-ce7850d2d889f024",
     "t": "2026-12-18T14:32:38Z"
-   },
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by PINNACLE WEST CAPITAL CORP: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/764622/000076462226000059/0000764622-26-000059-index.htm",
-    "t": "2026-12-18T11:35:04.000Z"
    }
   ],
   "MP": [
@@ -12218,14 +12212,6 @@
     "headline": "8-K filed by Target Hospitality Corp.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
     "url": "https://www.sec.gov/Archives/edgar/data/1712189/000110465926138847/0001104659-26-138847-index.htm",
     "t": "2026-12-18T11:52:42.000Z"
-   }
-  ],
-  "NUAI": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by New ERA Energy & Digital, Inc.: 5.07 Submission of Matters to a Vote of Security Holders",
-    "url": "https://www.sec.gov/Archives/edgar/data/2028336/000119312526502049/0001193125-26-502049-index.htm",
-    "t": "2026-12-18T11:30:15.000Z"
    }
   ],
   "PFS": [
@@ -13950,7 +13936,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 69,
+   "runs": 70,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14022,7 +14008,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T11:29:23.332Z"
+  "updated_at": "2026-12-20T11:36:26.028Z"
  },
  "positions": [
   {
@@ -14140,7 +14126,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T11:29:23.332Z"
+  "checked_at": "2026-12-20T11:36:26.028Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14218,8 +14204,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1040,
-  "last_tick": "2026-12-20T11:29:22.057Z",
+  "ticks": 1041,
+  "last_tick": "2026-12-20T11:36:24.855Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14228,7 +14214,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T11:29:23.333Z",
+ "updated_at": "2026-12-20T11:36:26.031Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
