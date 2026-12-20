@@ -10512,14 +10512,6 @@
     "t": "2026-12-18T20:01:58Z"
    }
   ],
-  "OI": [
-   {
-    "source": "prnewswire",
-    "headline": "OI UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds O-I Glass (NYSE: OI) Investors of Securities Class Action Lawsuit Deadline on December 28, 2026",
-    "url": "https://www.prnewswire.com/news-releases/oi-upcoming-deadline-faruqi--faruqi-llp-reminds-o-i-glass-nyse-oi-investors-of-securities-class-action-lawsuit-deadline-on-december-28-2026-302970553.html",
-    "t": "2026-12-18T16:22:00.000Z"
-   }
-  ],
   "HCAI": [
    {
     "source": "globenewswire",
@@ -11994,7 +11986,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 119,
+   "runs": 120,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -12066,7 +12058,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T16:15:14.001Z"
+  "updated_at": "2026-12-20T16:22:17.309Z"
  },
  "positions": [
   {
@@ -12184,7 +12176,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T16:15:14.001Z"
+  "checked_at": "2026-12-20T16:22:17.309Z"
  },
  "calendar": [
   "2026-12-02",
@@ -12262,8 +12254,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1090,
-  "last_tick": "2026-12-20T16:15:11.947Z",
+  "ticks": 1091,
+  "last_tick": "2026-12-20T16:22:15.609Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -12272,7 +12264,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T16:15:14.003Z",
+ "updated_at": "2026-12-20T16:22:17.311Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
