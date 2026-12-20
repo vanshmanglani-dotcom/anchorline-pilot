@@ -10160,30 +10160,6 @@
     "t": "2026-12-18T19:02:25Z"
    }
   ],
-  "DLN": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "UBS Boosts Derwent London Price Target, Maintains Sell Rating",
-    "url": "https://www.marketscreener.com/news/ubs-boosts-derwent-london-pt-keeps-sell-rating-ce7850d2d88af225",
-    "t": "2026-12-18T18:02:38Z"
-   }
-  ],
-  "MANU": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Manchester United in Talks With Football Regulator After Fan Protest Disrupts Match",
-    "url": "https://www.marketscreener.com/news/manchester-united-in-talks-with-football-regulator-after-fan-protest-disrupts-match-ce7850d2d88dff22",
-    "t": "2026-12-18T18:02:31Z"
-   }
-  ],
-  "BBOX": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Citigroup Initiates Coverage of Tritax Big Box REIT with Buy Rating",
-    "url": "https://www.marketscreener.com/news/citigroup-starts-tritax-big-box-reit-coverage-at-buy-ce7850d2d88af725",
-    "t": "2026-12-18T18:04:01Z"
-   }
-  ],
   "HII": [
    {
     "source": "globenewswire",
@@ -10940,7 +10916,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 138,
+   "runs": 139,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -11012,7 +10988,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T18:02:12.272Z"
+  "updated_at": "2026-12-20T18:09:15.227Z"
  },
  "positions": [
   {
@@ -11130,7 +11106,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T18:02:12.272Z"
+  "checked_at": "2026-12-20T18:09:15.227Z"
  },
  "calendar": [
   "2026-12-02",
@@ -11208,8 +11184,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1109,
-  "last_tick": "2026-12-20T18:02:10.613Z",
+  "ticks": 1110,
+  "last_tick": "2026-12-20T18:09:13.801Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -11218,7 +11194,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T18:02:12.273Z",
+ "updated_at": "2026-12-20T18:09:15.229Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
