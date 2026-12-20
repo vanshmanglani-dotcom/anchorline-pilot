@@ -9756,14 +9756,6 @@
     "t": "2026-12-18T19:01:57Z"
    }
   ],
-  "CRTO": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Wedbush Downgrades Criteo S.A. to Neutral",
-    "url": "https://www.marketscreener.com/news/wedbush-downgrades-criteo-sa-to-neutral-from-outperform-adjusts-price-target-to-27-50-from-21-ce7850d2d98cf523",
-    "t": "2026-12-18T16:32:21Z"
-   }
-  ],
   "KRYS": [
    {
     "source": "pub:natlawreview.com",
@@ -9778,46 +9770,6 @@
     "headline": "Vail Resorts Announces Certified Voting Results from 2026 Annual Meeting",
     "url": "https://www.newswire.ca/news-releases/vail-resorts-announces-certified-voting-results-from-2026-meeting-847313116.html",
     "t": "2026-12-18T19:02:07Z"
-   }
-  ],
-  "HACK": [
-   {
-    "source": "pub:morningstar.com",
-    "headline": "Notice of Extra General Meeting for Hacksaw AB",
-    "url": "https://www.morningstar.com/news/accesswire/1555550msn/notice-of-extra-general-meeting-in-hacksaw-ab",
-    "t": "2026-12-18T16:31:49Z"
-   }
-  ],
-  "HEM": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "SB1 Markets Initiates Coverage of Hemnet with Sell Recommendation",
-    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F1_22a81a34-2275-4af9-8d66-8aff51c5acb5",
-    "t": "2026-12-18T16:32:14Z"
-   }
-  ],
-  "ATT": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Attendo's Climate Targets Win SBTi Validation",
-    "url": "https://www.marketscreener.com/news/attendo-s-climate-targets-win-sbti-validation-ce7850ddd180f423",
-    "t": "2026-12-18T16:32:27Z"
-   }
-  ],
-  "UBS": [
-   {
-    "source": "pub:barchart.com",
-    "headline": "UBS Wealth Management USA Appoints Chris DiMuria as East Division Director",
-    "url": "https://www.barchart.com/press-releases/9347856/ubs-names-chris-dimuria-as-east-division-director",
-    "t": "2026-12-18T16:31:38Z"
-   }
-  ],
-  "ATO": [
-   {
-    "source": "globenewswire",
-    "headline": "Atos Group Appoints Mahesh Chandra as Head of North America",
-    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424437/0/fr/atos-group-nomme-mahesh-chandra-directeur-am%C3%A9rique-du-nord.html",
-    "t": "2026-12-18T16:31:58Z"
    }
   ],
   "HSBC": [
@@ -10182,20 +10134,6 @@
     "t": "2026-12-18T18:02:03Z"
    }
   ],
-  "AIR": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "VietJet Resumes Aircraft Deliveries from Airbus and Boeing Following Settlement",
-    "url": "https://www.moomoo.com/hans/news/post/1008029344/market-chatter-boeing-airbus-aircraft-deliveries-to-vietjet-set-to",
-    "t": "2026-12-18T16:32:06Z"
-   },
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Airbus Delivers First of Two A350-900 Aircraft to Aircalin",
-    "url": "https://www.marketscreener.com/news/airbus-delivers-first-of-two-a350-900-aircraft-to-new-caledonia-s-aircalin-ce7850d2db8ef32d",
-    "t": "2026-12-18T16:32:06Z"
-   }
-  ],
   "SYK": [
    {
     "source": "pub:moomoo.com",
@@ -10212,46 +10150,6 @@
     "t": "2026-12-18T17:12:00.000Z"
    }
   ],
-  "SOAG": [
-   {
-    "source": "pub:live.euronext.com",
-    "headline": "SpareBank 1 Østfold Akershus Announces Mandatory Notification of Trade",
-    "url": "https://live.euronext.com/nb/markets/oslo/equities/company-news",
-    "t": "2026-12-18T16:32:06Z"
-   }
-  ],
-  "ENDUR": [
-   {
-    "source": "pub:ch.marketscreener.com",
-    "headline": "Endúr Acquires Bäckström Anläggning for 620 Million SEK",
-    "url": "https://ch.marketscreener.com/boerse-nachrichten/end-r-uebernimmt-baeckstroem-anlaeggning-fuer-620-mio-sek-ce7850ddd18bff24",
-    "t": "2026-12-18T16:32:17Z"
-   }
-  ],
-  "ITAB": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "Arctic Securities Initiates Coverage of ITAB Group with Buy Rating",
-    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F39_ddd1e3d8-a066-4567-971e-78c91a50afd6",
-    "t": "2026-12-18T16:31:56Z"
-   }
-  ],
-  "LAES": [
-   {
-    "source": "globenewswire",
-    "headline": "SEALSQ Issues CEO Letter Highlighting 2026 Milestones and 2027 Strategy",
-    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424358/0/en/sealsq-issues-ceo-letter-to-shareholders.html",
-    "t": "2026-12-18T16:31:39Z"
-   }
-  ],
-  "GFT": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "GFT Technologies Extends CEO Marco Santos' Contract Until End of 2031",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-verwaltungsrat-von-gft-technologies-verlangert-vertrag-von-ceo-marco-santos-bis-ende-2031-1036847023",
-    "t": "2026-12-18T16:31:42Z"
-   }
-  ],
   "AZN": [
    {
     "source": "globenewswire",
@@ -10266,20 +10164,6 @@
     "headline": "BTIG Downgrades PepsiCo to Neutral",
     "url": "https://de.marketscreener.com/boerse-nachrichten/pepsico-inc-btig-senkt-seine-meinung-und-wechselt-zu-neutral-ce7850d2d98df424",
     "t": "2026-12-18T20:02:00Z"
-   }
-  ],
-  "BCS": [
-   {
-    "source": "pub:milanofinanza.it",
-    "headline": "Barclays Adjusts Moncler Price Target",
-    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-moncler-barclays-riduce-target-price-202612181228021166",
-    "t": "2026-12-18T16:31:53Z"
-   },
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "Barclays Private Bank Releases 2027 Bond Market Outlook",
-    "url": "https://www.finanzen.ch/nachrichten/obligationen/barclays-analyse-die-top-chancen-und-die-groessten-risiken-fuer-anleihen-in-2027-1036845029",
-    "t": "2026-12-18T16:31:53Z"
    }
   ],
   "MTX": [
@@ -10488,266 +10372,12 @@
     "t": "2026-12-18T19:01:54Z"
    }
   ],
-  "E": [
-   {
-    "source": "pub:finanzen.at",
-    "headline": "Enilive Acquires OIL! Tank Station Chain from Prax",
-    "url": "https://www.finanzen.at/nachrichten/aktien/eni-aktie-im-aufwind-eu-kommission-genehmigt-uebernahme-von-oil!-tankstellenkette-1036847269",
-    "t": "2026-12-18T16:31:45Z"
-   }
-  ],
   "UNP": [
    {
     "source": "pub:trains.com",
     "headline": "Union Pacific and Norfolk Southern Withdraw Merger Support Letters",
     "url": "https://www.trains.com/pro/freight/class-i/up-and-ns-pull-a-dozen-letters-of-support-from-merger-filings/",
     "t": "2026-12-18T20:01:58Z"
-   }
-  ],
-  "MULTI": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Multiconsult and Rejlers Merger Receives Required Clearances",
-    "url": "https://www.marketscreener.com/news/multiconsult-rejlers-merger-set-to-close-in-january-2027-ce7850ddd18df423",
-    "t": "2026-12-18T16:32:40Z"
-   }
-  ],
-  "ANTIN": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "EU Approves Vicinity Energy's Purchase by Antin Infrastructure Partners",
-    "url": "https://www.marketscreener.com/news/eu-approves-vicinity-energy-s-purchase-by-antin-infrastructure-partners-harrison-street-am-kenon-ce7850d2d981f122",
-    "t": "2026-12-18T16:32:20Z"
-   }
-  ],
-  "EGTX": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "Linc Rejects ANI Pharmaceuticals' Takeover Bid for Egetis Therapeutics",
-    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_1a7b46f7-8603-4839-8a61-781d1b001c55",
-    "t": "2026-12-18T16:32:14Z"
-   }
-  ],
-  "OVZON": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "Ovzon Receives 296 Million SEK Order from European NATO Customer",
-    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fsaabs-miljardorder-brasilien-bestaller-ytterligare-16-gripen-e-2026-12-18",
-    "t": "2026-12-18T16:32:11Z"
-   }
-  ],
-  "HAYPP": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "Board member of Haypp Group resigns at own request",
-    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F16_f1ce8023-17e8-4ccd-97ff-5959961275e8",
-    "t": "2026-12-18T16:32:09Z"
-   }
-  ],
-  "SNBN": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "Swiss Federal Council Reappoints SNB Governing Board",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/schweizerische-nationalbank-aktie-bundesrat-bestatigt-direktorium-fuer-neue-amtsperiode-1036847254",
-    "t": "2026-12-18T16:31:58Z"
-   }
-  ],
-  "NONG": [
-   {
-    "source": "pub:live.euronext.com",
-    "headline": "SpareBank 1 Nord-Norge acquires own equity certificates for employees",
-    "url": "https://live.euronext.com/nb/markets/oslo/equities/company-news",
-    "t": "2026-12-18T16:31:58Z"
-   }
-  ],
-  "SNG": [
-   {
-    "source": "pub:finanzen.at",
-    "headline": "Analyst Firm MPCM Raises Price Target for Singulus Technologies AG",
-    "url": "https://www.finanzen.at/analyse/singulus-technologies-buy-1125594",
-    "t": "2026-12-18T16:31:58Z"
-   }
-  ],
-  "DEO": [
-   {
-    "source": "prnewswire",
-    "headline": "Diageo Promotes 'The Cocktail Collection' with New Consumer Research",
-    "url": "https://www.prnewswire.com/news-releases/show-up-not-show-off-what-holiday-guests-really-want-according-to-new-research-302971805.html",
-    "t": "2026-12-18T16:31:57Z"
-   }
-  ],
-  "NREST": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "Notice of Extra General Meeting in Nordrest Holding AB",
-    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F13_3c4ab51b-b27b-4edf-90eb-8d2503d71118",
-    "t": "2026-12-18T16:31:57Z"
-   }
-  ],
-  "IFX": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Infineon Technologies AG Wins Patent Ruling Against Innoscience",
-    "url": "https://www.moomoo.com/hans/news/post/1008057379/infineon-says-german-court-upholds-patent-in-legal-case-against",
-    "t": "2026-12-18T16:31:53Z"
-   }
-  ],
-  "PAT": [
-   {
-    "source": "pub:onvista.de",
-    "headline": "First Capital Partner GmbH Publishes Partial Offer for PATRIZIA SE Shares",
-    "url": "https://www.onvista.de/news/2026/12-18-eqs-news-first-capital-partner-gmbh-veroeffentlicht-angebotsunterlage-fuer-freiwilliges-teilerwerbsangebot-an-die-aktionaere-der-patrizia-se-annahmefrist-beginnt-0-37-26594433",
-    "t": "2026-12-18T16:31:52Z"
-   }
-  ],
-  "ERAG": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "Ernst Russ AG Expands Bulker Fleet and Sells Container Vessel",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-ernst-russ-ag-continues-diversification-and-rejuvenation-of-its-fleet-1036846715",
-    "t": "2026-12-18T16:31:50Z"
-   }
-  ],
-  "BVB": [
-   {
-    "source": "pub:finanzen.at",
-    "headline": "Borussia Dortmund Welcomes DFB Resolution Supporting 50+1 Rule",
-    "url": "https://www.finanzen.at/nachrichten/aktien/dfb-starkt-bundesliga-gruppe-bei-50+1-regel-1036847179",
-    "t": "2026-12-18T16:31:50Z"
-   }
-  ],
-  "GXI": [
-   {
-    "source": "pub:investor-sms.de",
-    "headline": "DZ Bank Adjusts Fair Value for Gerresheimer",
-    "url": "https://www.investor-sms.de/gerresheimer-aktie-dz-bank-schiebt-fairen-wert-auf-40-euro/",
-    "t": "2026-12-18T16:31:48Z"
-   }
-  ],
-  "ADSE": [
-   {
-    "source": "pub:businesswire.com",
-    "headline": "ADS-TEC Energy Reports Over 300% Growth in Battery Storage Order Intake",
-    "url": "https://www.businesswire.com/newsroom/industry/technology/batteries",
-    "t": "2026-12-18T16:31:47Z"
-   },
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "ADS-TEC Energy Secures Building Permit for Large-Scale Battery Storage Project",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-ads-tec-energy-secures-building-permit-for-one-of-europes-largest-battery-storage-projects-1036847332",
-    "t": "2026-12-18T16:31:47Z"
-   }
-  ],
-  "ABS": [
-   {
-    "source": "pub:pap-mediaroom.pl",
-    "headline": "Asseco Business Solutions S.A. Receives Notification of Insider Transaction",
-    "url": "https://pap-mediaroom.pl/biznes-i-finanse/asseco-bs-sa-322026-powiadomienie-o-transakcji-w-trybie-art-19-mar",
-    "t": "2026-12-18T16:31:46Z"
-   }
-  ],
-  "IG": [
-   {
-    "source": "globenewswire",
-    "headline": "InstallatørGruppen A/S Announces 2027 Financial Calendar",
-    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424521/0/en/regulatory-announcement-no-33-financial-calendar-2027.html",
-    "t": "2026-12-18T16:31:46Z"
-   }
-  ],
-  "ALNT": [
-   {
-    "source": "pub:milanofinanza.it",
-    "headline": "Alantra Maintains Buy Rating on Powersoft",
-    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-powersoft-alantra-conferma-il-buy-202612181436022380",
-    "t": "2026-12-18T16:31:45Z"
-   }
-  ],
-  "DFDS": [
-   {
-    "source": "globenewswire",
-    "headline": "DFDS Appoints Maximilian Rothkopf as Head of Ferry Division",
-    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424230/0/en/dfds-appoints-new-head-of-ferry-division.html",
-    "t": "2026-12-18T16:31:45Z"
-   }
-  ],
-  "GNS": [
-   {
-    "source": "pub:pap.pl",
-    "headline": "Niewiadów Polska Grupa Militarna Completes Technical Acceptance of 155mm Ammunition Production Lines",
-    "url": "https://www.pap.pl/mediaroom/przelom-dla-polskiego-przemyslu-obronnego-niewiadow-polska-grupa-militarna-sa-zakonczyla",
-    "t": "2026-12-18T16:31:45Z"
-   }
-  ],
-  "RING": [
-   {
-    "source": "pub:live.euronext.com",
-    "headline": "Employee Savings Program Enrollment Concluded at SpareBank 1 Ringerike Hadeland",
-    "url": "https://live.euronext.com/nb/markets/oslo/equities/company-news",
-    "t": "2026-12-18T16:31:44Z"
-   }
-  ],
-  "RDC": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "Redcare Pharmacy Announces Continued Co-Payment Savings for German E-Prescription Customers in 2027",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-higher-medication-co-payments-from-2027-shop-apotheke-continues-to-fully-cover-co-payments-on-first-e-prescription-orders--1036847094",
-    "t": "2026-12-18T16:31:43Z"
-   }
-  ],
-  "NBTX": [
-   {
-    "source": "globenewswire",
-    "headline": "Nanobiotix Provides Operational Update on JNJ-1900 Clinical Development Program",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3424120/0/en/nanobiotix-provides-operational-update-and-next-steps-for-the-jnj-1900-nbtxr3-development-program.html",
-    "t": "2026-12-18T16:31:43Z"
-   }
-  ],
-  "SMRX": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "Emerald Horizon AG Announces Share Buyback Authorization",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-cms-emerald-horizon-ag-other-issuer-company-information-1036847154",
-    "t": "2026-12-18T16:31:42Z"
-   }
-  ],
-  "AEVS": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "AEVIS VICTORIA SA Subsidiaries Pursue Acquisition of GZO Spital Wetzikon Following Bankruptcy",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/bezirksgericht-hinwil-schickt-spital-wetzikon-zh-in-konkurs-1036847075",
-    "t": "2026-12-18T16:31:42Z"
-   }
-  ],
-  "ENTRA": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "Entra ASA Receives Approval for Renewed Base Prospectus",
-    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F21_a2bb549b-a3ce-47c5-99c7-7c3320ac226b",
-    "t": "2026-12-18T16:31:36Z"
-   }
-  ],
-  "DOU": [
-   {
-    "source": "pub:finanznachrichten.de",
-    "headline": "Douglas AG Reports Recent Director's Dealings",
-    "url": "https://www.finanznachrichten.de/nachrichten-aktien/douglas-ag.htm",
-    "t": "2026-12-18T16:31:36Z"
-   }
-  ],
-  "TTE": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Mizuho Downgrades TotalEnergies to Neutral",
-    "url": "https://www.moomoo.com/hans/news/post/1008053257/mizuho-downgrades-totalenergies-to-neutral-from-outperform-price-target-is",
-    "t": "2026-12-18T16:31:26Z"
-   }
-  ],
-  "AZIO": [
-   {
-    "source": "globenewswire",
-    "headline": "From Electric Vehicles to AI Power: AZIO AI Holdings on Where It Stands, How It Got Here and Where It Is Headed",
-    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424565/0/en/from-electric-vehicles-to-ai-power-azio-ai-holdings-on-where-it-stands-how-it-got-here-and-where-it-is-headed.html",
-    "t": "2026-12-18T16:30:00.000Z"
    }
   ],
   "CRT": [
@@ -11970,7 +11600,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 122,
+   "runs": 123,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -12042,7 +11672,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T16:29:39.001Z"
+  "updated_at": "2026-12-20T16:36:43.536Z"
  },
  "positions": [
   {
@@ -12160,7 +11790,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T16:29:39.001Z"
+  "checked_at": "2026-12-20T16:36:43.536Z"
  },
  "calendar": [
   "2026-12-02",
@@ -12238,8 +11868,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1093,
-  "last_tick": "2026-12-20T16:29:38.107Z",
+  "ticks": 1094,
+  "last_tick": "2026-12-20T16:36:42.630Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -12248,7 +11878,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T16:29:39.004Z",
+ "updated_at": "2026-12-20T16:36:43.539Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
