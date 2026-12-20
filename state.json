@@ -10342,14 +10342,6 @@
     "t": "2026-12-18T16:10:00.000Z"
    }
   ],
-  "KGC": [
-   {
-    "source": "prnewswire",
-    "headline": "KGC UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Kinross Gold (NYSE: KGC) Investors of Securities Class Action Lawsuit Deadline on January 5, 2027",
-    "url": "https://www.prnewswire.com/news-releases/kgc-upcoming-deadline-faruqi--faruqi-llp-reminds-kinross-gold-nyse-kgc-investors-of-securities-class-action-lawsuit-deadline-on-january-5-2027-302970567.html",
-    "t": "2026-12-18T15:24:00.000Z"
-   }
-  ],
   "MNTN": [
    {
     "source": "prnewswire",
@@ -12402,7 +12394,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 109,
+   "runs": 110,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -12474,7 +12466,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T15:18:10.542Z"
+  "updated_at": "2026-12-20T15:25:13.323Z"
  },
  "positions": [
   {
@@ -12592,7 +12584,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T15:18:10.542Z"
+  "checked_at": "2026-12-20T15:25:13.323Z"
  },
  "calendar": [
   "2026-12-02",
@@ -12670,8 +12662,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1080,
-  "last_tick": "2026-12-20T15:18:09.060Z",
+  "ticks": 1081,
+  "last_tick": "2026-12-20T15:25:11.996Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -12680,7 +12672,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T15:18:10.545Z",
+ "updated_at": "2026-12-20T15:25:13.324Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
