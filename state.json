@@ -9786,14 +9786,6 @@
     "t": "2026-12-18T19:02:17Z"
    }
   ],
-  "VYLR": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Vylor Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/2128626/000119312526502096/0001193125-26-502096-index.htm",
-    "t": "2026-12-18T12:00:07.000Z"
-   }
-  ],
   "PIPR": [
    {
     "source": "globenewswire",
@@ -12174,38 +12166,6 @@
     "t": "2026-12-18T12:08:56.000Z"
    }
   ],
-  "DRI": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by DARDEN RESTAURANTS INC: 2.02 Results of Operations and Financial Condition; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000079/0000940944-26-000079-index.htm",
-    "t": "2026-12-18T12:04:19.000Z"
-   }
-  ],
-  "SIG": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by SIGNET JEWELERS LTD: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/832988/000083298826000298/0000832988-26-000298-index.htm",
-    "t": "2026-12-18T12:03:38.000Z"
-   }
-  ],
-  "SHAZ": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by SharonAI Holdings Inc.: 1.01 Entry into a Material Definitive Agreement",
-    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226057289/0001493152-26-057289-index.htm",
-    "t": "2026-12-18T12:00:41.000Z"
-   }
-  ],
-  "MEC": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Mayville Engineering Company, Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1766368/000110465926138850/0001104659-26-138850-index.htm",
-    "t": "2026-12-18T12:00:25.000Z"
-   }
-  ],
   "PFS": [
    {
     "source": "sec_edgar_8k",
@@ -13928,7 +13888,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 74,
+   "runs": 75,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14000,7 +13960,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T11:58:15.401Z"
+  "updated_at": "2026-12-20T12:05:17.851Z"
  },
  "positions": [
   {
@@ -14118,7 +14078,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T11:58:15.401Z"
+  "checked_at": "2026-12-20T12:05:17.851Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14196,8 +14156,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1045,
-  "last_tick": "2026-12-20T11:58:14.185Z",
+  "ticks": 1046,
+  "last_tick": "2026-12-20T12:05:16.860Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14206,7 +14166,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T11:58:15.403Z",
+ "updated_at": "2026-12-20T12:05:17.853Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
