@@ -10380,14 +10380,6 @@
     "t": "2026-12-18T20:01:58Z"
    }
   ],
-  "CRT": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by CROSS TIMBERS ROYALTY TRUST: 2.02 Results of Operations and Financial Condition; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/881787/000119312526502649/0001193125-26-502649-index.htm",
-    "t": "2026-12-18T16:41:49.000Z"
-   }
-  ],
   "CAST": [
    {
     "source": "pub:de.marketscreener.com",
@@ -11600,7 +11592,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 123,
+   "runs": 124,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -11672,7 +11664,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T16:36:43.536Z"
+  "updated_at": "2026-12-20T16:43:46.573Z"
  },
  "positions": [
   {
@@ -11790,7 +11782,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T16:36:43.536Z"
+  "checked_at": "2026-12-20T16:43:46.573Z"
  },
  "calendar": [
   "2026-12-02",
@@ -11868,8 +11860,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1094,
-  "last_tick": "2026-12-20T16:36:42.630Z",
+  "ticks": 1095,
+  "last_tick": "2026-12-20T16:43:45.626Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -11878,7 +11870,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T16:36:43.539Z",
+ "updated_at": "2026-12-20T16:43:46.576Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
