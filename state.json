@@ -12130,24 +12130,10 @@
   ],
   "ASTS": [
    {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by AST SpaceMobile, Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
-    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226057290/0001493152-26-057290-index.htm",
-    "t": "2026-12-18T12:30:14.000Z"
-   },
-   {
     "source": "pub:moomoo.com",
     "headline": "AST SpaceMobile Announces Resignation of Chief Accounting Officer Maya Bernal",
     "url": "https://www.moomoo.com/ja/news/notice/1008043952/current-report",
     "t": "2026-12-18T19:01:52Z"
-   }
-  ],
-  "DMRA": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Damora Therapeutics, Inc.: 1.01 Entry into a Material Definitive Agreement; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526502133/0001193125-26-502133-index.htm",
-    "t": "2026-12-18T12:30:07.000Z"
    }
   ],
   "PFS": [
@@ -13872,7 +13858,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 79,
+   "runs": 80,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13944,7 +13930,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T12:26:45.126Z"
+  "updated_at": "2026-12-20T12:33:48.030Z"
  },
  "positions": [
   {
@@ -14062,7 +14048,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T12:26:45.126Z"
+  "checked_at": "2026-12-20T12:33:48.030Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14140,8 +14126,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1050,
-  "last_tick": "2026-12-20T12:26:43.604Z",
+  "ticks": 1051,
+  "last_tick": "2026-12-20T12:33:46.736Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14150,7 +14136,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T12:26:45.128Z",
+ "updated_at": "2026-12-20T12:33:48.033Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
