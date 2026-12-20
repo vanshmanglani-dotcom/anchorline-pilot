@@ -12044,30 +12044,6 @@
     "t": "2026-12-18T13:36:29.000Z"
    }
   ],
-  "AMIX": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Autonomix Medical, Inc.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1617867/000143774926040238/0001437749-26-040238-index.htm",
-    "t": "2026-12-18T13:30:14.000Z"
-   }
-  ],
-  "VTIX": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Virtuix Holdings Inc.: 1.01 Entry into a Material Definitive Agreement; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1606242/000121390026130693/0001213900-26-130693-index.htm",
-    "t": "2026-12-18T13:30:14.000Z"
-   }
-  ],
-  "ASPI": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by ASP Isotopes Inc.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1921865/000119312526502185/0001193125-26-502185-index.htm",
-    "t": "2026-12-18T13:25:46.000Z"
-   }
-  ],
   "ASTS": [
    {
     "source": "pub:moomoo.com",
@@ -13798,7 +13774,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 89,
+   "runs": 90,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13870,7 +13846,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T13:23:48.842Z"
+  "updated_at": "2026-12-20T13:30:51.615Z"
  },
  "positions": [
   {
@@ -13988,7 +13964,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T13:23:48.842Z"
+  "checked_at": "2026-12-20T13:30:51.615Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14066,8 +14042,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1060,
-  "last_tick": "2026-12-20T13:23:47.754Z",
+  "ticks": 1061,
+  "last_tick": "2026-12-20T13:30:50.462Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14076,7 +14052,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T13:23:48.845Z",
+ "updated_at": "2026-12-20T13:30:51.617Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
