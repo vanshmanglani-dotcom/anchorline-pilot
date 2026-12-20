@@ -10182,14 +10182,6 @@
     "t": "2026-12-18T17:09:00.000Z"
    }
   ],
-  "SMR": [
-   {
-    "source": "prnewswire",
-    "headline": "SMR UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds NuScale Power (NYSE: SMR) Investors of Securities Class Action Lawsuit Deadline on January 11, 2027",
-    "url": "https://www.prnewswire.com/news-releases/smr-upcoming-deadline-faruqi--faruqi-llp-reminds-nuscale-power-nyse-smr-investors-of-securities-class-action-lawsuit-deadline-on-january-11-2027-302970541.html",
-    "t": "2026-12-18T16:10:00.000Z"
-   }
-  ],
   "RMS": [
    {
     "source": "pub:milanofinanza.it",
@@ -10518,22 +10510,6 @@
     "headline": "Union Pacific and Norfolk Southern Withdraw Merger Support Letters",
     "url": "https://www.trains.com/pro/freight/class-i/up-and-ns-pull-a-dozen-letters-of-support-from-merger-filings/",
     "t": "2026-12-18T20:01:58Z"
-   }
-  ],
-  "PRT": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by PermRock Royalty Trust: 2.02 Results of Operations and Financial Condition; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1724009/000119312526502578/0001193125-26-502578-index.htm",
-    "t": "2026-12-18T16:12:05.000Z"
-   }
-  ],
-  "ENBP": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by ENB Financial Corp: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1437479/000117494726001057/0001174947-26-001057-index.htm",
-    "t": "2026-12-18T16:11:32.000Z"
    }
   ],
   "OI": [
@@ -12018,7 +11994,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 118,
+   "runs": 119,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -12090,7 +12066,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T16:08:10.250Z"
+  "updated_at": "2026-12-20T16:15:14.001Z"
  },
  "positions": [
   {
@@ -12208,7 +12184,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T16:08:10.250Z"
+  "checked_at": "2026-12-20T16:15:14.001Z"
  },
  "calendar": [
   "2026-12-02",
@@ -12286,8 +12262,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1089,
-  "last_tick": "2026-12-20T16:08:08.850Z",
+  "ticks": 1090,
+  "last_tick": "2026-12-20T16:15:11.947Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -12296,7 +12272,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T16:08:10.253Z",
+ "updated_at": "2026-12-20T16:15:14.003Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
