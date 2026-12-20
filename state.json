@@ -9778,14 +9778,6 @@
     "t": "2026-12-18T19:01:59Z"
    }
   ],
-  "EMG": [
-   {
-    "source": "globenewswire",
-    "headline": "Man Group PLC: Form 8.3 Disclosure regarding Gamma Communications Plc",
-    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424263/0/en/man-group-plc-form-8-3-gamma-communications-plc.html",
-    "t": "2026-12-18T18:02:06Z"
-   }
-  ],
   "BX": [
    {
     "source": "pub:marketscreener.com",
@@ -9978,14 +9970,6 @@
     "t": "2026-12-18T19:02:36Z"
    }
   ],
-  "RMS": [
-   {
-    "source": "pub:milanofinanza.it",
-    "headline": "Hermès to Present Men's Collection at Paris Fashion Week",
-    "url": "https://www.milanofinanza.it/fashion/dal-doppio-debutto-di-hermes-al-ritorno-di-atelier-versace-a-parigi-70-show-tra-uomo-e-couture-202612181308047496",
-    "t": "2026-12-18T18:02:03Z"
-   }
-  ],
   "SYK": [
    {
     "source": "pub:moomoo.com",
@@ -10000,14 +9984,6 @@
     "headline": "BTIG Downgrades PepsiCo to Neutral",
     "url": "https://de.marketscreener.com/boerse-nachrichten/pepsico-inc-btig-senkt-seine-meinung-und-wechselt-zu-neutral-ce7850d2d98df424",
     "t": "2026-12-18T20:02:00Z"
-   }
-  ],
-  "RMV": [
-   {
-    "source": "pub:finanznachrichten.de",
-    "headline": "Rightmove plc Announces Directorate Change and Executive Share Awards",
-    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70427616-rightmove-plc-director-pdmr-shareholding-008.htm",
-    "t": "2026-12-18T18:01:59Z"
    }
   ],
   "HIMS": [
@@ -10198,60 +10174,6 @@
     "headline": "Manchester United in Talks With Football Regulator After Fan Protest Disrupts Match",
     "url": "https://www.marketscreener.com/news/manchester-united-in-talks-with-football-regulator-after-fan-protest-disrupts-match-ce7850d2d88dff22",
     "t": "2026-12-18T18:02:31Z"
-   }
-  ],
-  "MKS": [
-   {
-    "source": "pub:mirror.co.uk",
-    "headline": "Marks & Spencer Reports Cyber Incident Affecting Payments and Orders",
-    "url": "https://www.mirror.co.uk/authors/bradley-jolly/?pageNumber=79&service=responsive",
-    "t": "2026-12-18T18:02:07Z"
-   }
-  ],
-  "HILS": [
-   {
-    "source": "pub:investegate.co.uk",
-    "headline": "Hill & Smith PLC Announces Dividend Currency Exchange Rate",
-    "url": "https://www.investegate.co.uk/announcement/rns/hill-and-smith--hils/notice-of-dividend-currency-exchange-rate/9934274",
-    "t": "2026-12-18T18:02:05Z"
-   },
-   {
-    "source": "pub:investegate.co.uk",
-    "headline": "Hill & Smith PLC Employee Benefit Trust Purchases Shares",
-    "url": "https://www.investegate.co.uk/announcement/rns/hill-and-smith--hils/transaction-in-own-shares/9934286",
-    "t": "2026-12-18T18:02:05Z"
-   }
-  ],
-  "CVC": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "Inditex Founder Reportedly Nearing Acquisition of 10% Stake in Exolum from CVC",
-    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fsaabs-miljardorder-brasilien-bestaller-ytterligare-16-gripen-e-2026-12-18",
-    "t": "2026-12-18T18:02:00Z"
-   }
-  ],
-  "WSE": [
-   {
-    "source": "globenewswire",
-    "headline": "Wise Announces Date for Q3 FY2027 Revenue Update",
-    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424399/0/en/wise-announces-date-for-q3-fy2027-revenue-update.html",
-    "t": "2026-12-18T18:01:48Z"
-   }
-  ],
-  "SU": [
-   {
-    "source": "pub:einpresswire.com",
-    "headline": "Lauritz Knudsen Electrical & Automation Expands Operations in Ghana",
-    "url": "https://www.einpresswire.com/article/963563648/lauritz-knudsen-deepens-ghana-investment-with-focus-on-industrial-growth-power-reliability",
-    "t": "2026-12-18T18:01:32Z"
-   }
-  ],
-  "GPUS": [
-   {
-    "source": "prnewswire",
-    "headline": "Hyperscale Data's Alliance Cloud Services Receives City Approval to Complete Its Dowagiac, Michigan AI Data Center",
-    "url": "https://www.prnewswire.com/news-releases/hyperscale-datas-alliance-cloud-services-receives-city-approval-to-complete-its-dowagiac-michigan-ai-data-center-302971950.html",
-    "t": "2026-12-18T18:01:00.000Z"
    }
   ],
   "BBOX": [
@@ -11018,7 +10940,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 137,
+   "runs": 138,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -11090,7 +11012,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T17:55:07.616Z"
+  "updated_at": "2026-12-20T18:02:12.272Z"
  },
  "positions": [
   {
@@ -11208,7 +11130,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T17:55:07.616Z"
+  "checked_at": "2026-12-20T18:02:12.272Z"
  },
  "calendar": [
   "2026-12-02",
@@ -11286,8 +11208,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1108,
-  "last_tick": "2026-12-20T17:55:06.211Z",
+  "ticks": 1109,
+  "last_tick": "2026-12-20T18:02:10.613Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -11296,7 +11218,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T17:55:07.619Z",
+ "updated_at": "2026-12-20T18:02:12.273Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
