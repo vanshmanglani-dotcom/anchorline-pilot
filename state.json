@@ -12252,14 +12252,6 @@
     "t": "2026-12-18T11:02:15.000Z"
    }
   ],
-  "ELDN": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Eledon Pharmaceuticals, Inc.: 1.01 Entry into a Material Definitive Agreement",
-    "url": "https://www.sec.gov/Archives/edgar/data/1404281/000119312526501862/0001193125-26-501862-index.htm",
-    "t": "2026-12-18T02:58:20.000Z"
-   }
-  ],
   "PFS": [
    {
     "source": "sec_edgar_8k",
@@ -13974,7 +13966,7 @@
    "infra_usd": 0
   },
   "2026-12-19": {
-   "runs": 231,
+   "runs": 232,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14046,7 +14038,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T02:54:19.099Z"
+  "updated_at": "2026-12-20T03:01:22.046Z"
  },
  "positions": [
   {
@@ -14164,7 +14156,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T02:54:19.099Z"
+  "checked_at": "2026-12-20T03:01:22.046Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14242,8 +14234,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 950,
-  "last_tick": "2026-12-20T02:54:17.721Z",
+  "ticks": 951,
+  "last_tick": "2026-12-20T03:01:20.643Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14252,7 +14244,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T02:54:19.101Z",
+ "updated_at": "2026-12-20T03:01:22.049Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
