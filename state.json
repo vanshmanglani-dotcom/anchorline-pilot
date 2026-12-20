@@ -9637,16 +9637,7 @@
   "bz:147841968": 1797624326385,
   "prnewswire:https://www.prnewswire.com/news-releases/flanigans-reports-earnings-302972009.html": 1797624326385
  },
- "recent": {
-  "BX": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Blackstone's Head of European Infrastructure for Credit and Insurance Departs",
-    "url": "https://www.marketscreener.com/news/blackstone-s-head-of-european-infrastructure-at-credit-and-insurance-steps-down-ce7850d2da8ff721",
-    "t": "2026-12-18T20:03:44Z"
-   }
-  ]
- },
+ "recent": {},
  "cursors": {
   "mail_last_uid": 1346,
   "news_since": "2026-12-18T20:05:33.700Z"
@@ -9750,7 +9741,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 159,
+   "runs": 160,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -9822,7 +9813,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T20:03:32.966Z"
+  "updated_at": "2026-12-20T20:10:35.712Z"
  },
  "positions": [
   {
@@ -9940,7 +9931,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T20:03:32.966Z"
+  "checked_at": "2026-12-20T20:10:35.712Z"
  },
  "calendar": [
   "2026-12-02",
@@ -10018,8 +10009,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1130,
-  "last_tick": "2026-12-20T20:03:31.821Z",
+  "ticks": 1131,
+  "last_tick": "2026-12-20T20:10:34.443Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -10028,7 +10019,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T20:03:32.967Z",
+ "updated_at": "2026-12-20T20:10:35.714Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
