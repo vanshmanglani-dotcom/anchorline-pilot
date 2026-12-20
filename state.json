@@ -10289,18 +10289,6 @@
   "MDLN": [
    {
     "source": "prnewswire",
-    "headline": "MDLN UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Medline (NASDAQ: MDLN) Investors of Securities Class Action Lawsuit Deadline on January 25, 2027",
-    "url": "https://www.prnewswire.com/news-releases/mdln-upcoming-deadline-faruqi--faruqi-llp-reminds-medline-nasdaq-mdln-investors-of-securities-class-action-lawsuit-deadline-on-january-25-2027-302970560.html",
-    "t": "2026-12-18T15:44:00.000Z"
-   },
-   {
-    "source": "prnewswire",
-    "headline": "MDLN UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Medline (NASDAQ: MDLN) Investors of Securities Class Action Lawsuit Deadline on January 25, 2027",
-    "url": "https://www.prnewswire.com/news-releases/mdln-upcoming-deadline-faruqi--faruqi-llp-reminds-medline-nasdaq-mdln-investors-of-securities-class-action-lawsuit-deadline-on-january-25-2027-302970531.html",
-    "t": "2026-12-18T15:44:00.000Z"
-   },
-   {
-    "source": "prnewswire",
     "headline": "MDLN SHAREHOLDER NOTICE: Medline Inc. Investors Alerted to Jan. 25, 2027 Lead Plaintiff Deadline in Securities Fraud Class Action",
     "url": "https://www.prnewswire.com/news-releases/mdln-shareholder-notice-medline-inc-investors-alerted-to-jan-25-2027-lead-plaintiff-deadline-in-securities-fraud-class-action-302971797.html",
     "t": "2026-12-18T17:09:00.000Z"
@@ -12320,7 +12308,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 113,
+   "runs": 114,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -12392,7 +12380,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T15:39:39.416Z"
+  "updated_at": "2026-12-20T15:46:42.792Z"
  },
  "positions": [
   {
@@ -12510,7 +12498,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T15:39:39.416Z"
+  "checked_at": "2026-12-20T15:46:42.792Z"
  },
  "calendar": [
   "2026-12-02",
@@ -12588,8 +12576,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1084,
-  "last_tick": "2026-12-20T15:39:37.664Z",
+  "ticks": 1085,
+  "last_tick": "2026-12-20T15:46:41.135Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -12598,7 +12586,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T15:39:39.419Z",
+ "updated_at": "2026-12-20T15:46:42.795Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
