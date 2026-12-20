@@ -9778,30 +9778,6 @@
     "t": "2026-12-18T19:01:59Z"
    }
   ],
-  "GFRD": [
-   {
-    "source": "pub:finanznachrichten.de",
-    "headline": "Railpen Selects Galliford Try for Smithfield Office Upgrade",
-    "url": "https://www.finanznachrichten.de/nachrichten/nachrichten-alle.htm",
-    "t": "2026-12-18T17:31:48Z"
-   }
-  ],
-  "FSTA": [
-   {
-    "source": "pub:finanznachrichten.de",
-    "headline": "Fuller, Smith & Turner P.L.C. Announces Director Share Purchase",
-    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70427209-fuller-smith-turner-plc-director-pdmr-shareholding-015.htm",
-    "t": "2026-12-18T17:31:26Z"
-   }
-  ],
-  "AMS": [
-   {
-    "source": "globenewswire",
-    "headline": "Form 8.5 (EPT/RI) Disclosure for Advanced Medical Solutions Group Plc",
-    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424205/0/en/form-8-5-ept-ri-advanced-medical-solutions-group-plc.html",
-    "t": "2026-12-18T17:31:37Z"
-   }
-  ],
   "EMG": [
    {
     "source": "globenewswire",
@@ -9870,14 +9846,6 @@
     "headline": "Toll Brothers Announces Model Homes for Sale at Seven Shores in Naples, Florida",
     "url": "https://www.globenewswire.com/news-release/2026/12/18/3424546/1924/en/toll-brothers-announces-model-homes-for-sale-at-seven-shores-community-in-naples-florida.html",
     "t": "2026-12-18T19:02:11Z"
-   }
-  ],
-  "ACN": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Analysts Adjust Price Targets for Accenture Following Fiscal Q1 Results",
-    "url": "https://www.marketscreener.com/news/accenture-s-ai-cybersecurity-spending-may-crowd-out-other-services-spend-morgan-stanley-says-ce7850d2db81f724",
-    "t": "2026-12-18T17:31:56Z"
    }
   ],
   "SJM": [
@@ -10024,14 +9992,6 @@
     "headline": "Truist Financial Analyst Adjusts Stryker Price Target",
     "url": "https://www.moomoo.com/ja/news/post/1008062002/truist-financial-maintains-stryker-corp-sykus-with-hold-rating-raises",
     "t": "2026-12-18T19:01:55Z"
-   }
-  ],
-  "AZN": [
-   {
-    "source": "globenewswire",
-    "headline": "AstraZeneca Advances Clinical Evaluation of AZD6750",
-    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424512/28124/en/2026-nonmelanoma-skin-cancer-drug-pipeline-and-clinical-trials-analysis-report-key-insights-into-cemiplimab-azd6750-and-rp1.html",
-    "t": "2026-12-18T17:31:29Z"
    }
   ],
   "PEP": [
@@ -10222,50 +10182,6 @@
     "headline": "Oppenheimer Initiates Coverage of Dana Incorporated with Outperform Rating",
     "url": "https://www.moomoo.com/hant/news/flash/1008049227/dana-inc-oppenheimer-initiates-coverage-with-outperform-rating-target-price",
     "t": "2026-12-18T19:02:25Z"
-   }
-  ],
-  "POLN": [
-   {
-    "source": "pub:milanofinanza.it",
-    "headline": "Pollen Street Reported as Potential Participant in BFF Bank Capital Increase",
-    "url": "https://www.milanofinanza.it/news/bff-alla-firma-con-cerberus-cda-in-corso-per-il-via-libera-all-aumento-di-capitale-da-400-milioni-il-202612171838308747",
-    "t": "2026-12-18T17:32:25Z"
-   }
-  ],
-  "CPRI": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Baird Downgrades Capri Holdings to Neutral",
-    "url": "https://www.marketscreener.com/news/baird-downgrades-capri-holdings-to-neutral-from-outperform-price-target-is-18-ce7850ddd08dfe26",
-    "t": "2026-12-18T17:32:15Z"
-   }
-  ],
-  "YOU": [
-   {
-    "source": "pub:tickernews.co",
-    "headline": "YouGov Survey Reports on British Intentions for Veganuary 2027",
-    "url": "https://tickernews.co/three-percent-of-britons-plan-vegan-diet-for-january-2027/",
-    "t": "2026-12-18T17:32:14Z"
-   },
-   {
-    "source": "pub:tickernews.co",
-    "headline": "YouGov Releases Data on 2026 Black Friday and Cyber Monday Shopping",
-    "url": "https://tickernews.co/black-friday-2026-shopping-trends-in-the-u-s/",
-    "t": "2026-12-18T17:32:14Z"
-   },
-   {
-    "source": "pub:wjno.iheart.com",
-    "headline": "YouGov Publishes Third-Quarter 2026 Beer Favorability Rankings",
-    "url": "https://wjno.iheart.com/content/2026-12-18-corona-named-americas-favorite-beer-in-latest-national-poll/",
-    "t": "2026-12-18T17:32:14Z"
-   }
-  ],
-  "JUP": [
-   {
-    "source": "pub:investegate.co.uk",
-    "headline": "Jupiter Fund Management CFO/COO Executes Options and Sells Shares",
-    "url": "https://www.investegate.co.uk/announcement/rns/jupiter-fund-management--jup/director-pdmr-shareholding/9934443",
-    "t": "2026-12-18T17:31:20Z"
    }
   ],
   "DLN": [
@@ -11102,7 +11018,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 132,
+   "runs": 133,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -11174,7 +11090,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T17:26:37.521Z"
+  "updated_at": "2026-12-20T17:33:42.193Z"
  },
  "positions": [
   {
@@ -11292,7 +11208,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T17:26:37.521Z"
+  "checked_at": "2026-12-20T17:33:42.193Z"
  },
  "calendar": [
   "2026-12-02",
@@ -11370,8 +11286,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1103,
-  "last_tick": "2026-12-20T17:26:36.054Z",
+  "ticks": 1104,
+  "last_tick": "2026-12-20T17:33:40.667Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -11380,7 +11296,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T17:26:37.524Z",
+ "updated_at": "2026-12-20T17:33:42.195Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
