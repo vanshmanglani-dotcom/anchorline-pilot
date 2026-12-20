@@ -12206,14 +12206,6 @@
     "t": "2026-12-18T12:00:25.000Z"
    }
   ],
-  "TH": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Target Hospitality Corp.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1712189/000110465926138847/0001104659-26-138847-index.htm",
-    "t": "2026-12-18T11:52:42.000Z"
-   }
-  ],
   "PFS": [
    {
     "source": "sec_edgar_8k",
@@ -13936,7 +13928,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 73,
+   "runs": 74,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14008,7 +14000,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T11:51:12.609Z"
+  "updated_at": "2026-12-20T11:58:15.401Z"
  },
  "positions": [
   {
@@ -14126,7 +14118,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T11:51:12.609Z"
+  "checked_at": "2026-12-20T11:58:15.401Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14204,8 +14196,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1044,
-  "last_tick": "2026-12-20T11:51:11.590Z",
+  "ticks": 1045,
+  "last_tick": "2026-12-20T11:58:14.185Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14214,7 +14206,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T11:51:12.611Z",
+ "updated_at": "2026-12-20T11:58:15.403Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
