@@ -10124,12 +10124,6 @@
   ],
   "PFS": [
    {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by PROVIDENT FINANCIAL SERVICES INC: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1178970/000162828026080313/0001628280-26-080313-index.htm",
-    "t": "2026-12-18T18:47:50.000Z"
-   },
-   {
     "source": "pub:quantisnow.com",
     "headline": "Provident Financial Services, Inc. Announces New Stock Repurchase Program",
     "url": "https://www.quantisnow.com/insight/provident-financial-services-inc-announces-authorization-of-new-stock-repurchase-6835159",
@@ -10166,14 +10160,6 @@
     "headline": "HII Delivers Virginia-Class Submarine Arkansas (SSN 800) to U.S. Navy",
     "url": "https://finviz.com/news/435303/hiis-newport-news-shipbuilding-delivers-arkansas-ssn-800-to-the-us-navy",
     "t": "2026-12-18T19:02:02Z"
-   }
-  ],
-  "CFBK": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by CF BANKSHARES INC.: 2.06 Material Impairments",
-    "url": "https://www.sec.gov/Archives/edgar/data/1070680/000119312526502986/0001193125-26-502986-index.htm",
-    "t": "2026-12-18T18:45:23.000Z"
    }
   ],
   "DTCK": [
@@ -10910,7 +10896,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 145,
+   "runs": 146,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -10982,7 +10968,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T18:44:49.997Z"
+  "updated_at": "2026-12-20T18:51:52.863Z"
  },
  "positions": [
   {
@@ -11100,7 +11086,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T18:44:49.997Z"
+  "checked_at": "2026-12-20T18:51:52.863Z"
  },
  "calendar": [
   "2026-12-02",
@@ -11178,8 +11164,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1116,
-  "last_tick": "2026-12-20T18:44:49.159Z",
+  "ticks": 1117,
+  "last_tick": "2026-12-20T18:51:51.949Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -11188,7 +11174,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T18:44:49.999Z",
+ "updated_at": "2026-12-20T18:51:52.866Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
