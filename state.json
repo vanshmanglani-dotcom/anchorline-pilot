@@ -10228,14 +10228,6 @@
     "t": "2026-12-18T19:01:55Z"
    }
   ],
-  "VCTR": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Victory Capital Holdings, Inc.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1570827/000119312526502222/0001193125-26-502222-index.htm",
-    "t": "2026-12-18T14:56:42.000Z"
-   }
-  ],
   "KEY": [
    {
     "source": "pub:morningstar.com",
@@ -12462,7 +12454,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 104,
+   "runs": 105,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -12534,7 +12526,7 @@
   "cash": 55961.85,
   "positions_value": 45418.78,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-20T14:49:40.490Z"
+  "updated_at": "2026-12-20T14:56:43.488Z"
  },
  "positions": [
   {
@@ -12652,7 +12644,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-20T14:49:40.490Z"
+  "checked_at": "2026-12-20T14:56:43.488Z"
  },
  "calendar": [
   "2026-12-02",
@@ -12730,8 +12722,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1075,
-  "last_tick": "2026-12-20T14:49:39.066Z",
+  "ticks": 1076,
+  "last_tick": "2026-12-20T14:56:42.156Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -12740,7 +12732,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-20T14:49:40.493Z",
+ "updated_at": "2026-12-20T14:56:43.491Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
