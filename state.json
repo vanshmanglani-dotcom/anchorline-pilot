@@ -3055,10 +3055,10 @@
    "entry_date": "2026-12-18",
    "cost": 4029,
    "qty_bought": 316,
-   "last_price": 13.35,
-   "unrealized": 189.6,
-   "unrealized_pct": 4.706,
-   "pct_of_portfolio": 4.15,
+   "last_price": 13.36,
+   "unrealized": 192.76,
+   "unrealized_pct": 4.784,
+   "pct_of_portfolio": 4.16,
    "sessions_held": 2
   },
   {
@@ -9639,7 +9639,7 @@
  },
  "recent": {},
  "cursors": {
-  "mail_last_uid": 1354,
+  "mail_last_uid": 1355,
   "news_since": "2026-12-18T20:05:33.700Z"
  },
  "days": {
@@ -9749,7 +9749,7 @@
    "infra_usd": 0
   },
   "2026-12-21": {
-   "runs": 27,
+   "runs": 28,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -9817,11 +9817,11 @@
   }
  ],
  "account": {
-  "equity": 101596.44,
+  "equity": 101599.6,
   "cash": 55961.85,
-  "positions_value": 45634.59,
+  "positions_value": 45637.75,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-21T07:31:42.776Z"
+  "updated_at": "2026-12-21T07:38:45.659Z"
  },
  "positions": [
   {
@@ -9918,11 +9918,11 @@
    "symbol": "SOFI",
    "qty": 316,
    "avg_entry": 12.75,
-   "price": 13.35,
-   "value": 4218.6,
-   "pnl": 189.6,
-   "pnl_pct": 4.71,
-   "pct_of_portfolio": 4.15
+   "price": 13.36,
+   "value": 4221.76,
+   "pnl": 192.76,
+   "pnl_pct": 4.78,
+   "pct_of_portfolio": 4.16
   },
   {
    "symbol": "TDS",
@@ -9939,7 +9939,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-21T07:31:42.776Z"
+  "checked_at": "2026-12-21T07:38:45.659Z"
  },
  "calendar": [
   "2026-12-02",
@@ -10017,8 +10017,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1246,
-  "last_tick": "2026-12-21T07:31:41.244Z",
+  "ticks": 1247,
+  "last_tick": "2026-12-21T07:38:44.425Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -10027,7 +10027,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-21T07:31:42.778Z",
+ "updated_at": "2026-12-21T07:38:45.664Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
@@ -10159,6 +10159,6 @@
   }
  ],
  "email_counts": {
-  "ignored": 64
+  "ignored": 65
  }
 }
