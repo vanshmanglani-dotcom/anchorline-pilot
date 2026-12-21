@@ -3055,9 +3055,9 @@
    "entry_date": "2026-12-18",
    "cost": 4029,
    "qty_bought": 316,
-   "last_price": 13.26,
-   "unrealized": 161.16,
-   "unrealized_pct": 4,
+   "last_price": 13.28,
+   "unrealized": 167.48,
+   "unrealized_pct": 4.157,
    "pct_of_portfolio": 4.13,
    "sessions_held": 2
   },
@@ -3223,7 +3223,7 @@
    "last_price": 13.5,
    "unrealized": 67.1,
    "unrealized_pct": 1.657,
-   "pct_of_portfolio": 4.06,
+   "pct_of_portfolio": 4.05,
    "sessions_held": 2
   },
   {
@@ -9741,7 +9741,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 238,
+   "runs": 239,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -9809,11 +9809,11 @@
   }
  ],
  "account": {
-  "equity": 101539.91,
+  "equity": 101546.23,
   "cash": 55961.85,
-  "positions_value": 45578.06,
+  "positions_value": 45584.38,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-21T03:57:11.575Z"
+  "updated_at": "2026-12-21T04:04:17.245Z"
  },
  "positions": [
   {
@@ -9884,7 +9884,7 @@
    "value": 4117.5,
    "pnl": 67.1,
    "pnl_pct": 1.66,
-   "pct_of_portfolio": 4.06
+   "pct_of_portfolio": 4.05
   },
   {
    "symbol": "LTC",
@@ -9910,10 +9910,10 @@
    "symbol": "SOFI",
    "qty": 316,
    "avg_entry": 12.75,
-   "price": 13.26,
-   "value": 4190.16,
-   "pnl": 161.16,
-   "pnl_pct": 4,
+   "price": 13.28,
+   "value": 4196.48,
+   "pnl": 167.48,
+   "pnl_pct": 4.16,
    "pct_of_portfolio": 4.13
   },
   {
@@ -9931,7 +9931,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-21T03:57:11.575Z"
+  "checked_at": "2026-12-21T04:04:17.245Z"
  },
  "calendar": [
   "2026-12-02",
@@ -10009,8 +10009,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1209,
-  "last_tick": "2026-12-21T03:57:09.977Z",
+  "ticks": 1210,
+  "last_tick": "2026-12-21T04:04:13.282Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -10019,7 +10019,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-21T03:57:11.577Z",
+ "updated_at": "2026-12-21T04:04:17.247Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
