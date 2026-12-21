@@ -8168,7 +8168,6 @@
   }
  ],
  "seen": {
-  "bz:145937336": 1797453313549,
   "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-137851": 1797453581396,
   "prnewswire:https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-sk-hynix-inc-investors-to-inquire-about-securities-class-action-investigation---skhy-302969661.html": 1797453832316,
   "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-079649": 1797453832316,
@@ -9760,7 +9759,9 @@
   "prnewswire:https://www.prnewswire.com/news-releases/tenx-deadline-tenx-investors-have-opportunity-to-lead-tenax-therapeutics-inc-securities-fraud-lawsuit-302972995.html": 1797884934389,
   "bz:149118768": 1797885177571,
   "bz:149118767": 1797885177571,
-  "prnewswire:https://www.prnewswire.com/news-releases/srxh-investors-have-opportunity-to-lead-srx-global-inc-fka-srx-health-solutions-inc-securities-lawsuit-302973000.html": 1797885177571
+  "prnewswire:https://www.prnewswire.com/news-releases/srxh-investors-have-opportunity-to-lead-srx-global-inc-fka-srx-health-solutions-inc-securities-lawsuit-302973000.html": 1797885177571,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001999371-26-028150": 1797885424761,
+  "prnewswire:https://www.prnewswire.com/news-releases/rcat-investors-have-opportunity-to-lead-red-cat-holdings-inc-securities-fraud-lawsuit-302972999.html": 1797885424761
  },
  "recent": {
   "LMN": [
@@ -11736,11 +11737,27 @@
     "url": "https://www.prnewswire.com/news-releases/srxh-investors-have-opportunity-to-lead-srx-global-inc-fka-srx-health-solutions-inc-securities-lawsuit-302973000.html",
     "t": "2026-12-21T20:29:00.000Z"
    }
+  ],
+  "GLTR": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by abrdn Precious Metals Basket ETF Trust: 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1483386/000199937126028150/0001999371-26-028150-index.htm",
+    "t": "2026-12-21T20:36:10.000Z"
+   }
+  ],
+  "RCAT": [
+   {
+    "source": "prnewswire",
+    "headline": "RCAT Investors Have Opportunity to Lead Red Cat Holdings, Inc. Securities Fraud Lawsuit",
+    "url": "https://www.prnewswire.com/news-releases/rcat-investors-have-opportunity-to-lead-red-cat-holdings-inc-securities-fraud-lawsuit-302972999.html",
+    "t": "2026-12-21T20:35:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1361,
-  "news_since": "2026-12-21T20:33:01.083Z"
+  "news_since": "2026-12-21T20:37:04.897Z"
  },
  "days": {
   "2026-12-16": {
@@ -11807,13 +11824,13 @@
    "notes": []
   },
   "2026-12-21": {
-   "news_read": 262,
+   "news_read": 264,
    "screened": 150,
    "entered": 0,
    "exited": 11,
    "skipped": {
     "news link may not open for readers": 22,
-    "not a company event": 12,
+    "not a company event": 13,
     "no clear catalyst": 102,
     "conviction too low": 6,
     "negative news (long-only pilot)": 9,
@@ -11865,7 +11882,7 @@
    "infra_usd": 0
   },
   "2026-12-21": {
-   "runs": 105,
+   "runs": 106,
    "llm_calls": 7,
    "input_tokens": 14963,
    "output_tokens": 10775,
@@ -11948,14 +11965,14 @@
   "cash": 102038.75,
   "positions_value": 0,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-21T20:33:01.380Z"
+  "updated_at": "2026-12-21T20:37:05.176Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-22T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-21T20:33:01.380Z"
+  "checked_at": "2026-12-21T20:37:05.176Z"
  },
  "calendar": [
   "2026-12-02",
@@ -12008,33 +12025,33 @@
   "prnewswire": {
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-21T20:32:57.208Z"
+   "checked_at": "2026-12-21T20:37:04.420Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:32:57.225Z"
+   "checked_at": "2026-12-21T20:37:04.449Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:32:57.212Z"
+   "checked_at": "2026-12-21T20:37:04.510Z"
   },
   "benzinga": {
    "ok": true,
    "count": 2,
-   "checked_at": "2026-12-21T20:32:57.366Z"
+   "checked_at": "2026-12-21T20:37:04.589Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-21T20:32:57.571Z"
+   "count": 1,
+   "checked_at": "2026-12-21T20:37:04.761Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1324,
-  "last_tick": "2026-12-21T20:32:56.118Z",
+  "ticks": 1325,
+  "last_tick": "2026-12-21T20:37:03.095Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -12043,7 +12060,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-21T20:33:01.382Z",
+ "updated_at": "2026-12-21T20:37:05.178Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
