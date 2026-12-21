@@ -9736,7 +9736,8 @@
   "prnewswire:https://www.prnewswire.com/news-releases/intc-deadline-intc-investors-have-opportunity-to-lead-intel-corporation-securities-fraud-lawsuit-302972405.html": 1797881910129,
   "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057631": 1797882155958,
   "prnewswire:https://www.prnewswire.com/news-releases/gof-investors-have-opportunity-to-lead-guggenheim-strategic-opportunities-fund-securities-fraud-lawsuit-302972406.html": 1797882155958,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057633": 1797882642947
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057633": 1797882642947,
+  "prnewswire:https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-sk-hynix-inc-investors-to-inquire-about-securities-class-action-investigation---skhy-302972972.html": 1797883171638
  },
  "recent": {
   "LMN": [
@@ -11594,11 +11595,19 @@
     "url": "https://www.prnewswire.com/news-releases/gof-investors-have-opportunity-to-lead-guggenheim-strategic-opportunities-fund-securities-fraud-lawsuit-302972406.html",
     "t": "2026-12-21T19:38:00.000Z"
    }
+  ],
+  "SKHY": [
+   {
+    "source": "prnewswire",
+    "headline": "Rosen Law Firm Encourages SK hynix Inc. Investors to Inquire About Securities Class Action Investigation - SKHY",
+    "url": "https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-sk-hynix-inc-investors-to-inquire-about-securities-class-action-investigation---skhy-302972972.html",
+    "t": "2026-12-21T19:57:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1361,
-  "news_since": "2026-12-21T19:55:26.591Z"
+  "news_since": "2026-12-21T19:59:31.661Z"
  },
  "days": {
   "2026-12-16": {
@@ -11665,13 +11674,13 @@
    "notes": []
   },
   "2026-12-21": {
-   "news_read": 247,
+   "news_read": 248,
    "screened": 139,
    "entered": 0,
    "exited": 11,
    "skipped": {
     "news link may not open for readers": 20,
-    "not a company event": 8,
+    "not a company event": 9,
     "no clear catalyst": 95,
     "conviction too low": 5,
     "negative news (long-only pilot)": 9,
@@ -11723,7 +11732,7 @@
    "infra_usd": 0
   },
   "2026-12-21": {
-   "runs": 95,
+   "runs": 96,
    "llm_calls": 5,
    "input_tokens": 13272,
    "output_tokens": 10008,
@@ -11806,14 +11815,14 @@
   "cash": 102038.75,
   "positions_value": 0,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-21T19:55:26.629Z"
+  "updated_at": "2026-12-21T19:59:31.677Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-22T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-21T19:55:26.629Z"
+  "checked_at": "2026-12-21T19:59:31.677Z"
  },
  "calendar": [
   "2026-12-02",
@@ -11865,34 +11874,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-21T19:55:26.494Z"
+   "count": 1,
+   "checked_at": "2026-12-21T19:59:29.249Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T19:55:26.492Z"
+   "checked_at": "2026-12-21T19:59:29.271Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T19:55:26.514Z"
+   "checked_at": "2026-12-21T19:59:29.322Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T19:55:26.486Z"
+   "checked_at": "2026-12-21T19:59:29.249Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T19:55:26.577Z"
+   "checked_at": "2026-12-21T19:59:31.638Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1314,
-  "last_tick": "2026-12-21T19:55:25.288Z",
+  "ticks": 1315,
+  "last_tick": "2026-12-21T19:59:28.132Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -11901,7 +11910,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-21T19:55:26.631Z",
+ "updated_at": "2026-12-21T19:59:31.679Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
