@@ -1,0 +1,81 @@
+Subject: Final report | Anchorline news-driven pilot | Monday, 21 December 2026
+Saved: 2026-12-21T13:00:35.952Z
+
+Karthik,
+The pilot window has closed. This is the final report from the automated system.
+
+PORTFOLIO
+Value $101,531.23 (+1.53% since the $100,000 start). Cash $55,961.85. 11 open positions.
+Completed trades: 13 of the 20 the committee needs (9 gained, 4 lost; realised result $769.73).
+
+BOUGHT (8)
+- GM: Bought 48 GM shares at $83.76 (about 3.99% of the portfolio). News event: "GM Defense Awarded Subcontract to Manufacture Tomahawk Missile Components" from PR Newswire company press releases, published 18 Dec, 08:02 pm IST. Why: Headline reports a contract win, which usually lifts a stock over the next session or two. Also seen in: marketscreener.com. Checks passed: stock was +0.38% on the day, so the market was confirming the news without having run away; score 0.8 against a bar of 0.55 (event strength 0.66, source trust 0.591); position is under the 5% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.
+  news link: https://www.prnewswire.com/news-releases/rtxs-raytheon-awards-gm-defense-contract-for-tomahawk-components-302969093.html
+  supporting link: https://www.marketscreener.com/news/general-motors-energy-pass-adds-red-e-fast-charging-sites-ce7850dddd88f121
+- CCL: Bought 132 CCL shares at $30.44 (about 3.99% of the portfolio). News event: "CARNIVAL CORPORATION OUTPERFORMS GUIDANCE, DELIVERING BEST EVER FULL YEAR REVENUES, NET YIELDS AND ADJUSTED NET INCOME" from PR Newswire company press releases, published 18 Dec, 07:45 pm IST. Why: Headline reports a capital return, which usually lifts a stock over the next session or two. Also seen in: avanza.se; SEC EDGAR 8-K filings. Checks passed: stock was +3.78% on the day, so the market was confirming the news without having run away; score 0.713 against a bar of 0.55 (event strength 0.58, source trust 0.591); position is under the 5% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.
+  news link: https://www.prnewswire.com/news-releases/carnival-corporation-outperforms-guidance-delivering-best-ever-full-year-revenues-net-yields-and-adjusted-net-income-302971393.html
+  supporting link: https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_389b0d50-b0a0-46c0-8826-e71c4433796a
+  supporting link: https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/0000815097-26-000121-index.htm
+- SOFI: Bought 316 SOFI shares at $12.75 (about 3.99% of the portfolio). News event: "EDX Markets Partners with SoFi to List SoFiUSD, Support Tokenized Deposits and Enhance Crypto Trading Liquidity" from PR Newswire company press releases, published 18 Dec, 08:36 pm IST. Why: While the partnership with EDX Markets expands SoFi's institutional crypto reach, it is primarily an operational integration rather than a major immediate revenue catalyst. Checks passed: stock was +0.99% on the day, so the market was confirming the news without having run away; score 0.603 against a bar of 0.55 (event strength 0.5, source trust 0.707); position is under the 5% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.
+  news link: https://www.prnewswire.com/news-releases/edx-markets-partners-with-sofi-to-list-sofiusd-support-tokenized-deposits-and-enhance-crypto-trading-liquidity-302971816.html
+- AIR: Bought 36 AIR shares at $109.31 (about 3.88% of the portfolio). News event: "VietJet Resumes Aircraft Deliveries from Airbus and Boeing Following Settlement" from moomoo.com, published 18 Dec, 10:02 pm IST. Why: Resumption of deliveries to VietJet resolves a minor overhang but is routine for major aircraft manufacturers. Also seen in: PR Newswire company press releases; marketscreener.com. Checks passed: stock was +0.34% on the day, so the market was confirming the news without having run away; score 0.593 against a bar of 0.55 (event strength 0.54, source trust 0.45); position is under the 5% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.
+  news link: https://www.moomoo.com/hans/news/post/1008029344/market-chatter-boeing-airbus-aircraft-deliveries-to-vietjet-set-to
+  supporting link: https://www.prnewswire.com/news-releases/cerberus-completes-acquisition-of-airbus-us-space-systems-business-and-becomes-republic-space-302970747.html
+  supporting link: https://www.marketscreener.com/news/airbus-delivers-first-of-two-a350-900-aircraft-to-new-caledonia-s-aircalin-ce7850d2db8ef32d
+- PFS: Bought 211 PFS shares at $19.12 (about 3.99% of the portfolio). News event: "Provident Financial Services, Inc. Announces New Stock Repurchase Program" from quantisnow.com, published 19 Dec, 12:32 am IST. Why: Authorizing a new 5 million share repurchase program represents a significant capital return signal likely to provide short-term upward price support. Also seen in: SEC EDGAR 8-K filings; SEC EDGAR 8-K filings. Checks passed: stock was +1.14% on the day, so the market was confirming the news without having run away; score 0.755 against a bar of 0.55 (event strength 0.71, source trust 0.45); position is under the 5% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.
+  news link: https://www.quantisnow.com/insight/provident-financial-services-inc-announces-authorization-of-new-stock-repurchase-6835159
+  supporting link: https://www.sec.gov/Archives/edgar/data/1178970/000162828026080138/0001628280-26-080138-index.htm
+  supporting link: https://www.sec.gov/Archives/edgar/data/1178970/000162828026080313/0001628280-26-080313-index.htm
+- HIMS: Bought 305 HIMS shares at $13.28 (about 4% of the portfolio). News event: "Hims & Hers Launches New Tropical Tadalafil Gummy and Oral Sildenafil Spray" from ayondo.com, published 19 Dec, 12:32 am IST. Why: New product delivery formats expand their core offering but are unlikely to dramatically shift 1-2 day trading momentum significantly. Also seen in: moomoo.com. Checks passed: stock was +1.92% on the day, so the market was confirming the news without having run away; score 0.66 against a bar of 0.55 (event strength 0.61, source trust 0.45); position is under the 5% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.
+  news link: https://ayondo.com/en/bwr/US4330001060/hims-hers-health/hims-expands-erectile-dysfunction-care-with-new-daily-tropical-gummy-and-on-demand-oral-spray-20261217253747r1
+  supporting link: https://www.moomoo.com/hant/news/post/1007915404
+- LTC: Bought 94 LTC shares at $43.13 (about 4% of the portfolio). News event: "LTC Properties Reaches $1 Billion in SHOP Acquisitions for 2026" from Business Wire (company press releases), published 19 Dec, 12:32 am IST. Why: Hitting the acquisition target via a $48 million deal is incremental operational progress rather than an unexpected major catalyst. Checks passed: stock was +0.28% on the day, so the market was confirming the news without having run away; score 0.599 against a bar of 0.55 (event strength 0.54, source trust 0.609); position is under the 5% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.
+  news link: https://www.businesswire.com/newsroom/subject/merger-acquisition
+- DAN: Bought 195 DAN shares at $20.28 (about 3.9% of the portfolio). News event: "Oppenheimer Initiates Coverage of Dana Incorporated with Outperform Rating" from moomoo.com, published 19 Dec, 12:32 am IST. Why: Analyst coverage initiation with an Outperform rating can provide a mild positive sentiment boost, but typically lacks multi-day momentum for this strategy. Also seen in: de.marketscreener.com. Checks passed: stock was +7.83% on the day, so the market was confirming the news without having run away; score 0.593 against a bar of 0.55 (event strength 0.54, source trust 0.45); position is under the 5% single-stock cap; cash stays above the 10% floor. Plan: sell by the close of trading day 2, or earlier at -2.5% or +4%.
+  news link: https://www.moomoo.com/hant/news/flash/1008049227/dana-inc-oppenheimer-initiates-coverage-with-outperform-rating-target-price
+  supporting link: https://de.marketscreener.com/boerse-nachrichten/danieli-c-officine-meccaniche-s-p-a-herabstufung-von-kaufen-auf-verkaufen-durch-alphavalue-baa-ce7850d2d88cfe2d
+
+SOLD (4)
+- ALL: sold 17 shares, the last at $256.05 (bought at $246.23). Result $166.94 (+3.99%). Reason for selling: take-profit. Up 4.02%, past the 4% target, so the gain was banked. Original reason for buying: "The Allstate Corporation Announces New $5 Billion Share Repurchase Program".
+  news link: https://www.prnewswire.com/news-releases/allstate-announces-5-billion-share-repurchase-authorization-302970849.html
+- HAL: sold 152 shares, the last at $29.46 (bought at $28.31). Result $174.63 (+4.06%). Reason for selling: take-profit. Up 4.08%, past the 4% target, so the gain was banked. Original reason for buying: "Shell Selects Halliburton for Deepwater Completions Project in Malaysia".
+  news link: https://www.finanznachrichten.de/nachrichten-index/europe-50.htm
+- MU: sold 5 shares, the last at $796.04 (bought at $828.94). Result -$164.49 (-3.97%). Reason for selling: stop-loss. Down -4.12% from the purchase price, beyond the 2.5% stop-loss. The news did not play out, so the loss was cut. Original reason for buying: "Micron Announces $25 Billion Investment in New York Advanced Packaging Facility".
+  news link: https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx
+- CCL: sold 132 shares, the last at $31.66 (bought at $30.44). Result $161.03 (+4.01%). Reason for selling: take-profit. Up 4.06%, past the 4% target, so the gain was banked. Original reason for buying: "CARNIVAL CORPORATION OUTPERFORMS GUIDANCE, DELIVERING BEST EVER FULL YEAR REVENUES, NET YIELDS AND ADJUSTED NET INCOME".
+  news link: https://www.prnewswire.com/news-releases/carnival-corporation-outperforms-guidance-delivering-best-ever-full-year-revenues-net-yields-and-adjusted-net-income-302971393.html
+
+WHAT HAPPENED TO EARLIER TRADES
+- TDS (still held, trading day 3): bought at $33.68, now $34.44, +2.26% ($102.60). Bought on: "Hawk Ridge Capital Management Calls for Sale Process of Array Digital Infrastructure Assets".
+  news link: https://www.moomoo.com/news/post/1007902276/hawk-ridge-sends-letter-to-array-digital-infrastructure-board-of
+- GEHC (still held, trading day 3): bought at $76.72, now $78.23, +1.97% ($87.58). Bought on: "Tufts Medicine and GE HealthCare Announce 10-Year Care Alliance".
+  news link: https://www.businesswire.com/newsroom/industry/health
+- DGX (still held, trading day 3): bought at $269.80, now $271.81, +0.75% ($28.14). Bought on: "Quest Diagnostics Labs Now Available in the Apple Health App Nationwide".
+  news link: https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F39_0441378c-393f-4ea1-8478-8552552ef451
+- BA (still held, trading day 3): bought at $152.52, now $157.07, +2.98% ($118.30). Bought on: "UPS Orders 20 Boeing 777 and 777-8 Freighters".
+  news link: https://www.prnewswire.com/news-releases/ups-orders-20-boeing-777-and-777-8-freighters-302970891.html
+9 trades closed before the last report: 6 gained and 3 lost, for $431.62 in total. Every one is listed with its reason on the dashboard.
+
+WHAT THE SYSTEM HAS LEARNED ABOUT ITS SOURCES
+- GlobeNewswire company press releases: trust 0.5 at the start, 0.442 now, after 1 closed trade (0 gained, 1 lost).
+- PR Newswire company press releases: trust 0.5 at the start, 0.823 now, after 4 closed trades (3 gained, 1 lost).
+- SEC EDGAR 8-K filings: trust 0.7 at the start, 0.883 now, after 6 closed trades (5 gained, 1 lost).
+- finanzen.ch: trust 0.4 at the start, 0.294 now, after 1 closed trade (0 gained, 1 lost).
+- Stockhouse (reprinted wire releases): trust 0.45 at the start, 0.514 now, after 1 closed trade (1 gained, 0 lost).
+- marketscreener.com: trust 0.45 at the start, 0.499 now, after 2 closed trades (1 gained, 1 lost).
+- barchart.com: trust 0.45 at the start, 0.589 now, after 2 closed trades (2 gained, 0 lost).
+- avanza.se: trust 0.45 at the start, 0.508 now, after 1 closed trade (1 gained, 0 lost).
+- finanznachrichten.de: trust 0.45 at the start, 0.566 now, after 1 closed trade (1 gained, 0 lost).
+- Business Wire (company press releases): trust 0.55 at the start, 0.609 now, after 1 closed trade (1 gained, 0 lost).
+- finviz.com: trust 0.45 at the start, 0.561 now, after 1 closed trade (1 gained, 0 lost).
+- stockanalysis.com: trust 0.45 at the start, 0.344 now, after 1 closed trade (0 gained, 1 lost).
+- investors.micron.com: trust 0.45 at the start, 0.334 now, after 1 closed trade (0 gained, 1 lost).
+
+PILOT CONDITIONS IN FORCE
+No single stock above 5% of the portfolio. Sell within 3 trading days. Keep at least 10% in cash. At most 8 new positions a day.
+No change to the conditions was received since the last report.
+
+RUNNING COST
+Latest day: $0 (0 AI calls, 85 system runs). Total so far: $0.5107. Hosting and scheduling run on free tiers.
+
+Sent automatically by the Anchorline pilot system. Paper trading only; no real money is involved.
