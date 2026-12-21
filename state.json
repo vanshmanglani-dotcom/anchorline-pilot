@@ -8156,7 +8156,6 @@
   }
  ],
  "seen": {
-  "prnewswire:https://www.prnewswire.com/news-releases/vhub-shareholder-investigation---robbins-llp-reminds-investors-it-is-investigating-the-venhub-global-inc-for-violations-of-securities-laws-302969643.html": 1797452331037,
   "prnewswire:https://www.prnewswire.com/news-releases/astc-investigation-robbins-llp-reminds-shareholders-it-is-investigating-the-officers-and-directors-of-astrotech-corporation-for-violations-of-securities-laws-and-breaches-of-fiduciary-duties-302969631.html": 1797452575376,
   "prnewswire:https://www.prnewswire.com/news-releases/investors-of-starfighters-space-inc-should-contact-robbins-llp-for-information-about-our-investigation-into-jfet-302969696.html": 1797452823059,
   "prnewswire:https://www.prnewswire.com/news-releases/investors-of-sweetgreen-inc-should-contact-robbins-llp-for-information-about-our-investigation-into-sg-302969658.html": 1797452823059,
@@ -11680,7 +11679,7 @@
  },
  "cursors": {
   "mail_last_uid": 1361,
-  "news_since": "2026-12-21T20:15:59.696Z"
+  "news_since": "2026-12-21T20:20:06.202Z"
  },
  "days": {
   "2026-12-16": {
@@ -11805,7 +11804,7 @@
    "infra_usd": 0
   },
   "2026-12-21": {
-   "runs": 100,
+   "runs": 101,
    "llm_calls": 6,
    "input_tokens": 14317,
    "output_tokens": 10569,
@@ -11888,14 +11887,14 @@
   "cash": 102038.75,
   "positions_value": 0,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-21T20:15:59.711Z"
+  "updated_at": "2026-12-21T20:20:06.597Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-22T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-21T20:15:59.711Z"
+  "checked_at": "2026-12-21T20:20:06.597Z"
  },
  "calendar": [
   "2026-12-02",
@@ -11948,33 +11947,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:15:58.290Z"
+   "checked_at": "2026-12-21T20:20:02.817Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:15:58.304Z"
+   "checked_at": "2026-12-21T20:20:02.828Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:15:58.330Z"
+   "checked_at": "2026-12-21T20:20:02.827Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:15:58.287Z"
+   "checked_at": "2026-12-21T20:20:02.819Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:15:59.678Z"
+   "checked_at": "2026-12-21T20:20:05.647Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1319,
-  "last_tick": "2026-12-21T20:15:57.037Z",
+  "ticks": 1320,
+  "last_tick": "2026-12-21T20:20:01.270Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -11983,7 +11982,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-21T20:15:59.714Z",
+ "updated_at": "2026-12-21T20:20:06.599Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
