@@ -3220,10 +3220,10 @@
    "entry_date": "2026-12-18",
    "cost": 4050.4,
    "qty_bought": 305,
-   "last_price": 13.65,
-   "unrealized": 112.85,
-   "unrealized_pct": 2.786,
-   "pct_of_portfolio": 4.1,
+   "last_price": 13.6391,
+   "unrealized": 109.53,
+   "unrealized_pct": 2.704,
+   "pct_of_portfolio": 4.09,
    "sessions_held": 2
   },
   {
@@ -9749,7 +9749,7 @@
    "infra_usd": 0
   },
   "2026-12-21": {
-   "runs": 32,
+   "runs": 33,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -9817,11 +9817,11 @@
   }
  ],
  "account": {
-  "equity": 101606.6,
+  "equity": 101603.27,
   "cash": 55961.85,
-  "positions_value": 45644.75,
+  "positions_value": 45641.42,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-21T08:00:15.249Z"
+  "updated_at": "2026-12-21T08:07:18.475Z"
  },
  "positions": [
   {
@@ -9888,11 +9888,11 @@
    "symbol": "HIMS",
    "qty": 305,
    "avg_entry": 13.28,
-   "price": 13.65,
-   "value": 4163.25,
-   "pnl": 112.85,
-   "pnl_pct": 2.79,
-   "pct_of_portfolio": 4.1
+   "price": 13.6391,
+   "value": 4159.9255,
+   "pnl": 109.5255,
+   "pnl_pct": 2.7,
+   "pct_of_portfolio": 4.09
   },
   {
    "symbol": "LTC",
@@ -9939,7 +9939,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-21T08:00:15.249Z"
+  "checked_at": "2026-12-21T08:07:18.475Z"
  },
  "calendar": [
   "2026-12-02",
@@ -10017,8 +10017,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1251,
-  "last_tick": "2026-12-21T08:00:14.146Z",
+  "ticks": 1252,
+  "last_tick": "2026-12-21T08:07:17.210Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -10027,7 +10027,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-21T08:00:15.252Z",
+ "updated_at": "2026-12-21T08:07:18.478Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
