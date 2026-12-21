@@ -150,10 +150,10 @@
    "kind": "press_release",
    "initial_trust": 0.5,
    "trust": 0.95,
-   "trades": 6,
-   "wins": 5,
+   "trades": 8,
+   "wins": 7,
    "losses": 1,
-   "pnl": 816.53,
+   "pnl": 1162.25,
    "muted": false,
    "history": [
     {
@@ -209,6 +209,24 @@
      "before": 0.938,
      "after": 0.95,
      "role": "lead"
+    },
+    {
+     "t": "2026-12-21T19:30:17.506Z",
+     "trade_id": "tr_mxt3huqvtif0",
+     "symbol": "GM",
+     "pnl_pct": 7.533,
+     "before": 0.95,
+     "after": 0.95,
+     "role": "lead"
+    },
+    {
+     "t": "2026-12-21T19:30:18.196Z",
+     "trade_id": "tr_mxt7jsb7f38u",
+     "symbol": "AIR",
+     "pnl_pct": 2.177,
+     "before": 0.95,
+     "after": 0.95,
+     "role": "corroborating"
     }
    ]
   },
@@ -216,11 +234,11 @@
    "label": "SEC EDGAR 8-K filings",
    "kind": "regulator_filing",
    "initial_trust": 0.7,
-   "trust": 0.883,
-   "trades": 6,
+   "trust": 0.871,
+   "trades": 7,
    "wins": 5,
-   "losses": 1,
-   "pnl": 268.7,
+   "losses": 2,
+   "pnl": 260.26,
    "muted": false,
    "history": [
     {
@@ -275,6 +293,15 @@
      "pnl_pct": 4.008,
      "before": 0.825,
      "after": 0.883,
+     "role": "corroborating"
+    },
+    {
+     "t": "2026-12-21T19:30:18.374Z",
+     "trade_id": "tr_mxtd0wl5fx8i",
+     "symbol": "PFS",
+     "pnl_pct": -0.418,
+     "before": 0.883,
+     "after": 0.871,
      "role": "corroborating"
     }
    ]
@@ -351,11 +378,11 @@
    "label": "marketscreener.com",
    "kind": "publisher",
    "initial_trust": 0.45,
-   "trust": 0.557,
-   "trades": 3,
-   "wins": 2,
-   "losses": 1,
-   "pnl": 131.5,
+   "trust": 0.658,
+   "trades": 6,
+   "wins": 4,
+   "losses": 2,
+   "pnl": 321.58,
    "muted": false,
    "history": [
     {
@@ -383,6 +410,33 @@
      "pnl_pct": 3.875,
      "before": 0.499,
      "after": 0.557,
+     "role": "corroborating"
+    },
+    {
+     "t": "2026-12-21T19:30:17.426Z",
+     "trade_id": "tr_mxrnxhllfeq9",
+     "symbol": "DGX",
+     "pnl_pct": -0.222,
+     "before": 0.557,
+     "after": 0.55,
+     "role": "corroborating"
+    },
+    {
+     "t": "2026-12-21T19:30:17.506Z",
+     "trade_id": "tr_mxt3huqvtif0",
+     "symbol": "GM",
+     "pnl_pct": 7.533,
+     "before": 0.55,
+     "after": 0.61,
+     "role": "corroborating"
+    },
+    {
+     "t": "2026-12-21T19:30:18.196Z",
+     "trade_id": "tr_mxt7jsb7f38u",
+     "symbol": "AIR",
+     "pnl_pct": 2.177,
+     "before": 0.61,
+     "after": 0.658,
      "role": "corroborating"
     }
    ]
@@ -422,13 +476,50 @@
    "label": "moomoo.com",
    "kind": "publisher",
    "initial_trust": 0.45,
-   "trust": 0.45,
-   "trades": 0,
-   "wins": 0,
+   "trust": 0.795,
+   "trades": 4,
+   "wins": 4,
    "losses": 0,
-   "pnl": 0,
+   "pnl": 466.03,
    "muted": false,
-   "history": []
+   "history": [
+    {
+     "t": "2026-12-21T19:30:17.253Z",
+     "trade_id": "tr_mxrnxhg5vtep",
+     "symbol": "TDS",
+     "pnl_pct": 4.571,
+     "before": 0.45,
+     "after": 0.568,
+     "role": "lead"
+    },
+    {
+     "t": "2026-12-21T19:30:18.196Z",
+     "trade_id": "tr_mxt7jsb7f38u",
+     "symbol": "AIR",
+     "pnl_pct": 2.177,
+     "before": 0.568,
+     "after": 0.664,
+     "role": "lead"
+    },
+    {
+     "t": "2026-12-21T19:30:18.618Z",
+     "trade_id": "tr_mxtd0ww4vtwp",
+     "symbol": "HIMS",
+     "pnl_pct": 0.527,
+     "before": 0.664,
+     "after": 0.679,
+     "role": "corroborating"
+    },
+    {
+     "t": "2026-12-21T19:30:19.157Z",
+     "trade_id": "tr_mxtd0xbh19dh",
+     "symbol": "DAN",
+     "pnl_pct": 4.093,
+     "before": 0.679,
+     "after": 0.795,
+     "role": "lead"
+    }
+   ]
   },
   "pub:streetinsider.com": {
    "label": "streetinsider.com",
@@ -482,13 +573,23 @@
    "label": "quantisnow.com",
    "kind": "publisher",
    "initial_trust": 0.45,
-   "trust": 0.45,
-   "trades": 0,
+   "trust": 0.425,
+   "trades": 1,
    "wins": 0,
-   "losses": 0,
-   "pnl": 0,
+   "losses": 1,
+   "pnl": -16.88,
    "muted": false,
-   "history": []
+   "history": [
+    {
+     "t": "2026-12-21T19:30:18.374Z",
+     "trade_id": "tr_mxtd0wl5fx8i",
+     "symbol": "PFS",
+     "pnl_pct": -0.418,
+     "before": 0.45,
+     "after": 0.425,
+     "role": "lead"
+    }
+   ]
   },
   "pub:investegate.co.uk": {
    "label": "investegate.co.uk",
@@ -554,11 +655,11 @@
    "label": "avanza.se",
    "kind": "publisher",
    "initial_trust": 0.45,
-   "trust": 0.508,
-   "trades": 1,
+   "trust": 0.495,
+   "trades": 2,
    "wins": 1,
-   "losses": 0,
-   "pnl": 80.52,
+   "losses": 1,
+   "pnl": 72.12,
    "muted": false,
    "history": [
     {
@@ -569,6 +670,15 @@
      "before": 0.45,
      "after": 0.508,
      "role": "corroborating"
+    },
+    {
+     "t": "2026-12-21T19:30:17.426Z",
+     "trade_id": "tr_mxrnxhllfeq9",
+     "symbol": "DGX",
+     "pnl_pct": -0.222,
+     "before": 0.508,
+     "after": 0.495,
+     "role": "lead"
     }
    ]
   },
@@ -622,11 +732,11 @@
    "label": "Business Wire (company press releases)",
    "kind": "publisher",
    "initial_trust": 0.55,
-   "trust": 0.684,
-   "trades": 2,
-   "wins": 2,
+   "trust": 0.793,
+   "trades": 3,
+   "wins": 3,
    "losses": 0,
-   "pnl": 182.34,
+   "pnl": 305.48,
    "muted": false,
    "history": [
     {
@@ -645,6 +755,15 @@
      "pnl_pct": 1.473,
      "before": 0.609,
      "after": 0.684,
+     "role": "lead"
+    },
+    {
+     "t": "2026-12-21T19:30:18.854Z",
+     "trade_id": "tr_mxtd0wzsqb5p",
+     "symbol": "LTC",
+     "pnl_pct": 3.037,
+     "before": 0.684,
+     "after": 0.793,
      "role": "lead"
     }
    ]
@@ -677,13 +796,23 @@
    "label": "de.marketscreener.com",
    "kind": "publisher",
    "initial_trust": 0.45,
-   "trust": 0.45,
-   "trades": 0,
-   "wins": 0,
+   "trust": 0.508,
+   "trades": 1,
+   "wins": 1,
    "losses": 0,
-   "pnl": 0,
+   "pnl": 80.93,
    "muted": false,
-   "history": []
+   "history": [
+    {
+     "t": "2026-12-21T19:30:19.157Z",
+     "trade_id": "tr_mxtd0xbh19dh",
+     "symbol": "DAN",
+     "pnl_pct": 4.093,
+     "before": 0.45,
+     "after": 0.508,
+     "role": "corroborating"
+    }
+   ]
   },
   "pub:pap-mediaroom.pl": {
    "label": "pap-mediaroom.pl",
@@ -1797,13 +1926,23 @@
    "label": "ayondo.com",
    "kind": "publisher",
    "initial_trust": 0.45,
-   "trust": 0.45,
-   "trades": 0,
-   "wins": 0,
+   "trust": 0.481,
+   "trades": 1,
+   "wins": 1,
    "losses": 0,
-   "pnl": 0,
+   "pnl": 21.35,
    "muted": false,
-   "history": []
+   "history": [
+    {
+     "t": "2026-12-21T19:30:18.618Z",
+     "trade_id": "tr_mxtd0ww4vtwp",
+     "symbol": "HIMS",
+     "pnl_pct": 0.527,
+     "before": 0.45,
+     "after": 0.481,
+     "role": "lead"
+    }
+   ]
   },
   "pub:cgmagonline.com": {
    "label": "cgmagonline.com",
@@ -2673,7 +2812,7 @@
   {
    "id": "tr_mxrnxhg5vtep",
    "symbol": "TDS",
-   "status": "closing",
+   "status": "closed",
    "news": {
     "id": "bz:146456045",
     "source": "pub:moomoo.com",
@@ -2716,7 +2855,13 @@
    "exit_order_id": "dc724911-94e7-4476-97dc-82ac1c9b9598",
    "exit_submitted_at": "2026-12-21T19:25:47.506Z",
    "exit_reason": "pilot ended",
-   "exit_detail": "The pilot window has closed, so the position was sold."
+   "exit_detail": "The pilot window has closed, so the position was sold.",
+   "exit_price": 35.2194,
+   "exit_time": "2026-12-21T19:25:53.704324732Z",
+   "pnl": 207.82,
+   "pnl_pct": 4.571,
+   "held_sessions": 3,
+   "learned": true
   },
   {
    "id": "tr_mxrnxhib3df3",
@@ -2897,7 +3042,7 @@
   {
    "id": "tr_mxrnxhllfeq9",
    "symbol": "DGX",
-   "status": "closing",
+   "status": "closed",
    "news": {
     "id": "bz:146455984",
     "source": "pub:avanza.se",
@@ -2947,7 +3092,13 @@
    "exit_order_id": "ed394607-3d7f-46b1-b499-5cf9a1dc1f92",
    "exit_submitted_at": "2026-12-21T19:25:51.906Z",
    "exit_reason": "pilot ended",
-   "exit_detail": "The pilot window has closed, so the position was sold."
+   "exit_detail": "The pilot window has closed, so the position was sold.",
+   "exit_price": 269.2,
+   "exit_time": "2026-12-21T19:25:54.048025545Z",
+   "pnl": -8.4,
+   "pnl_pct": -0.222,
+   "held_sessions": 3,
+   "learned": true
   },
   {
    "id": "tr_mxrr2oudebzb",
@@ -3084,7 +3235,7 @@
   {
    "id": "tr_mxt3huqvtif0",
    "symbol": "GM",
-   "status": "closing",
+   "status": "closed",
    "news": {
     "id": "bz:147490854",
     "source": "prnewswire",
@@ -3134,7 +3285,13 @@
    "exit_order_id": "7651ab6a-eff2-4416-944d-80ec11151da0",
    "exit_submitted_at": "2026-12-21T19:25:56.153Z",
    "exit_reason": "pilot ended",
-   "exit_detail": "The pilot window has closed, so the position was sold."
+   "exit_detail": "The pilot window has closed, so the position was sold.",
+   "exit_price": 90.07,
+   "exit_time": "2026-12-21T19:26:00.89991091Z",
+   "pnl": 302.88,
+   "pnl_pct": 7.533,
+   "held_sessions": 2,
+   "learned": true
   },
   {
    "id": "tr_mxt3hv2dpm8h",
@@ -3260,7 +3417,7 @@
   {
    "id": "tr_mxt7jsb7f38u",
    "symbol": "AIR",
-   "status": "closing",
+   "status": "closed",
    "news": {
     "id": "bz:147603937",
     "source": "pub:moomoo.com",
@@ -3316,12 +3473,18 @@
    "exit_order_id": "af7d0aac-f3f3-4c47-8423-6c6157a8da56",
    "exit_submitted_at": "2026-12-21T19:26:00.605Z",
    "exit_reason": "pilot ended",
-   "exit_detail": "The pilot window has closed, so the position was sold."
+   "exit_detail": "The pilot window has closed, so the position was sold.",
+   "exit_price": 111.69,
+   "exit_time": "2026-12-21T19:26:06.023019631Z",
+   "pnl": 85.68,
+   "pnl_pct": 2.177,
+   "held_sessions": 2,
+   "learned": true
   },
   {
    "id": "tr_mxtd0wl5fx8i",
    "symbol": "PFS",
-   "status": "closing",
+   "status": "closed",
    "news": {
     "id": "bz:147768306",
     "source": "pub:quantisnow.com",
@@ -3377,12 +3540,18 @@
    "exit_order_id": "a9eeccd9-e0e7-4ac4-b701-a09e6029c39f",
    "exit_submitted_at": "2026-12-21T19:26:03.038Z",
    "exit_reason": "pilot ended",
-   "exit_detail": "The pilot window has closed, so the position was sold."
+   "exit_detail": "The pilot window has closed, so the position was sold.",
+   "exit_price": 19.04,
+   "exit_time": "2026-12-21T19:26:05.717111347Z",
+   "pnl": -16.88,
+   "pnl_pct": -0.418,
+   "held_sessions": 2,
+   "learned": true
   },
   {
    "id": "tr_mxtd0ww4vtwp",
    "symbol": "HIMS",
-   "status": "closing",
+   "status": "closed",
    "news": {
     "id": "bz:147768295",
     "source": "pub:ayondo.com",
@@ -3432,12 +3601,18 @@
    "exit_order_id": "a5a26562-f4df-435a-9a78-c846f19aa8bf",
    "exit_submitted_at": "2026-12-21T19:26:05.267Z",
    "exit_reason": "pilot ended",
-   "exit_detail": "The pilot window has closed, so the position was sold."
+   "exit_detail": "The pilot window has closed, so the position was sold.",
+   "exit_price": 13.35,
+   "exit_time": "2026-12-21T19:26:07.334011003Z",
+   "pnl": 21.35,
+   "pnl_pct": 0.527,
+   "held_sessions": 2,
+   "learned": true
   },
   {
    "id": "tr_mxtd0wzsqb5p",
    "symbol": "LTC",
-   "status": "closing",
+   "status": "closed",
    "news": {
     "id": "bz:147768303",
     "source": "pub:businesswire.com",
@@ -3480,12 +3655,18 @@
    "exit_order_id": "edb8fbe3-03a0-455d-b46c-33a54eeb6e37",
    "exit_submitted_at": "2026-12-21T19:26:07.404Z",
    "exit_reason": "pilot ended",
-   "exit_detail": "The pilot window has closed, so the position was sold."
+   "exit_detail": "The pilot window has closed, so the position was sold.",
+   "exit_price": 44.44,
+   "exit_time": "2026-12-21T19:26:11.188118371Z",
+   "pnl": 123.14,
+   "pnl_pct": 3.037,
+   "held_sessions": 2,
+   "learned": true
   },
   {
    "id": "tr_mxtd0xbh19dh",
    "symbol": "DAN",
-   "status": "closing",
+   "status": "closed",
    "news": {
     "id": "bz:147768312",
     "source": "pub:moomoo.com",
@@ -3535,7 +3716,13 @@
    "exit_order_id": "cd09e3c4-fe14-46bc-80df-69a6dcfe8eaa",
    "exit_submitted_at": "2026-12-21T19:26:09.601Z",
    "exit_reason": "pilot ended",
-   "exit_detail": "The pilot window has closed, so the position was sold."
+   "exit_detail": "The pilot window has closed, so the position was sold.",
+   "exit_price": 21.11,
+   "exit_time": "2026-12-21T19:26:12.149531511Z",
+   "pnl": 161.85,
+   "pnl_pct": 4.093,
+   "held_sessions": 2,
+   "learned": true
   }
  ],
  "decisions": [
@@ -7956,7 +8143,6 @@
   }
  ],
  "seen": {
-  "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-079551": 1797449307351,
   "bz:145856011": 1797449551196,
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/16/3423066/0/en/brandywine-realty-trust-announces-quarterly-common-dividend-and-confirms-fourth-quarter-2026-earnings-release-and-conference-call.html": 1797449796339,
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/16/3423069/0/en/rubico-inc-announces-fiscal-year-and-fourth-quarter-2026-adjusted-ebitda-estimates-of-approximately-10-0-to-10-4-million-and-3-7-to-4-1-million.html": 1797450567590,
@@ -11374,7 +11560,7 @@
  },
  "cursors": {
   "mail_last_uid": 1361,
-  "news_since": "2026-12-21T19:26:11.737Z"
+  "news_since": "2026-12-21T19:30:20.382Z"
  },
  "days": {
   "2026-12-16": {
@@ -11444,7 +11630,7 @@
    "news_read": 242,
    "screened": 138,
    "entered": 0,
-   "exited": 3,
+   "exited": 11,
    "skipped": {
     "news link may not open for readers": 20,
     "not a company event": 6,
@@ -11499,7 +11685,7 @@
    "infra_usd": 0
   },
   "2026-12-21": {
-   "runs": 87,
+   "runs": 88,
    "llm_calls": 4,
    "input_tokens": 12853,
    "output_tokens": 9929,
@@ -11578,29 +11764,18 @@
   }
  ],
  "account": {
-  "equity": 102038.94,
-  "cash": 101637.66,
-  "positions_value": 401.28,
+  "equity": 102038.75,
+  "cash": 102038.75,
+  "positions_value": 0,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-21T19:26:11.822Z"
+  "updated_at": "2026-12-21T19:30:20.884Z"
  },
- "positions": [
-  {
-   "symbol": "DAN",
-   "qty": 19,
-   "avg_entry": 20.28,
-   "price": 21.12,
-   "value": 401.28,
-   "pnl": 15.96,
-   "pnl_pct": 4.14,
-   "pct_of_portfolio": 0.39
-  }
- ],
+ "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-22T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-21T19:26:11.822Z"
+  "checked_at": "2026-12-21T19:30:20.884Z"
  },
  "calendar": [
   "2026-12-02",
@@ -11652,34 +11827,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 4,
-   "checked_at": "2026-12-21T19:24:46.171Z"
+   "count": 0,
+   "checked_at": "2026-12-21T19:30:19.312Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T19:24:46.201Z"
+   "checked_at": "2026-12-21T19:30:19.362Z"
   },
   "globenewswire": {
    "ok": true,
-   "count": 3,
-   "checked_at": "2026-12-21T19:24:46.164Z"
+   "count": 0,
+   "checked_at": "2026-12-21T19:30:19.290Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 150,
-   "checked_at": "2026-12-21T19:24:46.427Z"
+   "count": 0,
+   "checked_at": "2026-12-21T19:30:19.434Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 85,
-   "checked_at": "2026-12-21T19:24:47.352Z"
+   "count": 0,
+   "checked_at": "2026-12-21T19:30:19.756Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1306,
-  "last_tick": "2026-12-21T19:24:44.695Z",
+  "ticks": 1307,
+  "last_tick": "2026-12-21T19:30:15.980Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -11688,7 +11863,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-21T19:26:11.826Z",
+ "updated_at": "2026-12-21T19:30:20.886Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
