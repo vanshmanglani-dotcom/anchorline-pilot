@@ -3752,17 +3752,6 @@
  "decisions": [
   {
    "t": "2026-12-17T20:04:36.816Z",
-   "symbol": "SPGI",
-   "headline": "S&P Global Ratings Upgrades Tokio Marine HCC Financial Strength Ratings",
-   "source": "globenewswire",
-   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423966/4836/en/s-p-global-ratings-raises-tokio-marine-hcc-ratings-with-stable-outlook.html",
-   "published_at": "2026-12-17T20:01:38Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Issuing a rating upgrade for a third-party client is ordinary business for S&P Global and has no stock impact."
-  },
-  {
-   "t": "2026-12-17T20:04:36.816Z",
    "symbol": "NEE",
    "headline": "NextEra Energy Ranked Highest Among Electric Investor-Owned Utilities in 2026 ACSI",
    "source": "pub:fidelity.com",
@@ -8165,11 +8154,20 @@
    "action": "skip",
    "bucket": "no clear catalyst",
    "reason": "Law firm shareholder solicitation notices are non-material routine events that do not generate actionable stock movement."
+  },
+  {
+   "t": "2026-12-21T20:45:14.079Z",
+   "symbol": "GOOGL",
+   "headline": "GOOGL, GOOG, GOOGM, GOOGN Investors Have Opportunity to Lead Alphabet Inc. Securities Lawsuit",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/googl-goog-googm-googn-investors-have-opportunity-to-lead-alphabet-inc-securities-lawsuit-302973004.html",
+   "published_at": "2026-12-21T20:41:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine class action lawsuit solicitation notice by a law firm which is not a material market-moving event."
   }
  ],
  "seen": {
-  "prnewswire:https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-sk-hynix-inc-investors-to-inquire-about-securities-class-action-investigation---skhy-302969661.html": 1797453832316,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-079649": 1797453832316,
   "prnewswire:https://www.prnewswire.com/news-releases/tenx-deadline-tenx-investors-have-opportunity-to-lead-tenax-therapeutics-inc-securities-fraud-lawsuit-302969674.html": 1797454565197,
   "sec:urn:tag:sec.gov,2008:accession-number=0001683168-26-009584": 1797454565197,
   "prnewswire:https://www.prnewswire.com/news-releases/srxh-investors-have-opportunity-to-lead-srx-global-inc-fka-srx-health-solutions-inc-securities-lawsuit-302969666.html": 1797454565197,
@@ -9761,7 +9759,8 @@
   "prnewswire:https://www.prnewswire.com/news-releases/srxh-investors-have-opportunity-to-lead-srx-global-inc-fka-srx-health-solutions-inc-securities-lawsuit-302973000.html": 1797885177571,
   "sec:urn:tag:sec.gov,2008:accession-number=0001999371-26-028150": 1797885424761,
   "prnewswire:https://www.prnewswire.com/news-releases/rcat-investors-have-opportunity-to-lead-red-cat-holdings-inc-securities-fraud-lawsuit-302972999.html": 1797885424761,
-  "prnewswire:https://www.prnewswire.com/news-releases/cvrx-deadline-cvrx-investors-with-losses-have-opportunity-to-lead-cvrx-inc-securities-fraud-lawsuit-302973001.html": 1797885668106
+  "prnewswire:https://www.prnewswire.com/news-releases/cvrx-deadline-cvrx-investors-with-losses-have-opportunity-to-lead-cvrx-inc-securities-fraud-lawsuit-302973001.html": 1797885668106,
+  "prnewswire:https://www.prnewswire.com/news-releases/googl-goog-googm-googn-investors-have-opportunity-to-lead-alphabet-inc-securities-lawsuit-302973004.html": 1797885912446
  },
  "recent": {
   "LMN": [
@@ -11761,11 +11760,19 @@
     "url": "https://www.prnewswire.com/news-releases/cvrx-deadline-cvrx-investors-with-losses-have-opportunity-to-lead-cvrx-inc-securities-fraud-lawsuit-302973001.html",
     "t": "2026-12-21T20:38:00.000Z"
    }
+  ],
+  "GOOGL": [
+   {
+    "source": "prnewswire",
+    "headline": "GOOGL, GOOG, GOOGM, GOOGN Investors Have Opportunity to Lead Alphabet Inc. Securities Lawsuit",
+    "url": "https://www.prnewswire.com/news-releases/googl-goog-googm-googn-investors-have-opportunity-to-lead-alphabet-inc-securities-lawsuit-302973004.html",
+    "t": "2026-12-21T20:41:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1361,
-  "news_since": "2026-12-21T20:41:08.303Z"
+  "news_since": "2026-12-21T20:45:14.696Z"
  },
  "days": {
   "2026-12-16": {
@@ -11832,14 +11839,14 @@
    "notes": []
   },
   "2026-12-21": {
-   "news_read": 265,
-   "screened": 150,
+   "news_read": 266,
+   "screened": 151,
    "entered": 0,
    "exited": 11,
    "skipped": {
     "news link may not open for readers": 22,
     "not a company event": 14,
-    "no clear catalyst": 102,
+    "no clear catalyst": 103,
     "conviction too low": 6,
     "negative news (long-only pilot)": 9,
     "stale news": 5,
@@ -11890,11 +11897,11 @@
    "infra_usd": 0
   },
   "2026-12-21": {
-   "runs": 107,
-   "llm_calls": 7,
-   "input_tokens": 14963,
-   "output_tokens": 10775,
-   "llm_usd": 0.05163,
+   "runs": 108,
+   "llm_calls": 8,
+   "input_tokens": 15436,
+   "output_tokens": 10848,
+   "llm_usd": 0.052259,
    "infra_usd": 0
   }
  },
@@ -11973,14 +11980,14 @@
   "cash": 102038.75,
   "positions_value": 0,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-21T20:41:08.409Z"
+  "updated_at": "2026-12-21T20:45:15.239Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-22T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-21T20:41:08.409Z"
+  "checked_at": "2026-12-21T20:45:15.239Z"
  },
  "calendar": [
   "2026-12-02",
@@ -12032,34 +12039,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 2,
-   "checked_at": "2026-12-21T20:41:07.832Z"
+   "count": 1,
+   "checked_at": "2026-12-21T20:45:11.363Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:41:07.849Z"
+   "checked_at": "2026-12-21T20:45:11.368Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:41:07.879Z"
+   "checked_at": "2026-12-21T20:45:11.375Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:41:07.997Z"
+   "checked_at": "2026-12-21T20:45:11.517Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-21T20:41:08.106Z"
+   "count": 0,
+   "checked_at": "2026-12-21T20:45:12.446Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1326,
-  "last_tick": "2026-12-21T20:41:06.666Z",
+  "ticks": 1327,
+  "last_tick": "2026-12-21T20:45:09.892Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -12068,7 +12075,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-21T20:41:08.411Z",
+ "updated_at": "2026-12-21T20:45:15.241Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
