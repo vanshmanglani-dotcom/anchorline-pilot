@@ -8156,14 +8156,6 @@
   }
  ],
  "seen": {
-  "bz:145897225": 1797451554339,
-  "bz:145895888": 1797451554339,
-  "bz:145895887": 1797451554339,
-  "bz:145895886": 1797451554339,
-  "bz:145895885": 1797451554339,
-  "bz:145895884": 1797451554339,
-  "bz:145895883": 1797451554339,
-  "bz:145895882": 1797451554339,
   "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-130098": 1797451805538,
   "prnewswire:https://www.prnewswire.com/news-releases/karim-mansour-sapprete-a-rejoindre-bd-en-tant-que-vice-president-executif-et-president-pour-leurope-302969797.html": 1797451805538,
   "prnewswire:https://www.prnewswire.com/news-releases/slp-shareholder-investigation--robbins-llp-reminds-investors-it-is-investigating-possible-violations-of-securities-laws-and-breaches-of-fiduciary-duties-by-simulations-plus-inc-and-its-board-members-302969623.html": 1797452075452,
@@ -11692,7 +11684,7 @@
  },
  "cursors": {
   "mail_last_uid": 1361,
-  "news_since": "2026-12-21T20:03:39.030Z"
+  "news_since": "2026-12-21T20:07:50.681Z"
  },
  "days": {
   "2026-12-16": {
@@ -11817,7 +11809,7 @@
    "infra_usd": 0
   },
   "2026-12-21": {
-   "runs": 97,
+   "runs": 98,
    "llm_calls": 6,
    "input_tokens": 14317,
    "output_tokens": 10569,
@@ -11900,14 +11892,14 @@
   "cash": 102038.75,
   "positions_value": 0,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-21T20:03:39.056Z"
+  "updated_at": "2026-12-21T20:07:50.723Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-22T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-21T20:03:39.056Z"
+  "checked_at": "2026-12-21T20:07:50.723Z"
  },
  "calendar": [
   "2026-12-02",
@@ -11959,34 +11951,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-21T20:03:34.586Z"
+   "count": 0,
+   "checked_at": "2026-12-21T20:07:42.304Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:03:34.596Z"
+   "checked_at": "2026-12-21T20:07:42.323Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:03:34.598Z"
+   "checked_at": "2026-12-21T20:07:42.303Z"
   },
   "benzinga": {
    "ok": true,
    "count": 8,
-   "checked_at": "2026-12-21T20:03:34.587Z"
+   "checked_at": "2026-12-21T20:07:42.295Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:03:34.919Z"
+   "checked_at": "2026-12-21T20:07:50.620Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1316,
-  "last_tick": "2026-12-21T20:03:33.198Z",
+  "ticks": 1317,
+  "last_tick": "2026-12-21T20:07:41.184Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -11995,7 +11987,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-21T20:03:39.057Z",
+ "updated_at": "2026-12-21T20:07:50.725Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
