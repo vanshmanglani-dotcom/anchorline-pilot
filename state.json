@@ -2944,10 +2944,10 @@
    "entry_date": "2026-12-18",
    "cost": 4020.48,
    "qty_bought": 48,
-   "last_price": 85.52,
-   "unrealized": 84.48,
-   "unrealized_pct": 2.101,
-   "pct_of_portfolio": 4.04,
+   "last_price": 86.12,
+   "unrealized": 113.28,
+   "unrealized_pct": 2.818,
+   "pct_of_portfolio": 4.07,
    "sessions_held": 2
   },
   {
@@ -3055,10 +3055,10 @@
    "entry_date": "2026-12-18",
    "cost": 4029,
    "qty_bought": 316,
-   "last_price": 13.37,
-   "unrealized": 195.92,
-   "unrealized_pct": 4.863,
-   "pct_of_portfolio": 4.16,
+   "last_price": 13.33,
+   "unrealized": 183.28,
+   "unrealized_pct": 4.549,
+   "pct_of_portfolio": 4.15,
    "sessions_held": 2
   },
   {
@@ -3220,10 +3220,10 @@
    "entry_date": "2026-12-18",
    "cost": 4050.4,
    "qty_bought": 305,
-   "last_price": 13.53,
-   "unrealized": 76.25,
-   "unrealized_pct": 1.883,
-   "pct_of_portfolio": 4.06,
+   "last_price": 13.5586,
+   "unrealized": 84.97,
+   "unrealized_pct": 2.098,
+   "pct_of_portfolio": 4.07,
    "sessions_held": 2
   },
   {
@@ -9749,7 +9749,7 @@
    "infra_usd": 0
   },
   "2026-12-21": {
-   "runs": 47,
+   "runs": 48,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -9817,11 +9817,11 @@
   }
  ],
  "account": {
-  "equity": 101538.64,
+  "equity": 101563.52,
   "cash": 55961.85,
-  "positions_value": 45576.79,
+  "positions_value": 45601.67,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-21T09:26:01.761Z"
+  "updated_at": "2026-12-21T09:33:05.058Z"
  },
  "positions": [
   {
@@ -9878,21 +9878,21 @@
    "symbol": "GM",
    "qty": 48,
    "avg_entry": 83.76,
-   "price": 85.52,
-   "value": 4104.96,
-   "pnl": 84.48,
-   "pnl_pct": 2.1,
-   "pct_of_portfolio": 4.04
+   "price": 86.12,
+   "value": 4133.76,
+   "pnl": 113.28,
+   "pnl_pct": 2.82,
+   "pct_of_portfolio": 4.07
   },
   {
    "symbol": "HIMS",
    "qty": 305,
    "avg_entry": 13.28,
-   "price": 13.53,
-   "value": 4126.65,
-   "pnl": 76.25,
-   "pnl_pct": 1.88,
-   "pct_of_portfolio": 4.06
+   "price": 13.5586,
+   "value": 4135.373,
+   "pnl": 84.973,
+   "pnl_pct": 2.1,
+   "pct_of_portfolio": 4.07
   },
   {
    "symbol": "LTC",
@@ -9918,11 +9918,11 @@
    "symbol": "SOFI",
    "qty": 316,
    "avg_entry": 12.75,
-   "price": 13.37,
-   "value": 4224.92,
-   "pnl": 195.92,
-   "pnl_pct": 4.86,
-   "pct_of_portfolio": 4.16
+   "price": 13.33,
+   "value": 4212.28,
+   "pnl": 183.28,
+   "pnl_pct": 4.55,
+   "pct_of_portfolio": 4.15
   },
   {
    "symbol": "TDS",
@@ -9939,7 +9939,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-21T09:26:01.761Z"
+  "checked_at": "2026-12-21T09:33:05.058Z"
  },
  "calendar": [
   "2026-12-02",
@@ -10017,8 +10017,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1266,
-  "last_tick": "2026-12-21T09:26:00.411Z",
+  "ticks": 1267,
+  "last_tick": "2026-12-21T09:33:03.488Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -10027,7 +10027,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-21T09:26:01.763Z",
+ "updated_at": "2026-12-21T09:33:05.060Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
