@@ -2279,6 +2279,18 @@
    "pnl": 0,
    "muted": false,
    "history": []
+  },
+  "pub:africa.com": {
+   "label": "africa.com",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
   }
  },
  "trades": [
@@ -3726,72 +3738,6 @@
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-17T19:06:34.453Z",
-   "symbol": "ARMK",
-   "headline": "Aramark's Avendra International Acquires Spanish-Based Coperama",
-   "source": "pub:businesswire.com",
-   "url": "https://www.businesswire.com/newsroom/industry/retail/food-beverage",
-   "score": 0.599,
-   "action": "skip",
-   "bucket": "daily or portfolio limit reached",
-   "reason": "Limit reached (8 new positions a day, 14 open at once)."
-  },
-  {
-   "t": "2026-12-17T19:06:34.453Z",
-   "symbol": "USB",
-   "headline": "U.S. Bank Completes First Live Stablecoin-Enabled Fund Subscription",
-   "source": "pub:barchart.com",
-   "url": "https://www.barchart.com/press-releases/9327774/u-s-bank-completes-its-first-stablecoin-enabled-fund-subscription",
-   "score": 0.593,
-   "action": "skip",
-   "bucket": "daily or portfolio limit reached",
-   "reason": "Limit reached (8 new positions a day, 14 open at once)."
-  },
-  {
-   "t": "2026-12-17T19:06:34.453Z",
-   "symbol": "MAR",
-   "headline": "Homes & Villas by Marriott Bonvoy Launches Flex Pay Solution",
-   "source": "prnewswire",
-   "url": "https://www.prnewswire.com/news-releases/homes--villas-by-marriott-bonvoy-gives-guests-more-flexibility-in-how-they-pay-for-their-stay-with-flex-pay-launch-302970848.html",
-   "score": 0.583,
-   "action": "skip",
-   "bucket": "daily or portfolio limit reached",
-   "reason": "Limit reached (8 new positions a day, 14 open at once)."
-  },
-  {
-   "t": "2026-12-17T19:06:34.453Z",
-   "symbol": "AXON",
-   "headline": "Axon Announces Adoption of Drone as First Responder Programs by Multiple US Public Safety Agencies",
-   "source": "prnewswire",
-   "url": "https://www.prnewswire.com/news-releases/first-on-scene-axon-air-drone-as-first-responder-programs-cutting-response-times-up-to-65-302969900.html",
-   "score": 0.581,
-   "action": "skip",
-   "bucket": "daily or portfolio limit reached",
-   "reason": "Limit reached (8 new positions a day, 14 open at once)."
-  },
-  {
-   "t": "2026-12-17T19:35:35.753Z",
-   "symbol": "YSWY",
-   "headline": "Yesway Opens New Allsup's Store in Lorenzo, Texas",
-   "source": "prnewswire",
-   "url": "https://www.prnewswire.com/news-releases/yesway-opens-new-allsups-store-in-lorenzo-texas-302971177.html",
-   "published_at": "2026-12-17T19:31:00.000Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "A single store opening is routine business operations and not material enough to move the stock."
-  },
-  {
-   "t": "2026-12-17T19:35:35.753Z",
-   "symbol": "MTN",
-   "headline": "Vail Resorts Board of Directors Issues Update on its 2026 Annual Shareholder Meeting Vote",
-   "source": "prnewswire",
-   "url": "https://www.prnewswire.com/news-releases/vail-resorts-board-of-directors-issues-update-on-its-2026-annual-shareholder-meeting-vote-302971168.html",
-   "published_at": "2026-12-17T19:30:00.000Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Procedural updates regarding an annual shareholder meeting vote are generally routine corporate governance with limited short-term stock price impact."
-  },
   {
    "t": "2026-12-17T20:04:36.815Z",
    "symbol": "BLK",
@@ -8140,6 +8086,73 @@
    "action": "skip",
    "bucket": "no clear catalyst",
    "reason": "Opening a corporate office in Miami is routine operational expansion and does not have a material financial impact expected to move the stock over 1-2 sessions."
+  },
+  {
+   "t": "2026-12-21T20:03:39.004Z",
+   "symbol": "RY",
+   "headline": "RBC CEO Dave McKay Scheduled to Speak at Canadian Bank CEO Conference",
+   "source": "pub:investingnews.com",
+   "url": "https://investingnews.com/dave-mckay-of-rbc-to-speak-at-rbc-capital-markets-2027-canadian-bank-ceo-conference/",
+   "published_at": "2026-12-21T20:01:45Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Routine announcement of a CEO speaking at an upcoming investor conference is non-material."
+  },
+  {
+   "t": "2026-12-21T20:03:39.004Z",
+   "symbol": "CVX",
+   "headline": "Chevron Secures Contract Area 106 in Libya's Sirte Basin",
+   "source": "pub:africa.com",
+   "url": "https://africa.com/apo/libyas-highway-to-2-million-barrels-per-day-bpd-opens-new-frontiers-for-oil-and-gas-investment",
+   "published_at": "2026-12-21T20:01:42Z",
+   "action": "skip",
+   "bucket": "conviction too low",
+   "score": 0.456,
+   "reason": "Score 0.456 is below the bar of 0.55 (event strength 0.48, source trust 0.45). Securing new exploration rights expands upstream acreage, but is unlikely to create a significant short-term move for an energy mega-cap."
+  },
+  {
+   "t": "2026-12-21T20:03:39.004Z",
+   "symbol": "MCK",
+   "headline": "Deutsche Bank Maintains Buy Rating and Price Target for McKesson",
+   "source": "pub:moomoo.com",
+   "url": "https://www.moomoo.com/hans/news/post/1008205118/mckesson-may-benefit-from-new-medicare-drug-pricing-rules-deutsche",
+   "published_at": "2026-12-21T20:01:38Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Reiteration of existing ratings and price targets is routine commentary and does not typically move share prices."
+  },
+  {
+   "t": "2026-12-21T20:03:39.004Z",
+   "symbol": "META",
+   "headline": "Stifel Maintains Buy Rating and $765 Price Target for Meta Platforms",
+   "source": "pub:moomoo.com",
+   "url": "https://www.moomoo.com/news/post/1008190359/stifel-maintains-meta-platforms-metaus-with-buy-rating-maintains-target",
+   "published_at": "2026-12-21T20:01:33Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Reiterated analyst ratings with maintained price targets are routine and non-material for a mega-cap stock."
+  },
+  {
+   "t": "2026-12-21T20:03:39.004Z",
+   "symbol": "AAPL",
+   "headline": "Apple Expands AirPods Hearing Aid Support to Mexico",
+   "source": "pub:appleosophy.com",
+   "url": "https://appleosophy.com/2026/12/21/apple-expands-airpods-pro-hearing-aid-support-to-mexico/",
+   "published_at": "2026-12-21T20:01:32Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Expanding existing peripheral software features to a single regional market is incremental and immaterial to Apple's valuation."
+  },
+  {
+   "t": "2026-12-21T20:03:39.029Z",
+   "symbol": "APH",
+   "headline": "Jefferies Initiates Coverage on Amphenol Corporation",
+   "source": "pub:moomoo.com",
+   "url": "https://www.moomoo.com/hant/news/flash/1008186081/amphenol-corp-jefferies-assumes-coverage-with-buy-rating-target-price",
+   "action": "skip",
+   "bucket": "pilot ended",
+   "score": 0.699,
+   "reason": "The pilot window has closed."
   }
  ],
  "seen": {
@@ -9737,7 +9750,15 @@
   "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057631": 1797882155958,
   "prnewswire:https://www.prnewswire.com/news-releases/gof-investors-have-opportunity-to-lead-guggenheim-strategic-opportunities-fund-securities-fraud-lawsuit-302972406.html": 1797882155958,
   "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057633": 1797882642947,
-  "prnewswire:https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-sk-hynix-inc-investors-to-inquire-about-securities-class-action-investigation---skhy-302972972.html": 1797883171638
+  "prnewswire:https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-sk-hynix-inc-investors-to-inquire-about-securities-class-action-investigation---skhy-302972972.html": 1797883171638,
+  "bz:149093130": 1797883414919,
+  "bz:149093129": 1797883414919,
+  "bz:149092246": 1797883414919,
+  "bz:149092245": 1797883414919,
+  "bz:149092244": 1797883414919,
+  "bz:149092243": 1797883414919,
+  "bz:149092242": 1797883414919,
+  "bz:149092241": 1797883414919
  },
  "recent": {
   "LMN": [
@@ -11603,11 +11624,75 @@
     "url": "https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-sk-hynix-inc-investors-to-inquire-about-securities-class-action-investigation---skhy-302972972.html",
     "t": "2026-12-21T19:57:00.000Z"
    }
+  ],
+  "PGR": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Progressive Insider Sells Shares Worth $621,657",
+    "url": "https://www.marketscreener.com/news/progressive-insider-sold-shares-worth-621-657-according-to-a-recent-sec-filing-ce7850d3da8cf023",
+    "t": "2026-12-21T20:02:34Z"
+   }
+  ],
+  "GS": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Goldman Sachs Adjusts Price Target on Carnival Corporation",
+    "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-carnival-to-40-from-35-ce7850d3d98aff2d",
+    "t": "2026-12-21T20:02:32Z"
+   }
+  ],
+  "RY": [
+   {
+    "source": "pub:investingnews.com",
+    "headline": "RBC CEO Dave McKay Scheduled to Speak at Canadian Bank CEO Conference",
+    "url": "https://investingnews.com/dave-mckay-of-rbc-to-speak-at-rbc-capital-markets-2027-canadian-bank-ceo-conference/",
+    "t": "2026-12-21T20:01:45Z"
+   }
+  ],
+  "CVX": [
+   {
+    "source": "pub:africa.com",
+    "headline": "Chevron Secures Contract Area 106 in Libya's Sirte Basin",
+    "url": "https://africa.com/apo/libyas-highway-to-2-million-barrels-per-day-bpd-opens-new-frontiers-for-oil-and-gas-investment",
+    "t": "2026-12-21T20:01:42Z"
+   }
+  ],
+  "APH": [
+   {
+    "source": "pub:moomoo.com",
+    "headline": "Jefferies Initiates Coverage on Amphenol Corporation",
+    "url": "https://www.moomoo.com/hant/news/flash/1008186081/amphenol-corp-jefferies-assumes-coverage-with-buy-rating-target-price",
+    "t": "2026-12-21T20:01:42Z"
+   }
+  ],
+  "MCK": [
+   {
+    "source": "pub:moomoo.com",
+    "headline": "Deutsche Bank Maintains Buy Rating and Price Target for McKesson",
+    "url": "https://www.moomoo.com/hans/news/post/1008205118/mckesson-may-benefit-from-new-medicare-drug-pricing-rules-deutsche",
+    "t": "2026-12-21T20:01:38Z"
+   }
+  ],
+  "META": [
+   {
+    "source": "pub:moomoo.com",
+    "headline": "Stifel Maintains Buy Rating and $765 Price Target for Meta Platforms",
+    "url": "https://www.moomoo.com/news/post/1008190359/stifel-maintains-meta-platforms-metaus-with-buy-rating-maintains-target",
+    "t": "2026-12-21T20:01:33Z"
+   }
+  ],
+  "AAPL": [
+   {
+    "source": "pub:appleosophy.com",
+    "headline": "Apple Expands AirPods Hearing Aid Support to Mexico",
+    "url": "https://appleosophy.com/2026/12/21/apple-expands-airpods-pro-hearing-aid-support-to-mexico/",
+    "t": "2026-12-21T20:01:32Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1361,
-  "news_since": "2026-12-21T19:59:31.661Z"
+  "news_since": "2026-12-21T20:03:39.030Z"
  },
  "days": {
   "2026-12-16": {
@@ -11674,18 +11759,18 @@
    "notes": []
   },
   "2026-12-21": {
-   "news_read": 248,
-   "screened": 139,
+   "news_read": 256,
+   "screened": 147,
    "entered": 0,
    "exited": 11,
    "skipped": {
-    "news link may not open for readers": 20,
+    "news link may not open for readers": 22,
     "not a company event": 9,
-    "no clear catalyst": 95,
-    "conviction too low": 5,
+    "no clear catalyst": 99,
+    "conviction too low": 6,
     "negative news (long-only pilot)": 9,
     "stale news": 5,
-    "pilot ended": 5
+    "pilot ended": 6
    },
    "notes": []
   }
@@ -11732,11 +11817,11 @@
    "infra_usd": 0
   },
   "2026-12-21": {
-   "runs": 96,
-   "llm_calls": 5,
-   "input_tokens": 13272,
-   "output_tokens": 10008,
-   "llm_usd": 0.047485,
+   "runs": 97,
+   "llm_calls": 6,
+   "input_tokens": 14317,
+   "output_tokens": 10569,
+   "llm_usd": 0.050373,
    "infra_usd": 0
   }
  },
@@ -11815,14 +11900,14 @@
   "cash": 102038.75,
   "positions_value": 0,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-21T19:59:31.677Z"
+  "updated_at": "2026-12-21T20:03:39.056Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-22T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-21T19:59:31.677Z"
+  "checked_at": "2026-12-21T20:03:39.056Z"
  },
  "calendar": [
   "2026-12-02",
@@ -11875,33 +11960,33 @@
   "prnewswire": {
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-21T19:59:29.249Z"
+   "checked_at": "2026-12-21T20:03:34.586Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T19:59:29.271Z"
+   "checked_at": "2026-12-21T20:03:34.596Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T19:59:29.322Z"
+   "checked_at": "2026-12-21T20:03:34.598Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-21T19:59:29.249Z"
+   "count": 8,
+   "checked_at": "2026-12-21T20:03:34.587Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T19:59:31.638Z"
+   "checked_at": "2026-12-21T20:03:34.919Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1315,
-  "last_tick": "2026-12-21T19:59:28.132Z",
+  "ticks": 1316,
+  "last_tick": "2026-12-21T20:03:33.198Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -11910,7 +11995,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-21T19:59:31.679Z",
+ "updated_at": "2026-12-21T20:03:39.057Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
