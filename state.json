@@ -3727,17 +3727,6 @@
  ],
  "decisions": [
   {
-   "t": "2026-12-17T19:06:34.452Z",
-   "symbol": "CIFR",
-   "headline": "Cipher Digital Announces Key Development Milestones for Texas Data Center Sites",
-   "source": "globenewswire",
-   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423643/0/en/cipher-digital-achieves-key-milestones-across-texas-portfolio.html",
-   "score": 0.6,
-   "action": "skip",
-   "bucket": "daily or portfolio limit reached",
-   "reason": "Limit reached (8 new positions a day, 14 open at once)."
-  },
-  {
    "t": "2026-12-17T19:06:34.453Z",
    "symbol": "ARMK",
    "headline": "Aramark's Avendra International Acquires Spanish-Based Coperama",
@@ -8140,10 +8129,20 @@
    "bucket": "pilot ended",
    "score": 0.675,
    "reason": "The pilot window has closed."
+  },
+  {
+   "t": "2026-12-21T19:34:26.614Z",
+   "symbol": "MELI",
+   "headline": "MercadoLibre Establishes First Permanent U.S. Corporate Headquarters in Miami",
+   "source": "pub:negociosmagazine.com",
+   "url": "https://www.negociosmagazine.com/mercado-libre-establece-su-primera-sede-permanente-en-estados-unidos-en-wynwood-miami/",
+   "published_at": "2026-12-21T19:33:08Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Opening a corporate office in Miami is routine operational expansion and does not have a material financial impact expected to move the stock over 1-2 sessions."
   }
  ],
  "seen": {
-  "bz:145856011": 1797449551196,
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/16/3423066/0/en/brandywine-realty-trust-announces-quarterly-common-dividend-and-confirms-fourth-quarter-2026-earnings-release-and-conference-call.html": 1797449796339,
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/16/3423069/0/en/rubico-inc-announces-fiscal-year-and-fourth-quarter-2026-adjusted-ebitda-estimates-of-approximately-10-0-to-10-4-million-and-3-7-to-4-1-million.html": 1797450567590,
   "bz:145897225": 1797451554339,
@@ -9734,7 +9733,8 @@
   "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-139299": 1797881087353,
   "sec:urn:tag:sec.gov,2008:accession-number=0001576018-26-000108": 1797881087353,
   "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057540": 1797881087353,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001140361-26-048913": 1797881087353
+  "sec:urn:tag:sec.gov,2008:accession-number=0001140361-26-048913": 1797881087353,
+  "bz:149067712": 1797881665037
  },
  "recent": {
   "LMN": [
@@ -11556,11 +11556,19 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/0001140361-26-048913-index.htm",
     "t": "2026-12-21T11:01:38.000Z"
    }
+  ],
+  "MELI": [
+   {
+    "source": "pub:negociosmagazine.com",
+    "headline": "MercadoLibre Establishes First Permanent U.S. Corporate Headquarters in Miami",
+    "url": "https://www.negociosmagazine.com/mercado-libre-establece-su-primera-sede-permanente-en-estados-unidos-en-wynwood-miami/",
+    "t": "2026-12-21T19:33:08Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1361,
-  "news_since": "2026-12-21T19:30:20.382Z"
+  "news_since": "2026-12-21T19:34:26.681Z"
  },
  "days": {
   "2026-12-16": {
@@ -11627,14 +11635,14 @@
    "notes": []
   },
   "2026-12-21": {
-   "news_read": 242,
-   "screened": 138,
+   "news_read": 243,
+   "screened": 139,
    "entered": 0,
    "exited": 11,
    "skipped": {
     "news link may not open for readers": 20,
     "not a company event": 6,
-    "no clear catalyst": 94,
+    "no clear catalyst": 95,
     "conviction too low": 5,
     "negative news (long-only pilot)": 9,
     "stale news": 5,
@@ -11685,11 +11693,11 @@
    "infra_usd": 0
   },
   "2026-12-21": {
-   "runs": 88,
-   "llm_calls": 4,
-   "input_tokens": 12853,
-   "output_tokens": 9929,
-   "llm_usd": 0.046874,
+   "runs": 89,
+   "llm_calls": 5,
+   "input_tokens": 13272,
+   "output_tokens": 10008,
+   "llm_usd": 0.047485,
    "infra_usd": 0
   }
  },
@@ -11768,14 +11776,14 @@
   "cash": 102038.75,
   "positions_value": 0,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-21T19:30:20.884Z"
+  "updated_at": "2026-12-21T19:34:26.745Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-22T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-21T19:30:20.884Z"
+  "checked_at": "2026-12-21T19:34:26.745Z"
  },
  "calendar": [
   "2026-12-02",
@@ -11828,33 +11836,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T19:30:19.312Z"
+   "checked_at": "2026-12-21T19:34:23.929Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T19:30:19.362Z"
+   "checked_at": "2026-12-21T19:34:23.944Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T19:30:19.290Z"
+   "checked_at": "2026-12-21T19:34:24.000Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-21T19:30:19.434Z"
+   "count": 1,
+   "checked_at": "2026-12-21T19:34:24.108Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T19:30:19.756Z"
+   "checked_at": "2026-12-21T19:34:25.037Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1307,
-  "last_tick": "2026-12-21T19:30:15.980Z",
+  "ticks": 1308,
+  "last_tick": "2026-12-21T19:34:22.901Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -11863,7 +11871,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-21T19:30:20.886Z",
+ "updated_at": "2026-12-21T19:34:26.748Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
