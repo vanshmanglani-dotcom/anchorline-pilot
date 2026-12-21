@@ -8143,7 +8143,6 @@
   }
  ],
  "seen": {
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/16/3423066/0/en/brandywine-realty-trust-announces-quarterly-common-dividend-and-confirms-fourth-quarter-2026-earnings-release-and-conference-call.html": 1797449796339,
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/16/3423069/0/en/rubico-inc-announces-fiscal-year-and-fourth-quarter-2026-adjusted-ebitda-estimates-of-approximately-10-0-to-10-4-million-and-3-7-to-4-1-million.html": 1797450567590,
   "bz:145897225": 1797451554339,
   "bz:145895888": 1797451554339,
@@ -9734,7 +9733,8 @@
   "sec:urn:tag:sec.gov,2008:accession-number=0001576018-26-000108": 1797881087353,
   "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057540": 1797881087353,
   "sec:urn:tag:sec.gov,2008:accession-number=0001140361-26-048913": 1797881087353,
-  "bz:149067712": 1797881665037
+  "bz:149067712": 1797881665037,
+  "prnewswire:https://www.prnewswire.com/news-releases/intc-deadline-intc-investors-have-opportunity-to-lead-intel-corporation-securities-fraud-lawsuit-302972405.html": 1797881910129
  },
  "recent": {
   "LMN": [
@@ -10403,6 +10403,12 @@
     "headline": "INTC Investors Have Opportunity to Lead Intel Corporation Securities Fraud Lawsuit with SBS Law",
     "url": "https://www.prnewswire.com/news-releases/intc-investors-have-opportunity-to-lead-intel-corporation-securities-fraud-lawsuit-with-sbs-law-302972932.html",
     "t": "2026-12-21T18:59:00.000Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "INTC Deadline: INTC Investors Have Opportunity to Lead Intel Corporation Securities Fraud Lawsuit",
+    "url": "https://www.prnewswire.com/news-releases/intc-deadline-intc-investors-have-opportunity-to-lead-intel-corporation-securities-fraud-lawsuit-302972405.html",
+    "t": "2026-12-21T19:34:00.000Z"
    }
   ],
   "HCAI": [
@@ -11568,7 +11574,7 @@
  },
  "cursors": {
   "mail_last_uid": 1361,
-  "news_since": "2026-12-21T19:34:26.681Z"
+  "news_since": "2026-12-21T19:38:30.198Z"
  },
  "days": {
   "2026-12-16": {
@@ -11635,13 +11641,13 @@
    "notes": []
   },
   "2026-12-21": {
-   "news_read": 243,
+   "news_read": 244,
    "screened": 139,
    "entered": 0,
    "exited": 11,
    "skipped": {
     "news link may not open for readers": 20,
-    "not a company event": 6,
+    "not a company event": 7,
     "no clear catalyst": 95,
     "conviction too low": 5,
     "negative news (long-only pilot)": 9,
@@ -11693,7 +11699,7 @@
    "infra_usd": 0
   },
   "2026-12-21": {
-   "runs": 89,
+   "runs": 90,
    "llm_calls": 5,
    "input_tokens": 13272,
    "output_tokens": 10008,
@@ -11776,14 +11782,14 @@
   "cash": 102038.75,
   "positions_value": 0,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-21T19:34:26.745Z"
+  "updated_at": "2026-12-21T19:38:30.268Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-22T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-21T19:34:26.745Z"
+  "checked_at": "2026-12-21T19:38:30.268Z"
  },
  "calendar": [
   "2026-12-02",
@@ -11835,34 +11841,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-21T19:34:23.929Z"
+   "count": 1,
+   "checked_at": "2026-12-21T19:38:29.831Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T19:34:23.944Z"
+   "checked_at": "2026-12-21T19:38:29.891Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T19:34:24.000Z"
+   "checked_at": "2026-12-21T19:38:30.129Z"
   },
   "benzinga": {
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-21T19:34:24.108Z"
+   "checked_at": "2026-12-21T19:38:29.888Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T19:34:25.037Z"
+   "checked_at": "2026-12-21T19:38:30.119Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1308,
-  "last_tick": "2026-12-21T19:34:22.901Z",
+  "ticks": 1309,
+  "last_tick": "2026-12-21T19:38:28.748Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -11871,7 +11877,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-21T19:34:26.748Z",
+ "updated_at": "2026-12-21T19:38:30.270Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
