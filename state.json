@@ -9734,7 +9734,9 @@
   "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057540": 1797881087353,
   "sec:urn:tag:sec.gov,2008:accession-number=0001140361-26-048913": 1797881087353,
   "bz:149067712": 1797881665037,
-  "prnewswire:https://www.prnewswire.com/news-releases/intc-deadline-intc-investors-have-opportunity-to-lead-intel-corporation-securities-fraud-lawsuit-302972405.html": 1797881910129
+  "prnewswire:https://www.prnewswire.com/news-releases/intc-deadline-intc-investors-have-opportunity-to-lead-intel-corporation-securities-fraud-lawsuit-302972405.html": 1797881910129,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057631": 1797882155958,
+  "prnewswire:https://www.prnewswire.com/news-releases/gof-investors-have-opportunity-to-lead-guggenheim-strategic-opportunities-fund-securities-fraud-lawsuit-302972406.html": 1797882155958
  },
  "recent": {
   "LMN": [
@@ -11570,11 +11572,27 @@
     "url": "https://www.negociosmagazine.com/mercado-libre-establece-su-primera-sede-permanente-en-estados-unidos-en-wynwood-miami/",
     "t": "2026-12-21T19:33:08Z"
    }
+  ],
+  "HYOR": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by HyOrc Corp: 1.01 Entry into a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; 3.02 Unregistered Sales of Equity Securities",
+    "url": "https://www.sec.gov/Archives/edgar/data/1070789/000149315226057631/0001493152-26-057631-index.htm",
+    "t": "2026-12-21T19:38:03.000Z"
+   }
+  ],
+  "GOF": [
+   {
+    "source": "prnewswire",
+    "headline": "GOF Investors Have Opportunity to Lead Guggenheim Strategic Opportunities Fund Securities Fraud Lawsuit",
+    "url": "https://www.prnewswire.com/news-releases/gof-investors-have-opportunity-to-lead-guggenheim-strategic-opportunities-fund-securities-fraud-lawsuit-302972406.html",
+    "t": "2026-12-21T19:38:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1361,
-  "news_since": "2026-12-21T19:38:30.198Z"
+  "news_since": "2026-12-21T19:42:36.022Z"
  },
  "days": {
   "2026-12-16": {
@@ -11641,13 +11659,13 @@
    "notes": []
   },
   "2026-12-21": {
-   "news_read": 244,
+   "news_read": 246,
    "screened": 139,
    "entered": 0,
    "exited": 11,
    "skipped": {
     "news link may not open for readers": 20,
-    "not a company event": 7,
+    "not a company event": 8,
     "no clear catalyst": 95,
     "conviction too low": 5,
     "negative news (long-only pilot)": 9,
@@ -11699,7 +11717,7 @@
    "infra_usd": 0
   },
   "2026-12-21": {
-   "runs": 90,
+   "runs": 91,
    "llm_calls": 5,
    "input_tokens": 13272,
    "output_tokens": 10008,
@@ -11782,14 +11800,14 @@
   "cash": 102038.75,
   "positions_value": 0,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-21T19:38:30.268Z"
+  "updated_at": "2026-12-21T19:42:36.087Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-22T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-21T19:38:30.268Z"
+  "checked_at": "2026-12-21T19:42:36.087Z"
  },
  "calendar": [
   "2026-12-02",
@@ -11842,33 +11860,33 @@
   "prnewswire": {
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-21T19:38:29.831Z"
+   "checked_at": "2026-12-21T19:42:33.374Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T19:38:29.891Z"
+   "checked_at": "2026-12-21T19:42:33.386Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T19:38:30.129Z"
+   "checked_at": "2026-12-21T19:42:33.442Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-21T19:38:29.888Z"
+   "count": 0,
+   "checked_at": "2026-12-21T19:42:33.489Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-21T19:38:30.119Z"
+   "count": 1,
+   "checked_at": "2026-12-21T19:42:35.958Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1309,
-  "last_tick": "2026-12-21T19:38:28.748Z",
+  "ticks": 1310,
+  "last_tick": "2026-12-21T19:42:32.131Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -11877,7 +11895,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-21T19:38:30.270Z",
+ "updated_at": "2026-12-21T19:42:36.090Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
