@@ -9762,7 +9762,9 @@
   "prnewswire:https://www.prnewswire.com/news-releases/cvrx-deadline-cvrx-investors-with-losses-have-opportunity-to-lead-cvrx-inc-securities-fraud-lawsuit-302973001.html": 1797885668106,
   "prnewswire:https://www.prnewswire.com/news-releases/googl-goog-googm-googn-investors-have-opportunity-to-lead-alphabet-inc-securities-lawsuit-302973004.html": 1797885912446,
   "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-080644": 1797886158246,
-  "prnewswire:https://www.prnewswire.com/news-releases/abr-deadline-abr-investors-have-opportunity-to-lead-arbor-realty-trust-inc-securities-fraud-lawsuit-302973017.html": 1797886158246
+  "prnewswire:https://www.prnewswire.com/news-releases/abr-deadline-abr-investors-have-opportunity-to-lead-arbor-realty-trust-inc-securities-fraud-lawsuit-302973017.html": 1797886158246,
+  "prnewswire:https://www.prnewswire.com/news-releases/everest-group-deadline-eg-investors-have-opportunity-to-lead-everest-group-ltd-securities-fraud-lawsuit-302973027.html": 1797886426021,
+  "prnewswire:https://www.prnewswire.com/news-releases/eyepoint-inc-deadline-eypt-investors-have-opportunity-to-lead-eyepoint-inc-securities-fraud-lawsuit-302973018.html": 1797886426021
  },
  "recent": {
   "LMN": [
@@ -11786,11 +11788,27 @@
     "url": "https://www.prnewswire.com/news-releases/abr-deadline-abr-investors-have-opportunity-to-lead-arbor-realty-trust-inc-securities-fraud-lawsuit-302973017.html",
     "t": "2026-12-21T20:46:00.000Z"
    }
+  ],
+  "EG": [
+   {
+    "source": "prnewswire",
+    "headline": "Everest Group Deadline: EG Investors Have Opportunity to Lead Everest Group, Ltd. Securities Fraud Lawsuit",
+    "url": "https://www.prnewswire.com/news-releases/everest-group-deadline-eg-investors-have-opportunity-to-lead-everest-group-ltd-securities-fraud-lawsuit-302973027.html",
+    "t": "2026-12-21T20:50:00.000Z"
+   }
+  ],
+  "EYPT": [
+   {
+    "source": "prnewswire",
+    "headline": "Eyepoint, Inc. Deadline: EYPT Investors Have Opportunity to Lead EyePoint, Inc. Securities Fraud Lawsuit",
+    "url": "https://www.prnewswire.com/news-releases/eyepoint-inc-deadline-eypt-investors-have-opportunity-to-lead-eyepoint-inc-securities-fraud-lawsuit-302973018.html",
+    "t": "2026-12-21T20:49:00.000Z"
+   }
   ]
  },
  "cursors": {
-  "mail_last_uid": 1361,
-  "news_since": "2026-12-21T20:49:40.775Z"
+  "mail_last_uid": 1362,
+  "news_since": "2026-12-21T20:53:46.036Z"
  },
  "days": {
   "2026-12-16": {
@@ -11857,13 +11875,13 @@
    "notes": []
   },
   "2026-12-21": {
-   "news_read": 268,
+   "news_read": 270,
    "screened": 151,
    "entered": 0,
    "exited": 11,
    "skipped": {
     "news link may not open for readers": 22,
-    "not a company event": 15,
+    "not a company event": 17,
     "no clear catalyst": 103,
     "conviction too low": 6,
     "negative news (long-only pilot)": 9,
@@ -11915,7 +11933,7 @@
    "infra_usd": 0
   },
   "2026-12-21": {
-   "runs": 110,
+   "runs": 111,
    "llm_calls": 8,
    "input_tokens": 15436,
    "output_tokens": 10848,
@@ -11998,14 +12016,14 @@
   "cash": 102038.75,
   "positions_value": 0,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-21T20:49:40.970Z"
+  "updated_at": "2026-12-21T20:53:46.046Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-22T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-21T20:49:40.970Z"
+  "checked_at": "2026-12-21T20:53:46.047Z"
  },
  "calendar": [
   "2026-12-02",
@@ -12057,34 +12075,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-21T20:49:37.100Z"
+   "count": 2,
+   "checked_at": "2026-12-21T20:53:45.691Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:49:37.095Z"
+   "checked_at": "2026-12-21T20:53:45.701Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:49:37.096Z"
+   "checked_at": "2026-12-21T20:53:45.798Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:49:37.051Z"
+   "checked_at": "2026-12-21T20:53:45.688Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-21T20:49:40.745Z"
+   "checked_at": "2026-12-21T20:53:46.021Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1329,
-  "last_tick": "2026-12-21T20:49:35.391Z",
+  "ticks": 1330,
+  "last_tick": "2026-12-21T20:53:44.033Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -12093,7 +12111,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-21T20:49:40.973Z",
+ "updated_at": "2026-12-21T20:53:46.050Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
@@ -12225,7 +12243,7 @@
   }
  ],
  "email_counts": {
-  "ignored": 71
+  "ignored": 72
  },
  "final_report_sent": true
 }
