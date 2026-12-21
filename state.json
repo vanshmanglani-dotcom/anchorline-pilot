@@ -9760,7 +9760,9 @@
   "sec:urn:tag:sec.gov,2008:accession-number=0001999371-26-028150": 1797885424761,
   "prnewswire:https://www.prnewswire.com/news-releases/rcat-investors-have-opportunity-to-lead-red-cat-holdings-inc-securities-fraud-lawsuit-302972999.html": 1797885424761,
   "prnewswire:https://www.prnewswire.com/news-releases/cvrx-deadline-cvrx-investors-with-losses-have-opportunity-to-lead-cvrx-inc-securities-fraud-lawsuit-302973001.html": 1797885668106,
-  "prnewswire:https://www.prnewswire.com/news-releases/googl-goog-googm-googn-investors-have-opportunity-to-lead-alphabet-inc-securities-lawsuit-302973004.html": 1797885912446
+  "prnewswire:https://www.prnewswire.com/news-releases/googl-goog-googm-googn-investors-have-opportunity-to-lead-alphabet-inc-securities-lawsuit-302973004.html": 1797885912446,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-080644": 1797886158246,
+  "prnewswire:https://www.prnewswire.com/news-releases/abr-deadline-abr-investors-have-opportunity-to-lead-arbor-realty-trust-inc-securities-fraud-lawsuit-302973017.html": 1797886158246
  },
  "recent": {
   "LMN": [
@@ -11768,11 +11770,27 @@
     "url": "https://www.prnewswire.com/news-releases/googl-goog-googm-googn-investors-have-opportunity-to-lead-alphabet-inc-securities-lawsuit-302973004.html",
     "t": "2026-12-21T20:41:00.000Z"
    }
+  ],
+  "CWGL": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Crimson Wine Group, Ltd: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+    "url": "https://www.sec.gov/Archives/edgar/data/1562151/000162828026080644/0001628280-26-080644-index.htm",
+    "t": "2026-12-21T20:48:53.000Z"
+   }
+  ],
+  "ABR": [
+   {
+    "source": "prnewswire",
+    "headline": "ABR Deadline: ABR Investors Have Opportunity to Lead Arbor Realty Trust, Inc. Securities Fraud Lawsuit",
+    "url": "https://www.prnewswire.com/news-releases/abr-deadline-abr-investors-have-opportunity-to-lead-arbor-realty-trust-inc-securities-fraud-lawsuit-302973017.html",
+    "t": "2026-12-21T20:46:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1361,
-  "news_since": "2026-12-21T20:45:14.696Z"
+  "news_since": "2026-12-21T20:49:18.321Z"
  },
  "days": {
   "2026-12-16": {
@@ -11839,13 +11857,13 @@
    "notes": []
   },
   "2026-12-21": {
-   "news_read": 266,
+   "news_read": 268,
    "screened": 151,
    "entered": 0,
    "exited": 11,
    "skipped": {
     "news link may not open for readers": 22,
-    "not a company event": 14,
+    "not a company event": 15,
     "no clear catalyst": 103,
     "conviction too low": 6,
     "negative news (long-only pilot)": 9,
@@ -11897,7 +11915,7 @@
    "infra_usd": 0
   },
   "2026-12-21": {
-   "runs": 108,
+   "runs": 109,
    "llm_calls": 8,
    "input_tokens": 15436,
    "output_tokens": 10848,
@@ -11980,14 +11998,14 @@
   "cash": 102038.75,
   "positions_value": 0,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-21T20:45:15.239Z"
+  "updated_at": "2026-12-21T20:49:18.430Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-22T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-21T20:45:15.239Z"
+  "checked_at": "2026-12-21T20:49:18.430Z"
  },
  "calendar": [
   "2026-12-02",
@@ -12040,33 +12058,33 @@
   "prnewswire": {
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-21T20:45:11.363Z"
+   "checked_at": "2026-12-21T20:49:17.952Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:45:11.368Z"
+   "checked_at": "2026-12-21T20:49:17.966Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:45:11.375Z"
+   "checked_at": "2026-12-21T20:49:18.029Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:45:11.517Z"
+   "checked_at": "2026-12-21T20:49:18.113Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-21T20:45:12.446Z"
+   "count": 1,
+   "checked_at": "2026-12-21T20:49:18.246Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1327,
-  "last_tick": "2026-12-21T20:45:09.892Z",
+  "ticks": 1328,
+  "last_tick": "2026-12-21T20:49:16.847Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -12075,7 +12093,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-21T20:45:15.241Z",
+ "updated_at": "2026-12-21T20:49:18.432Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
