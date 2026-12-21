@@ -11592,7 +11592,7 @@
  },
  "cursors": {
   "mail_last_uid": 1361,
-  "news_since": "2026-12-21T19:42:36.022Z"
+  "news_since": "2026-12-21T19:46:39.613Z"
  },
  "days": {
   "2026-12-16": {
@@ -11717,7 +11717,7 @@
    "infra_usd": 0
   },
   "2026-12-21": {
-   "runs": 91,
+   "runs": 92,
    "llm_calls": 5,
    "input_tokens": 13272,
    "output_tokens": 10008,
@@ -11800,14 +11800,14 @@
   "cash": 102038.75,
   "positions_value": 0,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-21T19:42:36.087Z"
+  "updated_at": "2026-12-21T19:46:39.767Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-22T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-21T19:42:36.087Z"
+  "checked_at": "2026-12-21T19:46:39.767Z"
  },
  "calendar": [
   "2026-12-02",
@@ -11859,34 +11859,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-21T19:42:33.374Z"
+   "count": 0,
+   "checked_at": "2026-12-21T19:46:39.204Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T19:42:33.386Z"
+   "checked_at": "2026-12-21T19:46:39.198Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T19:42:33.442Z"
+   "checked_at": "2026-12-21T19:46:39.242Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T19:42:33.489Z"
+   "checked_at": "2026-12-21T19:46:39.267Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-21T19:42:35.958Z"
+   "count": 0,
+   "checked_at": "2026-12-21T19:46:39.534Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1310,
-  "last_tick": "2026-12-21T19:42:32.131Z",
+  "ticks": 1311,
+  "last_tick": "2026-12-21T19:46:38.028Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -11895,7 +11895,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-21T19:42:36.090Z",
+ "updated_at": "2026-12-21T19:46:39.769Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
