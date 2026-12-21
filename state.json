@@ -3055,9 +3055,9 @@
    "entry_date": "2026-12-18",
    "cost": 4029,
    "qty_bought": 316,
-   "last_price": 13.33,
-   "unrealized": 183.28,
-   "unrealized_pct": 4.549,
+   "last_price": 13.35,
+   "unrealized": 189.6,
+   "unrealized_pct": 4.706,
    "pct_of_portfolio": 4.15,
    "sessions_held": 2
   },
@@ -9749,7 +9749,7 @@
    "infra_usd": 0
   },
   "2026-12-21": {
-   "runs": 48,
+   "runs": 49,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -9817,11 +9817,11 @@
   }
  ],
  "account": {
-  "equity": 101563.52,
+  "equity": 101569.84,
   "cash": 55961.85,
-  "positions_value": 45601.67,
+  "positions_value": 45607.99,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-21T09:33:05.058Z"
+  "updated_at": "2026-12-21T09:33:24.388Z"
  },
  "positions": [
   {
@@ -9918,10 +9918,10 @@
    "symbol": "SOFI",
    "qty": 316,
    "avg_entry": 12.75,
-   "price": 13.33,
-   "value": 4212.28,
-   "pnl": 183.28,
-   "pnl_pct": 4.55,
+   "price": 13.35,
+   "value": 4218.6,
+   "pnl": 189.6,
+   "pnl_pct": 4.71,
    "pct_of_portfolio": 4.15
   },
   {
@@ -9939,7 +9939,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-21T09:33:05.058Z"
+  "checked_at": "2026-12-21T09:33:24.388Z"
  },
  "calendar": [
   "2026-12-02",
@@ -10017,8 +10017,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1267,
-  "last_tick": "2026-12-21T09:33:03.488Z",
+  "ticks": 1268,
+  "last_tick": "2026-12-21T09:33:22.866Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -10027,7 +10027,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-21T09:33:05.060Z",
+ "updated_at": "2026-12-21T09:33:24.390Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
