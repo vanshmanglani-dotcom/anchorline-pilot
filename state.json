@@ -8168,9 +8168,6 @@
   }
  ],
  "seen": {
-  "prnewswire:https://www.prnewswire.com/news-releases/tenx-deadline-tenx-investors-have-opportunity-to-lead-tenax-therapeutics-inc-securities-fraud-lawsuit-302969674.html": 1797454565197,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001683168-26-009584": 1797454565197,
-  "prnewswire:https://www.prnewswire.com/news-releases/srxh-investors-have-opportunity-to-lead-srx-global-inc-fka-srx-health-solutions-inc-securities-lawsuit-302969666.html": 1797454565197,
   "bz:146458592": 1797518144701,
   "bz:146458591": 1797518144701,
   "bz:146458590": 1797518144701,
@@ -9764,7 +9761,8 @@
   "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-080644": 1797886158246,
   "prnewswire:https://www.prnewswire.com/news-releases/abr-deadline-abr-investors-have-opportunity-to-lead-arbor-realty-trust-inc-securities-fraud-lawsuit-302973017.html": 1797886158246,
   "prnewswire:https://www.prnewswire.com/news-releases/everest-group-deadline-eg-investors-have-opportunity-to-lead-everest-group-ltd-securities-fraud-lawsuit-302973027.html": 1797886426021,
-  "prnewswire:https://www.prnewswire.com/news-releases/eyepoint-inc-deadline-eypt-investors-have-opportunity-to-lead-eyepoint-inc-securities-fraud-lawsuit-302973018.html": 1797886426021
+  "prnewswire:https://www.prnewswire.com/news-releases/eyepoint-inc-deadline-eypt-investors-have-opportunity-to-lead-eyepoint-inc-securities-fraud-lawsuit-302973018.html": 1797886426021,
+  "prnewswire:https://www.prnewswire.com/news-releases/fervo-energy-deadline-frvo-investors-have-opportunity-to-lead-fervo-energy-company-securities-fraud-lawsuit-302973024.html": 1797886669265
  },
  "recent": {
   "LMN": [
@@ -10431,6 +10429,12 @@
     "headline": "FRVO Investors Have Opportunity to Lead Fervo Energy Company Securities Fraud Lawsuit with SBS Law",
     "url": "https://www.prnewswire.com/news-releases/frvo-investors-have-opportunity-to-lead-fervo-energy-company-securities-fraud-lawsuit-with-sbs-law-302972910.html",
     "t": "2026-12-21T18:59:00.000Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "Fervo Energy Deadline: FRVO Investors Have Opportunity to Lead Fervo Energy Company Securities Fraud Lawsuit",
+    "url": "https://www.prnewswire.com/news-releases/fervo-energy-deadline-frvo-investors-have-opportunity-to-lead-fervo-energy-company-securities-fraud-lawsuit-302973024.html",
+    "t": "2026-12-21T20:56:00.000Z"
    }
   ],
   "INTC": [
@@ -11808,7 +11812,7 @@
  },
  "cursors": {
   "mail_last_uid": 1362,
-  "news_since": "2026-12-21T20:53:46.036Z"
+  "news_since": "2026-12-21T20:57:49.297Z"
  },
  "days": {
   "2026-12-16": {
@@ -11875,13 +11879,13 @@
    "notes": []
   },
   "2026-12-21": {
-   "news_read": 270,
+   "news_read": 271,
    "screened": 151,
    "entered": 0,
    "exited": 11,
    "skipped": {
     "news link may not open for readers": 22,
-    "not a company event": 17,
+    "not a company event": 18,
     "no clear catalyst": 103,
     "conviction too low": 6,
     "negative news (long-only pilot)": 9,
@@ -11933,7 +11937,7 @@
    "infra_usd": 0
   },
   "2026-12-21": {
-   "runs": 111,
+   "runs": 112,
    "llm_calls": 8,
    "input_tokens": 15436,
    "output_tokens": 10848,
@@ -12016,14 +12020,14 @@
   "cash": 102038.75,
   "positions_value": 0,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-21T20:53:46.046Z"
+  "updated_at": "2026-12-21T20:57:49.320Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-22T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-21T20:53:46.047Z"
+  "checked_at": "2026-12-21T20:57:49.320Z"
  },
  "calendar": [
   "2026-12-02",
@@ -12075,34 +12079,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 2,
-   "checked_at": "2026-12-21T20:53:45.691Z"
+   "count": 1,
+   "checked_at": "2026-12-21T20:57:48.821Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:53:45.701Z"
+   "checked_at": "2026-12-21T20:57:48.893Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:53:45.798Z"
+   "checked_at": "2026-12-21T20:57:48.946Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:53:45.688Z"
+   "checked_at": "2026-12-21T20:57:48.815Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-21T20:53:46.021Z"
+   "count": 0,
+   "checked_at": "2026-12-21T20:57:49.265Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1330,
-  "last_tick": "2026-12-21T20:53:44.033Z",
+  "ticks": 1331,
+  "last_tick": "2026-12-21T20:57:47.570Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -12111,7 +12115,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-21T20:53:46.050Z",
+ "updated_at": "2026-12-21T20:57:49.322Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
