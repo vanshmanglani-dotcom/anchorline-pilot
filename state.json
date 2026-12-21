@@ -8156,8 +8156,6 @@
   }
  ],
  "seen": {
-  "prnewswire:https://www.prnewswire.com/news-releases/investors-of-starfighters-space-inc-should-contact-robbins-llp-for-information-about-our-investigation-into-jfet-302969696.html": 1797452823059,
-  "prnewswire:https://www.prnewswire.com/news-releases/investors-of-sweetgreen-inc-should-contact-robbins-llp-for-information-about-our-investigation-into-sg-302969658.html": 1797452823059,
   "bz:145937336": 1797453313549,
   "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-137851": 1797453581396,
   "prnewswire:https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-sk-hynix-inc-investors-to-inquire-about-securities-class-action-investigation---skhy-302969661.html": 1797453832316,
@@ -9746,7 +9744,8 @@
   "bz:149092242": 1797883414919,
   "bz:149092241": 1797883414919,
   "prnewswire:https://www.prnewswire.com/news-releases/ba-investors-have-opportunity-to-lead-the-boeing-company-securities-fraud-lawsuit-302973003.html": 1797884690826,
-  "prnewswire:https://www.prnewswire.com/news-releases/tcom-investors-have-opportunity-to-lead-tripcom-group-limited-securities-fraud-lawsuit-302972992.html": 1797884690826
+  "prnewswire:https://www.prnewswire.com/news-releases/tcom-investors-have-opportunity-to-lead-tripcom-group-limited-securities-fraud-lawsuit-302972992.html": 1797884690826,
+  "prnewswire:https://www.prnewswire.com/news-releases/tenx-deadline-tenx-investors-have-opportunity-to-lead-tenax-therapeutics-inc-securities-fraud-lawsuit-302972995.html": 1797884934389
  },
  "recent": {
   "LMN": [
@@ -11690,11 +11689,19 @@
     "url": "https://www.prnewswire.com/news-releases/tcom-investors-have-opportunity-to-lead-tripcom-group-limited-securities-fraud-lawsuit-302972992.html",
     "t": "2026-12-21T20:20:00.000Z"
    }
+  ],
+  "TENX": [
+   {
+    "source": "prnewswire",
+    "headline": "TENX Deadline: TENX Investors Have Opportunity to Lead Tenax Therapeutics, Inc. Securities Fraud Lawsuit",
+    "url": "https://www.prnewswire.com/news-releases/tenx-deadline-tenx-investors-have-opportunity-to-lead-tenax-therapeutics-inc-securities-fraud-lawsuit-302972995.html",
+    "t": "2026-12-21T20:24:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1361,
-  "news_since": "2026-12-21T20:24:51.029Z"
+  "news_since": "2026-12-21T20:28:54.472Z"
  },
  "days": {
   "2026-12-16": {
@@ -11761,13 +11768,13 @@
    "notes": []
   },
   "2026-12-21": {
-   "news_read": 258,
+   "news_read": 259,
    "screened": 147,
    "entered": 0,
    "exited": 11,
    "skipped": {
     "news link may not open for readers": 22,
-    "not a company event": 11,
+    "not a company event": 12,
     "no clear catalyst": 99,
     "conviction too low": 6,
     "negative news (long-only pilot)": 9,
@@ -11819,7 +11826,7 @@
    "infra_usd": 0
   },
   "2026-12-21": {
-   "runs": 103,
+   "runs": 104,
    "llm_calls": 6,
    "input_tokens": 14317,
    "output_tokens": 10569,
@@ -11902,14 +11909,14 @@
   "cash": 102038.75,
   "positions_value": 0,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-21T20:24:51.224Z"
+  "updated_at": "2026-12-21T20:28:54.548Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-22T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-21T20:24:51.224Z"
+  "checked_at": "2026-12-21T20:28:54.548Z"
  },
  "calendar": [
   "2026-12-02",
@@ -11961,34 +11968,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 2,
-   "checked_at": "2026-12-21T20:24:40.996Z"
+   "count": 1,
+   "checked_at": "2026-12-21T20:28:53.865Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:24:41.022Z"
+   "checked_at": "2026-12-21T20:28:53.909Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:24:41.041Z"
+   "checked_at": "2026-12-21T20:28:53.895Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:24:41.166Z"
+   "checked_at": "2026-12-21T20:28:54.052Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:24:50.826Z"
+   "checked_at": "2026-12-21T20:28:54.389Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1322,
-  "last_tick": "2026-12-21T20:24:36.925Z",
+  "ticks": 1323,
+  "last_tick": "2026-12-21T20:28:52.735Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -11997,7 +12004,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-21T20:24:51.226Z",
+ "updated_at": "2026-12-21T20:28:54.550Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
