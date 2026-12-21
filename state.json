@@ -8156,7 +8156,6 @@
   }
  ],
  "seen": {
-  "prnewswire:https://www.prnewswire.com/news-releases/astc-investigation-robbins-llp-reminds-shareholders-it-is-investigating-the-officers-and-directors-of-astrotech-corporation-for-violations-of-securities-laws-and-breaches-of-fiduciary-duties-302969631.html": 1797452575376,
   "prnewswire:https://www.prnewswire.com/news-releases/investors-of-starfighters-space-inc-should-contact-robbins-llp-for-information-about-our-investigation-into-jfet-302969696.html": 1797452823059,
   "prnewswire:https://www.prnewswire.com/news-releases/investors-of-sweetgreen-inc-should-contact-robbins-llp-for-information-about-our-investigation-into-sg-302969658.html": 1797452823059,
   "bz:145937336": 1797453313549,
@@ -9745,7 +9744,9 @@
   "bz:149092244": 1797883414919,
   "bz:149092243": 1797883414919,
   "bz:149092242": 1797883414919,
-  "bz:149092241": 1797883414919
+  "bz:149092241": 1797883414919,
+  "prnewswire:https://www.prnewswire.com/news-releases/ba-investors-have-opportunity-to-lead-the-boeing-company-securities-fraud-lawsuit-302973003.html": 1797884690826,
+  "prnewswire:https://www.prnewswire.com/news-releases/tcom-investors-have-opportunity-to-lead-tripcom-group-limited-securities-fraud-lawsuit-302972992.html": 1797884690826
  },
  "recent": {
   "LMN": [
@@ -10096,6 +10097,12 @@
     "headline": "Boeing 777-9 Flight Testing Progress",
     "url": "https://www.marketscreener.com/news/boeing-says-777-9-flight-testing-continues-as-ge-aerospace-works-on-ge9x-redesign-ce7850d3da8df420",
     "t": "2026-12-21T19:02:26Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "BA Investors Have Opportunity to Lead The Boeing Company Securities Fraud Lawsuit",
+    "url": "https://www.prnewswire.com/news-releases/ba-investors-have-opportunity-to-lead-the-boeing-company-securities-fraud-lawsuit-302973003.html",
+    "t": "2026-12-21T20:21:00.000Z"
    }
   ],
   "PEG": [
@@ -11675,11 +11682,19 @@
     "url": "https://appleosophy.com/2026/12/21/apple-expands-airpods-pro-hearing-aid-support-to-mexico/",
     "t": "2026-12-21T20:01:32Z"
    }
+  ],
+  "TCOM": [
+   {
+    "source": "prnewswire",
+    "headline": "TCOM Investors Have Opportunity to Lead Trip.com Group Limited Securities Fraud Lawsuit",
+    "url": "https://www.prnewswire.com/news-releases/tcom-investors-have-opportunity-to-lead-tripcom-group-limited-securities-fraud-lawsuit-302972992.html",
+    "t": "2026-12-21T20:20:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1361,
-  "news_since": "2026-12-21T20:20:32.253Z"
+  "news_since": "2026-12-21T20:24:51.029Z"
  },
  "days": {
   "2026-12-16": {
@@ -11746,13 +11761,13 @@
    "notes": []
   },
   "2026-12-21": {
-   "news_read": 256,
+   "news_read": 258,
    "screened": 147,
    "entered": 0,
    "exited": 11,
    "skipped": {
     "news link may not open for readers": 22,
-    "not a company event": 9,
+    "not a company event": 11,
     "no clear catalyst": 99,
     "conviction too low": 6,
     "negative news (long-only pilot)": 9,
@@ -11804,7 +11819,7 @@
    "infra_usd": 0
   },
   "2026-12-21": {
-   "runs": 102,
+   "runs": 103,
    "llm_calls": 6,
    "input_tokens": 14317,
    "output_tokens": 10569,
@@ -11887,14 +11902,14 @@
   "cash": 102038.75,
   "positions_value": 0,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-21T20:20:32.352Z"
+  "updated_at": "2026-12-21T20:24:51.224Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-22T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-21T20:20:32.352Z"
+  "checked_at": "2026-12-21T20:24:51.224Z"
  },
  "calendar": [
   "2026-12-02",
@@ -11946,34 +11961,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-21T20:20:31.965Z"
+   "count": 2,
+   "checked_at": "2026-12-21T20:24:40.996Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:20:31.963Z"
+   "checked_at": "2026-12-21T20:24:41.022Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:20:31.996Z"
+   "checked_at": "2026-12-21T20:24:41.041Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:20:32.129Z"
+   "checked_at": "2026-12-21T20:24:41.166Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:20:32.072Z"
+   "checked_at": "2026-12-21T20:24:50.826Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1321,
-  "last_tick": "2026-12-21T20:20:30.359Z",
+  "ticks": 1322,
+  "last_tick": "2026-12-21T20:24:36.925Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -11982,7 +11997,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-21T20:20:32.355Z",
+ "updated_at": "2026-12-21T20:24:51.226Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
