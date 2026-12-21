@@ -2832,9 +2832,9 @@
    "entry_date": "2026-12-17",
    "cost": 5185.68,
    "qty_bought": 34,
-   "last_price": 157.45,
-   "unrealized": 128.18,
-   "unrealized_pct": 3.232,
+   "last_price": 157.5,
+   "unrealized": 129.48,
+   "unrealized_pct": 3.265,
    "pct_of_portfolio": 4.03,
    "sessions_held": 3
   },
@@ -9749,7 +9749,7 @@
    "infra_usd": 0
   },
   "2026-12-21": {
-   "runs": 66,
+   "runs": 67,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -9817,11 +9817,11 @@
   }
  ],
  "account": {
-  "equity": 101525.71,
+  "equity": 101527.01,
   "cash": 55961.85,
-  "positions_value": 45563.86,
+  "positions_value": 45565.16,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-21T11:13:21.932Z"
+  "updated_at": "2026-12-21T11:20:24.986Z"
  },
  "positions": [
   {
@@ -9838,10 +9838,10 @@
    "symbol": "BA",
    "qty": 26,
    "avg_entry": 152.52,
-   "price": 157.45,
-   "value": 4093.7,
-   "pnl": 128.18,
-   "pnl_pct": 3.23,
+   "price": 157.5,
+   "value": 4095,
+   "pnl": 129.48,
+   "pnl_pct": 3.26,
    "pct_of_portfolio": 4.03
   },
   {
@@ -9939,7 +9939,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-21T11:13:21.932Z"
+  "checked_at": "2026-12-21T11:20:24.986Z"
  },
  "calendar": [
   "2026-12-02",
@@ -10017,8 +10017,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1285,
-  "last_tick": "2026-12-21T11:13:20.254Z",
+  "ticks": 1286,
+  "last_tick": "2026-12-21T11:20:23.606Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -10027,7 +10027,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-21T11:13:21.935Z",
+ "updated_at": "2026-12-21T11:20:24.988Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
