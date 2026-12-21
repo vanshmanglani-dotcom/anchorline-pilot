@@ -3055,10 +3055,10 @@
    "entry_date": "2026-12-18",
    "cost": 4029,
    "qty_bought": 316,
-   "last_price": 13.28,
-   "unrealized": 167.48,
-   "unrealized_pct": 4.157,
-   "pct_of_portfolio": 4.13,
+   "last_price": 13.29,
+   "unrealized": 170.64,
+   "unrealized_pct": 4.235,
+   "pct_of_portfolio": 4.14,
    "sessions_held": 2
   },
   {
@@ -3220,10 +3220,10 @@
    "entry_date": "2026-12-18",
    "cost": 4050.4,
    "qty_bought": 305,
-   "last_price": 13.55,
-   "unrealized": 82.35,
-   "unrealized_pct": 2.033,
-   "pct_of_portfolio": 4.07,
+   "last_price": 13.53,
+   "unrealized": 76.25,
+   "unrealized_pct": 1.883,
+   "pct_of_portfolio": 4.06,
    "sessions_held": 2
   },
   {
@@ -9741,7 +9741,7 @@
    "infra_usd": 0
   },
   "2026-12-20": {
-   "runs": 232,
+   "runs": 233,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -9809,11 +9809,11 @@
   }
  ],
  "account": {
-  "equity": 101552.89,
+  "equity": 101549.95,
   "cash": 55961.85,
-  "positions_value": 45591.04,
+  "positions_value": 45588.1,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-21T03:21:32.981Z"
+  "updated_at": "2026-12-21T03:28:38.462Z"
  },
  "positions": [
   {
@@ -9880,11 +9880,11 @@
    "symbol": "HIMS",
    "qty": 305,
    "avg_entry": 13.28,
-   "price": 13.55,
-   "value": 4132.75,
-   "pnl": 82.35,
-   "pnl_pct": 2.03,
-   "pct_of_portfolio": 4.07
+   "price": 13.53,
+   "value": 4126.65,
+   "pnl": 76.25,
+   "pnl_pct": 1.88,
+   "pct_of_portfolio": 4.06
   },
   {
    "symbol": "LTC",
@@ -9910,11 +9910,11 @@
    "symbol": "SOFI",
    "qty": 316,
    "avg_entry": 12.75,
-   "price": 13.28,
-   "value": 4196.48,
-   "pnl": 167.48,
-   "pnl_pct": 4.16,
-   "pct_of_portfolio": 4.13
+   "price": 13.29,
+   "value": 4199.64,
+   "pnl": 170.64,
+   "pnl_pct": 4.23,
+   "pct_of_portfolio": 4.14
   },
   {
    "symbol": "TDS",
@@ -9931,7 +9931,7 @@
   "is_open": false,
   "next_open": "2026-12-21T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-21T03:21:32.981Z"
+  "checked_at": "2026-12-21T03:28:38.462Z"
  },
  "calendar": [
   "2026-12-02",
@@ -10009,8 +10009,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1203,
-  "last_tick": "2026-12-21T03:21:31.762Z",
+  "ticks": 1204,
+  "last_tick": "2026-12-21T03:28:37.322Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -10019,7 +10019,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-21T03:21:32.983Z",
+ "updated_at": "2026-12-21T03:28:38.464Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
