@@ -2291,6 +2291,18 @@
    "pnl": 0,
    "muted": false,
    "history": []
+  },
+  "pub:espianews.com.br": {
+   "label": "espianews.com.br",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
   }
  },
  "trades": [
@@ -3738,39 +3750,6 @@
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-17T20:04:36.815Z",
-   "symbol": "BLK",
-   "headline": "KBW Maintains Buy Rating on BlackRock, Adjusts Price Target",
-   "source": "pub:moomoo.com",
-   "url": "https://www.moomoo.com/news/post/1007912093/kbw-maintains-blackrock-blkus-with-buy-rating-cuts-target-price",
-   "published_at": "2026-12-17T20:02:17Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine price target adjustment by an analyst is unlikely to move the stock significantly."
-  },
-  {
-   "t": "2026-12-17T20:04:36.816Z",
-   "symbol": "MRK",
-   "headline": "Merck Canada Concludes Negotiations for WELIREG Indications",
-   "source": "prnewswire",
-   "url": "https://www.newswire.ca/fr/news-releases/merck-canada-annonce-la-conclusion-des-negociations-relatives-a-deux-indications-de-welireg-r-belzutifan-avec-l-app-855607603.html",
-   "published_at": "2026-12-17T20:01:47Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Regional Canadian reimbursement negotiations are standard operational milestones and rarely move a mega-cap stock."
-  },
-  {
-   "t": "2026-12-17T20:04:36.816Z",
-   "symbol": "AZN",
-   "headline": "Australian High Court Rules on Patent Term Extensions for Pharmaceutical Formulations",
-   "source": "pub:natlawreview.com",
-   "url": "https://natlawreview.com/article/question-chemistry-astrazeneca-defends-its-patent-term-extension",
-   "published_at": "2026-12-17T20:01:43Z",
-   "action": "skip",
-   "bucket": "negative news (long-only pilot)",
-   "reason": "An adverse patent ruling in Australia could marginally open market access to generics, though the overall financial impact is limited."
-  },
   {
    "t": "2026-12-17T20:04:36.816Z",
    "symbol": "SPGI",
@@ -8153,6 +8132,39 @@
    "bucket": "pilot ended",
    "score": 0.699,
    "reason": "The pilot window has closed."
+  },
+  {
+   "t": "2026-12-21T20:33:00.838Z",
+   "symbol": "PICS",
+   "headline": "PicPay Receives Industry Security Certification",
+   "source": "pub:espianews.com.br",
+   "url": "https://espianews.com.br/economia/pagos-participa-da-entrega-de-16-selos-antifraude/",
+   "published_at": "2026-12-21T20:31:48Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Receiving a routine industry security certification is standard operational practice and not a material catalyst for the stock."
+  },
+  {
+   "t": "2026-12-21T20:33:00.838Z",
+   "symbol": "IMC",
+   "headline": "IMC Rare Earths Ltd Files SEC Form EFFECT",
+   "source": "pub:quantisnow.com",
+   "url": "https://www.quantisnow.com/company/IMC",
+   "published_at": "2026-12-21T20:31:42Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "A notice of effectiveness for a registration statement is a routine regulatory filing unlikely to drive significant short-term price movement on its own."
+  },
+  {
+   "t": "2026-12-21T20:33:00.838Z",
+   "symbol": "SRXH",
+   "headline": "SRXH Investors Have Opportunity to Lead SRX Global Inc. f/k/a SRx Health Solutions, Inc. Securities Lawsuit",
+   "source": "prnewswire",
+   "url": "https://www.prnewswire.com/news-releases/srxh-investors-have-opportunity-to-lead-srx-global-inc-fka-srx-health-solutions-inc-securities-lawsuit-302973000.html",
+   "published_at": "2026-12-21T20:29:00.000Z",
+   "action": "skip",
+   "bucket": "no clear catalyst",
+   "reason": "Law firm shareholder solicitation notices are non-material routine events that do not generate actionable stock movement."
   }
  ],
  "seen": {
@@ -9745,7 +9757,10 @@
   "bz:149092241": 1797883414919,
   "prnewswire:https://www.prnewswire.com/news-releases/ba-investors-have-opportunity-to-lead-the-boeing-company-securities-fraud-lawsuit-302973003.html": 1797884690826,
   "prnewswire:https://www.prnewswire.com/news-releases/tcom-investors-have-opportunity-to-lead-tripcom-group-limited-securities-fraud-lawsuit-302972992.html": 1797884690826,
-  "prnewswire:https://www.prnewswire.com/news-releases/tenx-deadline-tenx-investors-have-opportunity-to-lead-tenax-therapeutics-inc-securities-fraud-lawsuit-302972995.html": 1797884934389
+  "prnewswire:https://www.prnewswire.com/news-releases/tenx-deadline-tenx-investors-have-opportunity-to-lead-tenax-therapeutics-inc-securities-fraud-lawsuit-302972995.html": 1797884934389,
+  "bz:149118768": 1797885177571,
+  "bz:149118767": 1797885177571,
+  "prnewswire:https://www.prnewswire.com/news-releases/srxh-investors-have-opportunity-to-lead-srx-global-inc-fka-srx-health-solutions-inc-securities-lawsuit-302973000.html": 1797885177571
  },
  "recent": {
   "LMN": [
@@ -11697,11 +11712,35 @@
     "url": "https://www.prnewswire.com/news-releases/tenx-deadline-tenx-investors-have-opportunity-to-lead-tenax-therapeutics-inc-securities-fraud-lawsuit-302972995.html",
     "t": "2026-12-21T20:24:00.000Z"
    }
+  ],
+  "PICS": [
+   {
+    "source": "pub:espianews.com.br",
+    "headline": "PicPay Receives Industry Security Certification",
+    "url": "https://espianews.com.br/economia/pagos-participa-da-entrega-de-16-selos-antifraude/",
+    "t": "2026-12-21T20:31:48Z"
+   }
+  ],
+  "IMC": [
+   {
+    "source": "pub:quantisnow.com",
+    "headline": "IMC Rare Earths Ltd Files SEC Form EFFECT",
+    "url": "https://www.quantisnow.com/company/IMC",
+    "t": "2026-12-21T20:31:42Z"
+   }
+  ],
+  "SRXH": [
+   {
+    "source": "prnewswire",
+    "headline": "SRXH Investors Have Opportunity to Lead SRX Global Inc. f/k/a SRx Health Solutions, Inc. Securities Lawsuit",
+    "url": "https://www.prnewswire.com/news-releases/srxh-investors-have-opportunity-to-lead-srx-global-inc-fka-srx-health-solutions-inc-securities-lawsuit-302973000.html",
+    "t": "2026-12-21T20:29:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1361,
-  "news_since": "2026-12-21T20:28:54.472Z"
+  "news_since": "2026-12-21T20:33:01.083Z"
  },
  "days": {
   "2026-12-16": {
@@ -11768,14 +11807,14 @@
    "notes": []
   },
   "2026-12-21": {
-   "news_read": 259,
-   "screened": 147,
+   "news_read": 262,
+   "screened": 150,
    "entered": 0,
    "exited": 11,
    "skipped": {
     "news link may not open for readers": 22,
     "not a company event": 12,
-    "no clear catalyst": 99,
+    "no clear catalyst": 102,
     "conviction too low": 6,
     "negative news (long-only pilot)": 9,
     "stale news": 5,
@@ -11826,11 +11865,11 @@
    "infra_usd": 0
   },
   "2026-12-21": {
-   "runs": 104,
-   "llm_calls": 6,
-   "input_tokens": 14317,
-   "output_tokens": 10569,
-   "llm_usd": 0.050373,
+   "runs": 105,
+   "llm_calls": 7,
+   "input_tokens": 14963,
+   "output_tokens": 10775,
+   "llm_usd": 0.05163,
    "infra_usd": 0
   }
  },
@@ -11909,14 +11948,14 @@
   "cash": 102038.75,
   "positions_value": 0,
   "last_equity": 101380.63,
-  "updated_at": "2026-12-21T20:28:54.548Z"
+  "updated_at": "2026-12-21T20:33:01.380Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-22T09:30:00-05:00",
   "next_close": "2026-12-21T16:00:00-05:00",
-  "checked_at": "2026-12-21T20:28:54.548Z"
+  "checked_at": "2026-12-21T20:33:01.380Z"
  },
  "calendar": [
   "2026-12-02",
@@ -11969,33 +12008,33 @@
   "prnewswire": {
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-21T20:28:53.865Z"
+   "checked_at": "2026-12-21T20:32:57.208Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:28:53.909Z"
+   "checked_at": "2026-12-21T20:32:57.225Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:28:53.895Z"
+   "checked_at": "2026-12-21T20:32:57.212Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-21T20:28:54.052Z"
+   "count": 2,
+   "checked_at": "2026-12-21T20:32:57.366Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-21T20:28:54.389Z"
+   "checked_at": "2026-12-21T20:32:57.571Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1323,
-  "last_tick": "2026-12-21T20:28:52.735Z",
+  "ticks": 1324,
+  "last_tick": "2026-12-21T20:32:56.118Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -12004,7 +12043,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-21T20:28:54.550Z",
+ "updated_at": "2026-12-21T20:33:01.382Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
