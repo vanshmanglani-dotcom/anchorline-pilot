@@ -9565,7 +9565,8 @@
   "bz:149640303": 1797962719252,
   "sec:urn:tag:sec.gov,2008:accession-number=0001683168-26-009730": 1797963227764,
   "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-131785": 1797963730162,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001171843-26-008218": 1797963730162
+  "sec:urn:tag:sec.gov,2008:accession-number=0001171843-26-008218": 1797963730162,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-140016": 1797963975887
  },
  "recent": {
   "LMN": [
@@ -13393,11 +13394,19 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1071840/000117184326008218/0001171843-26-008218-index.htm",
     "t": "2026-12-22T18:18:20.000Z"
    }
+  ],
+  "HURC": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by HURCO COMPANIES INC: 1.01 Entry into a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/315374/000110465926140016/0001104659-26-140016-index.htm",
+    "t": "2026-12-22T18:23:35.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1381,
-  "news_since": "2026-12-22T18:22:10.456Z"
+  "news_since": "2026-12-22T18:26:15.925Z"
  },
  "days": {
   "2026-12-16": {
@@ -13480,7 +13489,7 @@
    "notes": []
   },
   "2026-12-22": {
-   "news_read": 253,
+   "news_read": 254,
    "screened": 164,
    "entered": 0,
    "exited": 0,
@@ -13546,7 +13555,7 @@
    "infra_usd": 0
   },
   "2026-12-22": {
-   "runs": 21,
+   "runs": 22,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13629,14 +13638,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-22T18:22:10.605Z"
+  "updated_at": "2026-12-22T18:26:15.975Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-23T09:30:00-05:00",
   "next_close": "2026-12-22T16:00:00-05:00",
-  "checked_at": "2026-12-22T18:22:10.605Z"
+  "checked_at": "2026-12-22T18:26:15.975Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13689,33 +13698,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T18:22:06.696Z"
+   "checked_at": "2026-12-22T18:26:14.075Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T18:22:06.735Z"
+   "checked_at": "2026-12-22T18:26:14.150Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T18:22:06.757Z"
+   "checked_at": "2026-12-22T18:26:14.232Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T18:22:06.711Z"
+   "checked_at": "2026-12-22T18:26:14.079Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 2,
-   "checked_at": "2026-12-22T18:22:10.162Z"
+   "checked_at": "2026-12-22T18:26:15.887Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1355,
-  "last_tick": "2026-12-22T18:22:04.963Z",
+  "ticks": 1356,
+  "last_tick": "2026-12-22T18:26:12.430Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -13724,7 +13733,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-22T18:22:10.607Z",
+ "updated_at": "2026-12-22T18:26:15.977Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
