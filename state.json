@@ -13085,7 +13085,7 @@
  },
  "cursors": {
   "mail_last_uid": 1381,
-  "news_since": "2026-12-22T17:11:39.759Z"
+  "news_since": "2026-12-22T17:15:47.241Z"
  },
  "days": {
   "2026-12-16": {
@@ -13234,7 +13234,7 @@
    "infra_usd": 0
   },
   "2026-12-22": {
-   "runs": 2,
+   "runs": 3,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13317,14 +13317,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-22T17:11:39.998Z"
+  "updated_at": "2026-12-22T17:15:47.322Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-23T09:30:00-05:00",
   "next_close": "2026-12-22T16:00:00-05:00",
-  "checked_at": "2026-12-22T17:11:39.998Z"
+  "checked_at": "2026-12-22T17:15:47.322Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13376,45 +13376,43 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 5,
-   "checked_at": "2026-12-22T17:11:35.304Z"
+   "count": 0,
+   "checked_at": "2026-12-22T17:15:46.802Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T17:11:35.306Z"
+   "checked_at": "2026-12-22T17:15:46.826Z"
   },
   "globenewswire": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-22T17:11:35.368Z"
+   "count": 0,
+   "checked_at": "2026-12-22T17:15:46.925Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 150,
-   "checked_at": "2026-12-22T17:11:35.653Z"
+   "count": 0,
+   "checked_at": "2026-12-22T17:15:46.962Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 58,
-   "checked_at": "2026-12-22T17:11:35.627Z"
+   "count": 0,
+   "checked_at": "2026-12-22T17:15:47.102Z"
   }
  },
  "health": {
-  "warnings": [
-   "Gemini call failed, so the keyword rulebook was used: HTTP 429 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
-  ],
-  "ticks": 1336,
-  "last_tick": "2026-12-22T17:11:33.087Z",
+  "warnings": [],
+  "ticks": 1337,
+  "last_tick": "2026-12-22T17:15:45.561Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
   "mail": "ok",
   "model": "gemini-3.8-flash",
   "model_provider": "gemini",
-  "screening": "rules"
+  "screening": "Gemini"
  },
- "updated_at": "2026-12-22T17:11:40.001Z",
+ "updated_at": "2026-12-22T17:15:47.324Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
