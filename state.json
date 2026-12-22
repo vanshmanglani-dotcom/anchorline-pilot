@@ -8284,9 +8284,6 @@
   }
  ],
  "seen": {
-  "prnewswire:https://www.prnewswire.com/news-releases/servicenow-now-faces-securities-class-action-amid-surprise-crpo-sequential-growth-slowdown-42-billion-market-value-erased-302971128.html": 1797539863711,
-  "prnewswire:https://www.prnewswire.com/news-releases/iva-investigation-alert-hagens-berman-investigates-inventiva-sa-nasdaq-iva-following-disclosure-that-phase-3-nativ3-liver-histology-reads-cannot-be-reliably-interpreted-302971113.html": 1797539863711,
-  "prnewswire:https://www.prnewswire.com/news-releases/frhc-investigation-hagens-berman-examines-freedom-holding-corp-nasdaq-frhc-after-4-billion-sec-fraud-charges-and-governance-scrutiny-around-fide-leadership-302971108.html": 1797539863711,
   "prnewswire:https://www.prnewswire.com/news-releases/fervo-energy-company-nasdaq-frvo-securities-class-action-hagens-berman-alerts-frvo-ipo-investors-of-jan-19-2027-lead-plaintiff-deadline-following-q3-2026-losses-and-technology-disclosures-302971120.html": 1797540130025,
   "sec:urn:tag:sec.gov,2008:accession-number=0001140361-26-048556": 1797540144581,
   "prnewswire:https://www.prnewswire.com/news-releases/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-on-new-reporting-regarding-extended-payment-terms-amid-securities-class-action-and-regulatory-scrutiny-302971130.html": 1797540392911,
@@ -9549,7 +9546,8 @@
   "bz:149758261": 1797969938765,
   "prnewswire:https://www.prnewswire.com/news-releases/expanding-access-to-care-in-rural-communities-302973772.html": 1797970449267,
   "prnewswire:https://www.prnewswire.com/news-releases/inod-investors-have-opportunity-to-lead-innodata-inc-securities-fraud-lawsuit-302973820.html": 1797970694370,
-  "prnewswire:https://www.prnewswire.com/news-releases/kgc-deadline-kgc-investors-have-opportunity-to-lead-kinross-gold-corporation-securities-fraud-lawsuit-302973827.html": 1797971429750
+  "prnewswire:https://www.prnewswire.com/news-releases/kgc-deadline-kgc-investors-have-opportunity-to-lead-kinross-gold-corporation-securities-fraud-lawsuit-302973827.html": 1797971429750,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001050441-26-000117": 1797971951633
  },
  "recent": {
   "LMN": [
@@ -14089,11 +14087,19 @@
     "url": "https://www.prnewswire.com/news-releases/kgc-deadline-kgc-investors-have-opportunity-to-lead-kinross-gold-corporation-securities-fraud-lawsuit-302973827.html",
     "t": "2026-12-22T20:26:00.000Z"
    }
+  ],
+  "EGBN": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by EAGLE BANCORP INC: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1050441/000105044126000117/0001050441-26-000117-index.htm",
+    "t": "2026-12-22T20:37:59.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1381,
-  "news_since": "2026-12-22T20:34:53.647Z"
+  "news_since": "2026-12-22T20:39:11.816Z"
  },
  "days": {
   "2026-12-16": {
@@ -14176,7 +14182,7 @@
    "notes": []
   },
   "2026-12-22": {
-   "news_read": 349,
+   "news_read": 350,
    "screened": 248,
    "entered": 0,
    "exited": 0,
@@ -14242,7 +14248,7 @@
    "infra_usd": 0
   },
   "2026-12-22": {
-   "runs": 58,
+   "runs": 59,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14325,14 +14331,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-22T20:34:53.717Z"
+  "updated_at": "2026-12-22T20:39:12.034Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-23T09:30:00-05:00",
   "next_close": "2026-12-22T16:00:00-05:00",
-  "checked_at": "2026-12-22T20:34:53.717Z"
+  "checked_at": "2026-12-22T20:39:12.034Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14385,33 +14391,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:34:53.356Z"
+   "checked_at": "2026-12-22T20:38:58.509Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:34:53.344Z"
+   "checked_at": "2026-12-22T20:38:58.560Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:34:53.494Z"
+   "checked_at": "2026-12-22T20:38:58.597Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:34:53.395Z"
+   "checked_at": "2026-12-22T20:38:58.625Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-22T20:34:53.581Z"
+   "count": 1,
+   "checked_at": "2026-12-22T20:39:11.632Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1392,
-  "last_tick": "2026-12-22T20:34:52.104Z",
+  "ticks": 1393,
+  "last_tick": "2026-12-22T20:38:57.617Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14420,7 +14426,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-22T20:34:53.782Z",
+ "updated_at": "2026-12-22T20:39:12.036Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
