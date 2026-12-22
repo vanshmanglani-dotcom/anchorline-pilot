@@ -8210,7 +8210,6 @@
   }
  ],
  "seen": {
-  "sec:urn:tag:sec.gov,2008:accession-number=0001140361-26-048511": 1797532345411,
   "prnewswire:https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-american-resources-corporation-investors-to-inquire-about-securities-class-action-investigation---arec-302970984.html": 1797533080255,
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423994/34673/en/bcb-bancorp-inc-announces-appointment-of-former-u-s-secretary-of-commerce-wilbur-l-ross-to-board-of-directors-and-further-board-changes.html": 1797534099010,
   "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057194": 1797534099010,
@@ -9566,7 +9565,8 @@
   "sec:urn:tag:sec.gov,2008:accession-number=0001683168-26-009730": 1797963227764,
   "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-131785": 1797963730162,
   "sec:urn:tag:sec.gov,2008:accession-number=0001171843-26-008218": 1797963730162,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-140016": 1797963975887
+  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-140016": 1797963975887,
+  "prnewswire:https://www.prnewswire.com/news-releases/cat-investors-have-opportunity-to-lead-caterpillar-inc-securities-fraud-lawsuit-302973755.html": 1797964467295
  },
  "recent": {
   "LMN": [
@@ -13402,11 +13402,19 @@
     "url": "https://www.sec.gov/Archives/edgar/data/315374/000110465926140016/0001104659-26-140016-index.htm",
     "t": "2026-12-22T18:23:35.000Z"
    }
+  ],
+  "CAT": [
+   {
+    "source": "prnewswire",
+    "headline": "CAT Investors Have Opportunity to Lead Caterpillar Inc. Securities Fraud Lawsuit",
+    "url": "https://www.prnewswire.com/news-releases/cat-investors-have-opportunity-to-lead-caterpillar-inc-securities-fraud-lawsuit-302973755.html",
+    "t": "2026-12-22T18:30:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1381,
-  "news_since": "2026-12-22T18:30:23.151Z"
+  "news_since": "2026-12-22T18:34:27.328Z"
  },
  "days": {
   "2026-12-16": {
@@ -13489,7 +13497,7 @@
    "notes": []
   },
   "2026-12-22": {
-   "news_read": 254,
+   "news_read": 255,
    "screened": 164,
    "entered": 0,
    "exited": 0,
@@ -13498,7 +13506,7 @@
     "no clear catalyst": 108,
     "negative news (long-only pilot)": 4,
     "conviction too low": 8,
-    "not a company event": 1,
+    "not a company event": 2,
     "stale news": 1,
     "pilot ended": 10
    },
@@ -13555,7 +13563,7 @@
    "infra_usd": 0
   },
   "2026-12-22": {
-   "runs": 23,
+   "runs": 24,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13638,14 +13646,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-22T18:30:23.458Z"
+  "updated_at": "2026-12-22T18:34:27.370Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-23T09:30:00-05:00",
   "next_close": "2026-12-22T16:00:00-05:00",
-  "checked_at": "2026-12-22T18:30:23.458Z"
+  "checked_at": "2026-12-22T18:34:27.370Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13697,34 +13705,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-22T18:30:19.396Z"
+   "count": 1,
+   "checked_at": "2026-12-22T18:34:26.988Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T18:30:19.475Z"
+   "checked_at": "2026-12-22T18:34:27.011Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T18:30:19.508Z"
+   "checked_at": "2026-12-22T18:34:26.957Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T18:30:19.447Z"
+   "checked_at": "2026-12-22T18:34:26.965Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-22T18:30:22.747Z"
+   "count": 0,
+   "checked_at": "2026-12-22T18:34:27.295Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1357,
-  "last_tick": "2026-12-22T18:30:17.740Z",
+  "ticks": 1358,
+  "last_tick": "2026-12-22T18:34:25.290Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -13733,7 +13741,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-22T18:30:23.460Z",
+ "updated_at": "2026-12-22T18:34:27.372Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
