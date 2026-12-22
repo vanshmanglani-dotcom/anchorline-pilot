@@ -8210,7 +8210,6 @@
   }
  ],
  "seen": {
-  "prnewswire:https://www.prnewswire.com/news-releases/cellebrite-etend-la-portee-de-sa-plateforme-dia-agentique-avec-genesis-on-premises-302971121.html": 1797531589527,
   "sec:urn:tag:sec.gov,2008:accession-number=0001140361-26-048511": 1797532345411,
   "prnewswire:https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-american-resources-corporation-investors-to-inquire-about-securities-class-action-investigation---arec-302970984.html": 1797533080255,
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423994/34673/en/bcb-bancorp-inc-announces-appointment-of-former-u-s-secretary-of-commerce-wilbur-l-ross-to-board-of-directors-and-further-board-changes.html": 1797534099010,
@@ -9564,7 +9563,9 @@
   "bz:149640305": 1797962719252,
   "bz:149640304": 1797962719252,
   "bz:149640303": 1797962719252,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001683168-26-009730": 1797963227764
+  "sec:urn:tag:sec.gov,2008:accession-number=0001683168-26-009730": 1797963227764,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-131785": 1797963730162,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001171843-26-008218": 1797963730162
  },
  "recent": {
   "LMN": [
@@ -13376,11 +13377,27 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1290658/000168316826009730/0001683168-26-009730-index.htm",
     "t": "2026-12-22T18:12:27.000Z"
    }
+  ],
+  "SVAQ": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Silicon Valley Acquisition Corp.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026131785/0001213900-26-131785-index.htm",
+    "t": "2026-12-22T18:20:18.000Z"
+   }
+  ],
+  "WNDW": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by SolarWindow Technologies, Inc.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1071840/000117184326008218/0001171843-26-008218-index.htm",
+    "t": "2026-12-22T18:18:20.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1381,
-  "news_since": "2026-12-22T18:18:03.038Z"
+  "news_since": "2026-12-22T18:22:10.456Z"
  },
  "days": {
   "2026-12-16": {
@@ -13463,7 +13480,7 @@
    "notes": []
   },
   "2026-12-22": {
-   "news_read": 251,
+   "news_read": 253,
    "screened": 164,
    "entered": 0,
    "exited": 0,
@@ -13529,7 +13546,7 @@
    "infra_usd": 0
   },
   "2026-12-22": {
-   "runs": 20,
+   "runs": 21,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13612,14 +13629,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-22T18:18:03.202Z"
+  "updated_at": "2026-12-22T18:22:10.605Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-23T09:30:00-05:00",
   "next_close": "2026-12-22T16:00:00-05:00",
-  "checked_at": "2026-12-22T18:18:03.202Z"
+  "checked_at": "2026-12-22T18:22:10.605Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13672,33 +13689,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T18:17:51.310Z"
+   "checked_at": "2026-12-22T18:22:06.696Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T18:17:51.342Z"
+   "checked_at": "2026-12-22T18:22:06.735Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T18:17:51.374Z"
+   "checked_at": "2026-12-22T18:22:06.757Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T18:17:51.304Z"
+   "checked_at": "2026-12-22T18:22:06.711Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-22T18:18:02.904Z"
+   "count": 2,
+   "checked_at": "2026-12-22T18:22:10.162Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1354,
-  "last_tick": "2026-12-22T18:17:49.672Z",
+  "ticks": 1355,
+  "last_tick": "2026-12-22T18:22:04.963Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -13707,7 +13724,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-22T18:18:03.204Z",
+ "updated_at": "2026-12-22T18:22:10.607Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
