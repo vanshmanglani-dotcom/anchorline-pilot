@@ -8284,8 +8284,6 @@
   }
  ],
  "seen": {
-  "prnewswire:https://www.prnewswire.com/news-releases/fervo-energy-company-nasdaq-frvo-securities-class-action-hagens-berman-alerts-frvo-ipo-investors-of-jan-19-2027-lead-plaintiff-deadline-following-q3-2026-losses-and-technology-disclosures-302971120.html": 1797540130025,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001140361-26-048556": 1797540144581,
   "prnewswire:https://www.prnewswire.com/news-releases/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-on-new-reporting-regarding-extended-payment-terms-amid-securities-class-action-and-regulatory-scrutiny-302971130.html": 1797540392911,
   "prnewswire:https://www.prnewswire.com/news-releases/intel-intc-faces-expanded-class-period-in-pending-securities-lawsuit-302971122.html": 1797540392911,
   "prnewswire:https://www.prnewswire.com/news-releases/nvda-deadline-nvda-investors-have-opportunity-to-lead-nvidia-corporation-securities-fraud-lawsuit-302971004.html": 1797540640990,
@@ -9547,7 +9545,8 @@
   "prnewswire:https://www.prnewswire.com/news-releases/expanding-access-to-care-in-rural-communities-302973772.html": 1797970449267,
   "prnewswire:https://www.prnewswire.com/news-releases/inod-investors-have-opportunity-to-lead-innodata-inc-securities-fraud-lawsuit-302973820.html": 1797970694370,
   "prnewswire:https://www.prnewswire.com/news-releases/kgc-deadline-kgc-investors-have-opportunity-to-lead-kinross-gold-corporation-securities-fraud-lawsuit-302973827.html": 1797971429750,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001050441-26-000117": 1797971951633
+  "sec:urn:tag:sec.gov,2008:accession-number=0001050441-26-000117": 1797971951633,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-131904": 1797972195399
  },
  "recent": {
   "LMN": [
@@ -14095,11 +14094,19 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1050441/000105044126000117/0001050441-26-000117-index.htm",
     "t": "2026-12-22T20:37:59.000Z"
    }
+  ],
+  "SUNE": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by SUNation Energy, Inc.: 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/22701/000121390026131904/0001213900-26-131904-index.htm",
+    "t": "2026-12-22T20:41:48.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1381,
-  "news_since": "2026-12-22T20:39:11.816Z"
+  "news_since": "2026-12-22T20:43:15.475Z"
  },
  "days": {
   "2026-12-16": {
@@ -14182,7 +14189,7 @@
    "notes": []
   },
   "2026-12-22": {
-   "news_read": 350,
+   "news_read": 351,
    "screened": 248,
    "entered": 0,
    "exited": 0,
@@ -14248,7 +14255,7 @@
    "infra_usd": 0
   },
   "2026-12-22": {
-   "runs": 59,
+   "runs": 60,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14331,14 +14338,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-22T20:39:12.034Z"
+  "updated_at": "2026-12-22T20:43:15.560Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-23T09:30:00-05:00",
   "next_close": "2026-12-22T16:00:00-05:00",
-  "checked_at": "2026-12-22T20:39:12.034Z"
+  "checked_at": "2026-12-22T20:43:15.560Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14391,33 +14398,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:38:58.509Z"
+   "checked_at": "2026-12-22T20:43:15.109Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:38:58.560Z"
+   "checked_at": "2026-12-22T20:43:15.156Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:38:58.597Z"
+   "checked_at": "2026-12-22T20:43:15.200Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:38:58.625Z"
+   "checked_at": "2026-12-22T20:43:15.204Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-22T20:39:11.632Z"
+   "count": 2,
+   "checked_at": "2026-12-22T20:43:15.398Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1393,
-  "last_tick": "2026-12-22T20:38:57.617Z",
+  "ticks": 1394,
+  "last_tick": "2026-12-22T20:43:14.032Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14426,7 +14433,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-22T20:39:12.036Z",
+ "updated_at": "2026-12-22T20:43:15.562Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
