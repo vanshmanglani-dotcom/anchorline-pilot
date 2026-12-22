@@ -3787,50 +3787,6 @@
  ],
  "decisions": [
   {
-   "t": "2026-12-18T14:40:17.873Z",
-   "symbol": "MMS",
-   "headline": "Maximus Inc. Appoints Kevin Robbins to Board of Directors",
-   "source": "pub:businesswire.com",
-   "url": "https://www.businesswire.com/newsroom",
-   "published_at": "2026-12-18T14:32:58Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine board appointment has virtually no short-term impact on share price."
-  },
-  {
-   "t": "2026-12-18T14:40:17.873Z",
-   "symbol": "VVV",
-   "headline": "Valvoline Inc. Named One of America's Most Responsible Companies for 2027 by Newsweek",
-   "source": "pub:businesswire.com",
-   "url": "https://www.businesswire.com/newsroom/industry/automotive",
-   "published_at": "2026-12-18T14:32:56Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "ESG award recognition is a routine PR item with zero short-term stock impact."
-  },
-  {
-   "t": "2026-12-18T14:40:17.873Z",
-   "symbol": "LUN",
-   "headline": "Affärsvärlden Portfolio Adds Lundin Mining as New Holding",
-   "source": "pub:avanza.se",
-   "url": "https://www.avanza.se/nyheter.html?a=%2Fnyheter%2Frekordkvartal-for-micron-okar-aterkopen-med-36-miljarder-2026-12-18",
-   "published_at": "2026-12-18T14:32:55Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "A Swedish media publication model portfolio addition does not represent a material market-moving event for a major mining company."
-  },
-  {
-   "t": "2026-12-18T14:40:17.874Z",
-   "symbol": "BLTE",
-   "headline": "HC Wainwright & Co. Reaffirms Buy Rating for Belite Bio",
-   "source": "pub:moomoo.com",
-   "url": "https://www.moomoo.com/ja/news/post/1008034078",
-   "published_at": "2026-12-18T14:32:49Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Reiteration of existing rating and target is not a catalyst."
-  },
-  {
    "t": "2026-12-18T14:40:17.874Z",
    "symbol": "MBX",
    "headline": "MBX Biosciences Price Target Adjusted by HC Wainwright & Co.",
@@ -8207,6 +8163,50 @@
    "bucket": "pilot ended",
    "score": 0.551,
    "reason": "The pilot window has closed."
+  },
+  {
+   "t": "2026-12-22T17:32:09.414Z",
+   "symbol": "HSBC",
+   "headline": "HSBC Holdings plc Announces Share Repurchase Results",
+   "source": "pub:moomoo.com",
+   "url": "https://www.moomoo.com/ja/news/post/1008277044/hsbc-holdings-00005-hk-repurchased-980000-shares-on-december-21",
+   "action": "skip",
+   "bucket": "pilot ended",
+   "score": 0.751,
+   "reason": "The pilot window has closed."
+  },
+  {
+   "t": "2026-12-22T17:32:09.414Z",
+   "symbol": "MPE",
+   "headline": "M.P. Evans Group PLC Announces Share Buyback Transaction",
+   "source": "pub:investegate.co.uk",
+   "url": "https://www.investegate.co.uk/announcement/rns/m-p-evans-group--mpe/transaction-in-own-shares/9938412",
+   "action": "skip",
+   "bucket": "pilot ended",
+   "score": 0.551,
+   "reason": "The pilot window has closed."
+  },
+  {
+   "t": "2026-12-22T17:32:09.414Z",
+   "symbol": "ELM",
+   "headline": "Elementis plc Announces Share Buyback Transactions",
+   "source": "pub:investegate.co.uk",
+   "url": "https://www.investegate.co.uk/announcement/rns/elementis--elm/transaction-in-own-shares/9936991",
+   "action": "skip",
+   "bucket": "pilot ended",
+   "score": 0.551,
+   "reason": "The pilot window has closed."
+  },
+  {
+   "t": "2026-12-22T17:32:09.414Z",
+   "symbol": "PAY",
+   "headline": "PayPoint plc Announces Share Buyback and Cancellation",
+   "source": "pub:investegate.co.uk",
+   "url": "https://www.investegate.co.uk/announcement/rns/paypoint--pay/transaction-in-own-shares/9938775",
+   "action": "skip",
+   "bucket": "pilot ended",
+   "score": 0.551,
+   "reason": "The pilot window has closed."
   }
  ],
  "seen": {
@@ -9560,7 +9560,27 @@
   "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057716": 1797959495654,
   "sec:urn:tag:sec.gov,2008:accession-number=0001140361-26-049071": 1797959495654,
   "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057713": 1797959495654,
-  "sec:urn:tag:sec.gov,2008:accession-number=0000932696-26-000097": 1797959495654
+  "sec:urn:tag:sec.gov,2008:accession-number=0000932696-26-000097": 1797959495654,
+  "bz:149612252": 1797960728103,
+  "bz:149612251": 1797960728103,
+  "bz:149612250": 1797960728103,
+  "bz:149612249": 1797960728103,
+  "bz:149612248": 1797960728103,
+  "bz:149612247": 1797960728103,
+  "bz:149612246": 1797960728103,
+  "bz:149612245": 1797960728103,
+  "bz:149612244": 1797960728103,
+  "bz:149612243": 1797960728103,
+  "bz:149612242": 1797960728103,
+  "bz:149612241": 1797960728103,
+  "bz:149612240": 1797960728103,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-506506": 1797960728103,
+  "bz:149612239": 1797960728103,
+  "bz:149612238": 1797960728103,
+  "bz:149612237": 1797960728103,
+  "bz:149612236": 1797960728103,
+  "bz:149612235": 1797960728103,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057823": 1797960728103
  },
  "recent": {
   "LMN": [
@@ -10479,6 +10499,12 @@
     "headline": "BlackRock Discloses Interest in Irish Residential Properties REIT plc",
     "url": "https://www.investegate.co.uk/announcement/rns/irish-residential-properties-reit-p-irish-residential-properties-ord-shs--0qt8/form-8-3-irish-residential-properties-reit-plc/9937183",
     "t": "2026-12-21T17:31:50Z"
+   },
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "Syquant Capital Discloses Derivative Interest in Irish Residential Properties REIT plc",
+    "url": "https://www.investegate.co.uk/announcement/rns/irish-residential-properties-reit-p-irish-residential-properties-ord-shs--0qt8/form-8-3-ires-id-/9939745",
+    "t": "2026-12-22T17:31:27Z"
    }
   ],
   "PBEE": [
@@ -13080,11 +13106,163 @@
     "url": "https://www.sec.gov/Archives/edgar/data/932696/000093269626000097/0000932696-26-000097-index.htm",
     "t": "2026-12-21T23:38:47.000Z"
    }
+  ],
+  "ELIX": [
+   {
+    "source": "pub:manilatimes.net",
+    "headline": "Elixirr International plc Issues Amended Regulatory Disclosure",
+    "url": "https://www.manilatimes.net/2026/12/22/tmt-newswire/globenewswire/form-83-elixirr-international-plc-disregard/2496324",
+    "t": "2026-12-22T17:31:51Z"
+   }
+  ],
+  "ATG": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "Auction Technology Group plc Appoints Richard Campbell-Breeden as Non-Executive Director",
+    "url": "https://www.investegate.co.uk/announcement/rns/auction-technology-group--atg/appointment-of-non-executive-director-update/9937624",
+    "t": "2026-12-22T17:31:45Z"
+   }
+  ],
+  "JHD": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "James Halstead plc Announces Resignation of Auditor BDO LLP",
+    "url": "https://www.investegate.co.uk/announcement/rns/james-halstead--jhd/notice-of-auditor-resignation/9936915",
+    "t": "2026-12-22T17:31:44Z"
+   }
+  ],
+  "BYIT": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "Coronation Fund Managers Reduces Stake in Bytes Technology Group plc",
+    "url": "https://www.investegate.co.uk/announcement/rns/bytes-technology-group--byit/holding-s-in-company/9938678",
+    "t": "2026-12-22T17:31:43Z"
+   }
+  ],
+  "WKP": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "Workspace Group PLC Reports Major Shareholding Change by Bank of America",
+    "url": "https://www.investegate.co.uk/announcement/rns/workspace-group--wkp/holding-s-in-company/9939485",
+    "t": "2026-12-22T17:31:43Z"
+   }
+  ],
+  "MTRO": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "Metro Bank Holdings plc Issues Rule 2.9 Regulatory Announcement",
+    "url": "https://www.investegate.co.uk/announcement/eqs/metro-bank-holdings-plc--mtro/rule-2-9-announcement/9937164",
+    "t": "2026-12-22T17:31:42Z"
+   }
+  ],
+  "MPE": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "M.P. Evans Group PLC Announces Share Buyback Transaction",
+    "url": "https://www.investegate.co.uk/announcement/rns/m-p-evans-group--mpe/transaction-in-own-shares/9938412",
+    "t": "2026-12-22T17:31:40Z"
+   }
+  ],
+  "ELM": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "Elementis plc Announces Share Buyback Transactions",
+    "url": "https://www.investegate.co.uk/announcement/rns/elementis--elm/transaction-in-own-shares/9936991",
+    "t": "2026-12-22T17:31:40Z"
+   }
+  ],
+  "ECX": [
+   {
+    "source": "prnewswire",
+    "headline": "ECARX Reaches 13 Million Vehicle Installations Globally and Surpasses 4 Million Flyme Auto Deployments",
+    "url": "https://www.prnewswire.com/news-releases/ecarx-reaches-13-million-vehicles-installations-globally-with-flyme-auto-deployments-surpassing-4-million-302973425.html",
+    "t": "2026-12-22T17:31:39Z"
+   }
+  ],
+  "RFX": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "Ramsdens Holdings PLC Responds to CMA Phase 1 Decision Regarding FirstCash Acquisition",
+    "url": "https://www.investegate.co.uk/announcement/rns/ramsdens-holdings--rfx/response-to-cma-phase-1-decision/9939002",
+    "t": "2026-12-22T17:31:37Z"
+   }
+  ],
+  "RNWH": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "Moneta Asset Management SAS Increases Stake in Renew Holdings plc",
+    "url": "https://www.investegate.co.uk/announcement/rns/renew-holdings--rnwh/holding-s-in-company/9937360",
+    "t": "2026-12-22T17:31:37Z"
+   }
+  ],
+  "KIST": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "Kistos Holdings plc Receives Ministerial and Partner Approval for Block 9 Acquisition in Oman",
+    "url": "https://www.investegate.co.uk/announcement/rns/kistos-holdings--kist/approvals-for-acquisition-of-block-9-oman/9937562",
+    "t": "2026-12-22T17:31:35Z"
+   }
+  ],
+  "KIE": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "Kier Group plc Announces PDMR Share Dealings",
+    "url": "https://www.investegate.co.uk/announcement/rns/kier-group--kie/director-pdmr-shareholding/9937455",
+    "t": "2026-12-22T17:31:32Z"
+   }
+  ],
+  "NOV": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by NOV Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1021860/000119312526506506/0001193125-26-506506-index.htm",
+    "t": "2026-12-22T17:31:32.000Z"
+   }
+  ],
+  "HSBC": [
+   {
+    "source": "pub:moomoo.com",
+    "headline": "HSBC Holdings plc Announces Share Repurchase Results",
+    "url": "https://www.moomoo.com/ja/news/post/1008277044/hsbc-holdings-00005-hk-repurchased-980000-shares-on-december-21",
+    "t": "2026-12-22T17:31:31Z"
+   }
+  ],
+  "RZLV": [
+   {
+    "source": "globenewswire",
+    "headline": "Rezolve AI Announces Major Expansion of Commercial Strategy",
+    "url": "https://www.globenewswire.com/news-release/2026/12/22/3425891/0/en/rezolve-ai-targets-multibillion-dollar-ecommerce-platform-market-with-20-lower-operating-costs-and-200-demonstration-sites-across-more-than-20-markets.html",
+    "t": "2026-12-22T17:31:31Z"
+   }
+  ],
+  "PAY": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "PayPoint plc Announces Share Buyback and Cancellation",
+    "url": "https://www.investegate.co.uk/announcement/rns/paypoint--pay/transaction-in-own-shares/9938775",
+    "t": "2026-12-22T17:31:29Z"
+   }
+  ],
+  "AMS": [
+   {
+    "source": "pub:finanzen.ch",
+    "headline": "H.B. Fuller Completes Acquisition of Advanced Medical Solutions Group plc",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/h-b-fuller-acquires-advanced-medical-solutions-to-expand-medical-adhesives-business-1036850743",
+    "t": "2026-12-22T17:31:27Z"
+   }
+  ],
+  "PESI": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by PERMA FIX ENVIRONMENTAL SERVICES INC: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/891532/000149315226057823/0001493152-26-057823-index.htm",
+    "t": "2026-12-22T17:30:28.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1381,
-  "news_since": "2026-12-22T17:28:02.058Z"
+  "news_since": "2026-12-22T17:32:09.414Z"
  },
  "days": {
   "2026-12-16": {
@@ -13167,18 +13345,18 @@
    "notes": []
   },
   "2026-12-22": {
-   "news_read": 214,
-   "screened": 131,
+   "news_read": 234,
+   "screened": 149,
    "entered": 0,
    "exited": 0,
    "skipped": {
     "news link may not open for readers": 28,
-    "no clear catalyst": 84,
+    "no clear catalyst": 98,
     "negative news (long-only pilot)": 4,
     "conviction too low": 8,
     "not a company event": 1,
     "stale news": 1,
-    "pilot ended": 6
+    "pilot ended": 10
    },
    "notes": []
   }
@@ -13233,7 +13411,7 @@
    "infra_usd": 0
   },
   "2026-12-22": {
-   "runs": 6,
+   "runs": 7,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13316,14 +13494,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-22T17:28:02.134Z"
+  "updated_at": "2026-12-22T17:32:09.691Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-23T09:30:00-05:00",
   "next_close": "2026-12-22T16:00:00-05:00",
-  "checked_at": "2026-12-22T17:28:02.134Z"
+  "checked_at": "2026-12-22T17:32:09.691Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13376,42 +13554,44 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T17:28:01.787Z"
+   "checked_at": "2026-12-22T17:32:05.777Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T17:28:01.800Z"
+   "checked_at": "2026-12-22T17:32:05.809Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T17:28:01.814Z"
+   "checked_at": "2026-12-22T17:32:05.841Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-22T17:28:01.935Z"
+   "count": 18,
+   "checked_at": "2026-12-22T17:32:05.945Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-22T17:28:01.967Z"
+   "count": 2,
+   "checked_at": "2026-12-22T17:32:08.103Z"
   }
  },
  "health": {
-  "warnings": [],
-  "ticks": 1340,
-  "last_tick": "2026-12-22T17:28:00.347Z",
+  "warnings": [
+   "Gemini call failed, so the keyword rulebook was used: HTTP 429 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
+  ],
+  "ticks": 1341,
+  "last_tick": "2026-12-22T17:32:04.496Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
   "mail": "ok",
   "model": "gemini-3.8-flash",
   "model_provider": "gemini",
-  "screening": "Gemini"
+  "screening": "rules"
  },
- "updated_at": "2026-12-22T17:28:02.136Z",
+ "updated_at": "2026-12-22T17:32:09.694Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
