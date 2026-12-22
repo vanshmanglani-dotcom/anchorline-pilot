@@ -9556,7 +9556,8 @@
   "bz:149758262": 1797969938765,
   "bz:149758261": 1797969938765,
   "prnewswire:https://www.prnewswire.com/news-releases/expanding-access-to-care-in-rural-communities-302973772.html": 1797970449267,
-  "prnewswire:https://www.prnewswire.com/news-releases/inod-investors-have-opportunity-to-lead-innodata-inc-securities-fraud-lawsuit-302973820.html": 1797970694370
+  "prnewswire:https://www.prnewswire.com/news-releases/inod-investors-have-opportunity-to-lead-innodata-inc-securities-fraud-lawsuit-302973820.html": 1797970694370,
+  "prnewswire:https://www.prnewswire.com/news-releases/kgc-deadline-kgc-investors-have-opportunity-to-lead-kinross-gold-corporation-securities-fraud-lawsuit-302973827.html": 1797971429750
  },
  "recent": {
   "LMN": [
@@ -14088,11 +14089,19 @@
     "url": "https://www.prnewswire.com/news-releases/inod-investors-have-opportunity-to-lead-innodata-inc-securities-fraud-lawsuit-302973820.html",
     "t": "2026-12-22T20:15:00.000Z"
    }
+  ],
+  "KGC": [
+   {
+    "source": "prnewswire",
+    "headline": "KGC Deadline: KGC Investors Have Opportunity to Lead Kinross Gold Corporation Securities Fraud Lawsuit",
+    "url": "https://www.prnewswire.com/news-releases/kgc-deadline-kgc-investors-have-opportunity-to-lead-kinross-gold-corporation-securities-fraud-lawsuit-302973827.html",
+    "t": "2026-12-22T20:26:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1381,
-  "news_since": "2026-12-22T20:26:24.152Z"
+  "news_since": "2026-12-22T20:30:30.288Z"
  },
  "days": {
   "2026-12-16": {
@@ -14175,7 +14184,7 @@
    "notes": []
   },
   "2026-12-22": {
-   "news_read": 348,
+   "news_read": 349,
    "screened": 248,
    "entered": 0,
    "exited": 0,
@@ -14184,7 +14193,7 @@
     "no clear catalyst": 166,
     "negative news (long-only pilot)": 4,
     "conviction too low": 10,
-    "not a company event": 5,
+    "not a company event": 6,
     "stale news": 1,
     "pilot ended": 12
    },
@@ -14241,7 +14250,7 @@
    "infra_usd": 0
   },
   "2026-12-22": {
-   "runs": 55,
+   "runs": 56,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14324,14 +14333,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-22T20:26:24.181Z"
+  "updated_at": "2026-12-22T20:30:30.546Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-23T09:30:00-05:00",
   "next_close": "2026-12-22T16:00:00-05:00",
-  "checked_at": "2026-12-22T20:26:24.181Z"
+  "checked_at": "2026-12-22T20:30:30.546Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14383,34 +14392,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-22T20:26:23.714Z"
+   "count": 1,
+   "checked_at": "2026-12-22T20:30:29.206Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:26:23.749Z"
+   "checked_at": "2026-12-22T20:30:29.360Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:26:23.688Z"
+   "checked_at": "2026-12-22T20:30:29.388Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:26:23.715Z"
+   "checked_at": "2026-12-22T20:30:29.232Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:26:24.121Z"
+   "checked_at": "2026-12-22T20:30:29.750Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1389,
-  "last_tick": "2026-12-22T20:26:21.966Z",
+  "ticks": 1390,
+  "last_tick": "2026-12-22T20:30:25.779Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14419,7 +14428,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-22T20:26:24.183Z",
+ "updated_at": "2026-12-22T20:30:30.548Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
