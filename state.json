@@ -8210,8 +8210,6 @@
   }
  ],
  "seen": {
-  "prnewswire:https://www.prnewswire.com/news-releases/nuscale-power-corporation-smr-class-action-lawsuit-seeks-recovery-for-investors-january-11-2027-deadline--contact-kessler-topaz-meltzer--check-llp-302970954.html": 1797531343296,
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423977/0/en/rubico-inc-announces-agreed-terms-for-eur-28-0-million-financing-of-its-newbuilding-megayacht-fully-funding-the-yacht-s-remaining-capital-expenditures.html": 1797531343296,
   "prnewswire:https://www.prnewswire.com/news-releases/cellebrite-etend-la-portee-de-sa-plateforme-dia-agentique-avec-genesis-on-premises-302971121.html": 1797531589527,
   "sec:urn:tag:sec.gov,2008:accession-number=0001140361-26-048511": 1797532345411,
   "prnewswire:https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-american-resources-corporation-investors-to-inquire-about-securities-class-action-investigation---arec-302970984.html": 1797533080255,
@@ -13382,7 +13380,7 @@
  },
  "cursors": {
   "mail_last_uid": 1381,
-  "news_since": "2026-12-22T18:13:47.799Z"
+  "news_since": "2026-12-22T18:18:03.038Z"
  },
  "days": {
   "2026-12-16": {
@@ -13531,7 +13529,7 @@
    "infra_usd": 0
   },
   "2026-12-22": {
-   "runs": 19,
+   "runs": 20,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13614,14 +13612,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-22T18:13:47.860Z"
+  "updated_at": "2026-12-22T18:18:03.202Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-23T09:30:00-05:00",
   "next_close": "2026-12-22T16:00:00-05:00",
-  "checked_at": "2026-12-22T18:13:47.860Z"
+  "checked_at": "2026-12-22T18:18:03.202Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13674,33 +13672,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T18:13:47.218Z"
+   "checked_at": "2026-12-22T18:17:51.310Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T18:13:47.327Z"
+   "checked_at": "2026-12-22T18:17:51.342Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T18:13:47.378Z"
+   "checked_at": "2026-12-22T18:17:51.374Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T18:13:47.273Z"
+   "checked_at": "2026-12-22T18:17:51.304Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-22T18:13:47.763Z"
+   "checked_at": "2026-12-22T18:18:02.904Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1353,
-  "last_tick": "2026-12-22T18:13:45.559Z",
+  "ticks": 1354,
+  "last_tick": "2026-12-22T18:17:49.672Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -13709,7 +13707,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-22T18:13:47.862Z",
+ "updated_at": "2026-12-22T18:18:03.204Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
