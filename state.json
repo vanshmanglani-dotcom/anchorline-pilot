@@ -9557,7 +9557,8 @@
   "bz:149758263": 1797969938765,
   "bz:149758262": 1797969938765,
   "bz:149758261": 1797969938765,
-  "prnewswire:https://www.prnewswire.com/news-releases/expanding-access-to-care-in-rural-communities-302973772.html": 1797970449267
+  "prnewswire:https://www.prnewswire.com/news-releases/expanding-access-to-care-in-rural-communities-302973772.html": 1797970449267,
+  "prnewswire:https://www.prnewswire.com/news-releases/inod-investors-have-opportunity-to-lead-innodata-inc-securities-fraud-lawsuit-302973820.html": 1797970694370
  },
  "recent": {
   "LMN": [
@@ -14081,11 +14082,19 @@
     "url": "https://www.prnewswire.com/news-releases/expanding-access-to-care-in-rural-communities-302973772.html",
     "t": "2026-12-22T20:12:00.000Z"
    }
+  ],
+  "INOD": [
+   {
+    "source": "prnewswire",
+    "headline": "INOD Investors Have Opportunity to Lead Innodata Inc. Securities Fraud Lawsuit",
+    "url": "https://www.prnewswire.com/news-releases/inod-investors-have-opportunity-to-lead-innodata-inc-securities-fraud-lawsuit-302973820.html",
+    "t": "2026-12-22T20:15:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1381,
-  "news_since": "2026-12-22T20:14:10.669Z"
+  "news_since": "2026-12-22T20:18:14.426Z"
  },
  "days": {
   "2026-12-16": {
@@ -14168,7 +14177,7 @@
    "notes": []
   },
   "2026-12-22": {
-   "news_read": 347,
+   "news_read": 348,
    "screened": 248,
    "entered": 0,
    "exited": 0,
@@ -14177,7 +14186,7 @@
     "no clear catalyst": 166,
     "negative news (long-only pilot)": 4,
     "conviction too low": 10,
-    "not a company event": 4,
+    "not a company event": 5,
     "stale news": 1,
     "pilot ended": 12
    },
@@ -14234,7 +14243,7 @@
    "infra_usd": 0
   },
   "2026-12-22": {
-   "runs": 52,
+   "runs": 53,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14317,14 +14326,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-22T20:14:10.700Z"
+  "updated_at": "2026-12-22T20:18:14.457Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-23T09:30:00-05:00",
   "next_close": "2026-12-22T16:00:00-05:00",
-  "checked_at": "2026-12-22T20:14:10.700Z"
+  "checked_at": "2026-12-22T20:18:14.457Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14376,45 +14385,43 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-22T20:14:08.968Z"
+   "count": 2,
+   "checked_at": "2026-12-22T20:18:14.082Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:14:08.985Z"
+   "checked_at": "2026-12-22T20:18:14.121Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:14:08.945Z"
+   "checked_at": "2026-12-22T20:18:14.173Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:14:08.952Z"
+   "checked_at": "2026-12-22T20:18:14.131Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:14:09.266Z"
+   "checked_at": "2026-12-22T20:18:14.370Z"
   }
  },
  "health": {
-  "warnings": [
-   "Gemini call failed, so the keyword rulebook was used: HTTP 429 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
-  ],
-  "ticks": 1386,
-  "last_tick": "2026-12-22T20:14:07.350Z",
+  "warnings": [],
+  "ticks": 1387,
+  "last_tick": "2026-12-22T20:18:12.404Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
   "mail": "ok",
   "model": "gemini-3.8-flash",
   "model_provider": "gemini",
-  "screening": "rules"
+  "screening": "Gemini"
  },
- "updated_at": "2026-12-22T20:14:10.702Z",
+ "updated_at": "2026-12-22T20:18:14.459Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
