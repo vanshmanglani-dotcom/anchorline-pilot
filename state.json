@@ -8210,18 +8210,6 @@
   }
  ],
  "seen": {
-  "bz:146736001": 1797530597699,
-  "bz:146736000": 1797530597699,
-  "bz:146735999": 1797530597699,
-  "bz:146734550": 1797530597699,
-  "bz:146734549": 1797530597699,
-  "bz:146734548": 1797530597699,
-  "bz:146734547": 1797530597699,
-  "bz:146734546": 1797530597699,
-  "bz:146734545": 1797530597699,
-  "bz:146734544": 1797530597699,
-  "bz:146734543": 1797530597699,
-  "bz:146734542": 1797530597699,
   "prnewswire:https://www.prnewswire.com/news-releases/nuscale-power-corporation-smr-class-action-lawsuit-seeks-recovery-for-investors-january-11-2027-deadline--contact-kessler-topaz-meltzer--check-llp-302970954.html": 1797531343296,
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423977/0/en/rubico-inc-announces-agreed-terms-for-eur-28-0-million-financing-of-its-newbuilding-megayacht-fully-funding-the-yacht-s-remaining-capital-expenditures.html": 1797531343296,
   "prnewswire:https://www.prnewswire.com/news-releases/cellebrite-etend-la-portee-de-sa-plateforme-dia-agentique-avec-genesis-on-premises-302971121.html": 1797531589527,
@@ -9568,7 +9556,16 @@
   "bz:149613184": 1797960979703,
   "bz:149613183": 1797960979703,
   "bz:149613182": 1797960979703,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001683168-26-009727": 1797961225002
+  "sec:urn:tag:sec.gov,2008:accession-number=0001683168-26-009727": 1797961225002,
+  "bz:149640311": 1797962719252,
+  "bz:149640310": 1797962719252,
+  "bz:149640309": 1797962719252,
+  "bz:149640308": 1797962719252,
+  "bz:149640307": 1797962719252,
+  "bz:149640306": 1797962719252,
+  "bz:149640305": 1797962719252,
+  "bz:149640304": 1797962719252,
+  "bz:149640303": 1797962719252
  },
  "recent": {
   "LMN": [
@@ -10329,6 +10326,12 @@
     "headline": "Citigroup Trims Burberry Price Target, Maintains Buy Rating",
     "url": "https://www.marketscreener.com/news/citigroup-trims-burberry-pt-maintains-buy-rating-ce7850d3d88ffe2d",
     "t": "2026-12-21T18:02:13Z"
+   },
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "Frasers Group Increases Economic Interest in Burberry Group plc",
+    "url": "https://www.investegate.co.uk/announcement/rns/burberry-group--brby/holding-s-in-company/9939763",
+    "t": "2026-12-22T18:01:48Z"
    }
   ],
   "IMI": [
@@ -13302,11 +13305,75 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1515317/000168316826009727/0001683168-26-009727-index.htm",
     "t": "2026-12-22T17:37:32.000Z"
    }
+  ],
+  "JAZZ": [
+   {
+    "source": "pub:avanza.se",
+    "headline": "Jazz Pharmaceuticals to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_8dc3f858-e903-4993-8444-4fc9294bd2be",
+    "t": "2026-12-22T18:01:47Z"
+   }
+  ],
+  "SPX": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "Spirax Group plc Announces Admission of New Ordinary Shares",
+    "url": "https://www.investegate.co.uk/announcement/rns/spirax-group-plc--spx/admission-to-trading/9939370",
+    "t": "2026-12-22T18:01:43Z"
+   }
+  ],
+  "AAL": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Chilean Regulator Takes Legal Action Against Anglo American Over Environmental Concerns",
+    "url": "https://www.marketscreener.com/news/anglo-american-shares-fall-after-chile-files-criminal-complaint-over-mine-spills-ce7959dad98eff2c",
+    "t": "2026-12-22T18:01:41Z"
+   }
+  ],
+  "DCC": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "Regulatory Disclosures Regarding DCC Energy plc Takeover Process",
+    "url": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/form-38-5-ept-ri-dcc-energy-plc-bnp-sa-/9939082",
+    "t": "2026-12-22T18:01:37Z"
+   }
+  ],
+  "SUBC": [
+   {
+    "source": "globenewswire",
+    "headline": "Subsea 7 S.A. Agrees to Sell Seven Borealis Vessel to Allseas for $260 Million",
+    "url": "https://www.globenewswire.com/news-release/2026/12/22/3425877/0/en/subsea-7-proposed-divestment-of-seven-borealis.html",
+    "t": "2026-12-22T18:01:37Z"
+   }
+  ],
+  "ABDN": [
+   {
+    "source": "pub:finanznachrichten.de",
+    "headline": "Removal of Aberdeen UK Smaller Companies Growth Trust PLC",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70446718-removal-aberdeen-uk-smaller-companies-growth-trust-plc-015.htm",
+    "t": "2026-12-22T18:01:31Z"
+   }
+  ],
+  "CS": [
+   {
+    "source": "pub:finanzen.at",
+    "headline": "UBS Maintains 'Buy' Rating on AXA SA",
+    "url": "https://www.finanzen.at/nachrichten/aktien/analyse-flash-ubs-belasst-axa-auf-buy-ziel-55-euro-1036850368",
+    "t": "2026-12-22T18:01:30Z"
+   }
+  ],
+  "SU": [
+   {
+    "source": "pub:finanzen.ch",
+    "headline": "Jefferies Maintains 'Buy' Rating on Schneider Electric",
+    "url": "https://www.finanzen.ch/analyse/schneider-electric-buy-1125662",
+    "t": "2026-12-22T18:01:29Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1381,
-  "news_since": "2026-12-22T18:01:13.000Z"
+  "news_since": "2026-12-22T18:05:20.698Z"
  },
  "days": {
   "2026-12-16": {
@@ -13389,13 +13456,13 @@
    "notes": []
   },
   "2026-12-22": {
-   "news_read": 241,
-   "screened": 155,
+   "news_read": 250,
+   "screened": 164,
    "entered": 0,
    "exited": 0,
    "skipped": {
-    "news link may not open for readers": 32,
-    "no clear catalyst": 100,
+    "news link may not open for readers": 33,
+    "no clear catalyst": 108,
     "negative news (long-only pilot)": 4,
     "conviction too low": 8,
     "not a company event": 1,
@@ -13455,7 +13522,7 @@
    "infra_usd": 0
   },
   "2026-12-22": {
-   "runs": 15,
+   "runs": 16,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13538,14 +13605,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-22T18:01:13.209Z"
+  "updated_at": "2026-12-22T18:05:20.813Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-23T09:30:00-05:00",
   "next_close": "2026-12-22T16:00:00-05:00",
-  "checked_at": "2026-12-22T18:01:13.209Z"
+  "checked_at": "2026-12-22T18:05:20.813Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13598,42 +13665,44 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T18:01:12.622Z"
+   "checked_at": "2026-12-22T18:05:18.840Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T18:01:12.674Z"
+   "checked_at": "2026-12-22T18:05:18.907Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T18:01:12.736Z"
+   "checked_at": "2026-12-22T18:05:18.994Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-22T18:01:12.659Z"
+   "count": 9,
+   "checked_at": "2026-12-22T18:05:18.866Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T18:01:12.879Z"
+   "checked_at": "2026-12-22T18:05:19.252Z"
   }
  },
  "health": {
-  "warnings": [],
-  "ticks": 1349,
-  "last_tick": "2026-12-22T18:01:10.791Z",
+  "warnings": [
+   "Gemini call failed, so the keyword rulebook was used: HTTP 429 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
+  ],
+  "ticks": 1350,
+  "last_tick": "2026-12-22T18:05:15.381Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
   "mail": "ok",
   "model": "gemini-3.8-flash",
   "model_provider": "gemini",
-  "screening": "Gemini"
+  "screening": "rules"
  },
- "updated_at": "2026-12-22T18:01:13.212Z",
+ "updated_at": "2026-12-22T18:05:20.816Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
