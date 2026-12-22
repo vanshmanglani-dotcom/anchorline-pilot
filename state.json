@@ -8284,21 +8284,6 @@
   }
  ],
  "seen": {
-  "bz:146919392": 1797537868734,
-  "bz:146919391": 1797537868734,
-  "bz:146919390": 1797537868734,
-  "bz:146919389": 1797537868734,
-  "bz:146917778": 1797537868734,
-  "bz:146917777": 1797537868734,
-  "bz:146917776": 1797537868734,
-  "bz:146917775": 1797537868734,
-  "bz:146917774": 1797537868734,
-  "bz:146917773": 1797537868734,
-  "bz:146917772": 1797537868734,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001437749-26-040148": 1797537868734,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001171843-26-008132": 1797537868734,
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3424017/33011/en/plumas-bancorp-announces-stock-repurchase-program-extension.html": 1797537868734,
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3424018/7716/en/donegal-group-inc-announces-quarterly-dividend.html": 1797537868734,
   "prnewswire:https://www.prnewswire.com/news-releases/candel-therapeutics-cadl-investors-face-deeper-losses-after-fda-deems-planned-prostate-cancer-filing-insufficient-302971116.html": 1797539124579,
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3424025/0/en/tokenized-auto-loans-reach-wall-street-figure-and-agora-data-issue-industry-s-first-securitization-of-on-chain-auto-loans.html": 1797539124579,
   "bz:146967820": 1797539616702,
@@ -9563,7 +9548,15 @@
   "bz:149696954": 1797966204891,
   "bz:149696953": 1797966204891,
   "bz:149696952": 1797966204891,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-506627": 1797966204891
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-506627": 1797966204891,
+  "bz:149759292": 1797969938765,
+  "bz:149759291": 1797969938765,
+  "bz:149759290": 1797969938765,
+  "bz:149759289": 1797969938765,
+  "bz:149758264": 1797969938765,
+  "bz:149758263": 1797969938765,
+  "bz:149758262": 1797969938765,
+  "bz:149758261": 1797969938765
  },
  "recent": {
   "LMN": [
@@ -10146,6 +10139,12 @@
     "headline": "J.P. Morgan Asset Management Announces Estimated December 2026 Cash Distributions for JPMorgan ETFs",
     "url": "https://www.globenewswire.com/news-release/2026/12/22/3426346/0/en/jpmorgan-announces-estimated-cash-distributions-for-the-jpmorgan-etfs.html",
     "t": "2026-12-22T19:01:25Z"
+   },
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "JPMorgan Chase & Co. Discloses Major Holding in Burberry Group PLC",
+    "url": "https://www.investegate.co.uk/announcement/rns/burberry-group--brby/holding-s-in-company/9939759",
+    "t": "2026-12-22T20:02:34Z"
    }
   ],
   "ON": [
@@ -12622,6 +12621,12 @@
     "headline": "CEO Jensen Huang Confirms Succession Plan for NVIDIA",
     "url": "https://www.moomoo.com/news/post/1008313114/jensen-huang-says-nvidia-now-has-succession-plan-bloomberg-reports",
     "t": "2026-12-22T16:01:30Z"
+   },
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "S&P Global Ratings Downgrades NVIDIA to 'AA-' with Negative Outlook",
+    "url": "https://www.marketscreener.com/news/nvidia-downgraded-to-aa-by-s-p-outlook-negative-ce7959dad98ffe23",
+    "t": "2026-12-22T20:02:36Z"
    }
   ],
   "DAC": [
@@ -13996,6 +14001,12 @@
     "headline": "Microsoft Reports Ongoing Xbox Live Outage",
     "url": "https://www.marketscreener.com/news/microsoft-says-xbox-outage-taking-longer-than-expected-to-resolve-ce7959dad98ff426",
     "t": "2026-12-22T19:01:28Z"
+   },
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Microsoft Resolves Xbox Service Outage",
+    "url": "https://www.marketscreener.com/news/microsoft-resolves-xbox-outage-citing-server-issue-update-ce7959dad888f527",
+    "t": "2026-12-22T20:01:36Z"
    }
   ],
   "ABT": [
@@ -14021,11 +14032,51 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1050743/000119312526506627/0001193125-26-506627-index.htm",
     "t": "2026-12-22T19:00:33.000Z"
    }
+  ],
+  "UBER": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Uber to Bring WeRide Autonomous Vehicles to London",
+    "url": "https://www.marketscreener.com/news/uber-to-bring-weride-autonomous-vehicles-to-london-ce7959dad989fe27",
+    "t": "2026-12-22T20:02:43Z"
+   }
+  ],
+  "REGN": [
+   {
+    "source": "pub:de.marketscreener.com",
+    "headline": "Raymond James Adjusts Price Target on Regeneron Pharmaceuticals",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/regeneron-pharmaceuticals-inc-raymond-james-empfehlung-weiterhin-neutral-ce7959dad981f12c",
+    "t": "2026-12-22T20:02:41Z"
+   }
+  ],
+  "LRCX": [
+   {
+    "source": "prnewswire",
+    "headline": "U.S. Congress Passes Export Controls Modernization Act of 2026",
+    "url": "https://www.prnewswire.com/news-releases/chip-export-package-clears-congress-331-0-and-heads-to-the-white-house-302973723.html",
+    "t": "2026-12-22T20:01:50Z"
+   }
+  ],
+  "CRM": [
+   {
+    "source": "pub:accessnewswire.com",
+    "headline": "Salesforce Security Chief Recognized in CI50 AI Defense Ranking",
+    "url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/mate-securitys-ci50-names-the-50-cisos-leading-the-defense-agains-1563527",
+    "t": "2026-12-22T20:01:49Z"
+   }
+  ],
+  "ORCL": [
+   {
+    "source": "pub:nasdaq.com",
+    "headline": "Oracle Corporation Japan Reports First Half Fiscal Results",
+    "url": "https://www.nasdaq.com/articles/oracle-corporation-japan-h1-profit-rises",
+    "t": "2026-12-22T20:01:38Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1381,
-  "news_since": "2026-12-22T20:01:34.871Z"
+  "news_since": "2026-12-22T20:05:39.947Z"
  },
  "days": {
   "2026-12-16": {
@@ -14108,13 +14159,13 @@
    "notes": []
   },
   "2026-12-22": {
-   "news_read": 338,
-   "screened": 239,
+   "news_read": 346,
+   "screened": 247,
    "entered": 0,
    "exited": 0,
    "skipped": {
-    "news link may not open for readers": 50,
-    "no clear catalyst": 162,
+    "news link may not open for readers": 55,
+    "no clear catalyst": 165,
     "negative news (long-only pilot)": 4,
     "conviction too low": 10,
     "not a company event": 4,
@@ -14174,7 +14225,7 @@
    "infra_usd": 0
   },
   "2026-12-22": {
-   "runs": 48,
+   "runs": 49,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14257,14 +14308,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-22T20:01:34.940Z"
+  "updated_at": "2026-12-22T20:05:40.033Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-23T09:30:00-05:00",
   "next_close": "2026-12-22T16:00:00-05:00",
-  "checked_at": "2026-12-22T20:01:34.940Z"
+  "checked_at": "2026-12-22T20:05:40.033Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14317,42 +14368,44 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:01:34.488Z"
+   "checked_at": "2026-12-22T20:05:37.940Z"
   },
   "federal_reserve": {
-   "ok": false,
-   "error": "HTTP 404 GET https://www.federalreserve.gov/feeds/press_all.xml: <!doctype html>\r\n<html lang=\"en\" class=\"no-js\">\r\n  <head>\r\n    <meta charset=\"utf-8\" />\r\n    <m",
-   "checked_at": "2026-12-22T20:01:34.512Z"
+   "ok": true,
+   "count": 0,
+   "checked_at": "2026-12-22T20:05:37.954Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:01:34.504Z"
+   "checked_at": "2026-12-22T20:05:38.081Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-22T20:01:34.643Z"
+   "count": 8,
+   "checked_at": "2026-12-22T20:05:38.105Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:01:34.797Z"
+   "checked_at": "2026-12-22T20:05:38.765Z"
   }
  },
  "health": {
-  "warnings": [],
-  "ticks": 1382,
-  "last_tick": "2026-12-22T20:01:33.255Z",
+  "warnings": [
+   "Gemini call failed, so the keyword rulebook was used: HTTP 429 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
+  ],
+  "ticks": 1383,
+  "last_tick": "2026-12-22T20:05:36.408Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
   "mail": "ok",
   "model": "gemini-3.8-flash",
   "model_provider": "gemini",
-  "screening": "Gemini"
+  "screening": "rules"
  },
- "updated_at": "2026-12-22T20:01:34.942Z",
+ "updated_at": "2026-12-22T20:05:40.035Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
