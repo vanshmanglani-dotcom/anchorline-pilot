@@ -8210,7 +8210,6 @@
   }
  ],
  "seen": {
-  "prnewswire:https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-american-resources-corporation-investors-to-inquire-about-securities-class-action-investigation---arec-302970984.html": 1797533080255,
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423994/34673/en/bcb-bancorp-inc-announces-appointment-of-former-u-s-secretary-of-commerce-wilbur-l-ross-to-board-of-directors-and-further-board-changes.html": 1797534099010,
   "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057194": 1797534099010,
   "bz:146826400": 1797534344316,
@@ -13430,7 +13429,7 @@
  },
  "cursors": {
   "mail_last_uid": 1381,
-  "news_since": "2026-12-22T18:42:57.044Z"
+  "news_since": "2026-12-22T18:47:00.435Z"
  },
  "days": {
   "2026-12-16": {
@@ -13579,7 +13578,7 @@
    "infra_usd": 0
   },
   "2026-12-22": {
-   "runs": 27,
+   "runs": 28,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13662,14 +13661,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-22T18:42:57.056Z"
+  "updated_at": "2026-12-22T18:47:00.454Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-23T09:30:00-05:00",
   "next_close": "2026-12-22T16:00:00-05:00",
-  "checked_at": "2026-12-22T18:42:57.056Z"
+  "checked_at": "2026-12-22T18:47:00.454Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13722,33 +13721,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T18:42:56.757Z"
+   "checked_at": "2026-12-22T18:47:00.183Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T18:42:56.779Z"
+   "checked_at": "2026-12-22T18:47:00.205Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T18:42:56.869Z"
+   "checked_at": "2026-12-22T18:47:00.268Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T18:42:56.758Z"
+   "checked_at": "2026-12-22T18:47:00.173Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-22T18:42:57.026Z"
+   "count": 0,
+   "checked_at": "2026-12-22T18:47:00.338Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1361,
-  "last_tick": "2026-12-22T18:42:53.606Z",
+  "ticks": 1362,
+  "last_tick": "2026-12-22T18:46:58.751Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -13757,7 +13756,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-22T18:42:57.059Z",
+ "updated_at": "2026-12-22T18:47:00.457Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
