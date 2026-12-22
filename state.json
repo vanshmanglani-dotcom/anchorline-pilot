@@ -9567,7 +9567,9 @@
   "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-140016": 1797963975887,
   "prnewswire:https://www.prnewswire.com/news-releases/cat-investors-have-opportunity-to-lead-caterpillar-inc-securities-fraud-lawsuit-302973755.html": 1797964467295,
   "sec:urn:tag:sec.gov,2008:accession-number=0001482430-26-000053": 1797964711810,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001482430-26-000054": 1797964977026
+  "sec:urn:tag:sec.gov,2008:accession-number=0001482430-26-000054": 1797964977026,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001062993-26-006650": 1797965470375,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-080816": 1797965470375
  },
  "recent": {
   "LMN": [
@@ -13425,11 +13427,27 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1482430/000148243026000054/0001482430-26-000054-index.htm",
     "t": "2026-12-22T18:38:42.000Z"
    }
+  ],
+  "RYES": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Rise Gold Corp.: 5.07 Submission of Matters to a Vote of Security Holders",
+    "url": "https://www.sec.gov/Archives/edgar/data/1424864/000106299326006650/0001062993-26-006650-index.htm",
+    "t": "2026-12-22T18:50:08.000Z"
+   }
+  ],
+  "SNES": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by SenesTech, Inc.: 1.01 Entry into a Material Definitive Agreement; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1680378/000162828026080816/0001628280-26-080816-index.htm",
+    "t": "2026-12-22T18:49:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1381,
-  "news_since": "2026-12-22T18:47:00.435Z"
+  "news_since": "2026-12-22T18:51:10.407Z"
  },
  "days": {
   "2026-12-16": {
@@ -13512,7 +13530,7 @@
    "notes": []
   },
   "2026-12-22": {
-   "news_read": 257,
+   "news_read": 259,
    "screened": 164,
    "entered": 0,
    "exited": 0,
@@ -13578,7 +13596,7 @@
    "infra_usd": 0
   },
   "2026-12-22": {
-   "runs": 28,
+   "runs": 29,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13661,14 +13679,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-22T18:47:00.454Z"
+  "updated_at": "2026-12-22T18:51:10.442Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-23T09:30:00-05:00",
   "next_close": "2026-12-22T16:00:00-05:00",
-  "checked_at": "2026-12-22T18:47:00.454Z"
+  "checked_at": "2026-12-22T18:51:10.442Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13721,33 +13739,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T18:47:00.183Z"
+   "checked_at": "2026-12-22T18:51:03.927Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T18:47:00.205Z"
+   "checked_at": "2026-12-22T18:51:03.944Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T18:47:00.268Z"
+   "checked_at": "2026-12-22T18:51:04.018Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T18:47:00.173Z"
+   "checked_at": "2026-12-22T18:51:03.886Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-22T18:47:00.338Z"
+   "count": 2,
+   "checked_at": "2026-12-22T18:51:10.375Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1362,
-  "last_tick": "2026-12-22T18:46:58.751Z",
+  "ticks": 1363,
+  "last_tick": "2026-12-22T18:51:02.141Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -13756,7 +13774,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-22T18:47:00.457Z",
+ "updated_at": "2026-12-22T18:51:10.445Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
