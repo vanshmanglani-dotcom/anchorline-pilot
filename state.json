@@ -8284,8 +8284,6 @@
   }
  ],
  "seen": {
-  "prnewswire:https://www.prnewswire.com/news-releases/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-on-new-reporting-regarding-extended-payment-terms-amid-securities-class-action-and-regulatory-scrutiny-302971130.html": 1797540392911,
-  "prnewswire:https://www.prnewswire.com/news-releases/intel-intc-faces-expanded-class-period-in-pending-securities-lawsuit-302971122.html": 1797540392911,
   "prnewswire:https://www.prnewswire.com/news-releases/nvda-deadline-nvda-investors-have-opportunity-to-lead-nvidia-corporation-securities-fraud-lawsuit-302971004.html": 1797540640990,
   "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-501217": 1797540640990,
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3424029/8413/en/westamerica-bancorporation-announces-stock-repurchase-plan.html": 1797540889470,
@@ -9546,7 +9544,8 @@
   "prnewswire:https://www.prnewswire.com/news-releases/inod-investors-have-opportunity-to-lead-innodata-inc-securities-fraud-lawsuit-302973820.html": 1797970694370,
   "prnewswire:https://www.prnewswire.com/news-releases/kgc-deadline-kgc-investors-have-opportunity-to-lead-kinross-gold-corporation-securities-fraud-lawsuit-302973827.html": 1797971429750,
   "sec:urn:tag:sec.gov,2008:accession-number=0001050441-26-000117": 1797971951633,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-131904": 1797972195399
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-131904": 1797972195399,
+  "prnewswire:https://www.prnewswire.com/news-releases/lulu-deadline-lulu-investors-have-opportunity-to-lead-lululemon-athletica-inc-securities-fraud-lawsuit-302973838.html": 1797972438607
  },
  "recent": {
   "LMN": [
@@ -14102,11 +14101,19 @@
     "url": "https://www.sec.gov/Archives/edgar/data/22701/000121390026131904/0001213900-26-131904-index.htm",
     "t": "2026-12-22T20:41:48.000Z"
    }
+  ],
+  "LULU": [
+   {
+    "source": "prnewswire",
+    "headline": "LULU Deadline: LULU Investors Have Opportunity to Lead lululemon athletica inc. Securities Fraud Lawsuit",
+    "url": "https://www.prnewswire.com/news-releases/lulu-deadline-lulu-investors-have-opportunity-to-lead-lululemon-athletica-inc-securities-fraud-lawsuit-302973838.html",
+    "t": "2026-12-22T20:45:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1381,
-  "news_since": "2026-12-22T20:43:15.475Z"
+  "news_since": "2026-12-22T20:47:18.679Z"
  },
  "days": {
   "2026-12-16": {
@@ -14189,7 +14196,7 @@
    "notes": []
   },
   "2026-12-22": {
-   "news_read": 351,
+   "news_read": 352,
    "screened": 248,
    "entered": 0,
    "exited": 0,
@@ -14198,7 +14205,7 @@
     "no clear catalyst": 166,
     "negative news (long-only pilot)": 4,
     "conviction too low": 10,
-    "not a company event": 6,
+    "not a company event": 7,
     "stale news": 1,
     "pilot ended": 12
    },
@@ -14255,7 +14262,7 @@
    "infra_usd": 0
   },
   "2026-12-22": {
-   "runs": 60,
+   "runs": 61,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14338,14 +14345,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-22T20:43:15.560Z"
+  "updated_at": "2026-12-22T20:47:18.745Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-23T09:30:00-05:00",
   "next_close": "2026-12-22T16:00:00-05:00",
-  "checked_at": "2026-12-22T20:43:15.560Z"
+  "checked_at": "2026-12-22T20:47:18.745Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14397,34 +14404,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-22T20:43:15.109Z"
+   "count": 1,
+   "checked_at": "2026-12-22T20:47:18.395Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:43:15.156Z"
+   "checked_at": "2026-12-22T20:47:18.414Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:43:15.200Z"
+   "checked_at": "2026-12-22T20:47:18.489Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:43:15.204Z"
+   "checked_at": "2026-12-22T20:47:18.523Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 2,
-   "checked_at": "2026-12-22T20:43:15.398Z"
+   "count": 1,
+   "checked_at": "2026-12-22T20:47:18.607Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1394,
-  "last_tick": "2026-12-22T20:43:14.032Z",
+  "ticks": 1395,
+  "last_tick": "2026-12-22T20:47:17.543Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14433,7 +14440,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-22T20:43:15.562Z",
+ "updated_at": "2026-12-22T20:47:18.748Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
