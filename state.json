@@ -9543,7 +9543,8 @@
   "sec:urn:tag:sec.gov,2008:accession-number=0001050441-26-000117": 1797971951633,
   "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-131904": 1797972195399,
   "prnewswire:https://www.prnewswire.com/news-releases/lulu-deadline-lulu-investors-have-opportunity-to-lead-lululemon-athletica-inc-securities-fraud-lawsuit-302973838.html": 1797972438607,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057872": 1797972682670
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057872": 1797972682670,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-131912": 1797973170202
  },
  "recent": {
   "LMN": [
@@ -14098,6 +14099,12 @@
     "headline": "8-K filed by SUNation Energy, Inc.: 8.01 Other Events",
     "url": "https://www.sec.gov/Archives/edgar/data/22701/000121390026131904/0001213900-26-131904-index.htm",
     "t": "2026-12-22T20:41:48.000Z"
+   },
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by SUNation Energy, Inc.: 1.01 Entry into a Material Definitive Agreement; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/22701/000121390026131912/0001213900-26-131912-index.htm",
+    "t": "2026-12-22T20:55:28.000Z"
    }
   ],
   "LULU": [
@@ -14119,7 +14126,7 @@
  },
  "cursors": {
   "mail_last_uid": 1382,
-  "news_since": "2026-12-22T20:55:26.488Z"
+  "news_since": "2026-12-22T20:59:30.273Z"
  },
  "days": {
   "2026-12-16": {
@@ -14202,7 +14209,7 @@
    "notes": []
   },
   "2026-12-22": {
-   "news_read": 353,
+   "news_read": 354,
    "screened": 248,
    "entered": 0,
    "exited": 0,
@@ -14268,7 +14275,7 @@
    "infra_usd": 0
   },
   "2026-12-22": {
-   "runs": 63,
+   "runs": 64,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14351,14 +14358,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-22T20:55:26.576Z"
+  "updated_at": "2026-12-22T20:59:30.347Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-23T09:30:00-05:00",
   "next_close": "2026-12-22T16:00:00-05:00",
-  "checked_at": "2026-12-22T20:55:26.576Z"
+  "checked_at": "2026-12-22T20:59:30.347Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14411,33 +14418,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:55:25.880Z"
+   "checked_at": "2026-12-22T20:59:29.844Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:55:25.916Z"
+   "checked_at": "2026-12-22T20:59:29.879Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:55:25.906Z"
+   "checked_at": "2026-12-22T20:59:29.847Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:55:25.990Z"
+   "checked_at": "2026-12-22T20:59:29.882Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-22T20:55:26.424Z"
+   "checked_at": "2026-12-22T20:59:30.202Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1397,
-  "last_tick": "2026-12-22T20:55:24.888Z",
+  "ticks": 1398,
+  "last_tick": "2026-12-22T20:59:28.939Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14446,7 +14453,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-22T20:55:26.579Z",
+ "updated_at": "2026-12-22T20:59:30.350Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
