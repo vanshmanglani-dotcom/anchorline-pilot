@@ -8284,8 +8284,6 @@
   }
  ],
  "seen": {
-  "prnewswire:https://www.prnewswire.com/news-releases/nvda-deadline-nvda-investors-have-opportunity-to-lead-nvidia-corporation-securities-fraud-lawsuit-302971004.html": 1797540640990,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-501217": 1797540640990,
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3424029/8413/en/westamerica-bancorporation-announces-stock-repurchase-plan.html": 1797540889470,
   "bz:147492824": 1797604765617,
   "bz:147491897": 1797604765617,
@@ -9545,7 +9543,8 @@
   "prnewswire:https://www.prnewswire.com/news-releases/kgc-deadline-kgc-investors-have-opportunity-to-lead-kinross-gold-corporation-securities-fraud-lawsuit-302973827.html": 1797971429750,
   "sec:urn:tag:sec.gov,2008:accession-number=0001050441-26-000117": 1797971951633,
   "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-131904": 1797972195399,
-  "prnewswire:https://www.prnewswire.com/news-releases/lulu-deadline-lulu-investors-have-opportunity-to-lead-lululemon-athletica-inc-securities-fraud-lawsuit-302973838.html": 1797972438607
+  "prnewswire:https://www.prnewswire.com/news-releases/lulu-deadline-lulu-investors-have-opportunity-to-lead-lululemon-athletica-inc-securities-fraud-lawsuit-302973838.html": 1797972438607,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057872": 1797972682670
  },
  "recent": {
   "LMN": [
@@ -14109,11 +14108,19 @@
     "url": "https://www.prnewswire.com/news-releases/lulu-deadline-lulu-investors-have-opportunity-to-lead-lululemon-athletica-inc-securities-fraud-lawsuit-302973838.html",
     "t": "2026-12-22T20:45:00.000Z"
    }
+  ],
+  "FEED": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by ENvue Medical, Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326706/000149315226057872/0001493152-26-057872-index.htm",
+    "t": "2026-12-22T20:48:30.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1381,
-  "news_since": "2026-12-22T20:47:18.679Z"
+  "news_since": "2026-12-22T20:51:22.737Z"
  },
  "days": {
   "2026-12-16": {
@@ -14196,7 +14203,7 @@
    "notes": []
   },
   "2026-12-22": {
-   "news_read": 352,
+   "news_read": 353,
    "screened": 248,
    "entered": 0,
    "exited": 0,
@@ -14262,7 +14269,7 @@
    "infra_usd": 0
   },
   "2026-12-22": {
-   "runs": 61,
+   "runs": 62,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14345,14 +14352,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-22T20:47:18.745Z"
+  "updated_at": "2026-12-22T20:51:22.812Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-23T09:30:00-05:00",
   "next_close": "2026-12-22T16:00:00-05:00",
-  "checked_at": "2026-12-22T20:47:18.745Z"
+  "checked_at": "2026-12-22T20:51:22.812Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14405,33 +14412,33 @@
   "prnewswire": {
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-22T20:47:18.395Z"
+   "checked_at": "2026-12-22T20:51:21.834Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:47:18.414Z"
+   "checked_at": "2026-12-22T20:51:21.877Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:47:18.489Z"
+   "checked_at": "2026-12-22T20:51:21.942Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:47:18.523Z"
+   "checked_at": "2026-12-22T20:51:21.952Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-22T20:47:18.607Z"
+   "checked_at": "2026-12-22T20:51:22.670Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1395,
-  "last_tick": "2026-12-22T20:47:17.543Z",
+  "ticks": 1396,
+  "last_tick": "2026-12-22T20:51:20.927Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14440,7 +14447,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-22T20:47:18.748Z",
+ "updated_at": "2026-12-22T20:51:22.815Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
