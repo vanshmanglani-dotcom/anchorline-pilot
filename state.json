@@ -8210,7 +8210,6 @@
   }
  ],
  "seen": {
-  "prnewswire:https://www.prnewswire.com/news-releases/carolina-complete-health-partners-with-the-diaper-bank-of-north-carolina-to-open-new-distribution-hub-in-raleigh-302971059.html": 1797528069270,
   "bz:146692810": 1797528834113,
   "bz:146692809": 1797528834113,
   "bz:146692808": 1797528834113,
@@ -13085,7 +13084,7 @@
  },
  "cursors": {
   "mail_last_uid": 1381,
-  "news_since": "2026-12-22T17:19:50.768Z"
+  "news_since": "2026-12-22T17:23:58.598Z"
  },
  "days": {
   "2026-12-16": {
@@ -13234,7 +13233,7 @@
    "infra_usd": 0
   },
   "2026-12-22": {
-   "runs": 4,
+   "runs": 5,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13317,14 +13316,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-22T17:19:50.854Z"
+  "updated_at": "2026-12-22T17:23:58.805Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-23T09:30:00-05:00",
   "next_close": "2026-12-22T16:00:00-05:00",
-  "checked_at": "2026-12-22T17:19:50.854Z"
+  "checked_at": "2026-12-22T17:23:58.805Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13377,33 +13376,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T17:19:50.334Z"
+   "checked_at": "2026-12-22T17:23:53.791Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T17:19:50.338Z"
+   "checked_at": "2026-12-22T17:23:53.818Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T17:19:50.349Z"
+   "checked_at": "2026-12-22T17:23:53.865Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T17:19:50.481Z"
+   "checked_at": "2026-12-22T17:23:53.952Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T17:19:50.696Z"
+   "checked_at": "2026-12-22T17:23:58.389Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1338,
-  "last_tick": "2026-12-22T17:19:49.337Z",
+  "ticks": 1339,
+  "last_tick": "2026-12-22T17:23:52.398Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -13412,7 +13411,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-22T17:19:50.856Z",
+ "updated_at": "2026-12-22T17:23:58.807Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
