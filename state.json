@@ -8210,25 +8210,6 @@
   }
  ],
  "seen": {
-  "bz:146692810": 1797528834113,
-  "bz:146692809": 1797528834113,
-  "bz:146692808": 1797528834113,
-  "bz:146692807": 1797528834113,
-  "bz:146691371": 1797528834113,
-  "bz:146691370": 1797528834113,
-  "bz:146691369": 1797528834113,
-  "bz:146691368": 1797528834113,
-  "bz:146691367": 1797528834113,
-  "bz:146691366": 1797528834113,
-  "bz:146691365": 1797528834113,
-  "bz:146691364": 1797528834113,
-  "bz:146691363": 1797528834113,
-  "bz:146691362": 1797528834113,
-  "bz:146691361": 1797528834113,
-  "bz:146691360": 1797528834113,
-  "bz:146691359": 1797528834113,
-  "bz:146691358": 1797528834113,
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3423949/0/en/townsquare-and-eagle-communications-partner-to-bring-digital-advertising-solutions-to-rural-communities.html": 1797528834113,
   "bz:146736001": 1797530597699,
   "bz:146736000": 1797530597699,
   "bz:146735999": 1797530597699,
@@ -9580,7 +9561,13 @@
   "bz:149612237": 1797960728103,
   "bz:149612236": 1797960728103,
   "bz:149612235": 1797960728103,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057823": 1797960728103
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057823": 1797960728103,
+  "bz:149613187": 1797960979703,
+  "bz:149613186": 1797960979703,
+  "bz:149613185": 1797960979703,
+  "bz:149613184": 1797960979703,
+  "bz:149613183": 1797960979703,
+  "bz:149613182": 1797960979703
  },
  "recent": {
   "LMN": [
@@ -13258,11 +13245,59 @@
     "url": "https://www.sec.gov/Archives/edgar/data/891532/000149315226057823/0001493152-26-057823-index.htm",
     "t": "2026-12-22T17:30:28.000Z"
    }
+  ],
+  "BORR": [
+   {
+    "source": "pub:moomoo.com",
+    "headline": "Morgan Stanley Adjusts Investment Rating for Borr Drilling",
+    "url": "https://www.moomoo.com/ja/news/post/1008200259",
+    "t": "2026-12-22T17:32:55Z"
+   }
+  ],
+  "GPE": [
+   {
+    "source": "pub:de.marketscreener.com",
+    "headline": "Great Portland Estates Forms Joint Venture with Universities Superannuation Scheme",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/great-portland-estates-gruendet-joint-venture-mit-universities-superannuation-scheme-zur-entwicklung-ce7850d3d088fe26",
+    "t": "2026-12-22T17:32:18Z"
+   }
+  ],
+  "CURY": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "RBC Capital Markets Adjusts Currys Price Target",
+    "url": "https://www.marketscreener.com/news/rbc-reduces-currys-pt-keeps-outperform-rating-ce7850d3d88ffe25",
+    "t": "2026-12-22T17:32:17Z"
+   }
+  ],
+  "DOLE": [
+   {
+    "source": "pub:ceo.ca",
+    "headline": "Dole plc to Participate in the Stephens Annual Investment Conference",
+    "url": "https://ceo.ca/newsroom?id=6a6ab64232d7",
+    "t": "2026-12-22T17:32:17Z"
+   }
+  ],
+  "CABP": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "CAB Payments Names New Group CEO",
+    "url": "https://www.marketscreener.com/news/cab-payments-names-new-group-ceo-ce7850d2d088f12d",
+    "t": "2026-12-22T17:32:16Z"
+   }
+  ],
+  "SSPG": [
+   {
+    "source": "pub:de.marketscreener.com",
+    "headline": "Goldman Sachs Downgrades SSP Group plc",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/ssp-group-plc-goldman-sachs-gibt-eine-verkaufsbewertung-ab-ce7850d3d08cfe20",
+    "t": "2026-12-22T17:32:03Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1381,
-  "news_since": "2026-12-22T17:32:09.414Z"
+  "news_since": "2026-12-22T17:36:21.006Z"
  },
  "days": {
   "2026-12-16": {
@@ -13345,13 +13380,13 @@
    "notes": []
   },
   "2026-12-22": {
-   "news_read": 234,
-   "screened": 149,
+   "news_read": 240,
+   "screened": 155,
    "entered": 0,
    "exited": 0,
    "skipped": {
-    "news link may not open for readers": 28,
-    "no clear catalyst": 98,
+    "news link may not open for readers": 32,
+    "no clear catalyst": 100,
     "negative news (long-only pilot)": 4,
     "conviction too low": 8,
     "not a company event": 1,
@@ -13411,7 +13446,7 @@
    "infra_usd": 0
   },
   "2026-12-22": {
-   "runs": 7,
+   "runs": 8,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13494,14 +13529,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-22T17:32:09.691Z"
+  "updated_at": "2026-12-22T17:36:21.207Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-23T09:30:00-05:00",
   "next_close": "2026-12-22T16:00:00-05:00",
-  "checked_at": "2026-12-22T17:32:09.691Z"
+  "checked_at": "2026-12-22T17:36:21.207Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13554,35 +13589,35 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T17:32:05.777Z"
+   "checked_at": "2026-12-22T17:36:18.622Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T17:32:05.809Z"
+   "checked_at": "2026-12-22T17:36:18.649Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T17:32:05.841Z"
+   "checked_at": "2026-12-22T17:36:18.711Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 18,
-   "checked_at": "2026-12-22T17:32:05.945Z"
+   "count": 24,
+   "checked_at": "2026-12-22T17:36:18.775Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 2,
-   "checked_at": "2026-12-22T17:32:08.103Z"
+   "checked_at": "2026-12-22T17:36:19.703Z"
   }
  },
  "health": {
   "warnings": [
    "Gemini call failed, so the keyword rulebook was used: HTTP 429 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
   ],
-  "ticks": 1341,
-  "last_tick": "2026-12-22T17:32:04.496Z",
+  "ticks": 1342,
+  "last_tick": "2026-12-22T17:36:11.348Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -13591,7 +13626,7 @@
   "model_provider": "gemini",
   "screening": "rules"
  },
- "updated_at": "2026-12-22T17:32:09.694Z",
+ "updated_at": "2026-12-22T17:36:21.209Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
