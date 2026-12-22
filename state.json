@@ -9566,7 +9566,8 @@
   "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-131785": 1797963730162,
   "sec:urn:tag:sec.gov,2008:accession-number=0001171843-26-008218": 1797963730162,
   "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-140016": 1797963975887,
-  "prnewswire:https://www.prnewswire.com/news-releases/cat-investors-have-opportunity-to-lead-caterpillar-inc-securities-fraud-lawsuit-302973755.html": 1797964467295
+  "prnewswire:https://www.prnewswire.com/news-releases/cat-investors-have-opportunity-to-lead-caterpillar-inc-securities-fraud-lawsuit-302973755.html": 1797964467295,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001482430-26-000053": 1797964711810
  },
  "recent": {
   "LMN": [
@@ -13410,11 +13411,19 @@
     "url": "https://www.prnewswire.com/news-releases/cat-investors-have-opportunity-to-lead-caterpillar-inc-securities-fraud-lawsuit-302973755.html",
     "t": "2026-12-22T18:30:00.000Z"
    }
+  ],
+  "KBSR": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by KBS Real Estate Investment Trust III, Inc.: 1.01 Entry into a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant",
+    "url": "https://www.sec.gov/Archives/edgar/data/1482430/000148243026000053/0001482430-26-000053-index.htm",
+    "t": "2026-12-22T18:34:37.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1381,
-  "news_since": "2026-12-22T18:34:27.328Z"
+  "news_since": "2026-12-22T18:38:31.847Z"
  },
  "days": {
   "2026-12-16": {
@@ -13497,7 +13506,7 @@
    "notes": []
   },
   "2026-12-22": {
-   "news_read": 255,
+   "news_read": 256,
    "screened": 164,
    "entered": 0,
    "exited": 0,
@@ -13563,7 +13572,7 @@
    "infra_usd": 0
   },
   "2026-12-22": {
-   "runs": 24,
+   "runs": 25,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13646,14 +13655,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-22T18:34:27.370Z"
+  "updated_at": "2026-12-22T18:38:31.895Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-23T09:30:00-05:00",
   "next_close": "2026-12-22T16:00:00-05:00",
-  "checked_at": "2026-12-22T18:34:27.370Z"
+  "checked_at": "2026-12-22T18:38:31.895Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13705,34 +13714,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-22T18:34:26.988Z"
+   "count": 0,
+   "checked_at": "2026-12-22T18:38:30.722Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T18:34:27.011Z"
+   "checked_at": "2026-12-22T18:38:30.783Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T18:34:26.957Z"
+   "checked_at": "2026-12-22T18:38:30.906Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T18:34:26.965Z"
+   "checked_at": "2026-12-22T18:38:30.762Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-22T18:34:27.295Z"
+   "count": 1,
+   "checked_at": "2026-12-22T18:38:31.810Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1358,
-  "last_tick": "2026-12-22T18:34:25.290Z",
+  "ticks": 1359,
+  "last_tick": "2026-12-22T18:38:29.224Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -13741,7 +13750,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-22T18:34:27.372Z",
+ "updated_at": "2026-12-22T18:38:31.897Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
