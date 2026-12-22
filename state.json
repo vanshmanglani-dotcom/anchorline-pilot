@@ -8284,14 +8284,6 @@
   }
  ],
  "seen": {
-  "bz:146967820": 1797539616702,
-  "bz:146967819": 1797539616702,
-  "bz:146966201": 1797539616702,
-  "bz:146966200": 1797539616703,
-  "bz:146966199": 1797539616703,
-  "prnewswire:https://www.prnewswire.com/news-releases/t1-energy-nyse-te-accounting--sec-scrutiny-hagens-berman-examines-section-45x-tax-credit-disclosures-and-receivables-302971089.html": 1797539616703,
-  "prnewswire:https://www.prnewswire.com/news-releases/medline-inc-nasdaq-mdln-securities-class-action-hagens-berman-alerts-investors-in-mdln-stock-fraud-lawsuit-ahead-of-january-25-2027-lead-plaintiff-deadline-302971115.html": 1797539616703,
-  "fed:https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm": 1797539616703,
   "prnewswire:https://www.prnewswire.com/news-releases/servicenow-now-faces-securities-class-action-amid-surprise-crpo-sequential-growth-slowdown-42-billion-market-value-erased-302971128.html": 1797539863711,
   "prnewswire:https://www.prnewswire.com/news-releases/iva-investigation-alert-hagens-berman-investigates-inventiva-sa-nasdaq-iva-following-disclosure-that-phase-3-nativ3-liver-histology-reads-cannot-be-reliably-interpreted-302971113.html": 1797539863711,
   "prnewswire:https://www.prnewswire.com/news-releases/frhc-investigation-hagens-berman-examines-freedom-holding-corp-nasdaq-frhc-after-4-billion-sec-fraud-charges-and-governance-scrutiny-around-fide-leadership-302971108.html": 1797539863711,
@@ -14101,7 +14093,7 @@
  },
  "cursors": {
   "mail_last_uid": 1381,
-  "news_since": "2026-12-22T20:30:30.288Z"
+  "news_since": "2026-12-22T20:34:34.579Z"
  },
  "days": {
   "2026-12-16": {
@@ -14250,7 +14242,7 @@
    "infra_usd": 0
   },
   "2026-12-22": {
-   "runs": 56,
+   "runs": 57,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14333,14 +14325,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-22T20:30:30.546Z"
+  "updated_at": "2026-12-22T20:34:34.608Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-23T09:30:00-05:00",
   "next_close": "2026-12-22T16:00:00-05:00",
-  "checked_at": "2026-12-22T20:30:30.546Z"
+  "checked_at": "2026-12-22T20:34:34.608Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14392,34 +14384,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-22T20:30:29.206Z"
+   "count": 0,
+   "checked_at": "2026-12-22T20:34:33.979Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:30:29.360Z"
+   "checked_at": "2026-12-22T20:34:34.527Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:30:29.388Z"
+   "checked_at": "2026-12-22T20:34:34.075Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:30:29.232Z"
+   "checked_at": "2026-12-22T20:34:33.980Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:30:29.750Z"
+   "checked_at": "2026-12-22T20:34:34.480Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1390,
-  "last_tick": "2026-12-22T20:30:25.779Z",
+  "ticks": 1391,
+  "last_tick": "2026-12-22T20:34:32.298Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14428,7 +14420,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-22T20:30:30.548Z",
+ "updated_at": "2026-12-22T20:34:34.610Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
