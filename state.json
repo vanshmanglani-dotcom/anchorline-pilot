@@ -8284,7 +8284,6 @@
   }
  ],
  "seen": {
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3424029/8413/en/westamerica-bancorporation-announces-stock-repurchase-plan.html": 1797540889470,
   "bz:147492824": 1797604765617,
   "bz:147491897": 1797604765617,
   "bz:147491896": 1797604765617,
@@ -14119,8 +14118,8 @@
   ]
  },
  "cursors": {
-  "mail_last_uid": 1381,
-  "news_since": "2026-12-22T20:51:22.737Z"
+  "mail_last_uid": 1382,
+  "news_since": "2026-12-22T20:55:26.488Z"
  },
  "days": {
   "2026-12-16": {
@@ -14269,7 +14268,7 @@
    "infra_usd": 0
   },
   "2026-12-22": {
-   "runs": 62,
+   "runs": 63,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14352,14 +14351,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-22T20:51:22.812Z"
+  "updated_at": "2026-12-22T20:55:26.576Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-23T09:30:00-05:00",
   "next_close": "2026-12-22T16:00:00-05:00",
-  "checked_at": "2026-12-22T20:51:22.812Z"
+  "checked_at": "2026-12-22T20:55:26.576Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14411,34 +14410,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-22T20:51:21.834Z"
+   "count": 0,
+   "checked_at": "2026-12-22T20:55:25.880Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:51:21.877Z"
+   "checked_at": "2026-12-22T20:55:25.916Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:51:21.942Z"
+   "checked_at": "2026-12-22T20:55:25.906Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:51:21.952Z"
+   "checked_at": "2026-12-22T20:55:25.990Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-22T20:51:22.670Z"
+   "checked_at": "2026-12-22T20:55:26.424Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1396,
-  "last_tick": "2026-12-22T20:51:20.927Z",
+  "ticks": 1397,
+  "last_tick": "2026-12-22T20:55:24.888Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14447,7 +14446,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-22T20:51:22.815Z",
+ "updated_at": "2026-12-22T20:55:26.579Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
@@ -14579,7 +14578,7 @@
   }
  ],
  "email_counts": {
-  "ignored": 90
+  "ignored": 91
  },
  "final_report_sent": true
 }
