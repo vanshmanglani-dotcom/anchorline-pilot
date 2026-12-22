@@ -8284,8 +8284,6 @@
   }
  ],
  "seen": {
-  "prnewswire:https://www.prnewswire.com/news-releases/candel-therapeutics-cadl-investors-face-deeper-losses-after-fda-deems-planned-prostate-cancer-filing-insufficient-302971116.html": 1797539124579,
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/17/3424025/0/en/tokenized-auto-loans-reach-wall-street-figure-and-agora-data-issue-industry-s-first-securitization-of-on-chain-auto-loans.html": 1797539124579,
   "bz:146967820": 1797539616702,
   "bz:146967819": 1797539616702,
   "bz:146966201": 1797539616702,
@@ -14094,7 +14092,7 @@
  },
  "cursors": {
   "mail_last_uid": 1381,
-  "news_since": "2026-12-22T20:22:20.059Z"
+  "news_since": "2026-12-22T20:26:24.152Z"
  },
  "days": {
   "2026-12-16": {
@@ -14243,7 +14241,7 @@
    "infra_usd": 0
   },
   "2026-12-22": {
-   "runs": 54,
+   "runs": 55,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14326,14 +14324,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-22T20:22:20.137Z"
+  "updated_at": "2026-12-22T20:26:24.181Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-23T09:30:00-05:00",
   "next_close": "2026-12-22T16:00:00-05:00",
-  "checked_at": "2026-12-22T20:22:20.137Z"
+  "checked_at": "2026-12-22T20:26:24.181Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14386,33 +14384,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:22:17.922Z"
+   "checked_at": "2026-12-22T20:26:23.714Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:22:17.975Z"
+   "checked_at": "2026-12-22T20:26:23.749Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:22:18.018Z"
+   "checked_at": "2026-12-22T20:26:23.688Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:22:17.972Z"
+   "checked_at": "2026-12-22T20:26:23.715Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:22:20.008Z"
+   "checked_at": "2026-12-22T20:26:24.121Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1388,
-  "last_tick": "2026-12-22T20:22:16.232Z",
+  "ticks": 1389,
+  "last_tick": "2026-12-22T20:26:21.966Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14421,7 +14419,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-22T20:22:20.140Z",
+ "updated_at": "2026-12-22T20:26:24.183Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
