@@ -8284,7 +8284,6 @@
   }
  ],
  "seen": {
-  "sec:urn:tag:sec.gov,2008:accession-number=0000715072-26-000095": 1797534883695,
   "sec:urn:tag:sec.gov,2008:accession-number=0000812011-26-000186": 1797536133525,
   "prnewswire:https://www.prnewswire.com/news-releases/yesway-opens-new-allsups-store-in-lorenzo-texas-302971177.html": 1797536133525,
   "prnewswire:https://www.prnewswire.com/news-releases/vail-resorts-board-of-directors-issues-update-on-its-2026-annual-shareholder-meeting-vote-302971168.html": 1797536133525,
@@ -14030,7 +14029,7 @@
  },
  "cursors": {
   "mail_last_uid": 1381,
-  "news_since": "2026-12-22T19:11:53.306Z"
+  "news_since": "2026-12-22T19:15:57.613Z"
  },
  "days": {
   "2026-12-16": {
@@ -14179,7 +14178,7 @@
    "infra_usd": 0
   },
   "2026-12-22": {
-   "runs": 35,
+   "runs": 36,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14262,14 +14261,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-22T19:11:53.344Z"
+  "updated_at": "2026-12-22T19:15:57.647Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-23T09:30:00-05:00",
   "next_close": "2026-12-22T16:00:00-05:00",
-  "checked_at": "2026-12-22T19:11:53.344Z"
+  "checked_at": "2026-12-22T19:15:57.647Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14322,33 +14321,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T19:11:52.709Z"
+   "checked_at": "2026-12-22T19:15:57.288Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T19:11:52.747Z"
+   "checked_at": "2026-12-22T19:15:57.330Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T19:11:52.837Z"
+   "checked_at": "2026-12-22T19:15:57.516Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T19:11:52.782Z"
+   "checked_at": "2026-12-22T19:15:57.349Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T19:11:53.256Z"
+   "checked_at": "2026-12-22T19:15:57.563Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1369,
-  "last_tick": "2026-12-22T19:11:51.125Z",
+  "ticks": 1370,
+  "last_tick": "2026-12-22T19:15:55.197Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14357,7 +14356,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-22T19:11:53.345Z",
+ "updated_at": "2026-12-22T19:15:57.649Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
