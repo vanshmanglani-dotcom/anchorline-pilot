@@ -10188,14 +10188,6 @@
     "t": "2026-12-21T18:42:00.000Z"
    }
   ],
-  "PMI": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Picard Medical, Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 5.07 Submission of Matters to a Vote of Security Holders",
-    "url": "https://www.sec.gov/Archives/edgar/data/2030617/000143774926040408/0001437749-26-040408-index.htm",
-    "t": "2026-12-21T18:39:00.000Z"
-   }
-  ],
   "BRBY": [
    {
     "source": "pub:investegate.co.uk",
@@ -14127,7 +14119,7 @@
  },
  "cursors": {
   "mail_last_uid": 1397,
-  "news_since": "2026-12-23T18:35:52.021Z"
+  "news_since": "2026-12-23T18:39:57.178Z"
  },
  "days": {
   "2026-12-16": {
@@ -14300,7 +14292,7 @@
    "infra_usd": 0
   },
   "2026-12-23": {
-   "runs": 8,
+   "runs": 9,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14383,14 +14375,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-23T18:35:52.151Z"
+  "updated_at": "2026-12-23T18:39:57.229Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-24T09:30:00-05:00",
   "next_close": "2026-12-23T16:00:00-05:00",
-  "checked_at": "2026-12-23T18:35:52.151Z"
+  "checked_at": "2026-12-23T18:39:57.229Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14443,33 +14435,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T18:35:51.659Z"
+   "checked_at": "2026-12-23T18:39:56.677Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T18:35:51.699Z"
+   "checked_at": "2026-12-23T18:39:56.793Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T18:35:51.705Z"
+   "checked_at": "2026-12-23T18:39:56.865Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T18:35:51.717Z"
+   "checked_at": "2026-12-23T18:39:56.709Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T18:35:51.966Z"
+   "checked_at": "2026-12-23T18:39:57.119Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1410,
-  "last_tick": "2026-12-23T18:35:49.924Z",
+  "ticks": 1411,
+  "last_tick": "2026-12-23T18:39:54.519Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14478,7 +14470,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-23T18:35:52.153Z",
+ "updated_at": "2026-12-23T18:39:57.232Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
