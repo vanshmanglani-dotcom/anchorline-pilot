@@ -9753,14 +9753,6 @@
     "t": "2026-12-21T20:48:53.000Z"
    }
   ],
-  "ABR": [
-   {
-    "source": "prnewswire",
-    "headline": "ABR Deadline: ABR Investors Have Opportunity to Lead Arbor Realty Trust, Inc. Securities Fraud Lawsuit",
-    "url": "https://www.prnewswire.com/news-releases/abr-deadline-abr-investors-have-opportunity-to-lead-arbor-realty-trust-inc-securities-fraud-lawsuit-302973017.html",
-    "t": "2026-12-21T20:46:00.000Z"
-   }
-  ],
   "EG": [
    {
     "source": "prnewswire",
@@ -13830,7 +13822,7 @@
  },
  "cursors": {
   "mail_last_uid": 1397,
-  "news_since": "2026-12-23T20:44:41.967Z"
+  "news_since": "2026-12-23T20:48:45.335Z"
  },
  "days": {
   "2026-12-16": {
@@ -14003,7 +13995,7 @@
    "infra_usd": 0
   },
   "2026-12-23": {
-   "runs": 44,
+   "runs": 45,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14086,14 +14078,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-23T20:44:42.030Z"
+  "updated_at": "2026-12-23T20:48:45.409Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-24T09:30:00-05:00",
   "next_close": "2026-12-23T16:00:00-05:00",
-  "checked_at": "2026-12-23T20:44:42.030Z"
+  "checked_at": "2026-12-23T20:48:45.409Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14146,33 +14138,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:44:41.700Z"
+   "checked_at": "2026-12-23T20:48:44.931Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:44:41.745Z"
+   "checked_at": "2026-12-23T20:48:44.981Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:44:41.825Z"
+   "checked_at": "2026-12-23T20:48:45.271Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:44:41.779Z"
+   "checked_at": "2026-12-23T20:48:45.059Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:44:41.901Z"
+   "checked_at": "2026-12-23T20:48:45.177Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1446,
-  "last_tick": "2026-12-23T20:44:40.838Z",
+  "ticks": 1447,
+  "last_tick": "2026-12-23T20:48:43.945Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14181,7 +14173,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-23T20:44:42.032Z",
+ "updated_at": "2026-12-23T20:48:45.411Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
