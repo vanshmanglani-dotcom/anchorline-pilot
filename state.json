@@ -9674,14 +9674,6 @@
     "t": "2026-12-23T19:01:50Z"
    }
   ],
-  "HYOR": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by HyOrc Corp: 1.01 Entry into a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; 3.02 Unregistered Sales of Equity Securities",
-    "url": "https://www.sec.gov/Archives/edgar/data/1070789/000149315226057633/0001493152-26-057633-index.htm",
-    "t": "2026-12-21T19:46:55.000Z"
-   }
-  ],
   "SKHY": [
    {
     "source": "prnewswire",
@@ -13879,7 +13871,7 @@
  },
  "cursors": {
   "mail_last_uid": 1397,
-  "news_since": "2026-12-23T19:46:51.278Z"
+  "news_since": "2026-12-23T19:50:56.863Z"
  },
  "days": {
   "2026-12-16": {
@@ -14052,7 +14044,7 @@
    "infra_usd": 0
   },
   "2026-12-23": {
-   "runs": 28,
+   "runs": 29,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14135,14 +14127,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-23T19:46:51.330Z"
+  "updated_at": "2026-12-23T19:50:56.881Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-24T09:30:00-05:00",
   "next_close": "2026-12-23T16:00:00-05:00",
-  "checked_at": "2026-12-23T19:46:51.330Z"
+  "checked_at": "2026-12-23T19:50:56.881Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14195,33 +14187,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:46:48.451Z"
+   "checked_at": "2026-12-23T19:50:54.129Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:46:48.507Z"
+   "checked_at": "2026-12-23T19:50:54.161Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:46:48.602Z"
+   "checked_at": "2026-12-23T19:50:54.314Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:46:48.438Z"
+   "checked_at": "2026-12-23T19:50:54.124Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 3,
-   "checked_at": "2026-12-23T19:46:51.263Z"
+   "count": 1,
+   "checked_at": "2026-12-23T19:50:56.845Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1430,
-  "last_tick": "2026-12-23T19:46:47.153Z",
+  "ticks": 1431,
+  "last_tick": "2026-12-23T19:50:53.032Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14230,7 +14222,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-23T19:46:51.332Z",
+ "updated_at": "2026-12-23T19:50:56.883Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
