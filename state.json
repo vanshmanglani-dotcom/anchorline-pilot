@@ -9574,14 +9574,6 @@
     "t": "2026-12-22T14:02:32.000Z"
    }
   ],
-  "FRVO": [
-   {
-    "source": "prnewswire",
-    "headline": "Fervo Energy Deadline: FRVO Investors Have Opportunity to Lead Fervo Energy Company Securities Fraud Lawsuit",
-    "url": "https://www.prnewswire.com/news-releases/fervo-energy-deadline-frvo-investors-have-opportunity-to-lead-fervo-energy-company-securities-fraud-lawsuit-302973024.html",
-    "t": "2026-12-21T20:56:00.000Z"
-   }
-  ],
   "BRBY": [
    {
     "source": "pub:investegate.co.uk",
@@ -13807,7 +13799,7 @@
  },
  "cursors": {
   "mail_last_uid": 1397,
-  "news_since": "2026-12-23T20:52:50.457Z"
+  "news_since": "2026-12-23T20:56:54.246Z"
  },
  "days": {
   "2026-12-16": {
@@ -13980,7 +13972,7 @@
    "infra_usd": 0
   },
   "2026-12-23": {
-   "runs": 46,
+   "runs": 47,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14063,14 +14055,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-23T20:52:50.521Z"
+  "updated_at": "2026-12-23T20:56:54.310Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-24T09:30:00-05:00",
   "next_close": "2026-12-23T16:00:00-05:00",
-  "checked_at": "2026-12-23T20:52:50.521Z"
+  "checked_at": "2026-12-23T20:56:54.310Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14123,33 +14115,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:52:48.445Z"
+   "checked_at": "2026-12-23T20:56:53.878Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:52:48.472Z"
+   "checked_at": "2026-12-23T20:56:53.880Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:52:48.465Z"
+   "checked_at": "2026-12-23T20:56:53.911Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:52:48.532Z"
+   "checked_at": "2026-12-23T20:56:53.982Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-23T20:52:50.389Z"
+   "checked_at": "2026-12-23T20:56:54.180Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1448,
-  "last_tick": "2026-12-23T20:52:47.390Z",
+  "ticks": 1449,
+  "last_tick": "2026-12-23T20:56:52.514Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14158,7 +14150,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-23T20:52:50.523Z",
+ "updated_at": "2026-12-23T20:56:54.312Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
