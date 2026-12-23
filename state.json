@@ -9675,22 +9675,8 @@
    {
     "source": "sec_edgar_8k",
     "headline": "8-K filed by HyOrc Corp: 1.01 Entry into a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; 3.02 Unregistered Sales of Equity Securities",
-    "url": "https://www.sec.gov/Archives/edgar/data/1070789/000149315226057631/0001493152-26-057631-index.htm",
-    "t": "2026-12-21T19:38:03.000Z"
-   },
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by HyOrc Corp: 1.01 Entry into a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; 3.02 Unregistered Sales of Equity Securities",
     "url": "https://www.sec.gov/Archives/edgar/data/1070789/000149315226057633/0001493152-26-057633-index.htm",
     "t": "2026-12-21T19:46:55.000Z"
-   }
-  ],
-  "GOF": [
-   {
-    "source": "prnewswire",
-    "headline": "GOF Investors Have Opportunity to Lead Guggenheim Strategic Opportunities Fund Securities Fraud Lawsuit",
-    "url": "https://www.prnewswire.com/news-releases/gof-investors-have-opportunity-to-lead-guggenheim-strategic-opportunities-fund-securities-fraud-lawsuit-302972406.html",
-    "t": "2026-12-21T19:38:00.000Z"
    }
   ],
   "SKHY": [
@@ -13866,7 +13852,7 @@
  },
  "cursors": {
   "mail_last_uid": 1397,
-  "news_since": "2026-12-23T19:34:19.891Z"
+  "news_since": "2026-12-23T19:38:23.689Z"
  },
  "days": {
   "2026-12-16": {
@@ -14039,7 +14025,7 @@
    "infra_usd": 0
   },
   "2026-12-23": {
-   "runs": 24,
+   "runs": 25,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14122,14 +14108,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-23T19:34:19.962Z"
+  "updated_at": "2026-12-23T19:38:23.738Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-24T09:30:00-05:00",
   "next_close": "2026-12-23T16:00:00-05:00",
-  "checked_at": "2026-12-23T19:34:19.962Z"
+  "checked_at": "2026-12-23T19:38:23.738Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14182,33 +14168,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:34:17.745Z"
+   "checked_at": "2026-12-23T19:38:23.303Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:34:17.779Z"
+   "checked_at": "2026-12-23T19:38:23.359Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:34:17.848Z"
+   "checked_at": "2026-12-23T19:38:23.324Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:34:17.751Z"
+   "checked_at": "2026-12-23T19:38:23.594Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:34:19.790Z"
+   "checked_at": "2026-12-23T19:38:23.637Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1426,
-  "last_tick": "2026-12-23T19:34:16.301Z",
+  "ticks": 1427,
+  "last_tick": "2026-12-23T19:38:21.783Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14217,7 +14203,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-23T19:34:19.964Z",
+ "updated_at": "2026-12-23T19:38:23.740Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
