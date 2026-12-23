@@ -8446,20 +8446,6 @@
   }
  ],
  "seen": {
-  "bz:147844497": 1797624326385,
-  "bz:147841978": 1797624326385,
-  "bz:147841977": 1797624326385,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-503103": 1797624326385,
-  "bz:147841976": 1797624326385,
-  "bz:147841975": 1797624326385,
-  "bz:147841974": 1797624326385,
-  "bz:147841973": 1797624326385,
-  "bz:147841972": 1797624326385,
-  "bz:147841971": 1797624326385,
-  "bz:147841970": 1797624326385,
-  "bz:147841969": 1797624326385,
-  "bz:147841968": 1797624326385,
-  "prnewswire:https://www.prnewswire.com/news-releases/flanigans-reports-earnings-302972009.html": 1797624326385,
   "bz:149041461": 1797881087353,
   "bz:149041460": 1797881087353,
   "bz:149041459": 1797881087353,
@@ -9343,7 +9329,8 @@
   "bz:150542788": 1798056187682,
   "bz:150542787": 1798056187682,
   "bz:150542786": 1798056187682,
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/23/3427097/14858/en/hii-and-graymatter-robotics-deploy-first-physical-ai-capability-at-ingalls-shipbuilding.html": 1798056187682
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/23/3427097/14858/en/hii-and-graymatter-robotics-deploy-first-physical-ai-capability-at-ingalls-shipbuilding.html": 1798056187682,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-508360": 1798056432040
  },
  "recent": {
   "BTE": [
@@ -13863,11 +13850,19 @@
     "url": "https://www.globenewswire.com/news-release/2026/12/23/3427097/14858/en/hii-and-graymatter-robotics-deploy-first-physical-ai-capability-at-ingalls-shipbuilding.html",
     "t": "2026-12-23T20:00:00.000Z"
    }
+  ],
+  "INRE": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Inland Real Estate Income Trust, Inc.: 1.01 Entry into a Material Definitive Agreement; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1528985/000119312526508360/0001193125-26-508360-index.htm",
+    "t": "2026-12-23T20:04:36.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1397,
-  "news_since": "2026-12-23T20:03:08.622Z"
+  "news_since": "2026-12-23T20:07:12.054Z"
  },
  "days": {
   "2026-12-16": {
@@ -13966,7 +13961,7 @@
    "notes": []
   },
   "2026-12-23": {
-   "news_read": 259,
+   "news_read": 260,
    "screened": 195,
    "entered": 0,
    "exited": 0,
@@ -14040,7 +14035,7 @@
    "infra_usd": 0
   },
   "2026-12-23": {
-   "runs": 32,
+   "runs": 33,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14123,14 +14118,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-23T20:03:08.659Z"
+  "updated_at": "2026-12-23T20:07:12.086Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-24T09:30:00-05:00",
   "next_close": "2026-12-23T16:00:00-05:00",
-  "checked_at": "2026-12-23T20:03:08.659Z"
+  "checked_at": "2026-12-23T20:07:12.086Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14183,44 +14178,42 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:03:07.258Z"
+   "checked_at": "2026-12-23T20:07:11.669Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:03:07.281Z"
+   "checked_at": "2026-12-23T20:07:11.740Z"
   },
   "globenewswire": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-23T20:03:07.321Z"
+   "count": 0,
+   "checked_at": "2026-12-23T20:07:11.753Z"
   },
   "benzinga": {
    "ok": true,
    "count": 5,
-   "checked_at": "2026-12-23T20:03:07.234Z"
+   "checked_at": "2026-12-23T20:07:11.661Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-23T20:03:07.682Z"
+   "count": 1,
+   "checked_at": "2026-12-23T20:07:12.040Z"
   }
  },
  "health": {
-  "warnings": [
-   "Gemini call failed, so the keyword rulebook was used: HTTP 429 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
-  ],
-  "ticks": 1434,
-  "last_tick": "2026-12-23T20:03:06.031Z",
+  "warnings": [],
+  "ticks": 1435,
+  "last_tick": "2026-12-23T20:07:10.382Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
   "mail": "ok",
   "model": "gemini-3.8-flash",
   "model_provider": "gemini",
-  "screening": "rules"
+  "screening": "Gemini"
  },
- "updated_at": "2026-12-23T20:03:08.661Z",
+ "updated_at": "2026-12-23T20:07:12.088Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
