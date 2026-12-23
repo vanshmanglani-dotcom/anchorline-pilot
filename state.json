@@ -8397,7 +8397,6 @@
   }
  ],
  "seen": {
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424620/14858/en/hii-s-newport-news-shipbuilding-delivers-arkansas-ssn-800-to-the-u-s-navy.html": 1797618752595,
   "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-080313": 1797619756841,
   "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502986": 1797619756841,
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424626/0/en/first-half-of-fiscal-year-2026-unaudited-financial-results.html": 1797620254295,
@@ -14128,7 +14127,7 @@
  },
  "cursors": {
   "mail_last_uid": 1397,
-  "news_since": "2026-12-23T18:31:47.484Z"
+  "news_since": "2026-12-23T18:35:52.021Z"
  },
  "days": {
   "2026-12-16": {
@@ -14301,7 +14300,7 @@
    "infra_usd": 0
   },
   "2026-12-23": {
-   "runs": 7,
+   "runs": 8,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14384,14 +14383,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-23T18:31:47.539Z"
+  "updated_at": "2026-12-23T18:35:52.151Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-24T09:30:00-05:00",
   "next_close": "2026-12-23T16:00:00-05:00",
-  "checked_at": "2026-12-23T18:31:47.539Z"
+  "checked_at": "2026-12-23T18:35:52.151Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14444,33 +14443,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T18:31:46.251Z"
+   "checked_at": "2026-12-23T18:35:51.659Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T18:31:46.277Z"
+   "checked_at": "2026-12-23T18:35:51.699Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T18:31:46.501Z"
+   "checked_at": "2026-12-23T18:35:51.705Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T18:31:46.309Z"
+   "checked_at": "2026-12-23T18:35:51.717Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T18:31:47.436Z"
+   "checked_at": "2026-12-23T18:35:51.966Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1409,
-  "last_tick": "2026-12-23T18:31:44.870Z",
+  "ticks": 1410,
+  "last_tick": "2026-12-23T18:35:49.924Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14479,7 +14478,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-23T18:31:47.542Z",
+ "updated_at": "2026-12-23T18:35:52.153Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
