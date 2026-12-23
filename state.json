@@ -9730,14 +9730,6 @@
     "t": "2026-12-22T19:01:25Z"
    }
   ],
-  "TENX": [
-   {
-    "source": "prnewswire",
-    "headline": "TENX Deadline: TENX Investors Have Opportunity to Lead Tenax Therapeutics, Inc. Securities Fraud Lawsuit",
-    "url": "https://www.prnewswire.com/news-releases/tenx-deadline-tenx-investors-have-opportunity-to-lead-tenax-therapeutics-inc-securities-fraud-lawsuit-302972995.html",
-    "t": "2026-12-21T20:24:00.000Z"
-   }
-  ],
   "PICS": [
    {
     "source": "pub:espianews.com.br",
@@ -13855,7 +13847,7 @@
  },
  "cursors": {
   "mail_last_uid": 1397,
-  "news_since": "2026-12-23T20:23:50.135Z"
+  "news_since": "2026-12-23T20:27:53.587Z"
  },
  "days": {
   "2026-12-16": {
@@ -14028,7 +14020,7 @@
    "infra_usd": 0
   },
   "2026-12-23": {
-   "runs": 38,
+   "runs": 39,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14111,14 +14103,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-23T20:23:50.150Z"
+  "updated_at": "2026-12-23T20:27:53.606Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-24T09:30:00-05:00",
   "next_close": "2026-12-23T16:00:00-05:00",
-  "checked_at": "2026-12-23T20:23:50.150Z"
+  "checked_at": "2026-12-23T20:27:53.606Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14171,33 +14163,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:23:48.220Z"
+   "checked_at": "2026-12-23T20:27:52.956Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:23:48.306Z"
+   "checked_at": "2026-12-23T20:27:53.065Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:23:48.308Z"
+   "checked_at": "2026-12-23T20:27:52.994Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:23:48.165Z"
+   "checked_at": "2026-12-23T20:27:53.079Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:23:50.116Z"
+   "checked_at": "2026-12-23T20:27:53.558Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1440,
-  "last_tick": "2026-12-23T20:23:46.583Z",
+  "ticks": 1441,
+  "last_tick": "2026-12-23T20:27:51.684Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14206,7 +14198,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-23T20:23:50.152Z",
+ "updated_at": "2026-12-23T20:27:53.608Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
