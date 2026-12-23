@@ -9321,7 +9321,8 @@
   "bz:150478441": 1798052722685,
   "bz:150478440": 1798052722685,
   "bz:150478439": 1798052722685,
-  "bz:150478438": 1798052722685
+  "bz:150478438": 1798052722685,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-058087": 1798053231104
  },
  "recent": {
   "BTE": [
@@ -13861,11 +13862,19 @@
     "url": "https://www.globenewswire.com/news-release/2026/12/23/3426909/0/en/halper-sadeh-llc-is-investigating-whether-sif-lind-cars-lite-are-obtaining-fair-deals-for-their-shareholders.html",
     "t": "2026-12-23T19:01:24Z"
    }
+  ],
+  "BHLL": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Bunker Hill Silver Corp.: 1.01 Entry into a Material Definitive Agreement; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1407583/000149315226058087/0001493152-26-058087-index.htm",
+    "t": "2026-12-23T19:09:08.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1397,
-  "news_since": "2026-12-23T19:09:45.668Z"
+  "news_since": "2026-12-23T19:13:51.173Z"
  },
  "days": {
   "2026-12-16": {
@@ -13964,7 +13973,7 @@
    "notes": []
   },
   "2026-12-23": {
-   "news_read": 248,
+   "news_read": 249,
    "screened": 188,
    "entered": 0,
    "exited": 0,
@@ -14038,7 +14047,7 @@
    "infra_usd": 0
   },
   "2026-12-23": {
-   "runs": 18,
+   "runs": 19,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14121,14 +14130,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-23T19:09:45.747Z"
+  "updated_at": "2026-12-23T19:13:51.219Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-24T09:30:00-05:00",
   "next_close": "2026-12-23T16:00:00-05:00",
-  "checked_at": "2026-12-23T19:09:45.747Z"
+  "checked_at": "2026-12-23T19:13:51.219Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14181,33 +14190,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:09:45.438Z"
+   "checked_at": "2026-12-23T19:13:50.486Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:09:45.458Z"
+   "checked_at": "2026-12-23T19:13:50.561Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:09:45.419Z"
+   "checked_at": "2026-12-23T19:13:50.551Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:09:45.453Z"
+   "checked_at": "2026-12-23T19:13:50.596Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-23T19:09:45.594Z"
+   "count": 1,
+   "checked_at": "2026-12-23T19:13:51.103Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1420,
-  "last_tick": "2026-12-23T19:09:43.896Z",
+  "ticks": 1421,
+  "last_tick": "2026-12-23T19:13:49.103Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14216,7 +14225,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-23T19:09:45.757Z",
+ "updated_at": "2026-12-23T19:13:51.221Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
