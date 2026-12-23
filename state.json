@@ -9322,7 +9322,8 @@
   "bz:150478439": 1798052722685,
   "bz:150478438": 1798052722685,
   "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-058087": 1798053231104,
-  "prnewswire:https://www.prnewswire.com/news-releases/berger-montague-pc-investigating-potential-claims-on-behalf-of-investors-in-freedom-holding-corp-nasdaq-frhc-302974458.html": 1798053719722
+  "prnewswire:https://www.prnewswire.com/news-releases/berger-montague-pc-investigating-potential-claims-on-behalf-of-investors-in-freedom-holding-corp-nasdaq-frhc-302974458.html": 1798053719722,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-058101": 1798054964570
  },
  "recent": {
   "BTE": [
@@ -13848,11 +13849,19 @@
     "url": "https://www.prnewswire.com/news-releases/berger-montague-pc-investigating-potential-claims-on-behalf-of-investors-in-freedom-holding-corp-nasdaq-frhc-302974458.html",
     "t": "2026-12-23T19:19:00.000Z"
    }
+  ],
+  "BNAI": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Brand Engagement Network Inc.: 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226058101/0001493152-26-058101-index.htm",
+    "t": "2026-12-23T19:41:14.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1397,
-  "news_since": "2026-12-23T19:38:38.602Z"
+  "news_since": "2026-12-23T19:42:44.587Z"
  },
  "days": {
   "2026-12-16": {
@@ -13951,7 +13960,7 @@
    "notes": []
   },
   "2026-12-23": {
-   "news_read": 250,
+   "news_read": 251,
    "screened": 189,
    "entered": 0,
    "exited": 0,
@@ -14025,7 +14034,7 @@
    "infra_usd": 0
   },
   "2026-12-23": {
-   "runs": 26,
+   "runs": 27,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14108,14 +14117,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-23T19:38:38.615Z"
+  "updated_at": "2026-12-23T19:42:44.617Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-24T09:30:00-05:00",
   "next_close": "2026-12-23T16:00:00-05:00",
-  "checked_at": "2026-12-23T19:38:38.615Z"
+  "checked_at": "2026-12-23T19:42:44.617Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14168,33 +14177,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:38:38.402Z"
+   "checked_at": "2026-12-23T19:42:44.476Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:38:38.428Z"
+   "checked_at": "2026-12-23T19:42:44.529Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:38:38.481Z"
+   "checked_at": "2026-12-23T19:42:44.570Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:38:38.387Z"
+   "checked_at": "2026-12-23T19:42:44.481Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-23T19:38:38.571Z"
+   "count": 1,
+   "checked_at": "2026-12-23T19:42:44.562Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1428,
-  "last_tick": "2026-12-23T19:38:37.258Z",
+  "ticks": 1429,
+  "last_tick": "2026-12-23T19:42:43.277Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14203,7 +14212,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-23T19:38:38.623Z",
+ "updated_at": "2026-12-23T19:42:44.619Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
