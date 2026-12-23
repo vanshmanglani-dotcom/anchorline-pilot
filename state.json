@@ -9323,7 +9323,9 @@
   "bz:150478438": 1798052722685,
   "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-058087": 1798053231104,
   "prnewswire:https://www.prnewswire.com/news-releases/berger-montague-pc-investigating-potential-claims-on-behalf-of-investors-in-freedom-holding-corp-nasdaq-frhc-302974458.html": 1798053719722,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-058101": 1798054964570
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-058101": 1798054964570,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-132386": 1798055211263,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001140361-26-049431": 1798055211263
  },
  "recent": {
   "BTE": [
@@ -13857,11 +13859,27 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226058101/0001493152-26-058101-index.htm",
     "t": "2026-12-23T19:41:14.000Z"
    }
+  ],
+  "DOMH": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Dominari Holdings Inc.: 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
+    "url": "https://www.sec.gov/Archives/edgar/data/12239/000121390026132386/0001213900-26-132386-index.htm",
+    "t": "2026-12-23T19:45:24.000Z"
+   }
+  ],
+  "AVR": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Anteris Technologies Global Corp.: 1.01 Entry into a Material Definitive Agreement; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/2011514/000114036126049431/0001140361-26-049431-index.htm",
+    "t": "2026-12-23T19:42:59.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1397,
-  "news_since": "2026-12-23T19:42:44.587Z"
+  "news_since": "2026-12-23T19:46:51.278Z"
  },
  "days": {
   "2026-12-16": {
@@ -13960,7 +13978,7 @@
    "notes": []
   },
   "2026-12-23": {
-   "news_read": 251,
+   "news_read": 253,
    "screened": 189,
    "entered": 0,
    "exited": 0,
@@ -14034,7 +14052,7 @@
    "infra_usd": 0
   },
   "2026-12-23": {
-   "runs": 27,
+   "runs": 28,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14117,14 +14135,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-23T19:42:44.617Z"
+  "updated_at": "2026-12-23T19:46:51.330Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-24T09:30:00-05:00",
   "next_close": "2026-12-23T16:00:00-05:00",
-  "checked_at": "2026-12-23T19:42:44.617Z"
+  "checked_at": "2026-12-23T19:46:51.330Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14177,33 +14195,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:42:44.476Z"
+   "checked_at": "2026-12-23T19:46:48.451Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:42:44.529Z"
+   "checked_at": "2026-12-23T19:46:48.507Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:42:44.570Z"
+   "checked_at": "2026-12-23T19:46:48.602Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:42:44.481Z"
+   "checked_at": "2026-12-23T19:46:48.438Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-23T19:42:44.562Z"
+   "count": 3,
+   "checked_at": "2026-12-23T19:46:51.263Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1429,
-  "last_tick": "2026-12-23T19:42:43.277Z",
+  "ticks": 1430,
+  "last_tick": "2026-12-23T19:46:47.153Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14212,7 +14230,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-23T19:42:44.619Z",
+ "updated_at": "2026-12-23T19:46:51.332Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
