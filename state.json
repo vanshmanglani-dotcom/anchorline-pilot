@@ -9745,14 +9745,6 @@
     "t": "2026-12-22T19:01:25Z"
    }
   ],
-  "GOOGL": [
-   {
-    "source": "prnewswire",
-    "headline": "GOOGL, GOOG, GOOGM, GOOGN Investors Have Opportunity to Lead Alphabet Inc. Securities Lawsuit",
-    "url": "https://www.prnewswire.com/news-releases/googl-goog-googm-googn-investors-have-opportunity-to-lead-alphabet-inc-securities-lawsuit-302973004.html",
-    "t": "2026-12-21T20:41:00.000Z"
-   }
-  ],
   "CWGL": [
    {
     "source": "sec_edgar_8k",
@@ -13838,7 +13830,7 @@
  },
  "cursors": {
   "mail_last_uid": 1397,
-  "news_since": "2026-12-23T20:40:38.798Z"
+  "news_since": "2026-12-23T20:44:41.967Z"
  },
  "days": {
   "2026-12-16": {
@@ -14011,7 +14003,7 @@
    "infra_usd": 0
   },
   "2026-12-23": {
-   "runs": 43,
+   "runs": 44,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14094,14 +14086,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-23T20:40:38.892Z"
+  "updated_at": "2026-12-23T20:44:42.030Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-24T09:30:00-05:00",
   "next_close": "2026-12-23T16:00:00-05:00",
-  "checked_at": "2026-12-23T20:40:38.892Z"
+  "checked_at": "2026-12-23T20:44:42.030Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14153,34 +14145,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-23T20:40:38.368Z"
+   "count": 0,
+   "checked_at": "2026-12-23T20:44:41.700Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:40:38.400Z"
+   "checked_at": "2026-12-23T20:44:41.745Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:40:38.422Z"
+   "checked_at": "2026-12-23T20:44:41.825Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:40:38.495Z"
+   "checked_at": "2026-12-23T20:44:41.779Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:40:38.722Z"
+   "checked_at": "2026-12-23T20:44:41.901Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1445,
-  "last_tick": "2026-12-23T20:40:37.397Z",
+  "ticks": 1446,
+  "last_tick": "2026-12-23T20:44:40.838Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14189,7 +14181,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-23T20:40:38.895Z",
+ "updated_at": "2026-12-23T20:44:42.032Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
