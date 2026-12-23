@@ -2411,6 +2411,114 @@
    "pnl": 0,
    "muted": false,
    "history": []
+  },
+  "pub:optimistfi.com": {
+   "label": "optimistfi.com",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
+  },
+  "pub:poppress.de": {
+   "label": "poppress.de",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
+  },
+  "pub:esgnews.com": {
+   "label": "esgnews.com",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
+  },
+  "pub:basenor.com": {
+   "label": "basenor.com",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
+  },
+  "pub:michaelwest.com.au": {
+   "label": "michaelwest.com.au",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
+  },
+  "pub:thenightly.com.au": {
+   "label": "thenightly.com.au",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
+  },
+  "pub:recall411.com": {
+   "label": "recall411.com",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
+  },
+  "pub:brewbound.com": {
+   "label": "brewbound.com",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
+  },
+  "pub:pressreleasehub.pa.media": {
+   "label": "pressreleasehub.pa.media",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
   }
  },
  "trades": [
@@ -3858,171 +3966,6 @@
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-18T14:40:17.875Z",
-   "symbol": "FUL",
-   "headline": "Analyst Raises Price Target on H.B. Fuller",
-   "source": "pub:moomoo.com",
-   "url": "https://www.moomoo.com/hans/news/post/1008038383/citi-maintains-hb-fuller-fulus-with-buy-rating-raises-target",
-   "published_at": "2026-12-18T14:32:36Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Negligible price target raise from $63 to $65 is not tradeable."
-  },
-  {
-   "t": "2026-12-18T14:40:17.876Z",
-   "symbol": "COST",
-   "headline": "Costco Taiwan Indicates Potential Price Adjustments Amid Rising Costs",
-   "source": "pub:news.pchome.com.tw",
-   "url": "https://news.pchome.com.tw/cat/finance",
-   "published_at": "2026-12-18T14:32:35Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Localized retail pricing adjustments in Taiwan are immaterial to Costco's global enterprise value."
-  },
-  {
-   "t": "2026-12-18T14:40:17.876Z",
-   "symbol": "TMUS",
-   "headline": "T-Mobile Outlines Winter Weather Preparedness Measures",
-   "source": "pub:finanznachrichten.de",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70426776-t-mobile-ready-for-winter-how-t-mobile-prepares-and-helps-keep-communities-connected-200.htm",
-   "published_at": "2026-12-18T14:32:33Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine operational weather preparedness press releases are entirely immaterial to stock price."
-  },
-  {
-   "t": "2026-12-18T14:40:17.876Z",
-   "symbol": "RLAY",
-   "headline": "Relay Therapeutics Insider Sold Shares Worth $3,211,727",
-   "source": "pub:moomoo.com",
-   "url": "https://www.moomoo.com/ja/news/post/1008024341/relay-therapeutics-insider-sold-shares-worth-3211727-according-to-a",
-   "published_at": "2026-12-18T14:32:32Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine insider sales typically reflect predetermined plans and lack short-term tradeable momentum."
-  },
-  {
-   "t": "2026-12-18T14:40:17.876Z",
-   "symbol": "VZ",
-   "headline": "Verizon Faces Regulatory Scrutiny Over Proposed Copper Service Retirement",
-   "source": "globenewswire",
-   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424299/0/en/michigan-broadband-keeps-landlines-ringing.html",
-   "published_at": "2026-12-18T14:32:31Z",
-   "action": "skip",
-   "bucket": "negative news (long-only pilot)",
-   "reason": "State-level pushback on copper retirement is a minor operational issue and unlikely to meaningfully impact Verizon's enterprise valuation."
-  },
-  {
-   "t": "2026-12-18T14:40:17.876Z",
-   "symbol": "NA",
-   "headline": "National Bank Investments Announces Updated 2026 Annual Reinvested Capital Gains and Income Distributions",
-   "source": "prnewswire",
-   "url": "https://www.newswire.ca/news-releases/national-bank-investments-announces-updated-estimated-2026-annual-reinvested-distributions-for-nbi-etfs-and-etf-series-of-nbi-funds-871068499.html",
-   "published_at": "2026-12-18T14:32:30Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine fund distributions are not tradeable events for an individual equity."
-  },
-  {
-   "t": "2026-12-18T14:40:17.876Z",
-   "symbol": "SO",
-   "headline": "Georgia Power Foundation Celebrates 40th Anniversary with Year-End Grants",
-   "source": "pub:finviz.com",
-   "url": "https://finviz.com/news/435206/georgia-power-foundation-celebrates-40-years-of-investing-in-georgia-communities",
-   "published_at": "2026-12-18T14:32:30Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Charitable grant announcements are routine public relations and entirely immaterial to stock price."
-  },
-  {
-   "t": "2026-12-18T14:40:17.877Z",
-   "symbol": "NA",
-   "headline": "National Bank Investments Announces December 2026 Cash Distributions for NBI ETFs",
-   "source": "prnewswire",
-   "url": "https://www.newswire.ca/news-releases/national-bank-investments-announces-nbi-etfs-and-etf-series-of-nbi-funds-cash-distributions-for-december-2026-859646749.html",
-   "published_at": "2026-12-18T14:32:30Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine monthly fund cash distribution announcement."
-  },
-  {
-   "t": "2026-12-18T14:40:17.877Z",
-   "symbol": "COCO",
-   "headline": "Bank of America Highlights The Vita Coco Company in 2027 Consumer Staples Outlook",
-   "source": "pub:finanzen.at",
-   "url": "https://www.finanzen.at/nachrichten/aktien/bofa-favoriten-2027-diese-9-us-basiskonsumgueter-aktien-sollen-liefern-1036845087",
-   "published_at": "2026-12-18T14:32:28Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Being included on an outlook list for the next year is thematic research commentary and not an actionable trading catalyst."
-  },
-  {
-   "t": "2026-12-18T14:40:17.877Z",
-   "symbol": "MCY",
-   "headline": "Mercury Insurance Issues Winter Driving Safety Advisory",
-   "source": "prnewswire",
-   "url": "https://www.prnewswire.com/news-releases/winter-driving-after-dark-why-familiar-roads-can-become-more-dangerous-in-december-302971425.html",
-   "published_at": "2026-12-18T14:32:26Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "A public safety advisory is a routine marketing and public relations release with zero financial impact."
-  },
-  {
-   "t": "2026-12-18T14:40:17.877Z",
-   "symbol": "CHYM",
-   "headline": "Director James Feuille Sells 415,000 Shares of Chime Financial",
-   "source": "pub:moomoo.com",
-   "url": "https://www.moomoo.com/ja/news/post/1008022537/chime-financial-insider-sold-shares-worth-14039100-according-to-a",
-   "published_at": "2026-12-18T14:32:26Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine insider sales by a director rarely generate a meaningful short-term downward price move on their own."
-  },
-  {
-   "t": "2026-12-18T14:40:17.877Z",
-   "symbol": "IRT",
-   "headline": "Independence Realty Trust Declares Fourth Quarter 2026 Dividend",
-   "source": "pub:businesswire.com",
-   "url": "https://www.businesswire.com/newsroom/industry/construction-property/reit",
-   "published_at": "2026-12-18T14:32:25Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "A routine quarterly dividend declaration does not constitute a market-moving event."
-  },
-  {
-   "t": "2026-12-18T14:40:17.878Z",
-   "symbol": "CNR",
-   "headline": "Government of Canada Announces Investment in CorridorLink Project",
-   "source": "prnewswire",
-   "url": "https://www.newswire.ca/news-releases/the-government-of-canada-invests-74-5-million-to-support-trade-diversification-and-unlock-private-sector-investments-829525391.html",
-   "published_at": "2026-12-18T14:32:25Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "A broader logistics project investment by the government provides negligible direct near-term financial impact to a mega-cap rail carrier."
-  },
-  {
-   "t": "2026-12-18T14:40:17.878Z",
-   "symbol": "PATH",
-   "headline": "Wells Fargo Lowers UiPath Price Target to $10",
-   "source": "pub:moomoo.com",
-   "url": "https://www.moomoo.com/hans/news/flash/1008037346/uipath-inc-wells-fargo-cuts-target-price-to-10-from",
-   "published_at": "2026-12-18T14:32:22Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "A modest price target reduction lacks the materiality of a formal rating downgrade."
-  },
-  {
-   "t": "2026-12-18T14:40:17.878Z",
-   "symbol": "FCN",
-   "headline": "FTI Consulting Leads Lexology Index 2027 Restructuring & Insolvency List",
-   "source": "globenewswire",
-   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424297/33891/en/fti-consulting-leads-lexology-index-2027-restructuring-insolvency-list.html",
-   "published_at": "2026-12-18T14:32:22Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Industry accolades and recognition have no measurable impact on company earnings or equity valuation."
-  },
   {
    "t": "2026-12-18T14:40:17.879Z",
    "symbol": "CSGP",
@@ -8281,493 +8224,179 @@
    "bucket": "pilot ended",
    "score": 0.583,
    "reason": "The pilot window has closed."
+  },
+  {
+   "t": "2026-12-23T18:11:09.258Z",
+   "symbol": "TPE",
+   "headline": "TAURON Extends Deadline for Potential Transaction with ArcelorMittal",
+   "source": "pub:pap-mediaroom.pl",
+   "url": "https://pap-mediaroom.pl/biznes-i-finanse/tauron-pe-sa-592026-wydluzenie-terminu-obowiazywania-porozumienia-w-sprawie",
+   "published_at": "2026-12-23T17:01:57Z",
+   "action": "skip",
+   "bucket": "conviction too low",
+   "score": 0.428,
+   "reason": "Score 0.428 is below the bar of 0.55 (event strength 0.45, source trust 0.45). Headline reports a partnership, which usually lifts a stock over the next session or two."
+  },
+  {
+   "t": "2026-12-23T18:11:09.259Z",
+   "symbol": "MT",
+   "headline": "ArcelorMittal Announces Share Transactions by Significant Shareholder",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/23/3426872/0/en/notification-of-share-transactions-by-lumen-investments-s-%C3%A0-r-l.html",
+   "published_at": "2026-12-23T17:01:41Z",
+   "action": "skip",
+   "bucket": "conviction too low",
+   "score": 0.546,
+   "reason": "Score 0.546 is below the bar of 0.55 (event strength 0.58, source trust 0.442). Headline reports a capital return, which usually lifts a stock over the next session or two."
+  },
+  {
+   "t": "2026-12-23T18:11:09.261Z",
+   "symbol": "KAMBI",
+   "headline": "Kambi Group plc and betPARX Agree to Sportsbook Partnership Extension",
+   "source": "pub:finanznachrichten.de",
+   "url": "https://www.finanznachrichten.de/nachrichten-medien/globenewswire-europe.htm",
+   "published_at": "2026-12-23T16:31:49Z",
+   "action": "skip",
+   "bucket": "conviction too low",
+   "score": 0.48,
+   "reason": "Score 0.48 is below the bar of 0.55 (event strength 0.45, source trust 0.566). Headline reports a partnership, which usually lifts a stock over the next session or two."
+  },
+  {
+   "t": "2026-12-23T18:11:09.261Z",
+   "symbol": "CWC",
+   "headline": "CEWE Stiftung & Co. KGaA Reports 15th Interim Share Buyback Progress",
+   "source": "pub:finanzen.ch",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-cms-cewe-stiftung-&-co-kgaa-release-of-a-capital-market-information-1036851503",
+   "published_at": "2026-12-23T16:31:46Z",
+   "action": "skip",
+   "bucket": "conviction too low",
+   "score": 0.461,
+   "reason": "Score 0.461 is below the bar of 0.55 (event strength 0.58, source trust 0.294). Headline reports a capital return, which usually lifts a stock over the next session or two."
+  },
+  {
+   "t": "2026-12-23T18:11:09.262Z",
+   "symbol": "MLTX",
+   "headline": "MoonLake Immunotherapeutics Inks Three-Year Technology Partnership With Komodo Health",
+   "source": "pub:stockanalysis.com",
+   "url": "https://stockanalysis.com/private/komodo-health/",
+   "published_at": "2026-12-23T16:31:41Z",
+   "action": "skip",
+   "bucket": "conviction too low",
+   "score": 0.38,
+   "reason": "Score 0.38 is below the bar of 0.55 (event strength 0.45, source trust 0.344). Headline reports a partnership, which usually lifts a stock over the next session or two."
+  },
+  {
+   "t": "2026-12-23T18:11:09.263Z",
+   "symbol": "CNQ",
+   "headline": "LithiumBank Resources Corp. Enters Option Agreement with Canadian Natural Resources Limited",
+   "source": "pub:newsfilecorp.com",
+   "url": "https://www.newsfilecorp.com/release/329982/LithiumBank-Signs-Option-for-CNRL-Infrastructure-at-Boardwalk",
+   "published_at": "2026-12-23T16:02:07Z",
+   "action": "skip",
+   "bucket": "stale news",
+   "reason": "Published 129 minutes ago; the market has had time to price it in."
+  },
+  {
+   "t": "2026-12-23T18:11:09.263Z",
+   "symbol": "GEV",
+   "headline": "GE Vernova Receives Analyst Downgrade",
+   "source": "pub:moomoo.com",
+   "url": "https://www.moomoo.com/news/post/1008390931/dow-jones-top-energy-headlines-at-4-am-et-oil",
+   "published_at": "2026-12-23T16:01:45Z",
+   "action": "skip",
+   "bucket": "negative news (long-only pilot)",
+   "reason": "Headline signals a analyst downgrade."
+  },
+  {
+   "t": "2026-12-23T18:11:09.266Z",
+   "symbol": "ONDS",
+   "headline": "Ondas Inc. Awarded €55 Million Contract for Special Mission Aircraft Systems",
+   "source": "pub:news.futunn.com",
+   "url": "https://news.futunn.com/post/1008155389/ondas-secures-approximately-60-million-contract-from-european-nato-member",
+   "published_at": "2026-12-23T14:32:09Z",
+   "action": "skip",
+   "bucket": "stale news",
+   "reason": "Published 219 minutes ago; the market has had time to price it in."
+  },
+  {
+   "t": "2026-12-23T18:11:09.267Z",
+   "symbol": "SYY",
+   "headline": "Sysco Product Recall Notification",
+   "source": "pub:recall411.com",
+   "url": "https://www.recall411.com/states/CA.html",
+   "published_at": "2026-12-23T14:32:03Z",
+   "action": "skip",
+   "bucket": "negative news (long-only pilot)",
+   "reason": "Headline signals a product or trial setback."
+  },
+  {
+   "t": "2026-12-23T18:11:09.267Z",
+   "symbol": "WDAY",
+   "headline": "Achievers Expands Partnership with Workday to Launch Workday Recognition",
+   "source": "pub:businesswire.com",
+   "url": "https://www.businesswire.com/newsroom",
+   "published_at": "2026-12-23T14:31:58Z",
+   "action": "skip",
+   "bucket": "stale news",
+   "reason": "Published 219 minutes ago; the market has had time to price it in."
+  },
+  {
+   "t": "2026-12-23T18:11:09.415Z",
+   "symbol": "ELTEL",
+   "headline": "Eltel awarded EUR 47 million contract for power infrastructure at atNorth's new data center",
+   "source": "pub:avanza.se",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F17_a7b63d20-0056-4d38-b06e-dc58e545464c",
+   "action": "skip",
+   "bucket": "pilot ended",
+   "score": 0.657,
+   "reason": "The pilot window has closed."
+  },
+  {
+   "t": "2026-12-23T18:11:09.415Z",
+   "symbol": "NORBT",
+   "headline": "NORBIT ASA Secures NOK 180 Million Order for GNSS On-Board Units",
+   "source": "globenewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/23/3426644/0/en/new-nok-180-million-order-for-gnss-on-board-units.html",
+   "action": "skip",
+   "bucket": "pilot ended",
+   "score": 0.622,
+   "reason": "The pilot window has closed."
+  },
+  {
+   "t": "2026-12-23T18:11:09.415Z",
+   "symbol": "SATS",
+   "headline": "SATS ASA Provides Status Update on Share Buyback Program",
+   "source": "pub:avanza.se",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F17_ab9c6256-8810-48f3-9a83-50e0851e53ed",
+   "action": "skip",
+   "bucket": "pilot ended",
+   "score": 0.577,
+   "reason": "The pilot window has closed."
+  },
+  {
+   "t": "2026-12-23T18:11:09.415Z",
+   "symbol": "IHG",
+   "headline": "InterContinental Hotels Group Completes Share Buyback Programme",
+   "source": "pub:investegate.co.uk",
+   "url": "https://www.investegate.co.uk/announcement/rns/intercontinental-hotels-group--ihg/transaction-in-own-shares/9939953",
+   "action": "skip",
+   "bucket": "pilot ended",
+   "score": 0.551,
+   "reason": "The pilot window has closed."
+  },
+  {
+   "t": "2026-12-23T18:11:09.415Z",
+   "symbol": "ENEL",
+   "headline": "Endesa Announces New Share Buyback Program",
+   "source": "pub:milanofinanza.it",
+   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-enel-equita-sim-conferma-buy-202612231708020581",
+   "action": "skip",
+   "bucket": "pilot ended",
+   "score": 0.551,
+   "reason": "The pilot window has closed."
   }
  ],
  "seen": {
-  "bz:147492824": 1797604765617,
-  "bz:147491897": 1797604765617,
-  "bz:147491896": 1797604765617,
-  "bz:147491895": 1797604765617,
-  "bz:147491894": 1797604765617,
-  "bz:147491893": 1797604765617,
-  "bz:147491892": 1797604765617,
-  "bz:147491891": 1797604765617,
-  "bz:147491890": 1797604765617,
-  "bz:147491889": 1797604765617,
-  "bz:147490971": 1797604765617,
-  "bz:147490970": 1797604765617,
-  "bz:147490969": 1797604765617,
-  "bz:147490968": 1797604765617,
-  "bz:147490967": 1797604765617,
-  "bz:147490966": 1797604765617,
-  "bz:147490965": 1797604765617,
-  "bz:147490964": 1797604765617,
-  "bz:147490963": 1797604765617,
-  "bz:147490962": 1797604765617,
-  "bz:147490961": 1797604765617,
-  "bz:147490960": 1797604765617,
-  "bz:147490959": 1797604765617,
-  "bz:147490958": 1797604765617,
-  "bz:147490957": 1797604765617,
-  "bz:147490956": 1797604765617,
-  "bz:147490955": 1797604765617,
-  "bz:147490954": 1797604765617,
-  "bz:147490953": 1797604765617,
-  "bz:147490952": 1797604765617,
-  "bz:147490951": 1797604765617,
-  "bz:147490950": 1797604765617,
-  "bz:147490949": 1797604765617,
-  "bz:147490948": 1797604765617,
-  "bz:147490947": 1797604765617,
-  "bz:147490946": 1797604765617,
-  "bz:147490945": 1797604765617,
-  "bz:147490944": 1797604765617,
-  "bz:147490943": 1797604765617,
-  "bz:147490942": 1797604765617,
-  "bz:147490941": 1797604765617,
-  "bz:147490940": 1797604765617,
-  "bz:147490939": 1797604765617,
-  "bz:147490938": 1797604765617,
-  "bz:147490937": 1797604765617,
-  "bz:147490936": 1797604765617,
-  "bz:147490935": 1797604765617,
-  "bz:147490934": 1797604765617,
-  "bz:147490933": 1797604765617,
-  "bz:147490932": 1797604765617,
-  "bz:147490931": 1797604765617,
-  "bz:147490930": 1797604765617,
-  "bz:147490929": 1797604765617,
-  "bz:147490928": 1797604765617,
-  "bz:147490927": 1797604765617,
-  "bz:147490926": 1797604765617,
-  "bz:147490925": 1797604765617,
-  "bz:147490924": 1797604765617,
-  "bz:147490923": 1797604765617,
-  "bz:147490922": 1797604765617,
-  "bz:147490921": 1797604765617,
-  "bz:147490920": 1797604765617,
-  "bz:147490919": 1797604765617,
-  "bz:147490918": 1797604765617,
-  "bz:147490917": 1797604765617,
-  "bz:147490916": 1797604765617,
-  "bz:147490915": 1797604765617,
-  "bz:147490914": 1797604765617,
-  "bz:147490913": 1797604765617,
-  "bz:147490912": 1797604765617,
-  "bz:147490911": 1797604765617,
-  "bz:147490910": 1797604765617,
-  "bz:147490909": 1797604765617,
-  "bz:147490908": 1797604765617,
-  "bz:147490907": 1797604765617,
-  "bz:147490906": 1797604765617,
-  "bz:147490905": 1797604765617,
-  "bz:147490904": 1797604765617,
-  "bz:147490903": 1797604765617,
-  "bz:147490902": 1797604765617,
-  "bz:147490901": 1797604765617,
-  "bz:147490900": 1797604765617,
-  "bz:147490899": 1797604765617,
-  "bz:147490898": 1797604765617,
-  "bz:147490897": 1797604765617,
-  "bz:147490896": 1797604765617,
-  "bz:147490895": 1797604765617,
-  "bz:147490894": 1797604765617,
-  "bz:147490893": 1797604765617,
-  "bz:147490892": 1797604765617,
-  "bz:147490891": 1797604765617,
-  "bz:147490890": 1797604765617,
-  "bz:147490889": 1797604765617,
-  "bz:147490888": 1797604765617,
-  "bz:147490887": 1797604765617,
-  "bz:147490886": 1797604765617,
-  "bz:147490885": 1797604765617,
-  "bz:147490884": 1797604765617,
-  "bz:147490883": 1797604765617,
-  "bz:147490882": 1797604765617,
-  "bz:147490881": 1797604765617,
-  "bz:147490880": 1797604765617,
-  "bz:147490879": 1797604765617,
-  "bz:147490878": 1797604765617,
-  "bz:147490877": 1797604765617,
-  "bz:147490876": 1797604765617,
-  "bz:147490875": 1797604765617,
-  "bz:147490874": 1797604765617,
-  "bz:147490873": 1797604765617,
-  "bz:147490872": 1797604765617,
-  "bz:147490871": 1797604765617,
-  "bz:147490870": 1797604765617,
-  "bz:147490869": 1797604765617,
-  "bz:147490868": 1797604765617,
-  "bz:147490867": 1797604765617,
-  "bz:147490866": 1797604765617,
-  "bz:147490865": 1797604765617,
-  "bz:147490864": 1797604765617,
-  "bz:147490863": 1797604765617,
-  "bz:147490862": 1797604765617,
-  "bz:147490861": 1797604765617,
-  "bz:147490860": 1797604765617,
-  "bz:147490859": 1797604765617,
-  "bz:147490858": 1797604765617,
-  "bz:147490857": 1797604765617,
-  "bz:147490856": 1797604765617,
-  "bz:147490855": 1797604765617,
-  "bz:147490854": 1797604765617,
-  "bz:147490852": 1797604765617,
-  "bz:147490054": 1797604765617,
-  "bz:147490053": 1797604765617,
-  "bz:147490850": 1797604765617,
-  "bz:147490849": 1797604765617,
-  "bz:147490052": 1797604765617,
-  "bz:147490051": 1797604765617,
-  "bz:147490050": 1797604765617,
-  "bz:147490049": 1797604765617,
-  "bz:147490048": 1797604765617,
-  "bz:147490047": 1797604765617,
-  "bz:147490046": 1797604765617,
-  "bz:147490045": 1797604765617,
-  "bz:147490044": 1797604765617,
-  "bz:147490043": 1797604765617,
-  "bz:147490042": 1797604765617,
-  "bz:147490041": 1797604765617,
-  "bz:147490040": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001047340-26-000058": 1797604765617,
-  "bz:147490039": 1797604765617,
-  "bz:147490038": 1797604765617,
-  "bz:147490037": 1797604765617,
-  "bz:147490036": 1797604765617,
-  "prnewswire:https://www.prnewswire.com/news-releases/anamana-gross-bookings-top-1-8-million-in-november-up-from-over-100-000-in-july-302970061.html": 1797604765617,
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424447/0/en/neonc-receives-official-fda-minutes-confirming-neo212-study-design-and-accelerated-approval-pathway.html": 1797604765617,
-  "prnewswire:https://www.prnewswire.com/news-releases/abr-upcoming-deadline-faruqi--faruqi-llp-reminds-arbor-realty-trust-nyse-abr-investors-of-securities-class-action-lawsuit-deadline-on-january-8-2027-302970507.html": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-138922": 1797604765617,
-  "prnewswire:https://www.prnewswire.com/news-releases/carnival-corporation-announces-executive-leadership-changes-302971423.html": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0000815097-26-000121": 1797604765617,
-  "prnewswire:https://www.prnewswire.com/news-releases/carnival-corporation-outperforms-guidance-delivering-best-ever-full-year-revenues-net-yields-and-adjusted-net-income-302971393.html": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502212": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0000705432-26-000127": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502211": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502209": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001712184-26-000178": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502199": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001437749-26-040241": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001833197-26-000045": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502197": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057301": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502195": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502190": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502189": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-138905": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057298": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502187": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001437749-26-040238": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-130693": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502185": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0002104052-26-000151": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001666291-26-000003": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502173": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0000874238-26-000128": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-138876": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001032220-26-000060": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502156": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-080245": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057290": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502133": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502119": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-080237": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0000940944-26-000079": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0000832988-26-000298": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057289": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-138850": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502096": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-138847": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0000764622-26-000059": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502049": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-130656": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-501998": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001062993-26-006609": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-501862": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057279": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-501791": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-501779": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001564708-26-000285": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-501761": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-501678": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-501669": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-130612": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001708599-26-000075": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-130594": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001140361-26-048643": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-080138": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001466593-26-000090": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-138569": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-501561": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057247": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001520006-26-000062": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057244": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0000101199-26-000076": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-080117": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-501547": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-501546": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-130574": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-138545": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057241": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001070235-26-000164": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001683168-26-009621": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-130570": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0000950142-26-003318": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001171843-26-008147": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001791942-26-000017": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-130560": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-138529": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057235": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057234": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-501509": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-501504": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001071236-26-000075": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057227": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001048268-26-000219": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-130558": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-130557": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-501484": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001140361-26-048609": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0000880266-26-000087": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-138520": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-501469": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-080088": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057225": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-501466": 1797604765617,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001140361-26-048726": 1797605313672,
-  "prnewswire:https://www.prnewswire.com/news-releases/frvo-upcoming-deadline-faruqi--faruqi-llp-reminds-fervo-energy-nasdaq-frvo-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027-302970502.html": 1797605313672,
-  "prnewswire:https://www.prnewswire.com/news-releases/fmc-upcoming-deadline-faruqi--faruqi-llp-reminds-fmc-nyse-fmc-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027-302970506.html": 1797606074064,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502222": 1797606074065,
-  "bz:147518781": 1797606334037,
-  "prnewswire:https://www.prnewswire.com/news-releases/educational-systems-federal-credit-union-goes-live-on-alkamis-digital-sales--service-platform-302971195.html": 1797606334037,
-  "prnewswire:https://www.prnewswire.com/news-releases/edx-markets-partners-with-sofi-to-list-sofiusd-support-tokenized-deposits-and-enhance-crypto-trading-liquidity-302971816.html": 1797606580368,
-  "sec:urn:tag:sec.gov,2008:accession-number=0000080661-26-000396": 1797606835870,
-  "prnewswire:https://www.prnewswire.com/news-releases/inod-upcoming-deadline-faruqi--faruqi-llp-reminds-innodata-nasdaq-inod-investors-of-securities-class-action-lawsuit-deadline-on-february-1-2027-302970500.html": 1797606835870,
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424511/33544/en/west-bancorporation-inc-to-announce-quarterly-results-hold-conference-call.html": 1797607107269,
-  "prnewswire:https://www.prnewswire.com/news-releases/kgc-upcoming-deadline-faruqi--faruqi-llp-reminds-kinross-gold-nyse-kgc-investors-of-securities-class-action-lawsuit-deadline-on-january-5-2027-302970567.html": 1797607597799,
-  "bz:147547574": 1797608092128,
-  "sec:urn:tag:sec.gov,2008:accession-number=0000812011-26-000190": 1797608092128,
-  "bz:147546636": 1797608092128,
-  "bz:147546635": 1797608092128,
-  "bz:147546634": 1797608092128,
-  "bz:147545699": 1797608092128,
-  "bz:147545698": 1797608092128,
-  "bz:147545697": 1797608092128,
-  "bz:147545696": 1797608092128,
-  "bz:147545695": 1797608092128,
-  "bz:147545694": 1797608092128,
-  "prnewswire:https://www.prnewswire.com/news-releases/lulu-upcoming-deadline-faruqi--faruqi-llp-reminds-lululemon-nasdaq-lulu-investors-of-securities-class-action-lawsuit-deadline-on-january-4-2027-302970565.html": 1797608092128,
-  "prnewswire:https://www.prnewswire.com/news-releases/vail-resorts-announces-certified-voting-results-from-2026-meeting-302971819.html": 1797608092128,
-  "prnewswire:https://www.prnewswire.com/news-releases/magh-upcoming-deadline-faruqi--faruqi-llp-reminds-magnitude-international-limited-nasdaq-magh-investors-of-securities-class-action-lawsuit-deadline-on-february-2-2027-302970532.html": 1797608340706,
-  "prnewswire:https://www.prnewswire.com/news-releases/mdln-upcoming-deadline-faruqi--faruqi-llp-reminds-medline-nasdaq-mdln-investors-of-securities-class-action-lawsuit-deadline-on-january-25-2027-302970560.html": 1797608849423,
-  "prnewswire:https://www.prnewswire.com/news-releases/mdln-upcoming-deadline-faruqi--faruqi-llp-reminds-medline-nasdaq-mdln-investors-of-securities-class-action-lawsuit-deadline-on-january-25-2027-302970531.html": 1797608849423,
-  "prnewswire:https://www.prnewswire.com/news-releases/mntn-upcoming-deadline-faruqi--faruqi-llp-reminds-mntn-nyse-mntn-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027-302970533.html": 1797609093139,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-130746": 1797609338691,
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424547/0/en/elevra-lithium-provides-moblan-scoping-study-update.html": 1797609338691,
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424546/1924/en/toll-brothers-announces-model-homes-for-sale-at-seven-shores-community-in-naples-florida.html": 1797609338691,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502461": 1797609586491,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057309": 1797609586491,
-  "bz:147574818": 1797609832341,
-  "bz:147574817": 1797609832341,
-  "bz:147574816": 1797609832341,
-  "bz:147574815": 1797609832341,
-  "bz:147574814": 1797609832341,
-  "bz:147574813": 1797609832341,
-  "bz:147574812": 1797609832341,
-  "bz:147574811": 1797609832341,
-  "bz:147574810": 1797609832341,
-  "bz:147574809": 1797609832341,
-  "bz:147574808": 1797609832341,
-  "bz:147574807": 1797609832341,
-  "bz:147574806": 1797609832341,
-  "bz:147574805": 1797609832341,
-  "bz:147574804": 1797609832341,
-  "bz:147574803": 1797609832341,
-  "bz:147573851": 1797609832341,
-  "bz:147573850": 1797609832341,
-  "bz:147573849": 1797609832341,
-  "bz:147573848": 1797609832341,
-  "bz:147573847": 1797609832341,
-  "bz:147573846": 1797609832341,
-  "bz:147573845": 1797609832341,
-  "bz:147573844": 1797609832341,
-  "bz:147573843": 1797609832341,
-  "bz:147573842": 1797609832341,
-  "bz:147573841": 1797609832341,
-  "bz:147573840": 1797609832341,
-  "bz:147573839": 1797609832341,
-  "prnewswire:https://www.prnewswire.com/news-releases/now-investor-notice-servicenow-inc-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit-before-february-11-2027-deadline-302970526.html": 1797609832341,
-  "prnewswire:https://www.prnewswire.com/news-releases/frhc-alert-investigation-launched-into-freedom-holding-corp-attorneys-encourage-investors-and-potential-witnesses-to-contact-law-firm---frhc-302970523.html": 1797609832341,
-  "bz:147575786": 1797610088868,
-  "prnewswire:https://www.prnewswire.com/news-releases/smr-upcoming-deadline-faruqi--faruqi-llp-reminds-nuscale-power-nyse-smr-investors-of-securities-class-action-lawsuit-deadline-on-january-11-2027-302970541.html": 1797610335146,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502578": 1797610354694,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001174947-26-001057": 1797610354694,
-  "prnewswire:https://www.prnewswire.com/news-releases/oi-upcoming-deadline-faruqi--faruqi-llp-reminds-o-i-glass-nyse-oi-investors-of-securities-class-action-lawsuit-deadline-on-december-28-2026-302970553.html": 1797611103488,
-  "prnewswire:https://www.prnewswire.com/news-releases/srxh-upcoming-deadline-faruqi--faruqi-llp-reminds-srx-global-nyse-american-srxh-investors-of-securities-class-action-lawsuit-deadline-on-february-8-2027-302970548.html": 1797611350549,
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424564/0/en/huachen-ai-parking-management-technology-holding-co-ltd-announces-pricing-of-4-0-million-registered-direct-offering.html": 1797611350549,
-  "bz:147603953": 1797611596623,
-  "bz:147603952": 1797611596623,
-  "bz:147603951": 1797611596623,
-  "bz:147603950": 1797611596623,
-  "bz:147603949": 1797611596623,
-  "bz:147603948": 1797611596623,
-  "bz:147603947": 1797611596623,
-  "bz:147603946": 1797611596623,
-  "bz:147603945": 1797611596623,
-  "bz:147603944": 1797611596623,
-  "bz:147603943": 1797611596623,
-  "bz:147603942": 1797611596623,
-  "bz:147603941": 1797611596623,
-  "bz:147603940": 1797611596623,
-  "bz:147603939": 1797611596623,
-  "bz:147603938": 1797611596623,
-  "bz:147603937": 1797611596623,
-  "bz:147603936": 1797611596623,
-  "bz:147603935": 1797611596623,
-  "bz:147602928": 1797611596623,
-  "bz:147602927": 1797611596623,
-  "bz:147602926": 1797611596623,
-  "bz:147602925": 1797611596623,
-  "bz:147602924": 1797611596623,
-  "bz:147602923": 1797611596623,
-  "bz:147602922": 1797611596623,
-  "bz:147602921": 1797611596623,
-  "bz:147602920": 1797611596624,
-  "bz:147602919": 1797611596624,
-  "bz:147602918": 1797611596624,
-  "bz:147602917": 1797611596624,
-  "bz:147602916": 1797611596624,
-  "bz:147602915": 1797611596624,
-  "bz:147602914": 1797611596624,
-  "bz:147602913": 1797611596624,
-  "bz:147602912": 1797611596624,
-  "bz:147602911": 1797611596624,
-  "bz:147602910": 1797611596624,
-  "bz:147602909": 1797611596624,
-  "bz:147602908": 1797611596624,
-  "bz:147602907": 1797611596624,
-  "bz:147602906": 1797611596624,
-  "bz:147602905": 1797611596624,
-  "bz:147602904": 1797611596624,
-  "bz:147602903": 1797611596624,
-  "bz:147602902": 1797611596624,
-  "bz:147602901": 1797611596624,
-  "bz:147602900": 1797611596624,
-  "bz:147602899": 1797611596624,
-  "bz:147602898": 1797611596624,
-  "bz:147602897": 1797611596624,
-  "bz:147602896": 1797611596624,
-  "bz:147602895": 1797611596624,
-  "bz:147602894": 1797611596624,
-  "bz:147602893": 1797611596624,
-  "bz:147602892": 1797611596624,
-  "bz:147602891": 1797611596624,
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424565/0/en/from-electric-vehicles-to-ai-power-azio-ai-holdings-on-where-it-stands-how-it-got-here-and-where-it-is-headed.html": 1797611596624,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502649": 1797612161949,
-  "bz:147635920": 1797613478179,
-  "bz:147635919": 1797613478179,
-  "bz:147634824": 1797613478179,
-  "bz:147634823": 1797613478179,
-  "bz:147634822": 1797613478179,
-  "bz:147634821": 1797613478179,
-  "bz:147634820": 1797613478179,
-  "bz:147634819": 1797613478179,
-  "bz:147634818": 1797613478179,
-  "bz:147634817": 1797613478179,
-  "bz:147634816": 1797613478179,
-  "bz:147634815": 1797613478179,
-  "bz:147634814": 1797613478179,
-  "bz:147634813": 1797613478179,
-  "bz:147634812": 1797613478179,
-  "bz:147634811": 1797613478179,
-  "bz:147634810": 1797613478179,
-  "bz:147634809": 1797613478179,
-  "bz:147634808": 1797613478179,
-  "bz:147634807": 1797613478179,
-  "bz:147634806": 1797613478179,
-  "bz:147634805": 1797613478179,
-  "bz:147634803": 1797613478179,
-  "bz:147634801": 1797613478179,
-  "bz:147633730": 1797613478179,
-  "bz:147633729": 1797613478179,
-  "bz:147633728": 1797613478179,
-  "bz:147633727": 1797613478179,
-  "bz:147633726": 1797613478179,
-  "bz:147633725": 1797613478179,
-  "bz:147633724": 1797613478179,
-  "bz:147633723": 1797613478179,
-  "bz:147633722": 1797613478179,
-  "bz:147633721": 1797613478179,
-  "bz:147633720": 1797613478179,
-  "bz:147633719": 1797613478179,
-  "bz:147633718": 1797613478179,
-  "bz:147633717": 1797613478179,
-  "bz:147633716": 1797613478179,
-  "bz:147633715": 1797613478179,
-  "bz:147633714": 1797613478179,
-  "bz:147633713": 1797613478179,
-  "bz:147633712": 1797613478180,
-  "bz:147633711": 1797613478180,
-  "bz:147633710": 1797613478180,
-  "bz:147633709": 1797613478180,
-  "bz:147633708": 1797613478180,
-  "bz:147633707": 1797613478180,
-  "bz:147633706": 1797613478180,
-  "bz:147633705": 1797613478180,
-  "bz:147633704": 1797613478180,
-  "bz:147633703": 1797613478180,
-  "bz:147633702": 1797613478180,
-  "bz:147633701": 1797613478180,
-  "bz:147633700": 1797613478180,
-  "bz:147633699": 1797613478180,
-  "bz:147633698": 1797613478180,
-  "bz:147633697": 1797613478180,
-  "bz:147633696": 1797613478180,
-  "bz:147633695": 1797613478180,
-  "bz:147633694": 1797613478180,
-  "bz:147633693": 1797613478180,
-  "bz:147633692": 1797613478180,
-  "bz:147633691": 1797613478180,
-  "bz:147633690": 1797613478180,
-  "bz:147633689": 1797613478180,
-  "bz:147633688": 1797613478180,
-  "bz:147633687": 1797613478180,
-  "bz:147633686": 1797613478180,
-  "bz:147633685": 1797613478180,
-  "bz:147633684": 1797613478180,
-  "prnewswire:https://www.prnewswire.com/news-releases/intc-shareholder-notice-intel-corporation-investors-with-substantial-losses-have-opportunity-to-lead-the-intel-class-action-lawsuit-302971789.html": 1797613542312,
-  "prnewswire:https://www.prnewswire.com/news-releases/nvda-shareholder-notice-nvidia-corporation-investors-with-substantial-losses-have-opportunity-to-lead-the-nvidia-class-action-lawsuit-302971783.html": 1797613542312,
-  "prnewswire:https://www.prnewswire.com/news-releases/mdln-shareholder-notice-medline-inc-investors-alerted-to-jan-25-2027-lead-plaintiff-deadline-in-securities-fraud-class-action-302971797.html": 1797613789954,
-  "prnewswire:https://www.prnewswire.com/news-releases/frvo-shareholder-notice-fervo-energy-company-investors-alerted-to-jan-19-2027-lead-plaintiff-deadline-in-securities-class-action-302971847.html": 1797613789955,
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424585/1924/en/toll-brothers-announces-final-opportunity-at-middletown-walk-in-middletown-new-jersey.html": 1797613789955,
-  "prnewswire:https://www.prnewswire.com/news-releases/now-investor-alert-hagens-berman-urges-servicenow-inc-nyse-now-investors-with-substantial-losses-to-contact-firm-ahead-of-february-9-2027-lead-plaintiff-deadline-302971827.html": 1797614040451,
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424590/0/en/rocket-lab-launches-first-mission-under-record-266m-contract-with-u-s-space-force.html": 1797614283966,
-  "bz:147667723": 1797615260762,
-  "bz:147667722": 1797615260762,
-  "bz:147667721": 1797615260762,
-  "bz:147667720": 1797615260762,
-  "bz:147667719": 1797615260762,
-  "bz:147666615": 1797615260762,
-  "bz:147666614": 1797615260762,
-  "bz:147666613": 1797615260762,
-  "bz:147666612": 1797615260762,
-  "bz:147666611": 1797615260762,
-  "bz:147666610": 1797615260762,
-  "bz:147666609": 1797615260762,
-  "bz:147700978": 1797616998356,
-  "bz:147700977": 1797616998356,
-  "bz:147700976": 1797616998356,
-  "bz:147700975": 1797616998356,
-  "bz:147700974": 1797616998356,
-  "bz:147700973": 1797616998356,
-  "bz:147700972": 1797616998356,
-  "bz:147700971": 1797616998356,
-  "bz:147699859": 1797616998356,
-  "bz:147699858": 1797616998356,
-  "bz:147699857": 1797616998356,
-  "prnewswire:https://www.prnewswire.com/news-releases/hyperscale-datas-alliance-cloud-services-receives-city-approval-to-complete-its-dowagiac-michigan-ai-data-center-302971950.html": 1797616998356,
-  "bz:147703217": 1797617272140,
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424620/14858/en/hii-s-newport-news-shipbuilding-delivers-arkansas-ssn-800-to-the-u-s-navy.html": 1797618752595,
   "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-080313": 1797619756841,
   "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502986": 1797619756841,
@@ -9544,7 +9173,200 @@
   "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-131904": 1797972195399,
   "prnewswire:https://www.prnewswire.com/news-releases/lulu-deadline-lulu-investors-have-opportunity-to-lead-lululemon-athletica-inc-securities-fraud-lawsuit-302973838.html": 1797972438607,
   "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057872": 1797972682670,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-131912": 1797973170202
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-131912": 1797973170202,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001829126-26-013768": 1798049465369,
+  "bz:150418316": 1798049465369,
+  "bz:150418315": 1798049465369,
+  "bz:150418314": 1798049465369,
+  "bz:150418313": 1798049465369,
+  "bz:150418312": 1798049465369,
+  "bz:150418311": 1798049465369,
+  "bz:150418310": 1798049465369,
+  "bz:150417297": 1798049465369,
+  "bz:150417296": 1798049465369,
+  "bz:150417295": 1798049465369,
+  "bz:150417294": 1798049465369,
+  "bz:150417293": 1798049465369,
+  "bz:150417292": 1798049465369,
+  "sec:urn:tag:sec.gov,2008:accession-number=0000020212-26-000093": 1798049465369,
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/23/3427065/0/en/epsilon-energy-ltd-announces-borrowing-base-redetermination.html": 1798049465369,
+  "bz:150387041": 1798049465369,
+  "bz:150387040": 1798049465369,
+  "bz:150387039": 1798049465369,
+  "bz:150387038": 1798049465369,
+  "bz:150387037": 1798049465369,
+  "bz:150387036": 1798049465369,
+  "bz:150387035": 1798049465369,
+  "bz:150387034": 1798049465369,
+  "bz:150387033": 1798049465369,
+  "bz:150387032": 1798049465369,
+  "bz:150387031": 1798049465369,
+  "bz:150387030": 1798049465369,
+  "bz:150358145": 1798049465369,
+  "bz:150358144": 1798049465369,
+  "bz:150358143": 1798049465369,
+  "bz:150358142": 1798049465369,
+  "bz:150358141": 1798049465369,
+  "bz:150358140": 1798049465369,
+  "bz:150358139": 1798049465369,
+  "bz:150358138": 1798049465369,
+  "bz:150358137": 1798049465369,
+  "bz:150358136": 1798049465369,
+  "bz:150358135": 1798049465369,
+  "bz:150357149": 1798049465369,
+  "bz:150357148": 1798049465369,
+  "bz:150357147": 1798049465369,
+  "bz:150357146": 1798049465369,
+  "bz:150357145": 1798049465369,
+  "bz:150357144": 1798049465369,
+  "bz:150357143": 1798049465369,
+  "bz:150357142": 1798049465369,
+  "bz:150357141": 1798049465369,
+  "bz:150357140": 1798049465369,
+  "bz:150328864": 1798049465369,
+  "bz:150328863": 1798049465369,
+  "bz:150328862": 1798049465369,
+  "bz:150328861": 1798049465369,
+  "bz:150328860": 1798049465369,
+  "bz:150328859": 1798049465369,
+  "bz:150328858": 1798049465369,
+  "bz:150328857": 1798049465369,
+  "bz:150328856": 1798049465369,
+  "bz:150328855": 1798049465369,
+  "bz:150328854": 1798049465369,
+  "bz:150328853": 1798049465369,
+  "bz:150328852": 1798049465369,
+  "bz:150328851": 1798049465369,
+  "bz:150328850": 1798049465369,
+  "bz:150328849": 1798049465369,
+  "bz:150328848": 1798049465369,
+  "bz:150328847": 1798049465369,
+  "bz:150328846": 1798049465369,
+  "bz:150328845": 1798049465369,
+  "bz:150327889": 1798049465369,
+  "bz:150327888": 1798049465369,
+  "bz:150327887": 1798049465369,
+  "bz:150402105": 1798049465369,
+  "bz:150327886": 1798049465369,
+  "bz:150327885": 1798049465369,
+  "bz:150327884": 1798049465369,
+  "bz:150327883": 1798049465369,
+  "bz:150327882": 1798049465369,
+  "bz:150327881": 1798049465369,
+  "bz:150327880": 1798049465369,
+  "bz:150327879": 1798049465369,
+  "bz:150327878": 1798049465369,
+  "bz:150327877": 1798049465369,
+  "bz:150327876": 1798049465369,
+  "bz:150327875": 1798049465369,
+  "bz:150327874": 1798049465369,
+  "bz:150327873": 1798049465369,
+  "bz:150327872": 1798049465369,
+  "bz:150327871": 1798049465369,
+  "bz:150327870": 1798049465369,
+  "bz:150300754": 1798049465369,
+  "bz:150300753": 1798049465369,
+  "bz:150300752": 1798049465369,
+  "bz:150300751": 1798049465369,
+  "bz:150300750": 1798049465369,
+  "bz:150300749": 1798049465369,
+  "bz:150300748": 1798049465369,
+  "bz:150300747": 1798049465369,
+  "bz:150299819": 1798049465369,
+  "bz:150299818": 1798049465369,
+  "bz:150299817": 1798049465369,
+  "bz:150299816": 1798049465369,
+  "bz:150299815": 1798049465369,
+  "bz:150299814": 1798049465369,
+  "bz:150299813": 1798049465369,
+  "bz:150299812": 1798049465370,
+  "bz:150299811": 1798049465370,
+  "bz:150273188": 1798049465370,
+  "bz:150272270": 1798049465370,
+  "bz:150272269": 1798049465370,
+  "bz:150244818": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-058025": 1798049465370,
+  "bz:150218311": 1798049465370,
+  "bz:150218310": 1798049465370,
+  "bz:150218309": 1798049465370,
+  "bz:150218308": 1798049465370,
+  "bz:150218307": 1798049465370,
+  "bz:150218306": 1798049465370,
+  "bz:150218305": 1798049465370,
+  "bz:150218304": 1798049465370,
+  "bz:150218303": 1798049465370,
+  "bz:150218302": 1798049465370,
+  "bz:150218301": 1798049465370,
+  "bz:150218300": 1798049465370,
+  "bz:150218299": 1798049465370,
+  "bz:150218298": 1798049465370,
+  "bz:150218297": 1798049465370,
+  "bz:150218296": 1798049465370,
+  "bz:150218295": 1798049465370,
+  "bz:150218294": 1798049465370,
+  "bz:150218293": 1798049465370,
+  "bz:150218292": 1798049465370,
+  "bz:150218291": 1798049465370,
+  "bz:150218290": 1798049465370,
+  "bz:150218289": 1798049465370,
+  "bz:150218288": 1798049465370,
+  "bz:150218287": 1798049465370,
+  "bz:150218286": 1798049465370,
+  "bz:150218285": 1798049465370,
+  "bz:150218284": 1798049465370,
+  "bz:150218283": 1798049465370,
+  "bz:150218282": 1798049465370,
+  "bz:150217397": 1798049465370,
+  "bz:150217396": 1798049465370,
+  "bz:150217395": 1798049465370,
+  "bz:150217394": 1798049465370,
+  "bz:150217393": 1798049465370,
+  "bz:150217392": 1798049465370,
+  "bz:150217391": 1798049465370,
+  "bz:150217390": 1798049465370,
+  "bz:150217389": 1798049465370,
+  "bz:150217388": 1798049465370,
+  "bz:150217387": 1798049465370,
+  "bz:150217386": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-507515": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-507506": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-132150": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-081044": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001260221-26-000083": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001731122-26-001545": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001753926-26-002495": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-058016": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001753926-26-002494": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0000320121-26-000045": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-081038": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-058011": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001437749-26-040633": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001140361-26-049341": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-140325": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-058010": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-132130": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-507407": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0000920148-26-000239": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-132127": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-507404": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-507402": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-058007": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-507401": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-140295": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-140294": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057990": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-132110": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-140285": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0000739421-26-000109": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-507357": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001575872-26-000849": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-140241": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001437749-26-040629": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001831481-26-000132": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001564708-26-000288": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001185185-26-006205": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057958": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-507104": 1798049465370
  },
  "recent": {
   "LMN": [
@@ -9577,12 +9399,6 @@
     "headline": "Announcement of Proposed Class Action Settlement for Core Scientific, Inc. Securities",
     "url": "https://www.globenewswire.com/news-release/2026/12/21/3425092/673/en/the-rosen-law-firm-p-a-announces-proposed-class-action-settlement-on-behalf-of-purchasers-of-publicly-traded-securities-of-core-scientific-inc-or-power-digital-infrastructure-acqui.html",
     "t": "2026-12-21T19:03:10Z"
-   },
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Core Scientific, Inc./tx: 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant",
-    "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000037/0001839341-26-000037-index.htm",
-    "t": "2026-12-21T12:03:12.000Z"
    }
   ],
   "EMN": [
@@ -9599,6 +9415,12 @@
     "headline": "SEC Settles Administrative Proceedings with Newell Brands Inc.",
     "url": "https://www.prnewswire.com/news-releases/all-persons-and-entities-who-purchased-or-acquired-newell-brands-inc-common-stock-between-october-28-2016-and-november-1-2017-302971935.html",
     "t": "2026-12-21T19:03:06Z"
+   },
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "NewPrinces Subsidiary GS Admitted to Italian Cooperative Compliance Regime",
+    "url": "https://www.marketscreener.com/news/newprinces-unit-enters-italian-revenue-agency-s-cooperative-compliance-regime-ce7959dadd8afe25",
+    "t": "2026-12-23T16:32:56Z"
    }
   ],
   "WT": [
@@ -9763,12 +9585,6 @@
     "headline": "Figure Technology Solutions, Inc. Announces CFO Transition and Reaffirms Q4 2026 Guidance",
     "url": "https://www.globenewswire.com/news-release/2026/12/21/3425139/0/en/figure-technology-solutions-appoints-evangelos-perros-as-chief-financial-officer.html",
     "t": "2026-12-21T19:02:43Z"
-   },
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Figure Technology Solutions, Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/2064124/000149315226057577/0001493152-26-057577-index.htm",
-    "t": "2026-12-21T13:30:18.000Z"
    }
   ],
   "OLLI": [
@@ -9837,6 +9653,12 @@
     "headline": "Cantor Fitzgerald Adjusts Riot Platforms Price Target to $33",
     "url": "https://www.moomoo.com/news/post/1008190278/cantor-fitzgerald-maintains-riot-platforms-riotus-with-buy-rating-cuts",
     "t": "2026-12-21T19:02:37Z"
+   },
+   {
+    "source": "pub:moomoo.com",
+    "headline": "Cantor Fitzgerald Adjusts Price Targets for Riot Platforms and Other Cloud and Mining Firms",
+    "url": "https://www.moomoo.com/hans/news/post/1008381712",
+    "t": "2026-12-23T14:32:14Z"
    }
   ],
   "ETR": [
@@ -9859,6 +9681,12 @@
     "headline": "Barclays Adjusts Price Target on EQT Corporation",
     "url": "https://www.marketscreener.com/news/barclays-adjusts-price-target-on-eqt-to-66-from-68-ce7850d3d888f624",
     "t": "2026-12-21T19:02:35Z"
+   },
+   {
+    "source": "pub:finanznachrichten.de",
+    "headline": "EQT Real Estate Acquires Panattoni Park Lódz West I",
+    "url": "https://www.finanznachrichten.de/nachrichten-aktien/eqt-ab.htm",
+    "t": "2026-12-23T17:01:28Z"
    }
   ],
   "HUT": [
@@ -9911,6 +9739,18 @@
     "headline": "Stifel Nicolaus Initiates Coverage on Nextpower With Buy Rating",
     "url": "https://www.marketscreener.com/news/stifel-nicolaus-initiates-coverage-on-nextpower-with-buy-rating-93-price-target-ce7850d3d18ef326",
     "t": "2026-12-22T19:02:40Z"
+   },
+   {
+    "source": "pub:avanza.se",
+    "headline": "Stillfront Group CEO Purchases 100,000 Shares",
+    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F39_a2dd37fb-57ab-4005-91a6-23d9a6c08566",
+    "t": "2026-12-23T16:33:00Z"
+   },
+   {
+    "source": "pub:quantisnow.com",
+    "headline": "Stifel Nicolaus Canada Inc. Provides Fairness Opinion for Mako Mining Corp. Transaction",
+    "url": "https://www.quantisnow.com/insight/mako-mining-enters-gold-purchase-agreement-and-subscription-for-shares-6839181",
+    "t": "2026-12-23T14:31:51Z"
    }
   ],
   "BA": [
@@ -9949,6 +9789,12 @@
     "headline": "Intesa Sanpaolo Announces €20 Million Capital Injection for Risanamento",
     "url": "https://www.milanofinanza.it/news/risanamento-vara-il-piano-per-il-riequilibrio-finanziario-intesa-pronta-a-versare-20-milioni-entro-fine-202612211915178627",
     "t": "2026-12-21T19:02:24Z"
+   },
+   {
+    "source": "pub:it.marketscreener.com",
+    "headline": "Intesa Sanpaolo Participates in Sale of Training Firm Digit'Ed",
+    "url": "https://it.marketscreener.com/notizie/digit-ed-nextalia-vende-il-polo-della-formazione-a-cordata-f2i-ce7959dadf88f22d",
+    "t": "2026-12-23T15:31:50Z"
    }
   ],
   "NVO": [
@@ -10097,6 +9943,12 @@
     "headline": "The Kroger Co. Announces 2026 Charitable Giving and Food Rescue Contributions",
     "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F39_17c4c69b-e777-4185-ab94-539975ace65c",
     "t": "2026-12-22T19:01:56Z"
+   },
+   {
+    "source": "pub:moomoo.com",
+    "headline": "Kroger Receives Patent for Location-Tracking Shopping Cart Technology",
+    "url": "https://www.moomoo.com/hant/news/post/1008417676/retailers-are-patenting-tech-that-could-use-your-data-to",
+    "t": "2026-12-23T14:32:21Z"
    }
   ],
   "VRSK": [
@@ -10195,6 +10047,12 @@
     "headline": "GE Vernova Signs Agreement to Supply SF6-Free Circuit Breakers in Poland",
     "url": "https://www.moomoo.com/ja/news/post/1008205172/ge-vernova-signs-deal-to-supply-sf6-free-circuit-breakers",
     "t": "2026-12-21T19:01:54Z"
+   },
+   {
+    "source": "pub:moomoo.com",
+    "headline": "GE Vernova Receives Analyst Downgrade",
+    "url": "https://www.moomoo.com/news/post/1008390931/dow-jones-top-energy-headlines-at-4-am-et-oil",
+    "t": "2026-12-23T16:01:45Z"
    }
   ],
   "SNY": [
@@ -10211,6 +10069,12 @@
     "headline": "Imperial Brands Rejects Latest Acquisition Proposal from Altria and Japan Tobacco",
     "url": "https://www.investegate.co.uk/announcement/rns/imperial-brands--imb/statement-re-possible-offer/9937074",
     "t": "2026-12-21T19:01:50Z"
+   },
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Altria and Japan Tobacco Submit Final Takeover Proposal for Imperial Brands",
+    "url": "https://www.marketscreener.com/news/altria-japan-tobacco-raise-final-offer-to-buy-imperial-brands-ce7959dadf8efe27",
+    "t": "2026-12-23T14:32:06Z"
    }
   ],
   "XOM": [
@@ -10345,21 +10209,7 @@
     "t": "2026-12-21T18:39:00.000Z"
    }
   ],
-  "HIK": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Jefferies Lowers Hikma Pharmaceuticals Price Target, Maintains Buy Rating",
-    "url": "https://www.marketscreener.com/news/jefferies-lowers-hikma-pharmaceuticals-pt-maintains-buy-rating-ce7850d3d88ff124",
-    "t": "2026-12-21T18:03:37Z"
-   }
-  ],
   "BRBY": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Citigroup Trims Burberry Price Target, Maintains Buy Rating",
-    "url": "https://www.marketscreener.com/news/citigroup-trims-burberry-pt-maintains-buy-rating-ce7850d3d88ffe2d",
-    "t": "2026-12-21T18:02:13Z"
-   },
    {
     "source": "pub:investegate.co.uk",
     "headline": "Frasers Group Increases Economic Interest in Burberry Group plc",
@@ -10367,85 +10217,7 @@
     "t": "2026-12-22T18:01:48Z"
    }
   ],
-  "IMI": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "JPMorgan Lifts IMI Price Target, Maintains Overweight Rating",
-    "url": "https://www.marketscreener.com/news/jpmorgan-lifts-imi-pt-keeps-overweight-rating-ce7850d3d88fff27",
-    "t": "2026-12-21T18:02:06Z"
-   }
-  ],
-  "MRO": [
-   {
-    "source": "pub:nasdaq.com",
-    "headline": "MTU Aero Engines Considers Offer for Melrose Industries",
-    "url": "https://www.nasdaq.com/articles/european-shares-inch-higher-investors-await-us-inflation-data",
-    "t": "2026-12-21T18:02:02Z"
-   }
-  ],
-  "SVS": [
-   {
-    "source": "prnewswire",
-    "headline": "Eastdil Secured Savills Arranges $77.5 Million Financing for Miami Waterfront Tower",
-    "url": "https://www.prnewswire.com/news-releases/northwind-group-provides-a-77-5-million-predevelopment-loan-for-146-biscayne-a-planned-waterfront-tower-in-downtown-miami-302972434.html",
-    "t": "2026-12-21T18:01:50Z"
-   }
-  ],
-  "JMAT": [
-   {
-    "source": "pub:investegate.co.uk",
-    "headline": "Johnson Matthey Announces Share Buyback Transactions",
-    "url": "https://www.investegate.co.uk/announcement/rns/johnson-matthey--jmat/transaction-in-own-shares/9936811",
-    "t": "2026-12-21T18:01:47Z"
-   }
-  ],
-  "EMG": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Man Group Chief Market Strategist Comments on Semiconductor Financing and AI Infrastructure",
-    "url": "https://www.moomoo.com/news/post/1008177840/warning-signs-in-ai-debt-are-making-stock-investors-nervous",
-    "t": "2026-12-21T18:01:45Z"
-   }
-  ],
-  "ZURN": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "Zurich Insurance to Acquire Beazley for $10.9 Billion",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/zurich-insurance-aktie-stabil-konzern-treibt-schweizer-m&a-aktivitat-im-ausland-an-1036848472",
-    "t": "2026-12-21T18:01:37Z"
-   }
-  ],
-  "IMB": [
-   {
-    "source": "pub:investegate.co.uk",
-    "headline": "Imperial Brands Rejects Fourth Takeover Proposal from Altria and Japan Tobacco",
-    "url": "https://www.investegate.co.uk/announcement/rns/imperial-brands--imb/statement-re-possible-offer-/9936275",
-    "t": "2026-12-21T18:01:37Z"
-   }
-  ],
-  "HLN": [
-   {
-    "source": "pub:business-standard.com",
-    "headline": "Haleon Strengthens India's Preventive Oral Health Agenda",
-    "url": "https://www.business-standard.com/content/press-releases-ani",
-    "t": "2026-12-21T18:01:36Z"
-   }
-  ],
-  "ENR": [
-   {
-    "source": "pub:finanznachrichten.de",
-    "headline": "Siemens Energy AG Reports 13th Interim Share Buyback Results",
-    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70442103-pta-cms-siemens-energy-ag-bekanntmachung-nach-art-5-abs-1-lit-b-abs-3-der-verordnung-eu-nr-596-2014-erwerb-eigener-aktien-13-zwischenm-015.htm",
-    "t": "2026-12-21T18:01:34Z"
-   }
-  ],
   "AIR": [
-   {
-    "source": "pub:finanzen.at",
-    "headline": "Airbus Reports Share Buybacks",
-    "url": "https://www.finanzen.at/nachrichten/aktien/eqs-adhoc-airbus-reports-share-buybacks-for-week-starting-14-december-2026-1036849590",
-    "t": "2026-12-21T18:01:33Z"
-   },
    {
     "source": "pub:euro2day.gr",
     "headline": "Quantum Systems Expands Funding Round with Participation from Airbus SE",
@@ -10459,71 +10231,23 @@
     "t": "2026-12-22T13:39:05.000Z"
    }
   ],
-  "EXPN": [
-   {
-    "source": "pub:investegate.co.uk",
-    "headline": "Experian plc Announces Weekly Share Buyback Update",
-    "url": "https://www.investegate.co.uk/announcement/rns/experian--expn/transaction-in-own-shares/9936766",
-    "t": "2026-12-21T18:01:29Z"
-   }
-  ],
-  "IHP": [
-   {
-    "source": "pub:de.marketscreener.com",
-    "headline": "RBC Capital Markets Reaffirms Buy Rating on IntegraFin Holdings plc",
-    "url": "https://de.marketscreener.com/boerse-nachrichten/integrafin-holdings-plc-rbc-capital-markets-bekraeftigt-seine-kaufempfehlung-ce7850d3d880f523",
-    "t": "2026-12-21T17:32:14Z"
-   }
-  ],
-  "CCP": [
-   {
-    "source": "pub:skysports.com",
-    "headline": "Celtic Defeats Aberdeen 3-0 in Scottish Premiership",
-    "url": "https://www.skysports.com/news-wire?_s=fp40mkrvmq2slltdgl0ejkfc05%2Fmore%2F192",
-    "t": "2026-12-21T17:32:10Z"
-   }
-  ],
   "KNOP": [
    {
-    "source": "pub:businesswire.com",
-    "headline": "KNOT Offshore Partners Receives Unsolicited Buyout Proposal from Knutsen NYK",
-    "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas",
-    "t": "2026-12-21T17:31:58Z"
-   },
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "B. Riley Downgrades KNOT Offshore Partners to Neutral",
-    "url": "https://www.marketscreener.com/news/b-riley-downgrades-knot-offshore-partners-to-neutral-from-buy-price-target-is-12-50-ce7850d3db8cff25",
-    "t": "2026-12-21T17:31:58Z"
+    "source": "pub:optimistfi.com",
+    "headline": "Director Trygve Seglem Reports Significant Open-Market Purchases of KNOT Offshore Partners LP Shares",
+    "url": "https://optimistfi.com/insider-buying",
+    "t": "2026-12-23T17:31:36Z"
    }
   ],
   "EEE": [
    {
-    "source": "pub:newswire.com",
-    "headline": "Empire Metals Limited Announces Pilot-Scale Flotation Testwork Underway",
-    "url": "https://www.newswire.com/newsroom/en/metals-and-mining/empire-metals-limited-announces-pilot-scale-flotation-testwork-underway-1561018",
-    "t": "2026-12-21T17:31:55Z"
+    "source": "pub:accessnewswire.com",
+    "headline": "Empire Metals Limited Receives Conditional Approval for ASX Listing",
+    "url": "https://www.accessnewswire.com/newsroom/en/metals-and-mining/empire-metals-limited-announces-asx-listing-conditional-approval-and-timetable-up-1563922",
+    "t": "2026-12-23T17:31:32Z"
    }
   ],
   "IRES": [
-   {
-    "source": "pub:finanznachrichten.de",
-    "headline": "Trium Capital LLP Increases Stake in Irish Residential Properties REIT plc",
-    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70439017-irish-residential-properties-reit-plc-holding-s-in-company-015.htm",
-    "t": "2026-12-21T17:31:50Z"
-   },
-   {
-    "source": "pub:finanznachrichten.de",
-    "headline": "Goldman Sachs Reduces Stake in Irish Residential Properties REIT plc",
-    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70437449-irish-residential-properties-reit-plc-holding-s-in-company-015.htm",
-    "t": "2026-12-21T17:31:50Z"
-   },
-   {
-    "source": "pub:investegate.co.uk",
-    "headline": "BlackRock Discloses Interest in Irish Residential Properties REIT plc",
-    "url": "https://www.investegate.co.uk/announcement/rns/irish-residential-properties-reit-p-irish-residential-properties-ord-shs--0qt8/form-8-3-irish-residential-properties-reit-plc/9937183",
-    "t": "2026-12-21T17:31:50Z"
-   },
    {
     "source": "pub:investegate.co.uk",
     "headline": "Syquant Capital Discloses Derivative Interest in Irish Residential Properties REIT plc",
@@ -10531,984 +10255,58 @@
     "t": "2026-12-22T17:31:27Z"
    }
   ],
-  "PBEE": [
-   {
-    "source": "pub:investegate.co.uk",
-    "headline": "PensionBee Announces Date for Q4 2026 Results",
-    "url": "https://www.investegate.co.uk/announcement/rns/pensionbee-group--pbee/notice-of-results/9935116",
-    "t": "2026-12-21T17:31:50Z"
-   }
-  ],
   "GRI": [
    {
     "source": "pub:investegate.co.uk",
-    "headline": "Grainger plc: PDMR Dealing Notification",
-    "url": "https://www.investegate.co.uk/announcement/rns/grainger--gri/director-pdmr-shareholding/9937149",
-    "t": "2026-12-21T17:31:44Z"
-   }
-  ],
-  "YOU": [
-   {
-    "source": "pub:einpresswire.com",
-    "headline": "YouGov Announces Strategic Partnership with Vurvey Labs for Enterprise AI",
-    "url": "https://www.einpresswire.com/article/963987597/vurvey-labs-enriches-its-people-models-partners-with-yougov-s-global-consumer-intelligence",
-    "t": "2026-12-21T17:31:43Z"
-   }
-  ],
-  "AUTL": [
-   {
-    "source": "globenewswire",
-    "headline": "Autolus Therapeutics Announces Anticipated Full-Year 2026 Net Product Revenue for AUCATZYL",
-    "url": "https://www.globenewswire.com/news-release/2026/12/21/3425156/0/en/autolus-therapeutics-reports-anticipated-full-year-2026-aucatzyl-revenue.html",
-    "t": "2026-12-21T17:31:43Z"
-   }
-  ],
-  "SER": [
-   {
-    "source": "pub:investegate.co.uk",
-    "headline": "Major Shareholder Voting Interest Disclosure",
-    "url": "https://www.investegate.co.uk/announcement/rns/serica-energy--ser/holding-s-in-company/9937263",
-    "t": "2026-12-21T17:31:39Z"
-   }
-  ],
-  "ESNT": [
-   {
-    "source": "pub:investegate.co.uk",
-    "headline": "Essentra plc Announces Share Buyback Transaction",
-    "url": "https://www.investegate.co.uk/announcement/rns/essentra--esnt/transaction-in-own-shares/9936801",
-    "t": "2026-12-21T17:31:37Z"
-   }
-  ],
-  "ALVO": [
-   {
-    "source": "pub:manilatimes.net",
-    "headline": "Alvotech Announces Financial Calendar for 2027",
-    "url": "https://www.manilatimes.net/2026/12/22/tmt-newswire/globenewswire/alvotechs-financial-calendar-for-2027/2495653",
-    "t": "2026-12-21T17:31:36Z"
-   }
-  ],
-  "NWCL": [
-   {
-    "source": "globenewswire",
-    "headline": "newcleo and Exodys Energy Announce Partnership for Nuclear Fuel Recycling",
-    "url": "https://www.globenewswire.com/news-release/2026/12/21/3425068/0/en/newcleo-and-exodys-partner-on-recycled-nuclear-materials-for-mox-fuel-fabrication.html",
-    "t": "2026-12-21T17:31:32Z"
-   }
-  ],
-  "SAG": [
-   {
-    "source": "pub:investegate.co.uk",
-    "headline": "Science Group plc Announces Share Buyback Transaction",
-    "url": "https://www.investegate.co.uk/announcement/rns/science-group--sag/transaction-in-own-shares/9936868",
-    "t": "2026-12-21T17:31:31Z"
-   }
-  ],
-  "TEL": [
-   {
-    "source": "pub:fidelity.com",
-    "headline": "TE Connectivity Launches VersAnte IoT Puck Antennas",
-    "url": "https://www.fidelity.com/news/article/technology/202612211012BIZWIRE_USPR_____20261221_BW648592",
-    "t": "2026-12-21T17:31:28Z"
-   }
-  ],
-  "BCS": [
-   {
-    "source": "pub:investegate.co.uk",
-    "headline": "Barclays Acts as Financial Adviser to Imperial Brands Regarding Takeover Proposal",
-    "url": "https://www.investegate.co.uk/announcement/rns/imperial-brands--imb/statement-re-possible-offer-/9936275",
-    "t": "2026-12-21T17:31:26Z"
-   }
-  ],
-  "ANIP": [
-   {
-    "source": "globenewswire",
-    "headline": "ANI Pharmaceuticals Offer for Egetis Therapeutics Accepted and All Conditions of Offer Satisfied",
-    "url": "https://www.globenewswire.com/news-release/2026/12/21/3425513/0/en/ani-pharmaceuticals-offer-for-egetis-therapeutics-accepted-and-all-conditions-of-offer-satisfied.html",
-    "t": "2026-12-21T17:20:00.000Z"
-   }
-  ],
-  "AZA": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "Avanza Reports BankID Service Disruption",
-    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F21_4d204957-433d-4ab5-a0c4-eac7d5b92d1c",
-    "t": "2026-12-21T17:02:15Z"
-   }
-  ],
-  "ORK": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "Orkla ASA: Mandatory notification of trade – primary insiders",
-    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F21_4d204957-433d-4ab5-a0c4-eac7d5b92d1c",
-    "t": "2026-12-21T17:02:07Z"
-   }
-  ],
-  "HBAN": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Berenberg Research Increases Price Target for Helvetia Baloise Holding AG",
-    "url": "https://www.marketscreener.com/news/berenberg-research-lifts-helvetia-baloise-pt-keeps-at-buy-ce7850d3d88fff26",
-    "t": "2026-12-21T17:02:06Z"
-   }
-  ],
-  "SHOT": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "BlackRock Financial Management Ceases Public Short Position in Scandic Hotels",
-    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F16_b1b53295-a141-4d6b-b542-24ebf93c16ce",
-    "t": "2026-12-21T17:02:04Z"
-   }
-  ],
-  "KER": [
-   {
-    "source": "pub:milanofinanza.it",
-    "headline": "Kering CEO Addresses Staff Regarding Company Transformation",
-    "url": "https://www.milanofinanza.it/fashion/luca-de-meo-scrive-ai-dipendenti-di-gucci-il-rilancio-e-una-responsabilita-collettiva-202612211635329332",
-    "t": "2026-12-21T17:02:03Z"
-   }
-  ],
-  "AAK": [
-   {
-    "source": "pub:avanza.se",
-    "headline": "AAK AB (publ) Share Repurchase Report for Week 51, 2026",
-    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_8f8fc5da-a885-41a8-9010-2d8577c6b4c8",
-    "t": "2026-12-21T17:01:57Z"
-   }
-  ],
-  "UQA": [
-   {
-    "source": "pub:finanzen.at",
-    "headline": "UNIQA Issues Christmas Season Safety Advisory",
-    "url": "https://www.finanzen.at/nachrichten/aktien/apa-ots-news-uniqa-sicher-durch-die-weihnachtszeit-branden-und--1036848845",
-    "t": "2026-12-21T17:01:52Z"
+    "headline": "Grainger plc Publishes Notice of 2027 Annual General Meeting",
+    "url": "https://www.investegate.co.uk/announcement/rns/grainger--gri/publication-of-the-notice-of-agm-2027/9941377",
+    "t": "2026-12-23T17:31:34Z"
    }
   ],
   "ADEN": [
    {
-    "source": "prnewswire",
-    "headline": "Adecco Group Proposes Detlef Trefzger as Next Board Chair",
-    "url": "https://www.prnewswire.com/jp/news-releases/adecco-groupdetlef-trefzger-302972818.html",
-    "t": "2026-12-21T17:01:50Z"
-   }
-  ],
-  "FHZN": [
-   {
     "source": "pub:finanzen.ch",
-    "headline": "Swissport Ground Staff at Zurich Airport Reject New Collective Labor Agreement",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/flughafen-zuerich-aktie-freundlich-swissport-personal-lehnt-neuen-gesamtarbeitsvertrag-ab-1036849087",
-    "t": "2026-12-21T17:01:50Z"
-   }
-  ],
-  "VONN": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Vontobel Analysts Update Novartis Outlook Following Ianalumab Study Results",
-    "url": "https://www.moomoo.com/news/post/1008178382/novartis-autoimmune-disease-drug-disappoints-after-prior-successes-market-talk",
-    "t": "2026-12-21T17:01:50Z"
-   }
-  ],
-  "ERIC": [
-   {
-    "source": "prnewswire",
-    "headline": "Ericsson Expands Cloud and AI Infrastructure Solutions Business",
-    "url": "https://www.prnewswire.com/news-releases/ericsson-expands-cloud-and-ai-infrastructure-solutions-business-with-new-agreements-as-datacenter-demand-grows-302972774.html",
-    "t": "2026-12-21T17:01:48Z"
-   }
-  ],
-  "ISS": [
-   {
-    "source": "pub:finanznachrichten.de",
-    "headline": "ISS A/S extends and expands contract with major European financial services company",
-    "url": "https://www.finanznachrichten.de/nachrichten-medien/globenewswire-europe.htm",
-    "t": "2026-12-21T17:01:47Z"
-   }
-  ],
-  "AM": [
-   {
-    "source": "prnewswire",
-    "headline": "Chartright Air Group Completes First Female-Led B & C Inspection on Dassault Falcon 2000LXS",
-    "url": "https://www.newswire.ca/news-releases/chartright-air-group-completes-north-america-s-first-female-led-b-amp-c-inspection-on-a-dassault-falcon-2000lxs-delivered-on-schedule-835282755.html",
-    "t": "2026-12-21T17:01:42Z"
-   }
-  ],
-  "CA": [
-   {
-    "source": "pub:themalaysianreserve.com",
-    "headline": "Carrefour Belgium Reports Cyberattack on Loyalty Program",
-    "url": "https://themalaysianreserve.com/2026/12/21/cyberattacks-hit-major-companies-in-belgium-putting-customer-data-at-risk/",
-    "t": "2026-12-21T17:01:40Z"
-   }
-  ],
-  "RBI": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "FMA Approves Release of Rasperia's STRABAG SE Shares to Raiffeisen Bank International",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-adhoc-raiffeisen-bank-international-ag-fma-approves-release-of-rasperias-shares-in-strabag-se-1036849114",
-    "t": "2026-12-21T17:01:40Z"
-   }
-  ],
-  "DAN": [
-   {
-    "source": "pub:milanofinanza.it",
-    "headline": "Danieli and Jindal Group Submit Improved Proposal for Acciaierie d'Italia",
-    "url": "https://www.milanofinanza.it/news/ex-ilva-jindal-chiede-un-incontro-ai-commissari-per-taranto-deve-prevalere-l-offerta-migliore-202612211420544578",
-    "t": "2026-12-21T17:01:40Z"
-   }
-  ],
-  "ZEAL": [
-   {
-    "source": "globenewswire",
-    "headline": "Zealand Pharma Announces US FDA Regulatory Update",
-    "url": "https://www.globenewswire.com/news/technology-telecom/telecom-equipment",
-    "t": "2026-12-21T17:01:40Z"
-   }
-  ],
-  "ARCAD": [
-   {
-    "source": "prnewswire",
-    "headline": "Arcadis Appoints New Leaders to Americas Transportation Team",
-    "url": "https://www.prnewswire.com/news-releases/arcadis-adds-jim-mccluskie-and-chao-chen-to-transportation-team-to-drive-growth-in-the-americas-transportation-302972811.html",
-    "t": "2026-12-21T17:01:39Z"
-   }
-  ],
-  "BG": [
-   {
-    "source": "pub:finanzen.at",
-    "headline": "BAWAG Group Experiences Technical Outage Affecting Banking Apps",
-    "url": "https://www.finanzen.at/nachrichten/aktien/bawag-banking-apps-nach-ratselhafter-push-nachricht-lahmgelegt-aktie-unbeeindruckt-1036849502",
-    "t": "2026-12-21T17:01:39Z"
-   }
-  ],
-  "STM": [
-   {
-    "source": "globenewswire",
-    "headline": "STMicroelectronics Develops Gesture Recognition and Control System for Robotics",
-    "url": "https://www.globenewswire.com/news-release/2026/12/21/3425219/28124/en/embodied-ai-and-humanoid-robot-mcu-report-2026-tracks-the-shift-to-dedicated-edge-ai-chips-for-joints-and-dexterous-hands-profiling-nxp-stmicroelectronics-gigadevice-29-other-key-p.html",
-    "t": "2026-12-21T17:01:38Z"
-   }
-  ],
-  "BEI": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "Beiersdorf Aktiengesellschaft Reports Share Buyback Progress",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-cms-beiersdorf-aktiengesellschaft-announcement-pursuant-to-art-5-para-1-lit-b-of-regulation-eu-no-596-2014-and-art-2-para-2-and-3-of-delegated-regulation-eu-no-2016-1052-1036848539",
-    "t": "2026-12-21T17:01:38Z"
-   }
-  ],
-  "VEI": [
-   {
-    "source": "pub:finansavisen.no",
-    "headline": "Veidekke: Mandatory notification of trade by board member",
-    "url": "https://www.finansavisen.no/borsmeldinger/2026/12/21/3691e58a-97fc-516d-93c3-f045a1e5b21e/veidekke-mandatory-notification-of-trade",
-    "t": "2026-12-21T17:01:37Z"
-   }
-  ],
-  "OBS": [
-   {
-    "source": "pub:finanzen.ch",
-    "headline": "Oberbank AG Reports Acquisition of Lenzing AG Shares",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-dd-lenzing-ag-oberbank-ag-buy-1036848461",
-    "t": "2026-12-21T17:01:37Z"
+    "headline": "Adecco Group AG Investigating Potential Cyberattack",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/adecco-untersucht-moeglichen-cyberangriff-1036851649",
+    "t": "2026-12-23T17:01:47Z"
    }
   ],
   "TPE": [
    {
     "source": "pub:pap-mediaroom.pl",
-    "headline": "Tauron Signs 750 Million PLN Revolving Credit Agreement",
-    "url": "https://pap-mediaroom.pl/biznes-i-finanse/tauron-pe-sa-582026-podpisanie-umowy-kredytu-z-bankiem-polska-kasa-opieki-sa",
-    "t": "2026-12-21T17:01:37Z"
-   }
-  ],
-  "SCHO": [
-   {
-    "source": "globenewswire",
-    "headline": "Schouw & Co. Share Buy-Back Programme, Week 51 2026",
-    "url": "https://www.globenewswire.com/news-release/2026/12/21/3425071/0/en/schouw-co-share-buy-back-programme-week-51-2026.html",
-    "t": "2026-12-21T17:01:36Z"
-   }
-  ],
-  "RBREW": [
-   {
-    "source": "globenewswire",
-    "headline": "Royal Unibrew Completes Share Buy-Back Program",
-    "url": "https://www.globenewswire.com/news-release/2026/12/21/3425197/0/en/share-buy-back-program-completed.html",
-    "t": "2026-12-21T17:01:35Z"
-   }
-  ],
-  "STR": [
-   {
-    "source": "pub:tradegatebsx.com",
-    "headline": "Austrian Financial Market Authority Approves Release of Rasperia's STRABAG SE Shares",
-    "url": "https://www.tradegatebsx.com/finanz-nachrichten-detail.php?id=20261221002931",
-    "t": "2026-12-21T17:01:33Z"
-   }
-  ],
-  "DTG": [
-   {
-    "source": "pub:investegate.co.uk",
-    "headline": "Daimler Truck Holding AG Reports Share Buyback Progress",
-    "url": "https://www.investegate.co.uk/announcement/eqs/daimler-truck-holding-ag-e-shs--0ab9/eqs-cms-daimler-truck-holding-ag-release-of-/9936727",
-    "t": "2026-12-21T17:01:31Z"
-   }
-  ],
-  "NEX": [
-   {
-    "source": "pub:abcbourse.com",
-    "headline": "Nexans Denies Allegations Regarding CEO Stock Sales",
-    "url": "https://www.abcbourse.com/marches/nexans-conteste-toute-violation-des-regles-concernant-une-cession-de-titres-de-s_707976",
-    "t": "2026-12-21T17:01:31Z"
-   }
-  ],
-  "PGIM": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by PGIM Private Credit Fund: 7.01 Regulation FD Disclosure; 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/1923622/000119312526504756/0001193125-26-504756-index.htm",
-    "t": "2026-12-21T17:01:22.000Z"
-   }
-  ],
-  "MMTRS": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by MILLS MUSIC TRUST: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/66496/000119312526504718/0001193125-26-504718-index.htm",
-    "t": "2026-12-21T16:33:12.000Z"
-   }
-  ],
-  "XXII": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by 22nd Century Group, Inc.: 3.03 Material Modifications to Rights of Security Holders; 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1347858/000149315226057600/0001493152-26-057600-index.htm",
-    "t": "2026-12-21T16:30:19.000Z"
-   }
-  ],
-  "IPB": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by MERRILL LYNCH DEPOSITOR INC INDEXPLUS TRUST SERIES 2003-1: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1267332/000199937126028070/0001999371-26-028070-index.htm",
-    "t": "2026-12-21T15:09:56.000Z"
-   }
-  ],
-  "CCBG": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by CAPITAL CITY BANK GROUP INC: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
-    "url": "https://www.sec.gov/Archives/edgar/data/726601/000207187626000278/0002071876-26-000278-index.htm",
-    "t": "2026-12-21T15:00:40.000Z"
-   }
-  ],
-  "TMC": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by TMC the metals Co Inc.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1798562/000110465926139440/0001104659-26-139440-index.htm",
-    "t": "2026-12-21T14:33:01.000Z"
-   }
-  ],
-  "EBF": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by ENNIS, INC.: 2.02 Results of Operations and Financial Condition; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/33002/000119312526504523/0001193125-26-504523-index.htm",
-    "t": "2026-12-21T14:31:02.000Z"
-   }
-  ],
-  "BOLD": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Boundless Bio, Inc.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1782303/000119312526504504/0001193125-26-504504-index.htm",
-    "t": "2026-12-21T14:25:08.000Z"
-   }
-  ],
-  "RMIX": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Suncrete, Inc.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/2094433/000119312526504492/0001193125-26-504492-index.htm",
-    "t": "2026-12-21T14:22:35.000Z"
-   }
-  ],
-  "CSBR": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by CHAMPIONS ONCOLOGY, INC.: 1.01 Entry into a Material Definitive Agreement; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/771856/000162828026080560/0001628280-26-080560-index.htm",
-    "t": "2026-12-21T14:16:30.000Z"
-   }
-  ],
-  "BLTH": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by AMERICAN BATTERY MATERIALS, INC.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1487718/000149315226057591/0001493152-26-057591-index.htm",
-    "t": "2026-12-21T14:15:11.000Z"
-   }
-  ],
-  "AMGN": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by AMGEN INC: 1.01 Entry into a Material Definitive Agreement; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312526504465/0001193125-26-504465-index.htm",
-    "t": "2026-12-21T14:04:48.000Z"
-   }
-  ],
-  "XLAB": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Exascale Labs Holdings Inc.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/2109869/000118518526006164/0001185185-26-006164-index.htm",
-    "t": "2026-12-21T14:00:53.000Z"
-   }
-  ],
-  "CRIS": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by CURIS INC: 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/1108205/000110465926139431/0001104659-26-139431-index.htm",
-    "t": "2026-12-21T14:00:23.000Z"
-   }
-  ],
-  "HOWL": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Werewolf Therapeutics, Inc.: 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504460/0001193125-26-504460-index.htm",
-    "t": "2026-12-21T14:00:19.000Z"
-   }
-  ],
-  "SINT": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Sintx Technologies, Inc.: 1.01 Entry into a Material Definitive Agreement; 3.02 Unregistered Sales of Equity Securities; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1269026/000149315226057586/0001493152-26-057586-index.htm",
-    "t": "2026-12-21T14:00:13.000Z"
-   }
-  ],
-  "BTCS": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by BTCS Inc.: 1.01 Entry into a Material Definitive Agreement; 1.02 Termination of a Material Definitive Agreement; 7.01 Regulation FD Disclosure",
-    "url": "https://www.sec.gov/Archives/edgar/data/1436229/000149315226057585/0001493152-26-057585-index.htm",
-    "t": "2026-12-21T14:00:12.000Z"
-   }
-  ],
-  "JAGX": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Jaguar Health, Inc.: 1.01 Entry into a Material Definitive Agreement; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1585608/000119312526504459/0001193125-26-504459-index.htm",
-    "t": "2026-12-21T14:00:07.000Z"
-   },
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Jaguar Health, Inc.: 1.01 Entry into a Material Definitive Agreement; 3.02 Unregistered Sales of Equity Securities; 7.01 Regulation FD Disclosure",
-    "url": "https://www.sec.gov/Archives/edgar/data/1585608/000119312526504423/0001193125-26-504423-index.htm",
-    "t": "2026-12-21T13:45:06.000Z"
-   }
-  ],
-  "MXCT": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by MAXCYTE, INC.: 1.01 Entry into a Material Definitive Agreement; 2.01 Completion of Acquisition or Disposition of Assets; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant",
-    "url": "https://www.sec.gov/Archives/edgar/data/1287098/000110465926139429/0001104659-26-139429-index.htm",
-    "t": "2026-12-21T13:58:36.000Z"
-   }
-  ],
-  "LVLU": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Lulu's Fashion Lounge Holdings, Inc.: 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
-    "url": "https://www.sec.gov/Archives/edgar/data/1780201/000110465926139427/0001104659-26-139427-index.htm",
-    "t": "2026-12-21T13:57:26.000Z"
-   }
-  ],
-  "CMCT": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Creative Media & Community Trust Corp: 1.01 Entry into a Material Definitive Agreement; 3.02 Unregistered Sales of Equity Securities; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/908311/000090831126000120/0000908311-26-000120-index.htm",
-    "t": "2026-12-21T13:48:50.000Z"
-   }
-  ],
-  "BMNR": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by BITMINE IMMERSION TECHNOLOGIES, INC.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226057580/0001493152-26-057580-index.htm",
-    "t": "2026-12-21T13:45:21.000Z"
-   }
-  ],
-  "NTHI": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by NEONC TECHNOLOGIES HOLDINGS, INC.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1979414/000182912626013633/0001829126-26-013633-index.htm",
-    "t": "2026-12-21T13:30:51.000Z"
-   }
-  ],
-  "IDAI": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by T Stamp Inc: 5.07 Submission of Matters to a Vote of Security Holders",
-    "url": "https://www.sec.gov/Archives/edgar/data/1718939/000171893926000074/0001718939-26-000074-index.htm",
-    "t": "2026-12-21T13:30:38.000Z"
-   }
-  ],
-  "CBAN": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by COLONY BANKCORP INC: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/711669/000110465926139405/0001104659-26-139405-index.htm",
-    "t": "2026-12-21T13:30:34.000Z"
-   }
-  ],
-  "NXB": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by NextBoat Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/2067767/000149315226057578/0001493152-26-057578-index.htm",
-    "t": "2026-12-21T13:30:18.000Z"
-   }
-  ],
-  "MGRX": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by MANGOCEUTICALS, INC.: 1.01 Entry into a Material Definitive Agreement; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1938046/000149315226057579/0001493152-26-057579-index.htm",
-    "t": "2026-12-21T13:30:18.000Z"
-   }
-  ],
-  "PRAX": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Praxis Precision Medicines, Inc.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000101/0001689548-26-000101-index.htm",
-    "t": "2026-12-21T13:25:23.000Z"
-   }
-  ],
-  "BIII": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Black Spade Acquisition III Co: 5.07 Submission of Matters to a Vote of Security Holders; 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465926139399/0001104659-26-139399-index.htm",
-    "t": "2026-12-21T13:20:34.000Z"
-   }
-  ],
-  "OPRT": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Oportun Financial Corp: 1.01 Entry into a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; 7.01 Regulation FD Disclosure",
-    "url": "https://www.sec.gov/Archives/edgar/data/1538716/000153871626000139/0001538716-26-000139-index.htm",
-    "t": "2026-12-21T13:10:26.000Z"
-   }
-  ],
-  "VOYA": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Voya Financial, Inc.: 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/1535929/000153592926000202/0001535929-26-000202-index.htm",
-    "t": "2026-12-21T13:08:40.000Z"
-   }
-  ],
-  "ASPI": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by ASP Isotopes Inc.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1921865/000119312526504395/0001193125-26-504395-index.htm",
-    "t": "2026-12-21T13:07:08.000Z"
-   }
-  ],
-  "COF": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by CAPITAL ONE FINANCIAL CORP: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/927628/000119312526504393/0001193125-26-504393-index.htm",
-    "t": "2026-12-21T13:06:14.000Z"
-   }
-  ],
-  "VMAR": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Vision Marine Technologies Inc.: 1.01 Entry into a Material Definitive Agreement; 3.03 Material Modifications to Rights of Security Holders; 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/1813783/000110465926139388/0001104659-26-139388-index.htm",
-    "t": "2026-12-21T13:05:46.000Z"
-   }
-  ],
-  "DFDV": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by DeFi Development Corp.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1805526/000180552626000220/0001805526-26-000220-index.htm",
-    "t": "2026-12-21T13:04:41.000Z"
-   }
-  ],
-  "CRNC": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Cerence Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1768267/000162828026080534/0001628280-26-080534-index.htm",
-    "t": "2026-12-21T13:03:55.000Z"
+    "headline": "TAURON Extends Deadline for Potential Transaction with ArcelorMittal",
+    "url": "https://pap-mediaroom.pl/biznes-i-finanse/tauron-pe-sa-592026-wydluzenie-terminu-obowiazywania-porozumienia-w-sprawie",
+    "t": "2026-12-23T17:01:57Z"
    }
   ],
   "LWAC": [
    {
     "source": "sec_edgar_8k",
     "headline": "8-K filed by LightWave Acquisition Corp.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/2061379/000121390026131131/0001213900-26-131131-index.htm",
-    "t": "2026-12-21T13:01:38.000Z"
-   }
-  ],
-  "CARS": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Cars.com Inc.: 1.01 Entry into a Material Definitive Agreement; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/0001193125-26-504359-index.htm",
-    "t": "2026-12-21T13:00:45.000Z"
-   }
-  ],
-  "SANA": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Sana Biotechnology, Inc.: 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/1770121/000119312526504334/0001193125-26-504334-index.htm",
-    "t": "2026-12-21T13:00:26.000Z"
-   }
-  ],
-  "ATNM": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Actinium Pharmaceuticals, Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1388320/000121390026131128/0001213900-26-131128-index.htm",
-    "t": "2026-12-21T13:00:23.000Z"
-   }
-  ],
-  "MSTR": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Strategy Inc: 7.01 Regulation FD Disclosure; 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/0001193125-26-504333-index.htm",
-    "t": "2026-12-21T13:00:15.000Z"
-   }
-  ],
-  "SUPA": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Superplanet, Inc.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926040377/0001437749-26-040377-index.htm",
-    "t": "2026-12-21T13:00:11.000Z"
-   }
-  ],
-  "ASST": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Strive, Inc.: 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026080533/0001628280-26-080533-index.htm",
-    "t": "2026-12-21T12:59:16.000Z"
-   }
-  ],
-  "DCH": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Dauch Corp: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1062231/000106223126000158/0001062231-26-000158-index.htm",
-    "t": "2026-12-21T12:54:57.000Z"
-   }
-  ],
-  "BTLN": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Brightline Interactive, Inc./NV: 5.07 Submission of Matters to a Vote of Security Holders; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1854445/000149315226057571/0001493152-26-057571-index.htm",
-    "t": "2026-12-21T12:45:35.000Z"
-   }
-  ],
-  "SRPT": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Sarepta Therapeutics, Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
-    "url": "https://www.sec.gov/Archives/edgar/data/873303/000119312526504225/0001193125-26-504225-index.htm",
-    "t": "2026-12-21T12:41:07.000Z"
-   }
-  ],
-  "MWH": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by SOLV Energy, Inc.: 1.01 Entry into a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; 7.01 Regulation FD Disclosure",
-    "url": "https://www.sec.gov/Archives/edgar/data/2065636/000119312526504223/0001193125-26-504223-index.htm",
-    "t": "2026-12-21T12:40:25.000Z"
-   }
-  ],
-  "PZG": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Paramount Gold Nevada Corp.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1629210/000119312526504221/0001193125-26-504221-index.htm",
-    "t": "2026-12-21T12:39:18.000Z"
-   }
-  ],
-  "CRBG": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Corebridge Financial, Inc.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1889539/000114036126048932/0001140361-26-048932-index.htm",
-    "t": "2026-12-21T12:30:56.000Z"
-   }
-  ],
-  "EQH": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Equitable Holdings, Inc.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003343/0000950142-26-003343-index.htm",
-    "t": "2026-12-21T12:30:24.000Z"
-   }
-  ],
-  "TT": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Trane Technologies plc: 1.01 Entry into a Material Definitive Agreement; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/0001628280-26-080525-index.htm",
-    "t": "2026-12-21T12:30:18.000Z"
-   }
-  ],
-  "FVR": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by FrontView REIT, Inc.: 1.01 Entry into a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1988494/000119312526504110/0001193125-26-504110-index.htm",
-    "t": "2026-12-21T12:30:17.000Z"
-   }
-  ],
-  "BXDC": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Blackstone Digital Infrastructure Trust Inc.: 1.01 Entry into a Material Definitive Agreement; 2.01 Completion of Acquisition or Disposition of Assets; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant",
-    "url": "https://www.sec.gov/Archives/edgar/data/2100161/000119312526503991/0001193125-26-503991-index.htm",
-    "t": "2026-12-21T12:07:09.000Z"
-   }
-  ],
-  "PACB": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by PACIFIC BIOSCIENCES OF CALIFORNIA, INC.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1299130/000129913026000149/0001299130-26-000149-index.htm",
-    "t": "2026-12-21T12:06:24.000Z"
-   }
-  ],
-  "MLYS": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Mineralys Therapeutics, Inc.: 5.05 Amendments to the Registrant's Code of Ethics, or Waiver of a Provision of the Code of Ethics; 7.01 Regulation FD Disclosure; 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/1933414/000193341426000146/0001933414-26-000146-index.htm",
-    "t": "2026-12-21T12:06:23.000Z"
-   }
-  ],
-  "AISP": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Airship AI Holdings, Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 5.07 Submission of Matters to a Vote of Security Holders; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1842566/000165495426010674/0001654954-26-010674-index.htm",
-    "t": "2026-12-21T12:04:58.000Z"
-   }
-  ],
-  "CPAY": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by CORPAY, INC.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1175454/000117545426000071/0001175454-26-000071-index.htm",
-    "t": "2026-12-21T12:03:23.000Z"
-   }
-  ],
-  "DH": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Definitive Healthcare Corp.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1861795/000119312526503982/0001193125-26-503982-index.htm",
-    "t": "2026-12-21T12:01:43.000Z"
-   }
-  ],
-  "CLYM": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Climb Bio, Inc.: 1.01 Entry into a Material Definitive Agreement",
-    "url": "https://www.sec.gov/Archives/edgar/data/1768446/000119312526503979/0001193125-26-503979-index.htm",
-    "t": "2026-12-21T12:00:55.000Z"
-   }
-  ],
-  "RNAZ": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Transcode Therapeutics, Inc.: 1.01 Entry into a Material Definitive Agreement; 2.04 Triggering Events That Accelerate or Increase a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement; 3.02 Unregistered Sales of Equity Securities",
-    "url": "https://www.sec.gov/Archives/edgar/data/1829635/000110465926139365/0001104659-26-139365-index.htm",
-    "t": "2026-12-21T12:00:35.000Z"
+    "url": "https://www.sec.gov/Archives/edgar/data/2061379/000121390026132130/0001213900-26-132130-index.htm",
+    "t": "2026-12-23T13:16:12.000Z"
    }
   ],
   "NWSA": [
    {
     "source": "sec_edgar_8k",
     "headline": "8-K filed by NEWS CORP: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000286/0001564708-26-000286-index.htm",
-    "t": "2026-12-21T11:52:02.000Z"
+    "url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000287/0001564708-26-000287-index.htm",
+    "t": "2026-12-22T01:17:58.000Z"
    },
    {
     "source": "sec_edgar_8k",
     "headline": "8-K filed by NEWS CORP: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000287/0001564708-26-000287-index.htm",
-    "t": "2026-12-22T01:17:58.000Z"
-   }
-  ],
-  "THO": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by THOR INDUSTRIES INC: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/730263/000073026326000044/0000730263-26-000044-index.htm",
-    "t": "2026-12-21T11:31:12.000Z"
-   }
-  ],
-  "JBGS": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by JBG SMITH Properties: 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/1689796/000110465926139352/0001104659-26-139352-index.htm",
-    "t": "2026-12-21T11:30:57.000Z"
-   }
-  ],
-  "BKV": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by BKV Corp: 1.01 Entry into a Material Definitive Agreement; 1.02 Termination of a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant",
-    "url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926139349/0001104659-26-139349-index.htm",
-    "t": "2026-12-21T11:27:36.000Z"
-   }
-  ],
-  "MET": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by METLIFE INC: 7.01 Regulation FD Disclosure",
-    "url": "https://www.sec.gov/Archives/edgar/data/1099219/000109921926000072/0001099219-26-000072-index.htm",
-    "t": "2026-12-21T11:25:15.000Z"
-   }
-  ],
-  "ANNA": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by AleAnna, Inc.: 1.01 Entry into a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; 7.01 Regulation FD Disclosure",
-    "url": "https://www.sec.gov/Archives/edgar/data/1845123/000184512326000009/0001845123-26-000009-index.htm",
-    "t": "2026-12-21T11:23:11.000Z"
-   }
-  ],
-  "ELDN": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Eledon Pharmaceuticals, Inc.: 1.01 Entry into a Material Definitive Agreement; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1404281/000119312526503799/0001193125-26-503799-index.htm",
-    "t": "2026-12-21T11:18:43.000Z"
-   }
-  ],
-  "CKX": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by CKX LANDS, INC.: 1.01 Entry into a Material Definitive Agreement; 3.02 Unregistered Sales of Equity Securities; 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/352955/000110465926139331/0001104659-26-139331-index.htm",
-    "t": "2026-12-21T11:13:24.000Z"
-   }
-  ],
-  "STRW": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Strawberry Fields REIT, Inc.: 1.01 Entry into a Material Definitive Agreement; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1782430/000149315226057545/0001493152-26-057545-index.htm",
-    "t": "2026-12-21T11:11:46.000Z"
-   }
-  ],
-  "ADGM": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Adagio Medical Holdings, Inc.: 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/2006986/000110465926139326/0001104659-26-139326-index.htm",
-    "t": "2026-12-21T11:11:38.000Z"
-   }
-  ],
-  "AROC": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Archrock, Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 7.01 Regulation FD Disclosure; 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/1389050/000110465926139321/0001104659-26-139321-index.htm",
-    "t": "2026-12-21T11:10:26.000Z"
-   }
-  ],
-  "CSTAF": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Constellation Acquisition Corp I: 1.01 Entry into a Material Definitive Agreement; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1834032/000121390026131099/0001213900-26-131099-index.htm",
-    "t": "2026-12-21T11:09:56.000Z"
-   }
-  ],
-  "TRGP": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Targa Resources Corp.: 1.01 Entry into a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1389170/000119312526503758/0001193125-26-503758-index.htm",
-    "t": "2026-12-21T11:09:07.000Z"
-   }
-  ],
-  "XTIA": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by XTI Aerospace, Inc.: 5.07 Submission of Matters to a Vote of Security Holders; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1529113/000121390026131096/0001213900-26-131096-index.htm",
-    "t": "2026-12-21T11:07:27.000Z"
-   }
-  ],
-  "SPKLF": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Spark I Acquisition Corp: 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926139308/0001104659-26-139308-index.htm",
-    "t": "2026-12-21T11:05:17.000Z"
-   }
-  ],
-  "SDEV": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Stablecoin Development Corp: 5.07 Submission of Matters to a Vote of Security Holders",
-    "url": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926040370/0001437749-26-040370-index.htm",
-    "t": "2026-12-21T11:04:11.000Z"
-   }
-  ],
-  "IACQ": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Irenic Acquisition Corp.: 1.01 Entry into a Material Definitive Agreement; 3.02 Unregistered Sales of Equity Securities; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/2122505/000110465926139299/0001104659-26-139299-index.htm",
-    "t": "2026-12-21T11:02:59.000Z"
-   }
-  ],
-  "SPNT": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by SiriusPoint Ltd: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1576018/000157601826000108/0001576018-26-000108-index.htm",
-    "t": "2026-12-21T11:02:22.000Z"
-   }
-  ],
-  "AMOD": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by ALPHA MODUS HOLDINGS, INC.: 3.02 Unregistered Sales of Equity Securities; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1862463/000149315226057540/0001493152-26-057540-index.htm",
-    "t": "2026-12-21T11:01:55.000Z"
+    "url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000288/0001564708-26-000288-index.htm",
+    "t": "2026-12-23T01:50:38.000Z"
    }
   ],
   "VST": [
    {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Vistra Corp.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/0001140361-26-048913-index.htm",
-    "t": "2026-12-21T11:01:38.000Z"
+    "source": "globenewswire",
+    "headline": "New Era Energy & Digital Announces $5.2 Billion AI Data Center Lease",
+    "url": "https://www.globenewswire.com/news-release/2026/12/23/3426717/0/en/new-era-energy-digital-signs-15-year-triple-net-powered-land-lease-with-a-leading-ai-company.html",
+    "t": "2026-12-23T16:01:39Z"
    }
   ],
   "MELI": [
@@ -11555,6 +10353,12 @@
     "headline": "Progressive Insider Sells Shares Worth $621,657",
     "url": "https://www.marketscreener.com/news/progressive-insider-sold-shares-worth-621-657-according-to-a-recent-sec-filing-ce7850d3da8cf023",
     "t": "2026-12-21T20:02:34Z"
+   },
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Progressive Corporation Insider Executes Stock Sale",
+    "url": "https://www.marketscreener.com/news/progressive-corp-insider-sold-shares-worth-277-781-according-to-a-recent-sec-filing-ce7959dade88f127",
+    "t": "2026-12-23T16:02:06Z"
    }
   ],
   "GS": [
@@ -11607,6 +10411,12 @@
     "headline": "Deutsche Bank Maintains Buy Rating and Price Target for McKesson",
     "url": "https://www.moomoo.com/hans/news/post/1008205118/mckesson-may-benefit-from-new-medicare-drug-pricing-rules-deutsche",
     "t": "2026-12-21T20:01:38Z"
+   },
+   {
+    "source": "pub:businesswire.com",
+    "headline": "McKesson Corporation Announces Third Quarter Fiscal 2027 Earnings Release Date",
+    "url": "https://www.businesswire.com/newsroom/subject/conference-call",
+    "t": "2026-12-23T14:32:01Z"
    }
   ],
   "META": [
@@ -11615,6 +10425,12 @@
     "headline": "Stifel Maintains Buy Rating and $765 Price Target for Meta Platforms",
     "url": "https://www.moomoo.com/news/post/1008190359/stifel-maintains-meta-platforms-metaus-with-buy-rating-maintains-target",
     "t": "2026-12-21T20:01:33Z"
+   },
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Meta Smart Glasses Face Potential Regulatory Ban in the Netherlands",
+    "url": "https://www.marketscreener.com/news/meta-s-smart-glasses-could-face-ban-in-netherlands-amid-privacy-concerns-ce7959dade88f522",
+    "t": "2026-12-23T16:02:06Z"
    }
   ],
   "AAPL": [
@@ -11887,6 +10703,12 @@
     "headline": "VGP and Allianz Complete Joint Venture Closing for VGP Park München",
     "url": "https://www.globenewswire.com/news-release/2026/12/22/3426297/0/en/vgp-nv-jv-model-delivers-more-than-360-million-cash-proceeds-in-2026.html",
     "t": "2026-12-22T19:01:35Z"
+   },
+   {
+    "source": "pub:moomoo.com",
+    "headline": "Allianz Chief Economic Advisor Mohamed El-Erian Warns of Potential Failure of 'Buy the Dip' Strategy in 2027",
+    "url": "https://www.moomoo.com/news/post/1008404200/allianz-chief-economic-advisor-warns-the-buy-the-dip-strategy",
+    "t": "2026-12-23T16:31:28Z"
    }
   ],
   "ING": [
@@ -11979,6 +10801,12 @@
     "headline": "Morgan Stanley Lowers Price Target for Boliden",
     "url": "https://www.avanza.se/nyheter.html?a=%2Fnyheter%2Fdnb-carnegie-nu-ar-det-koplage-i-ssab-2026-12-22",
     "t": "2026-12-22T17:01:45Z"
+   },
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "AlphaValue/Baader Europe Downgrades Bolloré Rating to Reduce",
+    "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-downgrades-bollore-rating-to-reduce-ce7959dadf8cf722",
+    "t": "2026-12-23T17:02:05Z"
    }
   ],
   "KBX": [
@@ -11995,6 +10823,12 @@
     "headline": "Azimut Holding S.p.A. Advances Authorization Process for New Wealth Fintech Bank (Tnb)",
     "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-azimut-3-4-avvio-iter-autorizzativo-di-tnb-202612220956022975",
     "t": "2026-12-22T17:01:44Z"
+   },
+   {
+    "source": "pub:milanofinanza.it",
+    "headline": "Azimut Participates in €10 Million Capital Increase for Mare E.G.",
+    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-mare-e-g-kt-partners-alza-fair-value-a-10-50-euro-202612231452016621",
+    "t": "2026-12-23T17:02:10Z"
    }
   ],
   "SPM": [
@@ -12115,6 +10949,12 @@
     "headline": "Man Group PLC Files Form 8.3 Disclosure Regarding RHI Magnesita N.V.",
     "url": "https://www.marketscreener.com/news/man-group-plc-form-8-3-rhi-magnesita-n-v-ce7850d3d98bf42c",
     "t": "2026-12-22T16:32:28Z"
+   },
+   {
+    "source": "pub:finanzen.ch",
+    "headline": "The Vanguard Group, Inc. Files Form 8.3 Disclosure for RHI Magnesita N.V.",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/form-8-3-the-vanguard-group-inc-rhi-magnesita-n-v--1036851629",
+    "t": "2026-12-23T16:31:35Z"
    }
   ],
   "LPE": [
@@ -12267,6 +11107,18 @@
     "headline": "Comp S.A. Increases 2027 EBITDA Target Following Major Subsidiary Contract Wins",
     "url": "https://pap-mediaroom.pl/biznes-i-finanse/comp-sa-422026-skorzystanie-przez-zamawiajacego-z-prawa-opcji-w-dwoch-umowach",
     "t": "2026-12-22T16:31:53Z"
+   },
+   {
+    "source": "pub:pap-mediaroom.pl",
+    "headline": "Generali Otwarty Fundusz Emerytalny Reduces Stake in Comp S.A.",
+    "url": "https://pap-mediaroom.pl/biznes-i-finanse/comp-sa-482026-zawiadomienie-o-zmniejszeniu-udzialu-w-ogolnej-liczbie-glosow-w",
+    "t": "2026-12-23T16:31:48Z"
+   },
+   {
+    "source": "pub:pap-mediaroom.pl",
+    "headline": "Wawer-Welk Fundacja Rodzinna Sells Shares in Comp S.A.",
+    "url": "https://pap-mediaroom.pl/biznes-i-finanse/comp-sa-462026-zawiadomienie-o-zawarciu-transakcji-przez-osobe-blisko-zwiazana-z",
+    "t": "2026-12-23T16:31:48Z"
    }
   ],
   "LNZ": [
@@ -12275,6 +11127,18 @@
     "headline": "Lenzing AG Director Dealing Notification",
     "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-dd-lenzing-ag-oberbank-ag-kauf-1036848460",
     "t": "2026-12-22T16:31:53Z"
+   },
+   {
+    "source": "pub:tradegatebsx.com",
+    "headline": "Lenzing AG Reports Director Dealing Transaction",
+    "url": "https://www.tradegatebsx.com/finanz-nachrichten-detail.php?id=20261223001925",
+    "t": "2026-12-23T16:32:02Z"
+   },
+   {
+    "source": "pub:tradegatebsx.com",
+    "headline": "Lenzing AG Reports Director Dealing Transaction by Supervisory Board Member",
+    "url": "https://www.tradegatebsx.com/finanz-nachrichten-detail.php?id=20261223000817",
+    "t": "2026-12-23T16:32:02Z"
    }
   ],
   "ADKO": [
@@ -12299,6 +11163,12 @@
     "headline": "Douglas AG: Director's Dealing Notification",
     "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-dd-douglas-ag-lobelia-lux-s-a-r-l-kauf-1036849879",
     "t": "2026-12-22T16:31:47Z"
+   },
+   {
+    "source": "pub:finanzen.ch",
+    "headline": "Douglas AG: Director's Dealings Notification",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-dd-douglas-ag-lobelia-lux-s-a-r-l-kauf-1036851163",
+    "t": "2026-12-23T16:31:49Z"
    }
   ],
   "EVO": [
@@ -12443,6 +11313,12 @@
     "headline": "National Bank of Canada Serves as Financial Advisor to Apollo Funds",
     "url": "https://www.globenewswire.com/news-release/2026/12/22/3425887/0/en/apollo-funds-to-acquire-strategic-minority-interest-in-silicon-ranch-a-leading-us-independent-power-producer.html",
     "t": "2026-12-22T16:02:59Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "National Bank Investments Refiles Management Reports of Fund Performance",
+    "url": "https://www.newswire.ca/news-releases/national-bank-investments-refiles-management-reports-of-fund-performance-for-certain-nbi-funds-and-nbi-etfs-896620903.html",
+    "t": "2026-12-23T14:32:16Z"
    }
   ],
   "BLK": [
@@ -12579,6 +11455,12 @@
     "headline": "CVS Pharmacy Opens 24-Hour Store in Beverly Hills",
     "url": "https://www.newswire.com/newsroom/en/healthcare-and-pharmaceutical/cvs-health-cvs-pharmacy-opens-24-hour-store-in-beverly-hills-golden-triangl-1563530",
     "t": "2026-12-22T16:01:38Z"
+   },
+   {
+    "source": "pub:accessnewswire.com",
+    "headline": "CVS Health Issues Public Health Update on Respiratory Virus Season",
+    "url": "https://www.accessnewswire.com/newsroom/en/healthcare-and-pharmaceutical/cvs-health-covid-19-and-flu-are-spreading.-heres-how-to-protect-yours-1563993",
+    "t": "2026-12-23T16:01:36Z"
    }
   ],
   "LMT": [
@@ -12593,6 +11475,12 @@
     "headline": "Lockheed Martin Secures $57 Million in U.S. Navy and Air Force Contracts",
     "url": "https://www.sakustocks.com/stocks/lmt",
     "t": "2026-12-22T19:01:46Z"
+   },
+   {
+    "source": "pub:thenightly.com.au",
+    "headline": "Lockheed Martin to Partner on New Australian Weapons Manufacturing Complex",
+    "url": "https://thenightly.com.au/politics/australian-government-plans-lockheed-martin-missile-factory-in-richard-marles-avalon-seat-in-victoria-c-23326505",
+    "t": "2026-12-23T16:01:12Z"
    }
   ],
   "CSX": [
@@ -12615,6 +11503,12 @@
     "headline": "S&P Global Ratings Downgrades NVIDIA to 'AA-' with Negative Outlook",
     "url": "https://www.marketscreener.com/news/nvidia-downgraded-to-aa-by-s-p-outlook-negative-ce7959dad98ffe23",
     "t": "2026-12-22T20:02:36Z"
+   },
+   {
+    "source": "pub:michaelwest.com.au",
+    "headline": "NVIDIA CEO Announces New Supply Chain Control Measures",
+    "url": "https://michaelwest.com.au/nvidia-says-changes-will-help-it-track-where-chips-go-aap",
+    "t": "2026-12-23T16:01:27Z"
    }
   ],
   "DAC": [
@@ -12639,6 +11533,12 @@
     "headline": "FP Markets Extends Trading Hours for Tesla Share CFDs",
     "url": "https://www.newswire.ca/news-releases/fp-markets-extends-trading-hours-on-10-leading-us-share-cfds-806579704.html",
     "t": "2026-12-22T16:01:24Z"
+   },
+   {
+    "source": "pub:basenor.com",
+    "headline": "Tesla Launches FSD (Supervised) in Germany",
+    "url": "https://www.basenor.com/blogs/news/tesla-fsd-launches-in-germany-as-14th-european-country",
+    "t": "2026-12-23T16:01:28Z"
    }
   ],
   "INBK": [
@@ -12735,6 +11635,12 @@
     "headline": "Chubb to Acquire Grupo ASSA's Insurance Business for $1.2 Billion",
     "url": "https://www.prnewswire.com/news-releases/chubb-to-acquire-assa-seguros-grupo-assas-insurance-business-and-the-1-privately-held-insurer-in-central-america-for-1-2-billion-302973666.html",
     "t": "2026-12-22T15:31:35Z"
+   },
+   {
+    "source": "pub:moomoo.com",
+    "headline": "BofA Securities Maintains Sell Rating on Chubb Limited",
+    "url": "https://www.moomoo.com/news/post/1008407209/bofa-securities-maintains-chubb-ltd-cbus-with-sell-rating-cuts",
+    "t": "2026-12-23T18:01:35Z"
    }
   ],
   "LMED": [
@@ -12775,6 +11681,12 @@
     "headline": "Shell Reports Daily Share Repurchases",
     "url": "https://www.globenewswire.com/news-release/2026/12/22/3425809/0/en/transaction-in-own-shares.html",
     "t": "2026-12-22T15:01:22Z"
+   },
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Shell and YPF Partner in Potential $23.07 Billion Argentine Oil-and-Gas Venture",
+    "url": "https://www.marketscreener.com/news/shell-ypf-partner-in-possible-23-07-billion-argentine-oil-and-gas-venture-ce7959dadd8dfe2d",
+    "t": "2026-12-23T15:01:56Z"
    }
   ],
   "CMT": [
@@ -12871,6 +11783,12 @@
     "headline": "8-K filed by Sable Offshore Corp.: 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
     "url": "https://www.sec.gov/Archives/edgar/data/1831481/000183148126000127/0001831481-26-000127-index.htm",
     "t": "2026-12-22T13:55:32.000Z"
+   },
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Sable Offshore Corp.: 1.01 Entry into a Material Definitive Agreement; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1831481/000183148126000132/0001831481-26-000132-index.htm",
+    "t": "2026-12-23T02:05:02.000Z"
    }
   ],
   "CDT": [
@@ -12943,6 +11861,12 @@
     "headline": "8-K filed by Clene Inc.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
     "url": "https://www.sec.gov/Archives/edgar/data/1822791/000143774926040534/0001437749-26-040534-index.htm",
     "t": "2026-12-22T13:33:08.000Z"
+   },
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Clene Inc.: 1.01 Entry into a Material Definitive Agreement; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1822791/000143774926040629/0001437749-26-040629-index.htm",
+    "t": "2026-12-23T02:36:57.000Z"
    }
   ],
   "KAPA": [
@@ -13331,6 +12255,12 @@
     "headline": "PayPoint plc Announces Share Buyback and Cancellation",
     "url": "https://www.investegate.co.uk/announcement/rns/paypoint--pay/transaction-in-own-shares/9938775",
     "t": "2026-12-22T17:31:29Z"
+   },
+   {
+    "source": "globenewswire",
+    "headline": "PayPoint plc Announces Director/PDMR Shareholding Notification",
+    "url": "https://www.globenewswire.com/news-release/2026/12/23/3426592/0/en/paypoint-plc-director-pdmr-shareholding.html",
+    "t": "2026-12-23T17:31:53Z"
    }
   ],
   "AMS": [
@@ -13435,6 +12365,18 @@
     "headline": "Regulatory Disclosures Regarding DCC Energy plc Takeover Process",
     "url": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/form-38-5-ept-ri-dcc-energy-plc-bnp-sa-/9939082",
     "t": "2026-12-22T18:01:37Z"
+   },
+   {
+    "source": "pub:finanzen.ch",
+    "headline": "The Vanguard Group, Inc. Discloses 5.77% Interest in DCC plc",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/form-8-3-the-vanguard-group-inc-dcc-plc-1036851626",
+    "t": "2026-12-23T18:02:09Z"
+   },
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "Goldman Sachs Bank Europe SE Discloses Dealings in DCC Energy plc",
+    "url": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/form-38-5b-dcc-energy-plc/9941660",
+    "t": "2026-12-23T18:02:09Z"
    }
   ],
   "SUBC": [
@@ -13575,6 +12517,12 @@
     "headline": "Baker Hughes Overtakes Ferguson in S&P 500 Market Cap Ranking",
     "url": "https://www.energystockchannel.com/articles/?ticker=AWK,SBS,WTRG,AQN,AWR,CWT,HTO,MSEX,YORW,CWCO,ARTNA,CDZI,ATO,NI,DTM,UGI,NFG,SWX,OGS,NJR,SR,CPK,CTRI,NWN,SPH,TBN,SGU,NEE,SO,CEG,DUK,NGG,AEP,D,SRE,VST,XEL,ETR,EXC,ED,PCG,WEC,BIP,PEG,FTS,AEE,DTE,CNP,FE,ES,PPL,EIX,NRG,CMS,EVRG,LNT,EMA,KEP,PNW,ENLT,BEP,OGE,ELPC,IDA,TXNM,ENIC,HZN,ORA,CIG,BEPC,POR,TAC,CWEN,MDU,PAM,KEN,OTTR,AVA,MGEE,CEPU,RNW,HE,UTL,EDN,XIFR,GNE,ELLO,CVX,VLO,MPC,PSX,EQNR,SU,TRGP,IMO,EC,DINO,YPF,PBF,BBUC,DK,PARR,CVI,CLMT,REX,GEVO,CLNE,XOM,SHEL,TTE,COP,BP,PBR,CNQ,EOG,E,OKE,OXY,CVE,DVN,FANG,WDS,EQT,EXE,PR,OVV,APA,RRC,AR,VNOM,SSL,SM,NE,CHRD,VG,MGY,MTDR,CNX,CRGY,MUR,PTEN,CRC,CRK,SDRL,BSM,BTE,GPOR,TALO,NOG,NEXT,BORR,VET,MNR,PDS,NBR,BKV,HPK,DEC,KOS,REPX,INR,TXO,GRNT,OBE,VTS,EGY,WTI,SD,GPRK,PNRG,ENB,WMB,EPD,KMI,TRP,SLB,LNG,MPLX,BKR,TS,PBA,CQP,HAL,FTI,WES,PAA,NXT,FRO,DRS,AM,NOV,UGP,WFRD,RIG,PAGP,SEI,AROC,KNTK,KGS,GLNG,DHT,WHD,HESM,TRMD,TGS,TDW,HP,OII,DKL,EFXT,TNK,DNOW,CTOS,WTTR,NESR,LBRT,NGL,WKC,INVX,GEL,GLP,TEN,EE,HOS,XPRO,TK,RES,VTOL,FLNG,FET,TTI,PUMP,AESI,NPKI,ACDC,CAPL,SMC,OIS,NGS,KNOP,CLB,RNGR,NOA",
     "t": "2026-12-22T19:02:27Z"
+   },
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Citigroup Adjusts Price Target on Baker Hughes to $67 From $72",
+    "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-baker-hughes-to-67-from-72-ce7959dadc81f523",
+    "t": "2026-12-23T14:32:13Z"
    }
   ],
   "PLNT": [
@@ -13685,6 +12633,12 @@
     "headline": "Argus Research Adjusts Price Target for Labcorp Holdings Inc.",
     "url": "https://de.marketscreener.com/boerse-nachrichten/labcorp-holdings-inc-erhaelt-kaufen-rating-von-argus-ce7850d3d080f123",
     "t": "2026-12-22T19:02:04Z"
+   },
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by LABCORP HOLDINGS INC.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/920148/000092014826000239/0000920148-26-000239-index.htm",
+    "t": "2026-12-23T13:03:48.000Z"
    }
   ],
   "RRR": [
@@ -13829,6 +12783,12 @@
     "headline": "DOJ Issues Second Request Regarding DoorDash's Acquisition of Instacart",
     "url": "https://www.moomoo.com/hant/news/flash/1008313855/doordash-has-received-a-so-called-second-request-seeking-additional",
     "t": "2026-12-22T19:01:48Z"
+   },
+   {
+    "source": "pub:moomoo.com",
+    "headline": "Instacart Confirms Abandonment of Price Sensitivity Patent Application",
+    "url": "https://www.moomoo.com/news/post/1008417676/retailers-are-patenting-tech-that-could-use-your-data-to",
+    "t": "2026-12-23T14:32:22Z"
    }
   ],
   "MRK": [
@@ -13885,6 +12845,18 @@
     "headline": "Cloudflare Named Cybersecurity Company of the Year at 2026 SANS Difference Makers Awards",
     "url": "https://www.manilatimes.net/2026/12/23/tmt-newswire/globenewswire/sans-difference-makers-awards-2026-honor-the-people-cybersecurity-runs-on/2496411",
     "t": "2026-12-22T19:01:46Z"
+   },
+   {
+    "source": "pub:moomoo.com",
+    "headline": "Netcall plc Announces Ex-Dividend Date for December 24, 2026",
+    "url": "https://www.moomoo.com/hans/news/post/1008343320/netcall-plc-to-go-ex-dividend-on-december-24th-2026",
+    "t": "2026-12-23T17:31:41Z"
+   },
+   {
+    "source": "pub:businesswire.com",
+    "headline": "Cloudflare Publishes Sixth Annual Impact Report",
+    "url": "https://www.businesswire.com/newsroom",
+    "t": "2026-12-23T14:31:59Z"
    }
   ],
   "TDY": [
@@ -13909,6 +12881,12 @@
     "headline": "Morgan Stanley B.V. Announces Partial Cancellation of Securities",
     "url": "https://www.investegate.co.uk/announcement/rns/morgan-stanley-b-v---71lf/ism-msbv-partial_retirement-22-12-2026/9939460",
     "t": "2026-12-22T19:01:41Z"
+   },
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Morgan Stanley Downgrades Reckitt Benckiser to Equalweight",
+    "url": "https://www.marketscreener.com/news/morgan-stanley-downgrades-reckitt-benckiser-to-equalweight-ce7959dadf8cf621",
+    "t": "2026-12-23T16:02:14Z"
    }
   ],
   "OMC": [
@@ -14122,11 +13100,1047 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1326706/000149315226057872/0001493152-26-057872-index.htm",
     "t": "2026-12-22T20:48:30.000Z"
    }
+  ],
+  "LGVT": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Longevity Diversified Holdings, Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+    "url": "https://www.sec.gov/Archives/edgar/data/787496/000182912626013768/0001829126-26-013768-index.htm",
+    "t": "2026-12-23T18:03:15.000Z"
+   }
+  ],
+  "BKG": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Citigroup Adjusts Price Target for The Berkeley Group Holdings plc",
+    "url": "https://www.marketscreener.com/news/citigroup-cuts-berkeley-group-pt-keeps-at-neutral-ce7959dadf8cf425",
+    "t": "2026-12-23T18:02:17Z"
+   }
+  ],
+  "INF": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "UBS Lifts Informa PLC Price Target, Maintains Buy Rating",
+    "url": "https://www.marketscreener.com/news/ubs-lifts-informa-pt-maintains-buy-rating-ce7959dadf8cf521",
+    "t": "2026-12-23T18:02:16Z"
+   }
+  ],
+  "CVC": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Investors to Set Up Continuation Fund for RAC",
+    "url": "https://www.marketscreener.com/news/investors-to-set-up-continuation-fund-for-ipo-hopeful-breakdown-recovery-service-provider-rac-ce7959dadf81f627",
+    "t": "2026-12-23T18:02:03Z"
+   }
+  ],
+  "SBRY": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "UBS Trims Sainsbury's Price Target, Maintains Buy Rating",
+    "url": "https://www.marketscreener.com/news/ubs-trims-sainsbury-s-pt-keeps-buy-rating-ce7959dadf8cf720",
+    "t": "2026-12-23T18:02:02Z"
+   }
+  ],
+  "RKT": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Morgan Stanley Downgrades Reckitt Benckiser to Equalweight",
+    "url": "https://www.marketscreener.com/news/morgan-stanley-downgrades-reckitt-benckiser-to-equalweight-ce7959dadf8cf621",
+    "t": "2026-12-23T18:02:01Z"
+   }
+  ],
+  "ITRK": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "UBS Downgrades Intertek Group to Neutral Rating",
+    "url": "https://www.marketscreener.com/news/ubs-downgrades-intertek-group-to-neutral-rating-ce7959dadf8cf524",
+    "t": "2026-12-23T18:01:56Z"
+   }
+  ],
+  "ACGL": [
+   {
+    "source": "pub:businesswire.com",
+    "headline": "Arch Insurance North America Appoints D. Matthew Olsen as Head of Surety",
+    "url": "https://www.businesswire.com/newsroom/industry/professional-services/insurance",
+    "t": "2026-12-23T18:01:43Z"
+   }
+  ],
+  "IHG": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "InterContinental Hotels Group Completes Share Buyback Programme",
+    "url": "https://www.investegate.co.uk/announcement/rns/intercontinental-hotels-group--ihg/transaction-in-own-shares/9939953",
+    "t": "2026-12-23T18:01:40Z"
+   }
+  ],
+  "ASML": [
+   {
+    "source": "pub:barchart.com",
+    "headline": "U.S. House Passes MATCH Act, Impacting ASML's China Operations",
+    "url": "https://www.barchart.com/story/news/9415419/asml-stock-alert-why-the-match-act-could-be-bad-news-for-asml-and-its-peers",
+    "t": "2026-12-23T18:01:30Z"
+   }
+  ],
+  "MNDI": [
+   {
+    "source": "pub:finanznachrichten.de",
+    "headline": "Silchester International Investors LLP Increases Stake in Mondi plc",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70460147-mondi-plc-holding-s-in-company-008.htm",
+    "t": "2026-12-23T18:01:28Z"
+   }
+  ],
+  "CHDN": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Churchill Downs Inc: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/20212/000002021226000093/0000020212-26-000093-index.htm",
+    "t": "2026-12-23T17:49:35.000Z"
+   },
+   {
+    "source": "globenewswire",
+    "headline": "Churchill Downs Incorporated Announces Agreements to Sell Two Casino Resorts for $940 Million",
+    "url": "https://www.globenewswire.com/news-release/2026/12/23/3426685/12388/en/churchill-downs-incorporated-announces-agreements-to-sell-terre-haute-casino-resort-and-del-lago-resort-casino-to-clairvest-group-inc-for-940-million.html",
+    "t": "2026-12-23T14:31:54Z"
+   }
+  ],
+  "EPSN": [
+   {
+    "source": "globenewswire",
+    "headline": "Epsilon Energy Ltd. Announces Borrowing Base Redetermination",
+    "url": "https://www.globenewswire.com/news-release/2026/12/23/3427065/0/en/epsilon-energy-ltd-announces-borrowing-base-redetermination.html",
+    "t": "2026-12-23T17:38:00.000Z"
+   }
+  ],
+  "CREI": [
+   {
+    "source": "pub:finanzen.ch",
+    "headline": "Custodian Property Income REIT plc Reports PDMR Transaction",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/custodian-property-income-reit-plc-notification-and-public-disclosure-of-transactions-by-persons-discharging-managerial-responsibilities-and-persons-closely-associated-with-them-1036851550",
+    "t": "2026-12-23T17:31:47Z"
+   }
+  ],
+  "ZTF": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "Zotefoams plc: Notification of Major Holdings",
+    "url": "https://www.investegate.co.uk/announcement/rns/zotefoams--ztf/holding-s-in-company/9939086",
+    "t": "2026-12-23T17:31:45Z"
+   }
+  ],
+  "CMPS": [
+   {
+    "source": "pub:businesswire.com",
+    "headline": "Compass Pathways Announces FDA Acceptance of COMP360 New Drug Application for Treatment-Resistant Depression",
+    "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
+    "t": "2026-12-23T17:31:38Z"
+   }
+  ],
+  "SUPR": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "Supermarket Income REIT Completes £98 Million in Acquisitions and Agrees to £32 Million Asset Disposal",
+    "url": "https://www.investegate.co.uk/announcement/rns/supermarket-income-reit--supr/transactions-update/9939979",
+    "t": "2026-12-23T17:31:37Z"
+   }
+  ],
+  "PTSB": [
+   {
+    "source": "pub:finanzen.ch",
+    "headline": "Form 8.3 Disclosure by The Vanguard Group, Inc. regarding Permanent TSB Group Holdings plc",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/form-8-3-the-vanguard-group-inc-permanent-tsb-group-holdings-plc-1036851628",
+    "t": "2026-12-23T17:31:31Z"
+   }
+  ],
+  "AVCT": [
+   {
+    "source": "pub:voxmarkets.com",
+    "headline": "Avacta Group plc Provides Q4 2026 Business Update and 2027 Outlook",
+    "url": "https://www.voxmarkets.com/articles/rns-hotlist-december-22-aptamer-avacta-cobra-gcm-resources-kistos-ondo-petro-matad-tern",
+    "t": "2026-12-23T17:31:30Z"
+   }
+  ],
+  "AON": [
+   {
+    "source": "pub:poppress.de",
+    "headline": "Aon Expands U.S. Apprenticeship Program to Six Additional Markets",
+    "url": "https://www.poppress.de/de/aon-plc-aktie-ausbildungsprogramm-waechst-auf-15-us-maerkte-52704/",
+    "t": "2026-12-23T17:31:29Z"
+   }
+  ],
+  "EDNR": [
+   {
+    "source": "pub:de.marketscreener.com",
+    "headline": "Edison S.p.A. Secures Over 1,500 MW in Italian Energy Auctions",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/edison-sichert-sich-in-italien-fer-x-und-kapazitaetsmarktvertraege-ueber-mehr-als-1-500-mw-ce7959dadf8bf126",
+    "t": "2026-12-23T17:02:44Z"
+   }
+  ],
+  "KWS": [
+   {
+    "source": "pub:de.marketscreener.com",
+    "headline": "Analyst Rating and Price Target Updates for KWS SAAT SE & Co. KGaA",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/kws-saat-se-co-kgaa-alphavalue-baader-europe-bekraeftigt-seine-kaufempfehlung-ce7959dadf8ef523",
+    "t": "2026-12-23T17:02:43Z"
+   }
+  ],
+  "BKW": [
+   {
+    "source": "pub:ch.marketscreener.com",
+    "headline": "AlphaValue/Baader Europe Downgrades BKW AG to Reduce",
+    "url": "https://ch.marketscreener.com/boerse-nachrichten/bkw-ag-herabstufung-von-kaufen-auf-verkaufen-durch-alphavalue-baader-europe-ce7959dadf8ef625",
+    "t": "2026-12-23T17:02:32Z"
+   }
+  ],
+  "IWG": [
+   {
+    "source": "pub:de.marketscreener.com",
+    "headline": "Jefferies Reaffirms Buy Rating and Raises Price Target for International Workplace Group plc",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/international-workplace-group-plc-jefferies-bekraeftigt-seine-kaufempfehlung-ce7959dadf8ef521",
+    "t": "2026-12-23T17:02:30Z"
+   }
+  ],
+  "STLA": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "AlphaValue/Baader Europe Downgrades Stellantis to Sell",
+    "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-downgrades-stellantis-to-sell-amid-strategic-reset-ce7959dade8bf420",
+    "t": "2026-12-23T17:02:19Z"
+   }
+  ],
+  "OTP": [
+   {
+    "source": "pub:manilatimes.net",
+    "headline": "OTP Bank Completes USD 250 Million Green Bond Issuance",
+    "url": "https://www.manilatimes.net/tmt-newswire/media-outreach-newswire",
+    "t": "2026-12-23T17:02:04Z"
+   }
+  ],
+  "LPP": [
+   {
+    "source": "pub:pap-mediaroom.pl",
+    "headline": "LPP SA Receives Notification of Insider Transaction",
+    "url": "https://pap-mediaroom.pl/biznes-i-finanse/lpp-sa-232026-informacja-o-transakcjach-na-akcjach-emitenta",
+    "t": "2026-12-23T17:01:53Z"
+   }
+  ],
+  "PUM": [
+   {
+    "source": "pub:finanzen.ch",
+    "headline": "Jefferies Lowers Price Target for PUMA SE to 18.90 Euro",
+    "url": "https://www.finanzen.ch/analyse/puma-se-hold-1125671",
+    "t": "2026-12-23T17:01:53Z"
+   }
+  ],
+  "VGP": [
+   {
+    "source": "globenewswire",
+    "headline": "VGP NV Reports Over €360 Million in Cash Proceeds from Joint Venture Model in 2026",
+    "url": "https://www.globenewswire.com/en/news/banks-financial-services/reit",
+    "t": "2026-12-23T17:01:47Z"
+   }
+  ],
+  "GBF": [
+   {
+    "source": "pub:finanzen.ch",
+    "headline": "Bilfinger SE Receives Major Voting Rights Notification from Morgan Stanley",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-bilfinger-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036851602",
+    "t": "2026-12-23T17:01:44Z"
+   }
+  ],
+  "MT": [
+   {
+    "source": "globenewswire",
+    "headline": "ArcelorMittal Announces Share Transactions by Significant Shareholder",
+    "url": "https://www.globenewswire.com/news-release/2026/12/23/3426872/0/en/notification-of-share-transactions-by-lumen-investments-s-%C3%A0-r-l.html",
+    "t": "2026-12-23T17:01:41Z"
+   }
+  ],
+  "WEW": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "Westwing Group SE Announces Change in Major Shareholder Voting Rights",
+    "url": "https://www.investegate.co.uk/announcement/eqs/westwing-group-ag--0aa2/eqs-pvr-westwing-group-se-release-according-/9941702",
+    "t": "2026-12-23T16:32:27Z"
+   }
+  ],
+  "HYQ": [
+   {
+    "source": "pub:finanzen.ch",
+    "headline": "Hypoport SE Sells Subsidiary Hypoport B.V. to Andromeda Group Europe B.V.",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-adhoc-hypoport-se-hypoport-se-sells-hypoport-b-v-ebit-contribution-of-around-7-million-expected-in-2026-1036851990",
+    "t": "2026-12-23T16:32:14Z"
+   }
+  ],
+  "SPG": [
+   {
+    "source": "pub:avanza.se",
+    "headline": "SP Group A/S Continues Share Buy-back Programme",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F41_2c55ddf6-7e5c-41f3-95a2-0589ac1b3cba",
+    "t": "2026-12-23T16:32:14Z"
+   }
+  ],
+  "PUBLI": [
+   {
+    "source": "pub:avanza.se",
+    "headline": "SBB Acquires Shares in Public Property Invest",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F1_70c2b015-3d37-46cd-83b4-e9c015561166",
+    "t": "2026-12-23T16:32:13Z"
+   }
+  ],
+  "DB": [
+   {
+    "source": "pub:avanza.se",
+    "headline": "Deutsche Bank AG Issues Regulatory Disclosure Under WpHG",
+    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F17_428ffb53-6181-4d35-95b1-241f1c2f412b",
+    "t": "2026-12-23T16:32:13Z"
+   }
+  ],
+  "ENTRA": [
+   {
+    "source": "pub:avanza.se",
+    "headline": "Entra ASA and Skanska Sign New Lease Agreement in Oslo",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F21_6d9e514c-a315-411e-b8a6-209dbd3268c7",
+    "t": "2026-12-23T16:32:11Z"
+   }
+  ],
+  "NEL": [
+   {
+    "source": "pub:de.marketscreener.com",
+    "headline": "Nel ASA Receives Buy Rating from AlphaValue/Baader Europe",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/nel-asa-erhaelt-kaufen-rating-von-alphavalue-baader-europe-ce7959dadf8ef721",
+    "t": "2026-12-23T16:32:11Z"
+   }
+  ],
+  "ELTEL": [
+   {
+    "source": "pub:avanza.se",
+    "headline": "Eltel awarded EUR 47 million contract for power infrastructure at atNorth's new data center",
+    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F17_a7b63d20-0056-4d38-b06e-dc58e545464c",
+    "t": "2026-12-23T16:32:07Z"
+   }
+  ],
+  "DNR": [
+   {
+    "source": "pub:milanofinanza.it",
+    "headline": "Industrie De Nora to Acquire Canadian Company Nesi",
+    "url": "https://www.milanofinanza.it/news/de-nora-punta-sulla-raffinazione-del-litio-acquisisce-il-100-della-canadese-nesi-202612230801293951",
+    "t": "2026-12-23T16:32:05Z"
+   }
+  ],
+  "SATS": [
+   {
+    "source": "pub:avanza.se",
+    "headline": "SATS ASA Provides Status Update on Share Buyback Program",
+    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F17_ab9c6256-8810-48f3-9a83-50e0851e53ed",
+    "t": "2026-12-23T16:32:04Z"
+   }
+  ],
+  "UZU": [
+   {
+    "source": "pub:finanzen.at",
+    "headline": "Dr. Werner Utz Acquires Shares in Uzin Utz SE",
+    "url": "https://www.finanzen.at/nachrichten/aktien/eqs-dd-uzin-utz-se-dr-werner-utz-buy-1036851451",
+    "t": "2026-12-23T16:32:00Z"
+   }
+  ],
+  "ATT": [
+   {
+    "source": "pub:pap-mediaroom.pl",
+    "headline": "Grupa Azoty S.A. Extends Financing Agreements",
+    "url": "https://pap-mediaroom.pl/biznes-i-finanse/police-sa-742026-przedluzenie-porozumien-z-instytucjami-finansujacymi-grupe-azoty",
+    "t": "2026-12-23T16:31:52Z"
+   }
+  ],
+  "ARVEN": [
+   {
+    "source": "pub:esgnews.com",
+    "headline": "Arverne Group and CAPGEN Commission Geothermal System for Crédit Agricole",
+    "url": "https://esgnews.com/arverne-geothermal-serres-castet-credit-agricole/",
+    "t": "2026-12-23T16:31:50Z"
+   }
+  ],
+  "KAMBI": [
+   {
+    "source": "pub:finanznachrichten.de",
+    "headline": "Kambi Group plc and betPARX Agree to Sportsbook Partnership Extension",
+    "url": "https://www.finanznachrichten.de/nachrichten-medien/globenewswire-europe.htm",
+    "t": "2026-12-23T16:31:49Z"
+   }
+  ],
+  "BNP": [
+   {
+    "source": "pub:avanza.se",
+    "headline": "Reports indicate BNP Paribas considering higher profitability targets",
+    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F17_e765b9c7-7884-4642-8da3-824b7d0b0274",
+    "t": "2026-12-23T16:31:48Z"
+   },
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "BNP Paribas SA Files Amended Disclosure Regarding DCC Energy Plc Dealings",
+    "url": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/form-38-5a-dcc-energy-plc-bnp-sa-amendment/9941520",
+    "t": "2026-12-23T15:31:48Z"
+   }
+  ],
+  "ENDUR": [
+   {
+    "source": "pub:finanznachrichten.de",
+    "headline": "Endúr ASA - New share capital registered",
+    "url": "https://www.finanznachrichten.de/nachrichten-index/sonstige.htm",
+    "t": "2026-12-23T16:31:46Z"
+   }
+  ],
+  "CWC": [
+   {
+    "source": "pub:finanzen.ch",
+    "headline": "CEWE Stiftung & Co. KGaA Reports 15th Interim Share Buyback Progress",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-cms-cewe-stiftung-&-co-kgaa-release-of-a-capital-market-information-1036851503",
+    "t": "2026-12-23T16:31:46Z"
+   }
+  ],
+  "SNT": [
+   {
+    "source": "pub:pap-mediaroom.pl",
+    "headline": "Synektik S.A. Board Recommends Dividend and Capital Coverage Plan",
+    "url": "https://pap-mediaroom.pl/biznes-i-finanse/synektik-sa-572026-rekomendacja-zarzadu-spolki-w-sprawie-pokrycia-ujemnego",
+    "t": "2026-12-23T16:31:45Z"
+   }
+  ],
+  "ENEL": [
+   {
+    "source": "pub:milanofinanza.it",
+    "headline": "Endesa Announces New Share Buyback Program",
+    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-enel-equita-sim-conferma-buy-202612231708020581",
+    "t": "2026-12-23T16:31:43Z"
+   }
+  ],
+  "MLTX": [
+   {
+    "source": "pub:stockanalysis.com",
+    "headline": "MoonLake Immunotherapeutics Inks Three-Year Technology Partnership With Komodo Health",
+    "url": "https://stockanalysis.com/private/komodo-health/",
+    "t": "2026-12-23T16:31:41Z"
+   }
+  ],
+  "BKS": [
+   {
+    "source": "pub:finanznachrichten.de",
+    "headline": "Generali Versicherung AG Sells Shares in BKS Bank AG",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70456090-pta-dd-bks-bank-ag-mitteilung-ueber-eigengeschaefte-von-fuehrungskraeften-gemaess-artikel-19-mar-015.htm",
+    "t": "2026-12-23T16:31:39Z"
+   }
+  ],
+  "NORBT": [
+   {
+    "source": "globenewswire",
+    "headline": "NORBIT ASA Secures NOK 180 Million Order for GNSS On-Board Units",
+    "url": "https://www.globenewswire.com/news-release/2026/12/23/3426644/0/en/new-nok-180-million-order-for-gnss-on-board-units.html",
+    "t": "2026-12-23T16:31:39Z"
+   }
+  ],
+  "IBN": [
+   {
+    "source": "prnewswire",
+    "headline": "ICICI Life Insurance Recognized as ESG Company of the Year",
+    "url": "https://www.prnewswire.com/in/news-releases/icici-life-insurance-wins-esg-company-of-the-year-award-at-india-esg-summit-2026-302974323.html",
+    "t": "2026-12-23T16:31:38Z"
+   }
+  ],
+  "FACC": [
+   {
+    "source": "pub:avi-go.com",
+    "headline": "FACC Breaks Ground on €120 Million Aerostructures Plant in Austria",
+    "url": "https://avi-go.com/news/articles/500721ffebec9b06923c3b4e5fc56d20",
+    "t": "2026-12-23T16:31:34Z"
+   }
+  ],
+  "GLE": [
+   {
+    "source": "pub:milanofinanza.it",
+    "headline": "Société Générale Launches New Turbo Open End Certificates on SeDeX",
+    "url": "https://www.milanofinanza.it/investimenti-trading/oltre-50-nuovi-turbo-open-end-da-sg-202612231609305849",
+    "t": "2026-12-23T16:31:27Z"
+   }
+  ],
+  "INTU": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Citigroup Adjusts Price Target on Intuit to $320 From $343",
+    "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-intuit-to-320-from-343-ce7959dade88f42c",
+    "t": "2026-12-23T16:02:56Z"
+   }
+  ],
+  "CP": [
+   {
+    "source": "prnewswire",
+    "headline": "CPKC Announces Results of 2026 Holiday Train Program",
+    "url": "https://www.newswire.ca/news-releases/cpkc-holiday-train-raises-nearly-2-million-to-fight-hunger-across-canada-and-the-u-s--873119897.html",
+    "t": "2026-12-23T16:02:12Z"
+   }
+  ],
+  "CNQ": [
+   {
+    "source": "pub:newsfilecorp.com",
+    "headline": "LithiumBank Resources Corp. Enters Option Agreement with Canadian Natural Resources Limited",
+    "url": "https://www.newsfilecorp.com/release/329982/LithiumBank-Signs-Option-for-CNRL-Infrastructure-at-Boardwalk",
+    "t": "2026-12-23T16:02:07Z"
+   }
+  ],
+  "IQMX": [
+   {
+    "source": "globenewswire",
+    "headline": "IQM Quantum Computers Plc: Managers' Transactions",
+    "url": "https://www.globenewswire.com/news-release/2026/12/23/3426595/0/en/iqm-quantum-computers-plc-managers-transactions-tremson-capital-management-llc.html",
+    "t": "2026-12-23T16:02:04Z"
+   }
+  ],
+  "NOK": [
+   {
+    "source": "prnewswire",
+    "headline": "Nokia Divests Public API Marketplace Business",
+    "url": "https://www.prnewswire.com/news-releases/rapidapi-the-api-marketplace-becomes-an-independent-company-302974187.html",
+    "t": "2026-12-23T16:01:46Z"
+   }
+  ],
+  "CL": [
+   {
+    "source": "pub:avanza.se",
+    "headline": "UBS Highlights Colgate-Palmolive as a Top Pick for 2027",
+    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F17_428ffb53-6181-4d35-95b1-241f1c2f412b",
+    "t": "2026-12-23T16:01:34Z"
+   }
+  ],
+  "TITC": [
+   {
+    "source": "pub:euro2day.gr",
+    "headline": "Titan Group Expands Startup Investment Portfolio",
+    "url": "https://www.euro2day.gr/news/enterprises/article/2386213/titan-stis-koryfaies-epiheirhseis-sthn-ellada-gia.html",
+    "t": "2026-12-23T16:01:34Z"
+   }
+  ],
+  "FVRR": [
+   {
+    "source": "pub:moomoo.com",
+    "headline": "Citigroup Adjusts Fiverr International Price Target",
+    "url": "https://www.moomoo.com/ja/news/post/1008407115/citi-maintains-fiverr-international-fvrrus-with-hold-rating-cuts-target",
+    "t": "2026-12-23T15:32:06Z"
+   }
+  ],
+  "ADBT": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Advasa Holdings, Inc.: 3.03 Material Modifications to Rights of Security Holders; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/2084227/000149315226058025/0001493152-26-058025-index.htm",
+    "t": "2026-12-23T14:55:49.000Z"
+   }
+  ],
+  "EVR": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Evercore ISI Adjusts Nvidia Price Target to $151 From $184",
+    "url": "https://www.marketscreener.com/news/evercore-isi-adjusts-nvidia-price-target-to-151-from-184-ce7959dadc8efe2c",
+    "t": "2026-12-23T14:32:51Z"
+   },
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Evercore ISI Adjusts Price Target on CSX to $54 From $53",
+    "url": "https://www.marketscreener.com/news/evercore-isi-adjusts-price-target-on-csx-to-54-from-53-ce7959dadd81ff26",
+    "t": "2026-12-23T14:32:51Z"
+   },
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Evercore ISI Adjusts Price Target on Norfolk Southern to $379 From $377",
+    "url": "https://www.marketscreener.com/news/evercore-isi-adjusts-price-target-on-norfolk-southern-to-379-from-377-ce7959dadc89f725",
+    "t": "2026-12-23T14:32:51Z"
+   },
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Evercore ISI Adjusts Price Target on Union Pacific to $342 From $329",
+    "url": "https://www.marketscreener.com/news/evercore-isi-adjusts-price-target-on-union-pacific-to-342-from-329-ce7959dadd80f025",
+    "t": "2026-12-23T14:32:51Z"
+   }
+  ],
+  "KBH": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Truist Securities Adjusts Price Target on KB Home to $35",
+    "url": "https://www.marketscreener.com/news/kb-home-unlikely-to-deliver-fiscal-first-quarter-profit-amid-weak-housing-market-truist-says-ce7959dadc8ef321",
+    "t": "2026-12-23T14:32:44Z"
+   },
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "RBC Cuts Price Target on KB Home to $44",
+    "url": "https://www.marketscreener.com/news/rbc-cuts-price-target-on-kb-home-to-44-from-47-keeps-sector-perform-rating-ce7959dadc8bff25",
+    "t": "2026-12-23T14:32:44Z"
+   }
+  ],
+  "FICO": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Fair Isaac Corporation Insider Sells Shares Worth $2.02 Million",
+    "url": "https://www.marketscreener.com/news/fair-isaac-insider-sold-shares-worth-2-016-163-according-to-a-recent-sec-filing-ce7959dadd8bf422",
+    "t": "2026-12-23T14:32:41Z"
+   }
+  ],
+  "NATL": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "UK Regulator Accepts Proposed Undertakings for Brink's-NCR Atleos Merger",
+    "url": "https://www.marketscreener.com/news/uk-regulator-accepts-proposed-undertakings-for-brink-s-ncr-atleos-merger-ce7959dadf8ff520",
+    "t": "2026-12-23T14:32:29Z"
+   }
+  ],
+  "LNG": [
+   {
+    "source": "pub:moomoo.com",
+    "headline": "Citi Maintains Buy Rating on Cheniere Energy, Adjusts Price Target",
+    "url": "https://www.moomoo.com/stock/LNG-US?chain_id=Name1K9-3FXPhg.1lin3cg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FPBF-US%22%7D",
+    "t": "2026-12-23T14:32:25Z"
+   }
+  ],
+  "LEGN": [
+   {
+    "source": "pub:moomoo.com",
+    "headline": "Legend Biotech Price Target Cut by HC Wainwright & Co.",
+    "url": "https://www.moomoo.com/hans/news/post/1008404423",
+    "t": "2026-12-23T14:32:24Z"
+   }
+  ],
+  "NTRS": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Citigroup Adjusts Northern Trust Price Target to $164 From $170",
+    "url": "https://www.marketscreener.com/news/citigroup-adjusts-northern-trust-price-target-to-164-from-170-ce7959dadc80f527",
+    "t": "2026-12-23T14:32:24Z"
+   }
+  ],
+  "VERA": [
+   {
+    "source": "globenewswire",
+    "headline": "Vera Therapeutics Announces FDA Priority Review for TRUTAKNA Supplemental Biologics License Application",
+    "url": "https://www.globenewswire.com/news-release/2026/12/23/3426687/0/en/vera-therapeutics-announces-u-s-fda-granted-priority-review-for-the-trutakna-atacicept-vymj-supplemental-biologics-license-application-for-full-approval-in-adults-with-iga-nephropa.html",
+    "t": "2026-12-23T14:32:19Z"
+   }
+  ],
+  "MDA": [
+   {
+    "source": "pub:stockhouse.com",
+    "headline": "MDA Space Adopts Shareholder Rights Plan",
+    "url": "https://stockhouse.com/news/newswire/2026/12/23/mda-space-adopts-shareholder-rights-plan",
+    "t": "2026-12-23T14:32:12Z"
+   }
+  ],
+  "CM": [
+   {
+    "source": "prnewswire",
+    "headline": "CIBC Asset Management Announces Final 2026 Annual Reinvested Capital Gains Distributions",
+    "url": "https://www.newswire.ca/fr/news-releases/gestion-d-actifs-cibc-annonce-les-distributions-annuelles-definitives-pour-2026-des-gains-en-capital-reinvestis-pour-les-fnb-cibc-et-la-serie-fnb-cibc-873551943.html",
+    "t": "2026-12-23T14:32:09Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "CIBC Asset Management Announces December 2026 Cash Distributions for CIBC ETFs",
+    "url": "https://www.newswire.ca/news-releases/cibc-asset-management-announces-cibc-etf-cash-distributions-for-december-2026-854173946.html",
+    "t": "2026-12-23T14:32:09Z"
+   }
+  ],
+  "ONDS": [
+   {
+    "source": "pub:news.futunn.com",
+    "headline": "Ondas Inc. Awarded €55 Million Contract for Special Mission Aircraft Systems",
+    "url": "https://news.futunn.com/post/1008155389/ondas-secures-approximately-60-million-contract-from-european-nato-member",
+    "t": "2026-12-23T14:32:09Z"
+   }
+  ],
+  "PANW": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Palo Alto Networks to Acquire Terra Security",
+    "url": "https://www.marketscreener.com/news/palo-alto-networks-to-acquire-terra-security-ce7959dadf81f326",
+    "t": "2026-12-23T14:32:06Z"
+   }
+  ],
+  "WTRG": [
+   {
+    "source": "pub:businesswire.com",
+    "headline": "Essential Utilities Announces Over $1 Million in Holiday Charitable Donations",
+    "url": "https://www.businesswire.com/newsroom/industry/energy/utilities",
+    "t": "2026-12-23T14:32:06Z"
+   }
+  ],
+  "SEA": [
+   {
+    "source": "pub:newsfilecorp.com",
+    "headline": "Seabridge Gold's KSM Project Determined to be Substantially Started",
+    "url": "https://www.newsfilecorp.com/release/329917/Seabridge-Golds-KSM-Project-Determined-to-be-Substantially-Started",
+    "t": "2026-12-23T14:32:05Z"
+   }
+  ],
+  "ICUI": [
+   {
+    "source": "pub:morningstar.com",
+    "headline": "ICU Medical, Inc. Announces Participation in Upcoming Healthcare Investor Conferences",
+    "url": "https://www.morningstar.com/news/globe-newswire/9899303/icu-medical-to-participate-in-the-45th-annual-jp-morgan-healthcare-conference",
+    "t": "2026-12-23T14:32:05Z"
+   }
+  ],
+  "LIND": [
+   {
+    "source": "prnewswire",
+    "headline": "Lindblad Expeditions Announces Addition of Two New Expedition Ships",
+    "url": "https://www.newswire.ca/news-releases/lindblad-expeditions-expands-fleet-with-new-purpose-built-polar-class-expedition-ships-819938254.html",
+    "t": "2026-12-23T14:32:04Z"
+   },
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by LINDBLAD EXPEDITIONS HOLDINGS, INC.: 1.01 Entry into a Material Definitive Agreement; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1512499/000110465926140325/0001104659-26-140325-index.htm",
+    "t": "2026-12-23T13:32:35.000Z"
+   }
+  ],
+  "SYY": [
+   {
+    "source": "pub:recall411.com",
+    "headline": "Sysco Product Recall Notification",
+    "url": "https://www.recall411.com/states/CA.html",
+    "t": "2026-12-23T14:32:03Z"
+   }
+  ],
+  "WWD": [
+   {
+    "source": "prnewswire",
+    "headline": "Woodward, Inc. Completes Sale of Woodward HRT, Inc. Product Lines",
+    "url": "https://www.prnewswire.com/news-releases/transdigms-extant-aerospace-completes-acquisition-of-woodward-product-lines-302974392.html",
+    "t": "2026-12-23T14:31:58Z"
+   }
+  ],
+  "WDAY": [
+   {
+    "source": "pub:businesswire.com",
+    "headline": "Achievers Expands Partnership with Workday to Launch Workday Recognition",
+    "url": "https://www.businesswire.com/newsroom",
+    "t": "2026-12-23T14:31:58Z"
+   }
+  ],
+  "TAP": [
+   {
+    "source": "pub:brewbound.com",
+    "headline": "Hemp Advocacy Group Files Antitrust Complaint Against Molson Coors",
+    "url": "https://www.brewbound.com/news/big-beer-backlash-hemp-group-files-antitrust-complaint-against-a-b-molson-coors",
+    "t": "2026-12-23T14:31:58Z"
+   }
+  ],
+  "TPL": [
+   {
+    "source": "pub:businesswire.com",
+    "headline": "Texas Pacific Land Corporation Announces the Passing of General Donald G. Cook",
+    "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas",
+    "t": "2026-12-23T14:31:56Z"
+   }
+  ],
+  "ZETA": [
+   {
+    "source": "pub:moomoo.com",
+    "headline": "Citigroup Raises Price Target for Zeta Global Holdings Corp.",
+    "url": "https://www.moomoo.com/ja/news/flash/1008404413/zeta-global-holdings-corp-citigroup-raises-target-price-to-45",
+    "t": "2026-12-23T14:31:47Z"
+   }
+  ],
+  "SHOP": [
+   {
+    "source": "pub:einpresswire.com",
+    "headline": "Personizely Outlines A/B Testing Strategies for Growing Shopify Stores",
+    "url": "https://www.einpresswire.com/article/964164099/personizely-outlines-how-a-b-testing-needs-change-as-a-shopify-store-grows",
+    "t": "2026-12-23T14:31:47Z"
+   }
+  ],
+  "YUM": [
+   {
+    "source": "globenewswire",
+    "headline": "KFC Canada Announces Holiday Game Night Promotions",
+    "url": "https://www.globenewswire.com/news-release/2026/12/23/3426674/0/en/kfc-canada-fuels-holiday-hockey-fandom-with-game-day-deals.html",
+    "t": "2026-12-23T14:31:45Z"
+   }
+  ],
+  "MTZ": [
+   {
+    "source": "pub:finanzen.ch",
+    "headline": "MasTec, Inc. Announces Retirement of Board Member Robert Dwyer",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/mastec-board-member-robert-dwyer-to-retire-after-22-years-of-service-1036851637",
+    "t": "2026-12-23T14:31:42Z"
+   }
+  ],
+  "TDG": [
+   {
+    "source": "pub:pressreleasehub.pa.media",
+    "headline": "TransDigm's Extant Aerospace Completes Acquisition of Woodward Product Lines",
+    "url": "https://pressreleasehub.pa.media/article/transdigms-extant-aerospace-completes-acquisition-of-woodward-product-lines-92423.html",
+    "t": "2026-12-23T14:31:38Z"
+   },
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by TransDigm Group INC: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000083/0001260221-26-000083-index.htm",
+    "t": "2026-12-23T14:07:38.000Z"
+   }
+  ],
+  "TCRX": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by TScan Therapeutics, Inc.: 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1783328/000119312526507515/0001193125-26-507515-index.htm",
+    "t": "2026-12-23T14:22:07.000Z"
+   }
+  ],
+  "UMBF": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by UMB FINANCIAL CORP: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/101382/000119312526507506/0001193125-26-507506-index.htm",
+    "t": "2026-12-23T14:17:34.000Z"
+   }
+  ],
+  "TWLV": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Twelve Seas Investment Co III/Cayman: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/2052243/000121390026132150/0001213900-26-132150-index.htm",
+    "t": "2026-12-23T14:14:59.000Z"
+   }
+  ],
+  "HFG": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Hometown Financial Group, Inc./MD: 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/2152644/000162828026081044/0001628280-26-081044-index.htm",
+    "t": "2026-12-23T14:11:22.000Z"
+   }
+  ],
+  "VWAV": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by VisionWave Holdings, Inc.: 1.01 Entry into a Material Definitive Agreement; 2.01 Completion of Acquisition or Disposition of Assets; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant",
+    "url": "https://www.sec.gov/Archives/edgar/data/2038439/000173112226001545/0001731122-26-001545-index.htm",
+    "t": "2026-12-23T14:05:04.000Z"
+   }
+  ],
+  "CLRO": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by CLEARONE INC: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002495/0001753926-26-002495-index.htm",
+    "t": "2026-12-23T14:01:21.000Z"
+   },
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by CLEARONE INC: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002494/0001753926-26-002494-index.htm",
+    "t": "2026-12-23T14:00:13.000Z"
+   }
+  ],
+  "UMH": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by UMH PROPERTIES, INC.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/752642/000149315226058016/0001493152-26-058016-index.htm",
+    "t": "2026-12-23T14:00:20.000Z"
+   }
+  ],
+  "TLS": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by TELOS CORP: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+    "url": "https://www.sec.gov/Archives/edgar/data/320121/000032012126000045/0000320121-26-000045-index.htm",
+    "t": "2026-12-23T13:59:10.000Z"
+   }
+  ],
+  "VTGN": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Vistagen Therapeutics, Inc.: 3.03 Material Modifications to Rights of Security Holders; 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; 7.01 Regulation FD Disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/1411685/000162828026081038/0001628280-26-081038-index.htm",
+    "t": "2026-12-23T13:51:36.000Z"
+   }
+  ],
+  "FLUX": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Flux Power Holdings, Inc.: 1.01 Entry into a Material Definitive Agreement; 3.02 Unregistered Sales of Equity Securities; 3.03 Material Modifications to Rights of Security Holders",
+    "url": "https://www.sec.gov/Archives/edgar/data/1083743/000149315226058011/0001493152-26-058011-index.htm",
+    "t": "2026-12-23T13:45:18.000Z"
+   }
+  ],
+  "VPG": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Vishay Precision Group, Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1487952/000143774926040633/0001437749-26-040633-index.htm",
+    "t": "2026-12-23T13:45:12.000Z"
+   }
+  ],
+  "BWIN": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Baldwin Insurance Group, Inc.: 1.01 Entry into a Material Definitive Agreement; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1781755/000114036126049341/0001140361-26-049341-index.htm",
+    "t": "2026-12-23T13:40:35.000Z"
+   }
+  ],
+  "MBOT": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Microbot Medical Inc.: 7.01 Regulation FD Disclosure; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/883975/000149315226058010/0001493152-26-058010-index.htm",
+    "t": "2026-12-23T13:30:43.000Z"
+   }
+  ],
+  "LONA": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by LeonaBio, Inc.: 1.01 Entry into a Material Definitive Agreement; 3.02 Unregistered Sales of Equity Securities; 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+    "url": "https://www.sec.gov/Archives/edgar/data/1620463/000119312526507407/0001193125-26-507407-index.htm",
+    "t": "2026-12-23T13:10:26.000Z"
+   }
+  ],
+  "OXSQ": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Oxford Square Capital Corp.: 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1259429/000121390026132127/0001213900-26-132127-index.htm",
+    "t": "2026-12-23T13:02:21.000Z"
+   }
+  ],
+  "NUAI": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by New ERA Energy & Digital, Inc.: 1.01 Entry into a Material Definitive Agreement; 7.01 Regulation FD Disclosure; 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/0001193125-26-507404-index.htm",
+    "t": "2026-12-23T13:02:05.000Z"
+   }
+  ],
+  "CABA": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Cabaletta Bio, Inc.: 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1759138/000119312526507402/0001193125-26-507402-index.htm",
+    "t": "2026-12-23T13:01:00.000Z"
+   }
+  ],
+  "MTNB": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Matinas BioPharma Holdings, Inc.: 1.01 Entry into a Material Definitive Agreement; 1.02 Termination of a Material Definitive Agreement; 3.02 Unregistered Sales of Equity Securities",
+    "url": "https://www.sec.gov/Archives/edgar/data/1582554/000149315226058007/0001493152-26-058007-index.htm",
+    "t": "2026-12-23T13:00:39.000Z"
+   }
+  ],
+  "HUMA": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Humacyte, Inc.: 7.01 Regulation FD Disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/1818382/000119312526507401/0001193125-26-507401-index.htm",
+    "t": "2026-12-23T13:00:15.000Z"
+   }
+  ],
+  "TONT": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Graf Global Corp.: 1.01 Entry into a Material Definitive Agreement; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1897463/000110465926140295/0001104659-26-140295-index.htm",
+    "t": "2026-12-23T12:30:38.000Z"
+   }
+  ],
+  "NRG": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by NRG ENERGY, INC.: 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926140294/0001104659-26-140294-index.htm",
+    "t": "2026-12-23T12:30:25.000Z"
+   }
+  ],
+  "TNXP": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Tonix Pharmaceuticals Holding Corp.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1430306/000149315226057990/0001493152-26-057990-index.htm",
+    "t": "2026-12-23T12:05:15.000Z"
+   }
+  ],
+  "ALLR": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Allarity Therapeutics, Inc.: 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
+    "url": "https://www.sec.gov/Archives/edgar/data/1860657/000121390026132110/0001213900-26-132110-index.htm",
+    "t": "2026-12-23T12:02:06.000Z"
+   }
+  ],
+  "TRAW": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Traws Pharma, Inc.: 3.03 Material Modifications to Rights of Security Holders; 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; 7.01 Regulation FD Disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/1130598/000110465926140285/0001104659-26-140285-index.htm",
+    "t": "2026-12-23T12:00:25.000Z"
+   }
+  ],
+  "CZFS": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by CITIZENS FINANCIAL SERVICES INC: 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/739421/000073942126000109/0000739421-26-000109-index.htm",
+    "t": "2026-12-23T12:00:22.000Z"
+   }
+  ],
+  "CHH": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by CHOICE HOTELS INTERNATIONAL INC /DE: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046311/000119312526507357/0001193125-26-507357-index.htm",
+    "t": "2026-12-23T11:45:07.000Z"
+   }
+  ],
+  "AMSS": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by AMASS BRANDS: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 5.07 Submission of Matters to a Vote of Security Holders; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1851491/000157587226000849/0001575872-26-000849-index.htm",
+    "t": "2026-12-23T11:21:48.000Z"
+   }
+  ],
+  "CNDA": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Concord Acquisition Corp II: 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; 5.07 Submission of Matters to a Vote of Security Holders; 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1851959/000110465926140241/0001104659-26-140241-index.htm",
+    "t": "2026-12-23T02:52:23.000Z"
+   }
+  ],
+  "BPAC": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Blueport Acquisition Ltd: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/2064177/000118518526006205/0001185185-26-006205-index.htm",
+    "t": "2026-12-23T01:46:56.000Z"
+   }
+  ],
+  "SNAL": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Snail, Inc.: 1.01 Entry into a Material Definitive Agreement; 3.02 Unregistered Sales of Equity Securities; 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year",
+    "url": "https://www.sec.gov/Archives/edgar/data/1886894/000149315226057958/0001493152-26-057958-index.htm",
+    "t": "2026-12-23T01:14:16.000Z"
+   }
+  ],
+  "LUNR": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Intuitive Machines, Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1844452/000119312526507104/0001193125-26-507104-index.htm",
+    "t": "2026-12-23T00:33:34.000Z"
+   }
   ]
  },
  "cursors": {
-  "mail_last_uid": 1388,
-  "news_since": "2026-12-22T20:59:30.273Z"
+  "mail_last_uid": 1397,
+  "news_since": "2026-12-23T18:11:09.415Z"
  },
  "days": {
   "2026-12-16": {
@@ -14223,6 +14237,22 @@
     "pilot ended": 12
    },
    "notes": []
+  },
+  "2026-12-23": {
+   "news_read": 193,
+   "screened": 136,
+   "entered": 0,
+   "exited": 0,
+   "skipped": {
+    "news link may not open for readers": 32,
+    "no clear catalyst": 89,
+    "conviction too low": 5,
+    "stale news": 3,
+    "negative news (long-only pilot)": 2,
+    "not a company event": 1,
+    "pilot ended": 5
+   },
+   "notes": []
   }
  },
  "costs": {
@@ -14283,7 +14313,7 @@
    "infra_usd": 0
   },
   "2026-12-23": {
-   "runs": 1,
+   "runs": 2,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14366,14 +14396,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-23T10:49:13.561Z"
+  "updated_at": "2026-12-23T18:11:09.582Z"
  },
  "positions": [],
  "clock": {
-  "is_open": false,
-  "next_open": "2026-12-23T09:30:00-05:00",
+  "is_open": true,
+  "next_open": "2026-12-24T09:30:00-05:00",
   "next_close": "2026-12-23T16:00:00-05:00",
-  "checked_at": "2026-12-23T10:49:13.561Z"
+  "checked_at": "2026-12-23T18:11:09.582Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14426,42 +14456,44 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:59:29.844Z"
+   "checked_at": "2026-12-23T18:11:05.087Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-22T20:59:29.879Z"
+   "checked_at": "2026-12-23T18:11:05.105Z"
   },
   "globenewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-22T20:59:29.847Z"
+   "count": 1,
+   "checked_at": "2026-12-23T18:11:05.085Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-22T20:59:29.882Z"
+   "count": 150,
+   "checked_at": "2026-12-23T18:11:05.226Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-22T20:59:30.202Z"
+   "count": 42,
+   "checked_at": "2026-12-23T18:11:05.368Z"
   }
  },
  "health": {
-  "warnings": [],
-  "ticks": 1403,
-  "last_tick": "2026-12-23T10:49:11.511Z",
+  "warnings": [
+   "Gemini call failed, so the keyword rulebook was used: HTTP 429 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
+  ],
+  "ticks": 1404,
+  "last_tick": "2026-12-23T18:11:02.745Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
   "mail": "ok",
   "model": "gemini-3.8-flash",
   "model_provider": "gemini",
-  "screening": "Gemini"
+  "screening": "rules"
  },
- "updated_at": "2026-12-23T10:49:13.562Z",
+ "updated_at": "2026-12-23T18:11:09.586Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
@@ -14593,7 +14625,7 @@
   }
  ],
  "email_counts": {
-  "ignored": 96
+  "ignored": 105
  },
  "final_report_sent": true
 }
