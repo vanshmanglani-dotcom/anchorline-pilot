@@ -9331,7 +9331,8 @@
   "bz:150542786": 1798056187682,
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/23/3427097/14858/en/hii-and-graymatter-robotics-deploy-first-physical-ai-capability-at-ingalls-shipbuilding.html": 1798056187682,
   "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-508360": 1798056432040,
-  "prnewswire:https://www.prnewswire.com/news-releases/syk-investors-have-opportunity-to-lead-stryker-corporation-securities-fraud-lawsuit-302974509.html": 1798056941152
+  "prnewswire:https://www.prnewswire.com/news-releases/syk-investors-have-opportunity-to-lead-stryker-corporation-securities-fraud-lawsuit-302974509.html": 1798056941152,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-132408": 1798057916937
  },
  "recent": {
   "BTE": [
@@ -9728,30 +9729,6 @@
     "headline": "Apple Releases Security Updates for iOS and iPadOS",
     "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70449287-angriffe-auf-iphones-apple-schliesst-mit-ios-27-3-1-eine-bereits-ausgenutzte-luecke-397.htm",
     "t": "2026-12-22T19:01:25Z"
-   }
-  ],
-  "PICS": [
-   {
-    "source": "pub:espianews.com.br",
-    "headline": "PicPay Receives Industry Security Certification",
-    "url": "https://espianews.com.br/economia/pagos-participa-da-entrega-de-16-selos-antifraude/",
-    "t": "2026-12-21T20:31:48Z"
-   }
-  ],
-  "IMC": [
-   {
-    "source": "pub:quantisnow.com",
-    "headline": "IMC Rare Earths Ltd Files SEC Form EFFECT",
-    "url": "https://www.quantisnow.com/company/IMC",
-    "t": "2026-12-21T20:31:42Z"
-   }
-  ],
-  "SRXH": [
-   {
-    "source": "prnewswire",
-    "headline": "SRXH Investors Have Opportunity to Lead SRX Global Inc. f/k/a SRx Health Solutions, Inc. Securities Lawsuit",
-    "url": "https://www.prnewswire.com/news-releases/srxh-investors-have-opportunity-to-lead-srx-global-inc-fka-srx-health-solutions-inc-securities-lawsuit-302973000.html",
-    "t": "2026-12-21T20:29:00.000Z"
    }
   ],
   "GLTR": [
@@ -13843,11 +13820,19 @@
     "url": "https://www.prnewswire.com/news-releases/syk-investors-have-opportunity-to-lead-stryker-corporation-securities-fraud-lawsuit-302974509.html",
     "t": "2026-12-23T20:12:00.000Z"
    }
+  ],
+  "SPEG": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Silver Pegasus Acquisition Corp.: 3.02 Unregistered Sales of Equity Securities; 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/2028735/000121390026132408/0001213900-26-132408-index.htm",
+    "t": "2026-12-23T20:27:57.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1397,
-  "news_since": "2026-12-23T20:27:53.587Z"
+  "news_since": "2026-12-23T20:31:57.000Z"
  },
  "days": {
   "2026-12-16": {
@@ -13946,7 +13931,7 @@
    "notes": []
   },
   "2026-12-23": {
-   "news_read": 261,
+   "news_read": 262,
    "screened": 195,
    "entered": 0,
    "exited": 0,
@@ -14020,7 +14005,7 @@
    "infra_usd": 0
   },
   "2026-12-23": {
-   "runs": 39,
+   "runs": 40,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14103,14 +14088,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-23T20:27:53.606Z"
+  "updated_at": "2026-12-23T20:31:57.031Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-24T09:30:00-05:00",
   "next_close": "2026-12-23T16:00:00-05:00",
-  "checked_at": "2026-12-23T20:27:53.606Z"
+  "checked_at": "2026-12-23T20:31:57.031Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14163,33 +14148,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:27:52.956Z"
+   "checked_at": "2026-12-23T20:31:56.779Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:27:53.065Z"
+   "checked_at": "2026-12-23T20:31:56.823Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:27:52.994Z"
+   "checked_at": "2026-12-23T20:31:56.822Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:27:53.079Z"
+   "checked_at": "2026-12-23T20:31:56.753Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-23T20:27:53.558Z"
+   "count": 1,
+   "checked_at": "2026-12-23T20:31:56.937Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1441,
-  "last_tick": "2026-12-23T20:27:51.684Z",
+  "ticks": 1442,
+  "last_tick": "2026-12-23T20:31:55.345Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14198,7 +14183,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-23T20:27:53.608Z",
+ "updated_at": "2026-12-23T20:31:57.033Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
