@@ -9330,7 +9330,8 @@
   "bz:150542787": 1798056187682,
   "bz:150542786": 1798056187682,
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/23/3427097/14858/en/hii-and-graymatter-robotics-deploy-first-physical-ai-capability-at-ingalls-shipbuilding.html": 1798056187682,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-508360": 1798056432040
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-508360": 1798056432040,
+  "prnewswire:https://www.prnewswire.com/news-releases/syk-investors-have-opportunity-to-lead-stryker-corporation-securities-fraud-lawsuit-302974509.html": 1798056941152
  },
  "recent": {
   "BTE": [
@@ -13858,11 +13859,19 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1528985/000119312526508360/0001193125-26-508360-index.htm",
     "t": "2026-12-23T20:04:36.000Z"
    }
+  ],
+  "SYK": [
+   {
+    "source": "prnewswire",
+    "headline": "SYK Investors Have Opportunity to Lead Stryker Corporation Securities Fraud Lawsuit",
+    "url": "https://www.prnewswire.com/news-releases/syk-investors-have-opportunity-to-lead-stryker-corporation-securities-fraud-lawsuit-302974509.html",
+    "t": "2026-12-23T20:12:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1397,
-  "news_since": "2026-12-23T20:11:34.665Z"
+  "news_since": "2026-12-23T20:15:41.289Z"
  },
  "days": {
   "2026-12-16": {
@@ -13961,7 +13970,7 @@
    "notes": []
   },
   "2026-12-23": {
-   "news_read": 260,
+   "news_read": 261,
    "screened": 195,
    "entered": 0,
    "exited": 0,
@@ -13971,7 +13980,7 @@
     "conviction too low": 6,
     "stale news": 3,
     "negative news (long-only pilot)": 5,
-    "not a company event": 2,
+    "not a company event": 3,
     "pilot ended": 6
    },
    "notes": []
@@ -14035,7 +14044,7 @@
    "infra_usd": 0
   },
   "2026-12-23": {
-   "runs": 35,
+   "runs": 36,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14118,14 +14127,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-23T20:11:34.683Z"
+  "updated_at": "2026-12-23T20:15:41.417Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-24T09:30:00-05:00",
   "next_close": "2026-12-23T16:00:00-05:00",
-  "checked_at": "2026-12-23T20:11:34.683Z"
+  "checked_at": "2026-12-23T20:15:41.417Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14177,34 +14186,34 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-23T20:11:34.338Z"
+   "count": 1,
+   "checked_at": "2026-12-23T20:15:38.376Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:11:34.369Z"
+   "checked_at": "2026-12-23T20:15:38.470Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:11:34.483Z"
+   "checked_at": "2026-12-23T20:15:38.482Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:11:34.352Z"
+   "checked_at": "2026-12-23T20:15:38.358Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-23T20:11:34.642Z"
+   "count": 0,
+   "checked_at": "2026-12-23T20:15:41.152Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1437,
-  "last_tick": "2026-12-23T20:11:32.483Z",
+  "ticks": 1438,
+  "last_tick": "2026-12-23T20:15:36.458Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14213,7 +14222,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-23T20:11:34.685Z",
+ "updated_at": "2026-12-23T20:15:41.420Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
