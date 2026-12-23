@@ -13882,7 +13882,7 @@
  },
  "cursors": {
   "mail_last_uid": 1397,
-  "news_since": "2026-12-23T19:26:08.558Z"
+  "news_since": "2026-12-23T19:30:13.501Z"
  },
  "days": {
   "2026-12-16": {
@@ -14055,7 +14055,7 @@
    "infra_usd": 0
   },
   "2026-12-23": {
-   "runs": 22,
+   "runs": 23,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14138,14 +14138,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-23T19:26:08.696Z"
+  "updated_at": "2026-12-23T19:30:14.513Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-24T09:30:00-05:00",
   "next_close": "2026-12-23T16:00:00-05:00",
-  "checked_at": "2026-12-23T19:26:08.696Z"
+  "checked_at": "2026-12-23T19:30:14.513Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14198,33 +14198,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:26:04.729Z"
+   "checked_at": "2026-12-23T19:30:12.639Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:26:04.786Z"
+   "checked_at": "2026-12-23T19:30:12.763Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:26:04.804Z"
+   "checked_at": "2026-12-23T19:30:12.779Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:26:04.733Z"
+   "checked_at": "2026-12-23T19:30:12.755Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:26:08.394Z"
+   "checked_at": "2026-12-23T19:30:13.041Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1424,
-  "last_tick": "2026-12-23T19:26:02.877Z",
+  "ticks": 1425,
+  "last_tick": "2026-12-23T19:30:10.491Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14233,7 +14233,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-23T19:26:08.700Z",
+ "updated_at": "2026-12-23T19:30:14.515Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
