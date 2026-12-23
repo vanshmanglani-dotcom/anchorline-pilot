@@ -9424,14 +9424,6 @@
     "t": "2026-12-23T14:31:51Z"
    }
   ],
-  "BA": [
-   {
-    "source": "prnewswire",
-    "headline": "BA Investors Have Opportunity to Lead The Boeing Company Securities Fraud Lawsuit",
-    "url": "https://www.prnewswire.com/news-releases/ba-investors-have-opportunity-to-lead-the-boeing-company-securities-fraud-lawsuit-302973003.html",
-    "t": "2026-12-21T20:21:00.000Z"
-   }
-  ],
   "ISP": [
    {
     "source": "pub:it.marketscreener.com",
@@ -9736,14 +9728,6 @@
     "headline": "Apple Releases Security Updates for iOS and iPadOS",
     "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70449287-angriffe-auf-iphones-apple-schliesst-mit-ios-27-3-1-eine-bereits-ausgenutzte-luecke-397.htm",
     "t": "2026-12-22T19:01:25Z"
-   }
-  ],
-  "TCOM": [
-   {
-    "source": "prnewswire",
-    "headline": "TCOM Investors Have Opportunity to Lead Trip.com Group Limited Securities Fraud Lawsuit",
-    "url": "https://www.prnewswire.com/news-releases/tcom-investors-have-opportunity-to-lead-tripcom-group-limited-securities-fraud-lawsuit-302972992.html",
-    "t": "2026-12-21T20:20:00.000Z"
    }
   ],
   "TENX": [
@@ -13871,7 +13855,7 @@
  },
  "cursors": {
   "mail_last_uid": 1397,
-  "news_since": "2026-12-23T20:19:44.852Z"
+  "news_since": "2026-12-23T20:23:50.135Z"
  },
  "days": {
   "2026-12-16": {
@@ -14044,7 +14028,7 @@
    "infra_usd": 0
   },
   "2026-12-23": {
-   "runs": 37,
+   "runs": 38,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14127,14 +14111,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-23T20:19:44.868Z"
+  "updated_at": "2026-12-23T20:23:50.150Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-24T09:30:00-05:00",
   "next_close": "2026-12-23T16:00:00-05:00",
-  "checked_at": "2026-12-23T20:19:44.868Z"
+  "checked_at": "2026-12-23T20:23:50.150Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14187,33 +14171,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:19:44.625Z"
+   "checked_at": "2026-12-23T20:23:48.220Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:19:44.669Z"
+   "checked_at": "2026-12-23T20:23:48.306Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:19:44.666Z"
+   "checked_at": "2026-12-23T20:23:48.308Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:19:44.598Z"
+   "checked_at": "2026-12-23T20:23:48.165Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:19:44.833Z"
+   "checked_at": "2026-12-23T20:23:50.116Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1439,
-  "last_tick": "2026-12-23T20:19:43.164Z",
+  "ticks": 1440,
+  "last_tick": "2026-12-23T20:23:46.583Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14222,7 +14206,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-23T20:19:44.870Z",
+ "updated_at": "2026-12-23T20:23:50.152Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
