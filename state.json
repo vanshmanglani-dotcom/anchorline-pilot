@@ -9365,7 +9365,8 @@
   "sec:urn:tag:sec.gov,2008:accession-number=0001564708-26-000288": 1798049465370,
   "sec:urn:tag:sec.gov,2008:accession-number=0001185185-26-006205": 1798049465370,
   "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057958": 1798049465370,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-507104": 1798049465370
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-507104": 1798049465370,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-058082": 1798051487416
  },
  "recent": {
   "LMN": [
@@ -10178,14 +10179,6 @@
     "headline": "INTC Deadline: INTC Investors Have Opportunity to Lead Intel Corporation Securities Fraud Lawsuit",
     "url": "https://www.prnewswire.com/news-releases/intc-deadline-intc-investors-have-opportunity-to-lead-intel-corporation-securities-fraud-lawsuit-302972405.html",
     "t": "2026-12-21T19:34:00.000Z"
-   }
-  ],
-  "HCAI": [
-   {
-    "source": "globenewswire",
-    "headline": "Huachen AI Parking Management Technology Holding Co., Ltd Announces Closing of US$4.0 Million Public Offering",
-    "url": "https://www.globenewswire.com/news-release/2026/12/21/3425568/0/en/huachen-ai-parking-management-technology-holding-co-ltd-announces-closing-of-us-4-0-million-public-offering.html",
-    "t": "2026-12-21T18:42:00.000Z"
    }
   ],
   "BRBY": [
@@ -14115,11 +14108,19 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1844452/000119312526507104/0001193125-26-507104-index.htm",
     "t": "2026-12-23T00:33:34.000Z"
    }
+  ],
+  "GIFT": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by GIFTIFY, INC.: 5.07 Submission of Matters to a Vote of Security Holders; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1760233/000149315226058082/0001493152-26-058082-index.htm",
+    "t": "2026-12-23T18:43:45.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1397,
-  "news_since": "2026-12-23T18:40:40.480Z"
+  "news_since": "2026-12-23T18:44:47.487Z"
  },
  "days": {
   "2026-12-16": {
@@ -14218,7 +14219,7 @@
    "notes": []
   },
   "2026-12-23": {
-   "news_read": 193,
+   "news_read": 194,
    "screened": 136,
    "entered": 0,
    "exited": 0,
@@ -14292,7 +14293,7 @@
    "infra_usd": 0
   },
   "2026-12-23": {
-   "runs": 10,
+   "runs": 11,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14375,14 +14376,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-23T18:40:40.605Z"
+  "updated_at": "2026-12-23T18:44:47.565Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-24T09:30:00-05:00",
   "next_close": "2026-12-23T16:00:00-05:00",
-  "checked_at": "2026-12-23T18:40:40.605Z"
+  "checked_at": "2026-12-23T18:44:47.565Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14435,33 +14436,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T18:40:40.032Z"
+   "checked_at": "2026-12-23T18:44:46.932Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T18:40:40.043Z"
+   "checked_at": "2026-12-23T18:44:46.971Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T18:40:40.054Z"
+   "checked_at": "2026-12-23T18:44:46.976Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T18:40:40.227Z"
+   "checked_at": "2026-12-23T18:44:47.110Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-23T18:40:40.407Z"
+   "count": 1,
+   "checked_at": "2026-12-23T18:44:47.416Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1412,
-  "last_tick": "2026-12-23T18:40:38.064Z",
+  "ticks": 1413,
+  "last_tick": "2026-12-23T18:44:45.603Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14470,7 +14471,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-23T18:40:40.607Z",
+ "updated_at": "2026-12-23T18:44:47.567Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
