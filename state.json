@@ -8433,7 +8433,6 @@
   }
  ],
  "seen": {
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-503081": 1797623566813,
   "bz:147844497": 1797624326385,
   "bz:147841978": 1797624326385,
   "bz:147841977": 1797624326385,
@@ -13871,7 +13870,7 @@
  },
  "cursors": {
   "mail_last_uid": 1397,
-  "news_since": "2026-12-23T19:50:56.863Z"
+  "news_since": "2026-12-23T19:55:00.684Z"
  },
  "days": {
   "2026-12-16": {
@@ -14044,7 +14043,7 @@
    "infra_usd": 0
   },
   "2026-12-23": {
-   "runs": 29,
+   "runs": 30,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14127,14 +14126,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-23T19:50:56.881Z"
+  "updated_at": "2026-12-23T19:55:00.770Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-24T09:30:00-05:00",
   "next_close": "2026-12-23T16:00:00-05:00",
-  "checked_at": "2026-12-23T19:50:56.881Z"
+  "checked_at": "2026-12-23T19:55:00.770Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14187,33 +14186,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:50:54.129Z"
+   "checked_at": "2026-12-23T19:55:00.204Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:50:54.161Z"
+   "checked_at": "2026-12-23T19:55:00.249Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:50:54.314Z"
+   "checked_at": "2026-12-23T19:55:00.335Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:50:54.124Z"
+   "checked_at": "2026-12-23T19:55:00.174Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-23T19:50:56.845Z"
+   "count": 0,
+   "checked_at": "2026-12-23T19:55:00.483Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1431,
-  "last_tick": "2026-12-23T19:50:53.032Z",
+  "ticks": 1432,
+  "last_tick": "2026-12-23T19:54:59.088Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14222,7 +14221,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-23T19:50:56.883Z",
+ "updated_at": "2026-12-23T19:55:00.772Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
