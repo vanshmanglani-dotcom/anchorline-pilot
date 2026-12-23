@@ -8433,7 +8433,6 @@
   }
  ],
  "seen": {
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424636/32993/en/lifeward-to-host-investor-conference-call-on-december-21-to-discuss-landmark-national-distribution-agreement-with-numotion-for-the-rewalk-robotic-exoskeleton.html": 1797621568587,
   "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-503081": 1797623566813,
   "bz:147844497": 1797624326385,
   "bz:147841978": 1797624326385,
@@ -9322,7 +9321,8 @@
   "bz:150478440": 1798052722685,
   "bz:150478439": 1798052722685,
   "bz:150478438": 1798052722685,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-058087": 1798053231104
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-058087": 1798053231104,
+  "prnewswire:https://www.prnewswire.com/news-releases/berger-montague-pc-investigating-potential-claims-on-behalf-of-investors-in-freedom-holding-corp-nasdaq-frhc-302974458.html": 1798053719722
  },
  "recent": {
   "BTE": [
@@ -13870,11 +13870,19 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1407583/000149315226058087/0001493152-26-058087-index.htm",
     "t": "2026-12-23T19:09:08.000Z"
    }
+  ],
+  "FRHC": [
+   {
+    "source": "prnewswire",
+    "headline": "Berger Montague PC Investigating Potential Claims on Behalf of Investors in Freedom Holding Corp. (NASDAQ: FRHC)",
+    "url": "https://www.prnewswire.com/news-releases/berger-montague-pc-investigating-potential-claims-on-behalf-of-investors-in-freedom-holding-corp-nasdaq-frhc-302974458.html",
+    "t": "2026-12-23T19:19:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1397,
-  "news_since": "2026-12-23T19:17:55.696Z"
+  "news_since": "2026-12-23T19:22:00.985Z"
  },
  "days": {
   "2026-12-16": {
@@ -13973,13 +13981,13 @@
    "notes": []
   },
   "2026-12-23": {
-   "news_read": 249,
-   "screened": 188,
+   "news_read": 250,
+   "screened": 189,
    "entered": 0,
    "exited": 0,
    "skipped": {
     "news link may not open for readers": 41,
-    "no clear catalyst": 128,
+    "no clear catalyst": 129,
     "conviction too low": 5,
     "stale news": 3,
     "negative news (long-only pilot)": 5,
@@ -14047,7 +14055,7 @@
    "infra_usd": 0
   },
   "2026-12-23": {
-   "runs": 20,
+   "runs": 21,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14130,14 +14138,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-23T19:17:55.751Z"
+  "updated_at": "2026-12-23T19:22:01.080Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-24T09:30:00-05:00",
   "next_close": "2026-12-23T16:00:00-05:00",
-  "checked_at": "2026-12-23T19:17:55.751Z"
+  "checked_at": "2026-12-23T19:22:01.080Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14189,43 +14197,45 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-23T19:17:54.479Z"
+   "count": 1,
+   "checked_at": "2026-12-23T19:21:59.469Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:17:54.548Z"
+   "checked_at": "2026-12-23T19:21:59.500Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:17:54.513Z"
+   "checked_at": "2026-12-23T19:21:59.549Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:17:54.503Z"
+   "checked_at": "2026-12-23T19:21:59.535Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:17:55.638Z"
+   "checked_at": "2026-12-23T19:21:59.722Z"
   }
  },
  "health": {
-  "warnings": [],
-  "ticks": 1422,
-  "last_tick": "2026-12-23T19:17:53.103Z",
+  "warnings": [
+   "Gemini call failed, so the keyword rulebook was used: HTTP 429 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
+  ],
+  "ticks": 1423,
+  "last_tick": "2026-12-23T19:21:57.897Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
   "mail": "ok",
   "model": "gemini-3.8-flash",
   "model_provider": "gemini",
-  "screening": "Gemini"
+  "screening": "rules"
  },
- "updated_at": "2026-12-23T19:17:55.753Z",
+ "updated_at": "2026-12-23T19:22:01.082Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
