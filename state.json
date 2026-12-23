@@ -8397,8 +8397,6 @@
   }
  ],
  "seen": {
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424626/0/en/first-half-of-fiscal-year-2026-unaudited-financial-results.html": 1797620254295,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-139045": 1797620254295,
   "bz:147770831": 1797620766115,
   "bz:147770830": 1797620766115,
   "bz:147769583": 1797620766115,
@@ -10122,29 +10120,7 @@
     "t": "2026-12-21T19:01:40Z"
    }
   ],
-  "ILXP": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by ECOMINAS CORP.: 5.01 Changes in Control of Registrant; 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1115864/000147793226007661/0001477932-26-007661-index.htm",
-    "t": "2026-12-21T19:01:01.000Z"
-   }
-  ],
-  "BBW": [
-   {
-    "source": "prnewswire",
-    "headline": "BBW Investors Have Opportunity to Lead Build-A-Bear Workshop, Inc. Securities Fraud Lawsuit with SBS Law",
-    "url": "https://www.prnewswire.com/news-releases/bbw-investors-have-opportunity-to-lead-build-a-bear-workshop-inc-securities-fraud-lawsuit-with-sbs-law-302972922.html",
-    "t": "2026-12-21T19:01:00.000Z"
-   }
-  ],
   "FMC": [
-   {
-    "source": "prnewswire",
-    "headline": "FMC Investors Have Opportunity to Lead FMC Corporation Securities Fraud Lawsuit with SBS Law",
-    "url": "https://www.prnewswire.com/news-releases/fmc-investors-have-opportunity-to-lead-fmc-corporation-securities-fraud-lawsuit-with-sbs-law-302972912.html",
-    "t": "2026-12-21T19:01:00.000Z"
-   },
    {
     "source": "sec_edgar_8k",
     "headline": "8-K filed by FMC CORP: 1.01 Entry into a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; 7.01 Regulation FD Disclosure",
@@ -10155,24 +10131,12 @@
   "FRVO": [
    {
     "source": "prnewswire",
-    "headline": "FRVO Investors Have Opportunity to Lead Fervo Energy Company Securities Fraud Lawsuit with SBS Law",
-    "url": "https://www.prnewswire.com/news-releases/frvo-investors-have-opportunity-to-lead-fervo-energy-company-securities-fraud-lawsuit-with-sbs-law-302972910.html",
-    "t": "2026-12-21T18:59:00.000Z"
-   },
-   {
-    "source": "prnewswire",
     "headline": "Fervo Energy Deadline: FRVO Investors Have Opportunity to Lead Fervo Energy Company Securities Fraud Lawsuit",
     "url": "https://www.prnewswire.com/news-releases/fervo-energy-deadline-frvo-investors-have-opportunity-to-lead-fervo-energy-company-securities-fraud-lawsuit-302973024.html",
     "t": "2026-12-21T20:56:00.000Z"
    }
   ],
   "INTC": [
-   {
-    "source": "prnewswire",
-    "headline": "INTC Investors Have Opportunity to Lead Intel Corporation Securities Fraud Lawsuit with SBS Law",
-    "url": "https://www.prnewswire.com/news-releases/intc-investors-have-opportunity-to-lead-intel-corporation-securities-fraud-lawsuit-with-sbs-law-302972932.html",
-    "t": "2026-12-21T18:59:00.000Z"
-   },
    {
     "source": "prnewswire",
     "headline": "INTC Deadline: INTC Investors Have Opportunity to Lead Intel Corporation Securities Fraud Lawsuit",
@@ -14127,7 +14091,7 @@
  },
  "cursors": {
   "mail_last_uid": 1397,
-  "news_since": "2026-12-23T18:57:09.578Z"
+  "news_since": "2026-12-23T19:01:18.154Z"
  },
  "days": {
   "2026-12-16": {
@@ -14300,7 +14264,7 @@
    "infra_usd": 0
   },
   "2026-12-23": {
-   "runs": 14,
+   "runs": 15,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14383,14 +14347,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-23T18:57:09.676Z"
+  "updated_at": "2026-12-23T19:01:18.386Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-24T09:30:00-05:00",
   "next_close": "2026-12-23T16:00:00-05:00",
-  "checked_at": "2026-12-23T18:57:09.676Z"
+  "checked_at": "2026-12-23T19:01:18.386Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14443,33 +14407,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T18:57:08.992Z"
+   "checked_at": "2026-12-23T19:01:17.473Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T18:57:08.998Z"
+   "checked_at": "2026-12-23T19:01:17.502Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T18:57:09.026Z"
+   "checked_at": "2026-12-23T19:01:17.544Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T18:57:09.150Z"
+   "checked_at": "2026-12-23T19:01:17.631Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-23T18:57:09.502Z"
+   "count": 0,
+   "checked_at": "2026-12-23T19:01:17.941Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1416,
-  "last_tick": "2026-12-23T18:57:07.767Z",
+  "ticks": 1417,
+  "last_tick": "2026-12-23T19:01:11.271Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14478,7 +14442,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-23T18:57:09.678Z",
+ "updated_at": "2026-12-23T19:01:18.388Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
