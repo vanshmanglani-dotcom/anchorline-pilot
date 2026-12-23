@@ -9745,14 +9745,6 @@
     "t": "2026-12-22T19:01:25Z"
    }
   ],
-  "CVRX": [
-   {
-    "source": "prnewswire",
-    "headline": "CVRX Deadline: CVRX Investors with Losses Have Opportunity to Lead CVRx, Inc. Securities Fraud Lawsuit",
-    "url": "https://www.prnewswire.com/news-releases/cvrx-deadline-cvrx-investors-with-losses-have-opportunity-to-lead-cvrx-inc-securities-fraud-lawsuit-302973001.html",
-    "t": "2026-12-21T20:38:00.000Z"
-   }
-  ],
   "GOOGL": [
    {
     "source": "prnewswire",
@@ -13846,7 +13838,7 @@
  },
  "cursors": {
   "mail_last_uid": 1397,
-  "news_since": "2026-12-23T20:36:33.511Z"
+  "news_since": "2026-12-23T20:40:38.798Z"
  },
  "days": {
   "2026-12-16": {
@@ -14019,7 +14011,7 @@
    "infra_usd": 0
   },
   "2026-12-23": {
-   "runs": 42,
+   "runs": 43,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14102,14 +14094,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-23T20:36:33.599Z"
+  "updated_at": "2026-12-23T20:40:38.892Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-24T09:30:00-05:00",
   "next_close": "2026-12-23T16:00:00-05:00",
-  "checked_at": "2026-12-23T20:36:33.599Z"
+  "checked_at": "2026-12-23T20:40:38.892Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14162,33 +14154,33 @@
   "prnewswire": {
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-23T20:36:31.176Z"
+   "checked_at": "2026-12-23T20:40:38.368Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:36:31.215Z"
+   "checked_at": "2026-12-23T20:40:38.400Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:36:31.170Z"
+   "checked_at": "2026-12-23T20:40:38.422Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:36:31.273Z"
+   "checked_at": "2026-12-23T20:40:38.495Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:36:33.448Z"
+   "checked_at": "2026-12-23T20:40:38.722Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1444,
-  "last_tick": "2026-12-23T20:36:30.078Z",
+  "ticks": 1445,
+  "last_tick": "2026-12-23T20:40:37.397Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14197,7 +14189,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-23T20:36:33.602Z",
+ "updated_at": "2026-12-23T20:40:38.895Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
