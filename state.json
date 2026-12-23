@@ -9346,7 +9346,8 @@
   "prnewswire:https://www.prnewswire.com/news-releases/syk-investors-have-opportunity-to-lead-stryker-corporation-securities-fraud-lawsuit-302974509.html": 1798056941152,
   "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-132408": 1798057916937,
   "prnewswire:https://www.prnewswire.com/news-releases/aadx-investors-have-opportunity-to-lead-applied-aerospace--defense-inc-securities-lawsuit-302974492.html": 1798058172789,
-  "bz:150575101": 1798058172789
+  "bz:150575101": 1798058172789,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001683168-26-009760": 1798059170389
  },
  "recent": {
   "BTE": [
@@ -9743,30 +9744,6 @@
     "headline": "Apple Releases Security Updates for iOS and iPadOS",
     "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70449287-angriffe-auf-iphones-apple-schliesst-mit-ios-27-3-1-eine-bereits-ausgenutzte-luecke-397.htm",
     "t": "2026-12-22T19:01:25Z"
-   }
-  ],
-  "CWGL": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Crimson Wine Group, Ltd: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
-    "url": "https://www.sec.gov/Archives/edgar/data/1562151/000162828026080644/0001628280-26-080644-index.htm",
-    "t": "2026-12-21T20:48:53.000Z"
-   }
-  ],
-  "EG": [
-   {
-    "source": "prnewswire",
-    "headline": "Everest Group Deadline: EG Investors Have Opportunity to Lead Everest Group, Ltd. Securities Fraud Lawsuit",
-    "url": "https://www.prnewswire.com/news-releases/everest-group-deadline-eg-investors-have-opportunity-to-lead-everest-group-ltd-securities-fraud-lawsuit-302973027.html",
-    "t": "2026-12-21T20:50:00.000Z"
-   }
-  ],
-  "EYPT": [
-   {
-    "source": "prnewswire",
-    "headline": "Eyepoint, Inc. Deadline: EYPT Investors Have Opportunity to Lead EyePoint, Inc. Securities Fraud Lawsuit",
-    "url": "https://www.prnewswire.com/news-releases/eyepoint-inc-deadline-eypt-investors-have-opportunity-to-lead-eyepoint-inc-securities-fraud-lawsuit-302973018.html",
-    "t": "2026-12-21T20:49:00.000Z"
    }
   ],
   "TRCK": [
@@ -13818,11 +13795,19 @@
     "url": "https://blog.newsfilecorp.com/post/10-press-releases-that-stood-out-in-2026",
     "t": "2026-12-23T20:31:51Z"
    }
+  ],
+  "DPLS": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by DarkPulse, Inc.: 1.01 Entry into a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; 3.02 Unregistered Sales of Equity Securities",
+    "url": "https://www.sec.gov/Archives/edgar/data/866439/000168316826009760/0001683168-26-009760-index.htm",
+    "t": "2026-12-23T20:50:45.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1397,
-  "news_since": "2026-12-23T20:48:45.335Z"
+  "news_since": "2026-12-23T20:52:50.457Z"
  },
  "days": {
   "2026-12-16": {
@@ -13921,7 +13906,7 @@
    "notes": []
   },
   "2026-12-23": {
-   "news_read": 264,
+   "news_read": 265,
    "screened": 197,
    "entered": 0,
    "exited": 0,
@@ -13995,7 +13980,7 @@
    "infra_usd": 0
   },
   "2026-12-23": {
-   "runs": 45,
+   "runs": 46,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14078,14 +14063,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-23T20:48:45.409Z"
+  "updated_at": "2026-12-23T20:52:50.521Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-24T09:30:00-05:00",
   "next_close": "2026-12-23T16:00:00-05:00",
-  "checked_at": "2026-12-23T20:48:45.409Z"
+  "checked_at": "2026-12-23T20:52:50.521Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14138,33 +14123,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:48:44.931Z"
+   "checked_at": "2026-12-23T20:52:48.445Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:48:44.981Z"
+   "checked_at": "2026-12-23T20:52:48.472Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:48:45.271Z"
+   "checked_at": "2026-12-23T20:52:48.465Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:48:45.059Z"
+   "checked_at": "2026-12-23T20:52:48.532Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-23T20:48:45.177Z"
+   "count": 1,
+   "checked_at": "2026-12-23T20:52:50.389Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1447,
-  "last_tick": "2026-12-23T20:48:43.945Z",
+  "ticks": 1448,
+  "last_tick": "2026-12-23T20:52:47.390Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14173,7 +14158,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-23T20:48:45.411Z",
+ "updated_at": "2026-12-23T20:52:50.523Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
