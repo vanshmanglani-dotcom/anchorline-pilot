@@ -9601,12 +9601,6 @@
     "headline": "Toll Brothers and PGIM Real Estate Open 'Lyra' Multifamily Community in Boston",
     "url": "https://www.marketscreener.com/news/toll-brothers-prudential-s-pgim-open-rental-community-in-boston-ce7850d3da8cff26",
     "t": "2026-12-21T19:02:41Z"
-   },
-   {
-    "source": "globenewswire",
-    "headline": "Toll Brothers Announces Opening of Lyra, a 432-unit Luxury Multifamily Rental Community in Boston",
-    "url": "https://www.globenewswire.com/news-release/2026/12/21/3425562/1924/en/toll-brothers-announces-opening-of-lyra-a-432-unit-luxury-multifamily-rental-community-in-boston.html",
-    "t": "2026-12-21T18:25:00.000Z"
    }
   ],
   "Z": [
@@ -9639,12 +9633,6 @@
     "headline": "Toll Brothers and PGIM Open 'Lyra' Multifamily Rental Community in Boston",
     "url": "https://www.morningstar.com/news/globe-newswire/9900127/toll-brothers-announces-opening-of-lyra-a-432-unit-luxury-multifamily-rental-community-in-boston",
     "t": "2026-12-21T19:02:37Z"
-   },
-   {
-    "source": "globenewswire",
-    "headline": "Toll Brothers Announces Opening of Lyra, a 432-unit Luxury Multifamily Rental Community in Boston",
-    "url": "https://www.globenewswire.com/news-release/2026/12/21/3425562/1924/en/toll-brothers-announces-opening-of-lyra-a-432-unit-luxury-multifamily-rental-community-in-boston.html",
-    "t": "2026-12-21T18:25:00.000Z"
    }
   ],
   "RIOT": [
@@ -14140,7 +14128,7 @@
  },
  "cursors": {
   "mail_last_uid": 1397,
-  "news_since": "2026-12-23T18:23:36.033Z"
+  "news_since": "2026-12-23T18:27:42.672Z"
  },
  "days": {
   "2026-12-16": {
@@ -14313,7 +14301,7 @@
    "infra_usd": 0
   },
   "2026-12-23": {
-   "runs": 5,
+   "runs": 6,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14396,14 +14384,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-23T18:23:36.172Z"
+  "updated_at": "2026-12-23T18:27:42.717Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-24T09:30:00-05:00",
   "next_close": "2026-12-23T16:00:00-05:00",
-  "checked_at": "2026-12-23T18:23:36.172Z"
+  "checked_at": "2026-12-23T18:27:42.717Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14456,33 +14444,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T18:23:23.011Z"
+   "checked_at": "2026-12-23T18:27:39.864Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T18:23:23.103Z"
+   "checked_at": "2026-12-23T18:27:39.911Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T18:23:23.154Z"
+   "checked_at": "2026-12-23T18:27:39.929Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T18:23:23.102Z"
+   "checked_at": "2026-12-23T18:27:39.894Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T18:23:35.903Z"
+   "checked_at": "2026-12-23T18:27:42.606Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1407,
-  "last_tick": "2026-12-23T18:23:21.501Z",
+  "ticks": 1408,
+  "last_tick": "2026-12-23T18:27:38.331Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14491,7 +14479,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-23T18:23:36.175Z",
+ "updated_at": "2026-12-23T18:27:42.720Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
