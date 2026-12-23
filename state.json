@@ -8397,8 +8397,6 @@
   }
  ],
  "seen": {
-  "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-080313": 1797619756841,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-502986": 1797619756841,
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/18/3424626/0/en/first-half-of-fiscal-year-2026-unaudited-financial-results.html": 1797620254295,
   "sec:urn:tag:sec.gov,2008:accession-number=0001104659-26-139045": 1797620254295,
   "bz:147770831": 1797620766115,
@@ -9366,7 +9364,8 @@
   "sec:urn:tag:sec.gov,2008:accession-number=0001185185-26-006205": 1798049465370,
   "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057958": 1798049465370,
   "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-507104": 1798049465370,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-058082": 1798051487416
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-058082": 1798051487416,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001683168-26-009751": 1798051985798
  },
  "recent": {
   "LMN": [
@@ -14116,11 +14115,19 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1760233/000149315226058082/0001493152-26-058082-index.htm",
     "t": "2026-12-23T18:43:45.000Z"
    }
+  ],
+  "GLOH": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Glow Holdings, Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+    "url": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826009751/0001683168-26-009751-index.htm",
+    "t": "2026-12-23T18:51:01.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1397,
-  "news_since": "2026-12-23T18:49:00.843Z"
+  "news_since": "2026-12-23T18:53:05.896Z"
  },
  "days": {
   "2026-12-16": {
@@ -14219,7 +14226,7 @@
    "notes": []
   },
   "2026-12-23": {
-   "news_read": 194,
+   "news_read": 195,
    "screened": 136,
    "entered": 0,
    "exited": 0,
@@ -14293,7 +14300,7 @@
    "infra_usd": 0
   },
   "2026-12-23": {
-   "runs": 12,
+   "runs": 13,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14376,14 +14383,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-23T18:49:01.116Z"
+  "updated_at": "2026-12-23T18:53:06.021Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-24T09:30:00-05:00",
   "next_close": "2026-12-23T16:00:00-05:00",
-  "checked_at": "2026-12-23T18:49:01.116Z"
+  "checked_at": "2026-12-23T18:53:06.021Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14436,33 +14443,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T18:48:50.196Z"
+   "checked_at": "2026-12-23T18:53:03.603Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T18:48:50.206Z"
+   "checked_at": "2026-12-23T18:53:03.664Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T18:48:50.228Z"
+   "checked_at": "2026-12-23T18:53:03.785Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T18:48:50.359Z"
+   "checked_at": "2026-12-23T18:53:03.788Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-23T18:49:00.625Z"
+   "checked_at": "2026-12-23T18:53:05.797Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1414,
-  "last_tick": "2026-12-23T18:48:49.164Z",
+  "ticks": 1415,
+  "last_tick": "2026-12-23T18:53:02.597Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14471,7 +14478,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-23T18:49:01.118Z",
+ "updated_at": "2026-12-23T18:53:06.023Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
