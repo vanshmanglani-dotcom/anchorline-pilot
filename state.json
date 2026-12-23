@@ -2567,6 +2567,18 @@
    "pnl": 0,
    "muted": false,
    "history": []
+  },
+  "pub:blog.newsfilecorp.com": {
+   "label": "blog.newsfilecorp.com",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
   }
  },
  "trades": [
@@ -9332,7 +9344,9 @@
   "globenewswire:https://www.globenewswire.com/news-release/2026/12/23/3427097/14858/en/hii-and-graymatter-robotics-deploy-first-physical-ai-capability-at-ingalls-shipbuilding.html": 1798056187682,
   "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-508360": 1798056432040,
   "prnewswire:https://www.prnewswire.com/news-releases/syk-investors-have-opportunity-to-lead-stryker-corporation-securities-fraud-lawsuit-302974509.html": 1798056941152,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-132408": 1798057916937
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-132408": 1798057916937,
+  "prnewswire:https://www.prnewswire.com/news-releases/aadx-investors-have-opportunity-to-lead-applied-aerospace--defense-inc-securities-lawsuit-302974492.html": 1798058172789,
+  "bz:150575101": 1798058172789
  },
  "recent": {
   "BTE": [
@@ -9729,22 +9743,6 @@
     "headline": "Apple Releases Security Updates for iOS and iPadOS",
     "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70449287-angriffe-auf-iphones-apple-schliesst-mit-ios-27-3-1-eine-bereits-ausgenutzte-luecke-397.htm",
     "t": "2026-12-22T19:01:25Z"
-   }
-  ],
-  "GLTR": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by abrdn Precious Metals Basket ETF Trust: 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/1483386/000199937126028150/0001999371-26-028150-index.htm",
-    "t": "2026-12-21T20:36:10.000Z"
-   }
-  ],
-  "RCAT": [
-   {
-    "source": "prnewswire",
-    "headline": "RCAT Investors Have Opportunity to Lead Red Cat Holdings, Inc. Securities Fraud Lawsuit",
-    "url": "https://www.prnewswire.com/news-releases/rcat-investors-have-opportunity-to-lead-red-cat-holdings-inc-securities-fraud-lawsuit-302972999.html",
-    "t": "2026-12-21T20:35:00.000Z"
    }
   ],
   "CVRX": [
@@ -13828,11 +13826,27 @@
     "url": "https://www.sec.gov/Archives/edgar/data/2028735/000121390026132408/0001213900-26-132408-index.htm",
     "t": "2026-12-23T20:27:57.000Z"
    }
+  ],
+  "AADX": [
+   {
+    "source": "prnewswire",
+    "headline": "AADX Investors Have Opportunity to Lead Applied Aerospace & Defense, Inc. Securities Lawsuit",
+    "url": "https://www.prnewswire.com/news-releases/aadx-investors-have-opportunity-to-lead-applied-aerospace--defense-inc-securities-lawsuit-302974492.html",
+    "t": "2026-12-23T20:34:00.000Z"
+   }
+  ],
+  "SGML": [
+   {
+    "source": "pub:blog.newsfilecorp.com",
+    "headline": "Sigma Lithium Announces Additional Lithium Fines Sale and US$96 Million Revolver",
+    "url": "https://blog.newsfilecorp.com/post/10-press-releases-that-stood-out-in-2026",
+    "t": "2026-12-23T20:31:51Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1397,
-  "news_since": "2026-12-23T20:31:57.000Z"
+  "news_since": "2026-12-23T20:36:13.751Z"
  },
  "days": {
   "2026-12-16": {
@@ -13931,13 +13945,13 @@
    "notes": []
   },
   "2026-12-23": {
-   "news_read": 262,
-   "screened": 195,
+   "news_read": 264,
+   "screened": 197,
    "entered": 0,
    "exited": 0,
    "skipped": {
     "news link may not open for readers": 42,
-    "no clear catalyst": 133,
+    "no clear catalyst": 135,
     "conviction too low": 6,
     "stale news": 3,
     "negative news (long-only pilot)": 5,
@@ -14005,7 +14019,7 @@
    "infra_usd": 0
   },
   "2026-12-23": {
-   "runs": 40,
+   "runs": 41,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14088,14 +14102,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-23T20:31:57.031Z"
+  "updated_at": "2026-12-23T20:36:13.860Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-24T09:30:00-05:00",
   "next_close": "2026-12-23T16:00:00-05:00",
-  "checked_at": "2026-12-23T20:31:57.031Z"
+  "checked_at": "2026-12-23T20:36:13.860Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14147,43 +14161,45 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-23T20:31:56.779Z"
+   "count": 1,
+   "checked_at": "2026-12-23T20:36:11.434Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:31:56.823Z"
+   "checked_at": "2026-12-23T20:36:11.556Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T20:31:56.822Z"
+   "checked_at": "2026-12-23T20:36:11.433Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-23T20:31:56.753Z"
+   "count": 1,
+   "checked_at": "2026-12-23T20:36:11.577Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-23T20:31:56.937Z"
+   "count": 0,
+   "checked_at": "2026-12-23T20:36:12.788Z"
   }
  },
  "health": {
-  "warnings": [],
-  "ticks": 1442,
-  "last_tick": "2026-12-23T20:31:55.345Z",
+  "warnings": [
+   "Gemini call failed, so the keyword rulebook was used: HTTP 429 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
+  ],
+  "ticks": 1443,
+  "last_tick": "2026-12-23T20:35:58.646Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
   "mail": "ok",
   "model": "gemini-3.8-flash",
   "model_provider": "gemini",
-  "screening": "Gemini"
+  "screening": "rules"
  },
- "updated_at": "2026-12-23T20:31:57.033Z",
+ "updated_at": "2026-12-23T20:36:13.862Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
