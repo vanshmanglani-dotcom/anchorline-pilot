@@ -9673,14 +9673,6 @@
     "t": "2026-12-23T19:01:50Z"
    }
   ],
-  "SKHY": [
-   {
-    "source": "prnewswire",
-    "headline": "Rosen Law Firm Encourages SK hynix Inc. Investors to Inquire About Securities Class Action Investigation - SKHY",
-    "url": "https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-sk-hynix-inc-investors-to-inquire-about-securities-class-action-investigation---skhy-302972972.html",
-    "t": "2026-12-21T19:57:00.000Z"
-   }
-  ],
   "PGR": [
    {
     "source": "pub:marketscreener.com",
@@ -13870,7 +13862,7 @@
  },
  "cursors": {
   "mail_last_uid": 1397,
-  "news_since": "2026-12-23T19:55:00.684Z"
+  "news_since": "2026-12-23T19:59:04.267Z"
  },
  "days": {
   "2026-12-16": {
@@ -14043,7 +14035,7 @@
    "infra_usd": 0
   },
   "2026-12-23": {
-   "runs": 30,
+   "runs": 31,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14126,14 +14118,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-23T19:55:00.770Z"
+  "updated_at": "2026-12-23T19:59:04.330Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-24T09:30:00-05:00",
   "next_close": "2026-12-23T16:00:00-05:00",
-  "checked_at": "2026-12-23T19:55:00.770Z"
+  "checked_at": "2026-12-23T19:59:04.330Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14186,33 +14178,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:55:00.204Z"
+   "checked_at": "2026-12-23T19:59:03.875Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:55:00.249Z"
+   "checked_at": "2026-12-23T19:59:03.917Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:55:00.335Z"
+   "checked_at": "2026-12-23T19:59:03.911Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:55:00.174Z"
+   "checked_at": "2026-12-23T19:59:03.968Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:55:00.483Z"
+   "checked_at": "2026-12-23T19:59:04.252Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1432,
-  "last_tick": "2026-12-23T19:54:59.088Z",
+  "ticks": 1433,
+  "last_tick": "2026-12-23T19:59:02.584Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14221,7 +14213,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-23T19:55:00.772Z",
+ "updated_at": "2026-12-23T19:59:04.332Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
