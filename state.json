@@ -2555,6 +2555,18 @@
    "pnl": 0,
    "muted": false,
    "history": []
+  },
+  "pub:irw-press.com": {
+   "label": "irw-press.com",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
   }
  },
  "trades": [
@@ -4002,17 +4014,6 @@
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-18T14:40:17.879Z",
-   "symbol": "ADBE",
-   "headline": "Wells Fargo Adjusts Adobe Price Target",
-   "source": "pub:moomoo.com",
-   "url": "https://www.moomoo.com/hans/news/flash/1008037335/adobe-inc-wells-fargo-cuts-target-price-to-180-from",
-   "published_at": "2026-12-18T14:32:11Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine price target update does not represent a material trading catalyst."
-  },
   {
    "t": "2026-12-18T14:40:17.879Z",
    "symbol": "GTLB",
@@ -8430,6 +8431,18 @@
    "bucket": "pilot ended",
    "score": 0.751,
    "reason": "The pilot window has closed."
+  },
+  {
+   "t": "2026-12-23T20:03:08.613Z",
+   "symbol": "NZ",
+   "headline": "Monumental Energy Corp. Reports Royalty Payments from New Zealand Energy Corp. Projects",
+   "source": "pub:irw-press.com",
+   "url": "https://irw-press.com/de/monumental-energy-gibt-erhalt-von-royalty-zahlungen-bekannt-und-stellt-update-hinsichtlich-waihapa-ngaere-bereit/",
+   "published_at": "2026-12-23T20:01:39Z",
+   "action": "skip",
+   "bucket": "conviction too low",
+   "score": 0.428,
+   "reason": "Score 0.428 is below the bar of 0.55 (event strength 0.45, source trust 0.45). Headline reports a partnership, which usually lifts a stock over the next session or two."
   }
  ],
  "seen": {
@@ -9324,7 +9337,13 @@
   "prnewswire:https://www.prnewswire.com/news-releases/berger-montague-pc-investigating-potential-claims-on-behalf-of-investors-in-freedom-holding-corp-nasdaq-frhc-302974458.html": 1798053719722,
   "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-058101": 1798054964570,
   "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-132386": 1798055211263,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001140361-26-049431": 1798055211263
+  "sec:urn:tag:sec.gov,2008:accession-number=0001140361-26-049431": 1798055211263,
+  "bz:150542790": 1798056187682,
+  "bz:150542789": 1798056187682,
+  "bz:150542788": 1798056187682,
+  "bz:150542787": 1798056187682,
+  "bz:150542786": 1798056187682,
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/23/3427097/14858/en/hii-and-graymatter-robotics-deploy-first-physical-ai-capability-at-ingalls-shipbuilding.html": 1798056187682
  },
  "recent": {
   "BTE": [
@@ -9676,24 +9695,12 @@
   "PGR": [
    {
     "source": "pub:marketscreener.com",
-    "headline": "Progressive Insider Sells Shares Worth $621,657",
-    "url": "https://www.marketscreener.com/news/progressive-insider-sold-shares-worth-621-657-according-to-a-recent-sec-filing-ce7850d3da8cf023",
-    "t": "2026-12-21T20:02:34Z"
-   },
-   {
-    "source": "pub:marketscreener.com",
     "headline": "Progressive Corporation Insider Executes Stock Sale",
     "url": "https://www.marketscreener.com/news/progressive-corp-insider-sold-shares-worth-277-781-according-to-a-recent-sec-filing-ce7959dade88f127",
     "t": "2026-12-23T16:02:06Z"
    }
   ],
   "GS": [
-   {
-    "source": "pub:marketscreener.com",
-    "headline": "Goldman Sachs Adjusts Price Target on Carnival Corporation",
-    "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-carnival-to-40-from-35-ce7850d3d98aff2d",
-    "t": "2026-12-21T20:02:32Z"
-   },
    {
     "source": "pub:de.marketscreener.com",
     "headline": "Goldman Sachs Issues Sell Rating for SSP Group plc",
@@ -9713,37 +9720,7 @@
     "t": "2026-12-23T19:02:21Z"
    }
   ],
-  "RY": [
-   {
-    "source": "pub:investingnews.com",
-    "headline": "RBC CEO Dave McKay Scheduled to Speak at Canadian Bank CEO Conference",
-    "url": "https://investingnews.com/dave-mckay-of-rbc-to-speak-at-rbc-capital-markets-2027-canadian-bank-ceo-conference/",
-    "t": "2026-12-21T20:01:45Z"
-   }
-  ],
-  "CVX": [
-   {
-    "source": "pub:africa.com",
-    "headline": "Chevron Secures Contract Area 106 in Libya's Sirte Basin",
-    "url": "https://africa.com/apo/libyas-highway-to-2-million-barrels-per-day-bpd-opens-new-frontiers-for-oil-and-gas-investment",
-    "t": "2026-12-21T20:01:42Z"
-   }
-  ],
-  "APH": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Jefferies Initiates Coverage on Amphenol Corporation",
-    "url": "https://www.moomoo.com/hant/news/flash/1008186081/amphenol-corp-jefferies-assumes-coverage-with-buy-rating-target-price",
-    "t": "2026-12-21T20:01:42Z"
-   }
-  ],
   "MCK": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Deutsche Bank Maintains Buy Rating and Price Target for McKesson",
-    "url": "https://www.moomoo.com/hans/news/post/1008205118/mckesson-may-benefit-from-new-medicare-drug-pricing-rules-deutsche",
-    "t": "2026-12-21T20:01:38Z"
-   },
    {
     "source": "pub:businesswire.com",
     "headline": "McKesson Corporation Announces Third Quarter Fiscal 2027 Earnings Release Date",
@@ -9752,12 +9729,6 @@
    }
   ],
   "META": [
-   {
-    "source": "pub:moomoo.com",
-    "headline": "Stifel Maintains Buy Rating and $765 Price Target for Meta Platforms",
-    "url": "https://www.moomoo.com/news/post/1008190359/stifel-maintains-meta-platforms-metaus-with-buy-rating-maintains-target",
-    "t": "2026-12-21T20:01:33Z"
-   },
    {
     "source": "pub:marketscreener.com",
     "headline": "Meta Smart Glasses Face Potential Regulatory Ban in the Netherlands",
@@ -9772,12 +9743,6 @@
    }
   ],
   "AAPL": [
-   {
-    "source": "pub:appleosophy.com",
-    "headline": "Apple Expands AirPods Hearing Aid Support to Mexico",
-    "url": "https://appleosophy.com/2026/12/21/apple-expands-airpods-pro-hearing-aid-support-to-mexico/",
-    "t": "2026-12-21T20:01:32Z"
-   },
    {
     "source": "pub:finanznachrichten.de",
     "headline": "Apple Releases Security Updates for iOS and iPadOS",
@@ -10683,6 +10648,12 @@
     "headline": "BlackRock, Inc. Reports Change in Voting Rights in Adtran Holdings, Inc.",
     "url": "https://www.finanzen.at/nachrichten/aktien/eqs-pvr-adtran-holdings-inc-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036852117",
     "t": "2026-12-23T19:01:39Z"
+   },
+   {
+    "source": "pub:finanzen.ch",
+    "headline": "BlackRock, Inc. Reports Change in Voting Rights in LEG Immobilien SE",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-leg-immobilien-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036852142",
+    "t": "2026-12-23T20:01:40Z"
    }
   ],
   "QCOM": [
@@ -12185,6 +12156,12 @@
     "headline": "BMO CEO Darryl White to Speak at RBC Capital Markets Canadian Bank CEO Conference",
     "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_0d7660f8-2270-4eb1-87ea-defb0919dc03",
     "t": "2026-12-22T19:01:47Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "Bank of Montreal Leads $250 Million Credit Facility Renewal for Taiga Building Products",
+    "url": "https://www.newswire.ca/news-releases/taiga-announces-renewal-of-senior-credit-facility-894380542.html",
+    "t": "2026-12-23T20:01:34Z"
    }
   ],
   "OWL": [
@@ -12365,6 +12342,12 @@
     "headline": "Microsoft Resolves Xbox Service Outage",
     "url": "https://www.marketscreener.com/news/microsoft-resolves-xbox-outage-citing-server-issue-update-ce7959dad888f527",
     "t": "2026-12-22T20:01:36Z"
+   },
+   {
+    "source": "globenewswire",
+    "headline": "UK CMA Continues Investigation into Microsoft's Business Software Ecosystem",
+    "url": "https://www.globenewswire.com/news-release/2026/12/23/3427018/28124/en/cma-s-microsoft-business-software-ecosystem-strategic-market-status-decision-cloud-licensing-requires-separate-consultation-2027-ai-security-and-enterprise-software-outlook.html",
+    "t": "2026-12-23T20:01:26Z"
    }
   ],
   "ABT": [
@@ -13801,6 +13784,12 @@
     "headline": "SpaceX Successfully Recovers Starship Spacecraft and Super Heavy Booster",
     "url": "https://www.barchart.com/story/news/9414211/dear-spacex-stock-fans-elon-musk-just-made-history-the-next-big-test-could-come-in-january",
     "t": "2026-12-23T19:01:33Z"
+   },
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "SpaceX Implements Speed Limits on Starlink to Curb Unauthorized Drone Usage",
+    "url": "https://www.marketscreener.com/news/spacex-says-unauthorized-drone-usage-on-starlink-network-in-ukraine-was-extensive-ce7959dade8ffe25",
+    "t": "2026-12-23T20:02:00Z"
    }
   ],
   "V": [
@@ -13858,11 +13847,27 @@
     "url": "https://www.sec.gov/Archives/edgar/data/2011514/000114036126049431/0001140361-26-049431-index.htm",
     "t": "2026-12-23T19:42:59.000Z"
    }
+  ],
+  "NZ": [
+   {
+    "source": "pub:irw-press.com",
+    "headline": "Monumental Energy Corp. Reports Royalty Payments from New Zealand Energy Corp. Projects",
+    "url": "https://irw-press.com/de/monumental-energy-gibt-erhalt-von-royalty-zahlungen-bekannt-und-stellt-update-hinsichtlich-waihapa-ngaere-bereit/",
+    "t": "2026-12-23T20:01:39Z"
+   }
+  ],
+  "HII": [
+   {
+    "source": "globenewswire",
+    "headline": "HII and GrayMatter Robotics Deploy First Physical AI Capability at Ingalls Shipbuilding",
+    "url": "https://www.globenewswire.com/news-release/2026/12/23/3427097/14858/en/hii-and-graymatter-robotics-deploy-first-physical-ai-capability-at-ingalls-shipbuilding.html",
+    "t": "2026-12-23T20:00:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1397,
-  "news_since": "2026-12-23T19:59:04.267Z"
+  "news_since": "2026-12-23T20:03:08.622Z"
  },
  "days": {
   "2026-12-16": {
@@ -13961,14 +13966,14 @@
    "notes": []
   },
   "2026-12-23": {
-   "news_read": 253,
-   "screened": 189,
+   "news_read": 259,
+   "screened": 195,
    "entered": 0,
    "exited": 0,
    "skipped": {
-    "news link may not open for readers": 41,
-    "no clear catalyst": 129,
-    "conviction too low": 5,
+    "news link may not open for readers": 42,
+    "no clear catalyst": 133,
+    "conviction too low": 6,
     "stale news": 3,
     "negative news (long-only pilot)": 5,
     "not a company event": 2,
@@ -14035,7 +14040,7 @@
    "infra_usd": 0
   },
   "2026-12-23": {
-   "runs": 31,
+   "runs": 32,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14118,14 +14123,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-23T19:59:04.330Z"
+  "updated_at": "2026-12-23T20:03:08.659Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-24T09:30:00-05:00",
   "next_close": "2026-12-23T16:00:00-05:00",
-  "checked_at": "2026-12-23T19:59:04.330Z"
+  "checked_at": "2026-12-23T20:03:08.659Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14178,42 +14183,44 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:59:03.875Z"
+   "checked_at": "2026-12-23T20:03:07.258Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:59:03.917Z"
+   "checked_at": "2026-12-23T20:03:07.281Z"
   },
   "globenewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-23T19:59:03.911Z"
+   "count": 1,
+   "checked_at": "2026-12-23T20:03:07.321Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-23T19:59:03.968Z"
+   "count": 5,
+   "checked_at": "2026-12-23T20:03:07.234Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:59:04.252Z"
+   "checked_at": "2026-12-23T20:03:07.682Z"
   }
  },
  "health": {
-  "warnings": [],
-  "ticks": 1433,
-  "last_tick": "2026-12-23T19:59:02.584Z",
+  "warnings": [
+   "Gemini call failed, so the keyword rulebook was used: HTTP 429 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
+  ],
+  "ticks": 1434,
+  "last_tick": "2026-12-23T20:03:06.031Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
   "mail": "ok",
   "model": "gemini-3.8-flash",
   "model_provider": "gemini",
-  "screening": "Gemini"
+  "screening": "rules"
  },
- "updated_at": "2026-12-23T19:59:04.332Z",
+ "updated_at": "2026-12-23T20:03:08.661Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
