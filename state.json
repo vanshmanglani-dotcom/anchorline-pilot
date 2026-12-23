@@ -9565,14 +9565,6 @@
     "t": "2026-12-21T20:56:00.000Z"
    }
   ],
-  "INTC": [
-   {
-    "source": "prnewswire",
-    "headline": "INTC Deadline: INTC Investors Have Opportunity to Lead Intel Corporation Securities Fraud Lawsuit",
-    "url": "https://www.prnewswire.com/news-releases/intc-deadline-intc-investors-have-opportunity-to-lead-intel-corporation-securities-fraud-lawsuit-302972405.html",
-    "t": "2026-12-21T19:34:00.000Z"
-   }
-  ],
   "BRBY": [
    {
     "source": "pub:investegate.co.uk",
@@ -9677,14 +9669,6 @@
     "headline": "KeyBanc Downgrades Vistra Corp. to Hold",
     "url": "https://www.moomoo.com/news/post/1008386337/keybanc-downgrades-vistra-energy-vstus-to-hold-rating",
     "t": "2026-12-23T19:01:50Z"
-   }
-  ],
-  "MELI": [
-   {
-    "source": "pub:negociosmagazine.com",
-    "headline": "MercadoLibre Establishes First Permanent U.S. Corporate Headquarters in Miami",
-    "url": "https://www.negociosmagazine.com/mercado-libre-establece-su-primera-sede-permanente-en-estados-unidos-en-wynwood-miami/",
-    "t": "2026-12-21T19:33:08Z"
    }
   ],
   "HYOR": [
@@ -13882,7 +13866,7 @@
  },
  "cursors": {
   "mail_last_uid": 1397,
-  "news_since": "2026-12-23T19:30:13.501Z"
+  "news_since": "2026-12-23T19:34:19.891Z"
  },
  "days": {
   "2026-12-16": {
@@ -14055,7 +14039,7 @@
    "infra_usd": 0
   },
   "2026-12-23": {
-   "runs": 23,
+   "runs": 24,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14138,14 +14122,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-23T19:30:14.513Z"
+  "updated_at": "2026-12-23T19:34:19.962Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-24T09:30:00-05:00",
   "next_close": "2026-12-23T16:00:00-05:00",
-  "checked_at": "2026-12-23T19:30:14.513Z"
+  "checked_at": "2026-12-23T19:34:19.962Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14198,33 +14182,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:30:12.639Z"
+   "checked_at": "2026-12-23T19:34:17.745Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:30:12.763Z"
+   "checked_at": "2026-12-23T19:34:17.779Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:30:12.779Z"
+   "checked_at": "2026-12-23T19:34:17.848Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:30:12.755Z"
+   "checked_at": "2026-12-23T19:34:17.751Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-23T19:30:13.041Z"
+   "checked_at": "2026-12-23T19:34:19.790Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1425,
-  "last_tick": "2026-12-23T19:30:10.491Z",
+  "ticks": 1426,
+  "last_tick": "2026-12-23T19:34:16.301Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14233,7 +14217,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-23T19:30:14.515Z",
+ "updated_at": "2026-12-23T19:34:19.964Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
