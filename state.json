@@ -9656,12 +9656,6 @@
    {
     "source": "sec_edgar_8k",
     "headline": "8-K filed by NEWS CORP: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000287/0001564708-26-000287-index.htm",
-    "t": "2026-12-22T01:17:58.000Z"
-   },
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by NEWS CORP: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
     "url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000288/0001564708-26-000288-index.htm",
     "t": "2026-12-23T01:50:38.000Z"
    }
@@ -11284,46 +11278,6 @@
     "headline": "8-K filed by OMEROS CORP: 8.01 Other Events",
     "url": "https://www.sec.gov/Archives/edgar/data/1285819/000155278126000582/0001552781-26-000582-index.htm",
     "t": "2026-12-22T11:00:33.000Z"
-   }
-  ],
-  "AOS": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by SMITH A O CORP: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/91142/000009114226000111/0000091142-26-000111-index.htm",
-    "t": "2026-12-22T00:48:31.000Z"
-   }
-  ],
-  "SPAI": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Safe Pro Group Inc.: 5.07 Submission of Matters to a Vote of Security Holders; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/2011208/000149315226057716/0001493152-26-057716-index.htm",
-    "t": "2026-12-22T00:02:49.000Z"
-   }
-  ],
-  "WAFD": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by WAFD INC: 5.07 Submission of Matters to a Vote of Security Holders; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/936528/000114036126049071/0001140361-26-049071-index.htm",
-    "t": "2026-12-21T23:50:46.000Z"
-   }
-  ],
-  "SOAR": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by SOAR AI, Inc.: 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; 5.07 Submission of Matters to a Vote of Security Holders; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226057713/0001493152-26-057713-index.htm",
-    "t": "2026-12-21T23:39:34.000Z"
-   }
-  ],
-  "NSIT": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by INSIGHT ENTERPRISES INC: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/932696/000093269626000097/0000932696-26-000097-index.htm",
-    "t": "2026-12-21T23:38:47.000Z"
    }
   ],
   "ELIX": [
@@ -13798,7 +13752,7 @@
   ]
  },
  "cursors": {
-  "mail_last_uid": 1397,
+  "mail_last_uid": 1402,
   "news_since": "2026-12-23T20:56:54.246Z"
  },
  "days": {
@@ -13972,7 +13926,7 @@
    "infra_usd": 0
   },
   "2026-12-23": {
-   "runs": 50,
+   "runs": 51,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -14055,14 +14009,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-23T23:28:50.433Z"
+  "updated_at": "2026-12-24T03:40:35.157Z"
  },
  "positions": [],
  "clock": {
   "is_open": false,
   "next_open": "2026-12-24T09:30:00-05:00",
   "next_close": "2026-12-24T13:00:00-05:00",
-  "checked_at": "2026-12-23T23:28:50.433Z"
+  "checked_at": "2026-12-24T03:40:35.157Z"
  },
  "calendar": [
   "2026-12-02",
@@ -14140,8 +14094,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1452,
-  "last_tick": "2026-12-23T23:28:48.856Z",
+  "ticks": 1453,
+  "last_tick": "2026-12-24T03:40:32.937Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14150,7 +14104,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-23T23:28:50.436Z",
+ "updated_at": "2026-12-24T03:40:35.159Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
@@ -14282,7 +14236,7 @@
   }
  ],
  "email_counts": {
-  "ignored": 105
+  "ignored": 109
  },
  "final_report_sent": true
 }
