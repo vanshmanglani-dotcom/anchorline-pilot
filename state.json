@@ -9811,14 +9811,6 @@
     "t": "2026-12-23T13:16:12.000Z"
    }
   ],
-  "NWSA": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by NEWS CORP: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000288/0001564708-26-000288-index.htm",
-    "t": "2026-12-23T01:50:38.000Z"
-   }
-  ],
   "VST": [
    {
     "source": "globenewswire",
@@ -10067,22 +10059,6 @@
     "headline": "Shell Discloses PDMR Share Acquisitions",
     "url": "https://www.globenewswire.com/news-release/2026/12/24/3427236/0/en/director-pdmr-shareholding.html",
     "t": "2026-12-24T17:31:30Z"
-   }
-  ],
-  "SOC": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Sable Offshore Corp.: 1.01 Entry into a Material Definitive Agreement; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1831481/000183148126000132/0001831481-26-000132-index.htm",
-    "t": "2026-12-23T02:05:02.000Z"
-   }
-  ],
-  "CLNN": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Clene Inc.: 1.01 Entry into a Material Definitive Agreement; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1822791/000143774926040629/0001437749-26-040629-index.htm",
-    "t": "2026-12-23T02:36:57.000Z"
    }
   ],
   "BIOA": [
@@ -11363,38 +11339,6 @@
     "headline": "8-K filed by AMASS BRANDS: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 5.07 Submission of Matters to a Vote of Security Holders; 9.01 Financial Statements and Exhibits",
     "url": "https://www.sec.gov/Archives/edgar/data/1851491/000157587226000849/0001575872-26-000849-index.htm",
     "t": "2026-12-23T11:21:48.000Z"
-   }
-  ],
-  "CNDA": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Concord Acquisition Corp II: 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; 5.07 Submission of Matters to a Vote of Security Holders; 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/1851959/000110465926140241/0001104659-26-140241-index.htm",
-    "t": "2026-12-23T02:52:23.000Z"
-   }
-  ],
-  "BPAC": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Blueport Acquisition Ltd: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/2064177/000118518526006205/0001185185-26-006205-index.htm",
-    "t": "2026-12-23T01:46:56.000Z"
-   }
-  ],
-  "SNAL": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Snail, Inc.: 1.01 Entry into a Material Definitive Agreement; 3.02 Unregistered Sales of Equity Securities; 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year",
-    "url": "https://www.sec.gov/Archives/edgar/data/1886894/000149315226057958/0001493152-26-057958-index.htm",
-    "t": "2026-12-23T01:14:16.000Z"
-   }
-  ],
-  "LUNR": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Intuitive Machines, Inc.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1844452/000119312526507104/0001193125-26-507104-index.htm",
-    "t": "2026-12-23T00:33:34.000Z"
    }
   ],
   "GIFT": [
@@ -12871,7 +12815,7 @@
   ]
  },
  "cursors": {
-  "mail_last_uid": 1420,
+  "mail_last_uid": 1421,
   "news_since": "2026-12-24T17:55:56.384Z"
  },
  "days": {
@@ -13069,7 +13013,7 @@
    "infra_usd": 0
   },
   "2026-12-24": {
-   "runs": 5,
+   "runs": 6,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13152,14 +13096,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-24T23:13:21.655Z"
+  "updated_at": "2026-12-25T03:21:05.262Z"
  },
  "positions": [],
  "clock": {
   "is_open": false,
   "next_open": "2026-12-28T09:30:00-05:00",
   "next_close": "2026-12-28T16:00:00-05:00",
-  "checked_at": "2026-12-24T23:13:21.655Z"
+  "checked_at": "2026-12-25T03:21:05.262Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13237,8 +13181,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1458,
-  "last_tick": "2026-12-24T23:13:20.103Z",
+  "ticks": 1459,
+  "last_tick": "2026-12-25T03:21:03.896Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -13247,7 +13191,7 @@
   "model_provider": "gemini",
   "screening": "rules"
  },
- "updated_at": "2026-12-24T23:13:21.657Z",
+ "updated_at": "2026-12-25T03:21:05.265Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
