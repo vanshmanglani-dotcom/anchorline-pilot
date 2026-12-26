@@ -10953,7 +10953,7 @@
   ]
  },
  "cursors": {
-  "mail_last_uid": 1428,
+  "mail_last_uid": 1437,
   "news_since": "2026-12-24T17:55:56.384Z"
  },
  "days": {
@@ -11165,6 +11165,14 @@
    "output_tokens": 0,
    "llm_usd": 0,
    "infra_usd": 0
+  },
+  "2026-12-26": {
+   "runs": 1,
+   "llm_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_usd": 0,
+   "infra_usd": 0
   }
  },
  "emails": [
@@ -11242,14 +11250,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-26T03:19:59.715Z"
+  "updated_at": "2026-12-26T10:33:59.406Z"
  },
  "positions": [],
  "clock": {
   "is_open": false,
   "next_open": "2026-12-28T09:30:00-05:00",
   "next_close": "2026-12-28T16:00:00-05:00",
-  "checked_at": "2026-12-26T03:19:59.715Z"
+  "checked_at": "2026-12-26T10:33:59.406Z"
  },
  "calendar": [
   "2026-12-02",
@@ -11281,7 +11289,8 @@
   "2027-01-11",
   "2027-01-12",
   "2027-01-13",
-  "2027-01-14"
+  "2027-01-14",
+  "2027-01-15"
  ],
  "macro": {
   "items": [
@@ -11331,8 +11340,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1463,
-  "last_tick": "2026-12-26T03:19:57.922Z",
+  "ticks": 1464,
+  "last_tick": "2026-12-26T10:33:56.610Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -11341,7 +11350,7 @@
   "model_provider": "gemini",
   "screening": "rules"
  },
- "updated_at": "2026-12-26T03:19:59.716Z",
+ "updated_at": "2026-12-26T10:33:59.408Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
@@ -11462,9 +11471,13 @@
   "2027-01-14": {
    "open": "09:30",
    "close": "16:00"
+  },
+  "2027-01-15": {
+   "open": "09:30",
+   "close": "16:00"
   }
  },
- "calendar_checked": "2026-12-25",
+ "calendar_checked": "2026-12-26",
  "unsent_report": null,
  "infra_costs": [
   {
@@ -11489,7 +11502,7 @@
   }
  ],
  "email_counts": {
-  "ignored": 133
+  "ignored": 142
  },
  "final_report_sent": true
 }
