@@ -8579,22 +8579,6 @@
   }
  ],
  "seen": {
-  "bz:149759292": 1797969938765,
-  "bz:149759291": 1797969938765,
-  "bz:149759290": 1797969938765,
-  "bz:149759289": 1797969938765,
-  "bz:149758264": 1797969938765,
-  "bz:149758263": 1797969938765,
-  "bz:149758262": 1797969938765,
-  "bz:149758261": 1797969938765,
-  "prnewswire:https://www.prnewswire.com/news-releases/expanding-access-to-care-in-rural-communities-302973772.html": 1797970449267,
-  "prnewswire:https://www.prnewswire.com/news-releases/inod-investors-have-opportunity-to-lead-innodata-inc-securities-fraud-lawsuit-302973820.html": 1797970694370,
-  "prnewswire:https://www.prnewswire.com/news-releases/kgc-deadline-kgc-investors-have-opportunity-to-lead-kinross-gold-corporation-securities-fraud-lawsuit-302973827.html": 1797971429750,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001050441-26-000117": 1797971951633,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-131904": 1797972195399,
-  "prnewswire:https://www.prnewswire.com/news-releases/lulu-deadline-lulu-investors-have-opportunity-to-lead-lululemon-athletica-inc-securities-fraud-lawsuit-302973838.html": 1797972438607,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-057872": 1797972682670,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-131912": 1797973170202,
   "sec:urn:tag:sec.gov,2008:accession-number=0001829126-26-013768": 1798049465369,
   "bz:150418316": 1798049465369,
   "bz:150418315": 1798049465369,
@@ -9035,7 +9019,7 @@
  },
  "recent": {},
  "cursors": {
-  "mail_last_uid": 1456,
+  "mail_last_uid": 1457,
   "news_since": "2026-12-24T17:55:56.384Z"
  },
  "days": {
@@ -9257,7 +9241,7 @@
    "infra_usd": 0
   },
   "2026-12-27": {
-   "runs": 3,
+   "runs": 4,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -9340,14 +9324,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-27T19:06:23.590Z"
+  "updated_at": "2026-12-27T23:13:02.025Z"
  },
  "positions": [],
  "clock": {
   "is_open": false,
   "next_open": "2026-12-28T09:30:00-05:00",
   "next_close": "2026-12-28T16:00:00-05:00",
-  "checked_at": "2026-12-27T19:06:23.590Z"
+  "checked_at": "2026-12-27T23:13:02.025Z"
  },
  "calendar": [
   "2026-12-02",
@@ -9430,8 +9414,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1470,
-  "last_tick": "2026-12-27T19:06:22.476Z",
+  "ticks": 1471,
+  "last_tick": "2026-12-27T23:13:00.195Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -9440,7 +9424,7 @@
   "model_provider": "gemini",
   "screening": "rules"
  },
- "updated_at": "2026-12-27T19:06:23.592Z",
+ "updated_at": "2026-12-27T23:13:02.026Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
@@ -9592,7 +9576,7 @@
   }
  ],
  "email_counts": {
-  "ignored": 160
+  "ignored": 161
  },
  "final_report_sent": true
 }
