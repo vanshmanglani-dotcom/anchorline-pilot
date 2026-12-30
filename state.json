@@ -9030,7 +9030,8 @@
   "bz:152301594": 1798660961963,
   "bz:152301593": 1798660961963,
   "bz:152301592": 1798660961963,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-133989": 1798662193086
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-133989": 1798662193086,
+  "bz:152316178": 1798662949686
  },
  "recent": {
   "LZM": [
@@ -10850,11 +10851,19 @@
     "url": "https://www.sec.gov/Archives/edgar/data/95572/000121390026133989/0001213900-26-133989-index.htm",
     "t": "2026-12-30T20:18:53.000Z"
    }
+  ],
+  "NEXA": [
+   {
+    "source": "pub:allpennystocks.com",
+    "headline": "Nexa Resources S.A. Projects 6% Increase in 2026 Consolidated Zinc Production",
+    "url": "https://www.allpennystocks.com/newswires/9623527/can-nexa-maintain-its-zinc-production-momentum-in-upcoming-quarters",
+    "t": "2026-12-30T20:31:46Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1489,
-  "news_since": "2026-12-30T20:31:40.952Z"
+  "news_since": "2026-12-30T20:35:49.804Z"
  },
  "days": {
   "2026-12-16": {
@@ -10985,13 +10994,13 @@
    "notes": []
   },
   "2026-12-30": {
-   "news_read": 248,
-   "screened": 186,
+   "news_read": 249,
+   "screened": 187,
    "entered": 0,
    "exited": 0,
    "skipped": {
     "news link may not open for readers": 17,
-    "no clear catalyst": 149,
+    "no clear catalyst": 150,
     "conviction too low": 2,
     "not a company event": 6,
     "stale news": 12,
@@ -11115,7 +11124,7 @@
    "infra_usd": 0
   },
   "2026-12-30": {
-   "runs": 44,
+   "runs": 45,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -11198,14 +11207,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-30T20:31:40.971Z"
+  "updated_at": "2026-12-30T20:35:49.839Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-31T09:30:00-05:00",
   "next_close": "2026-12-30T16:00:00-05:00",
-  "checked_at": "2026-12-30T20:31:40.971Z"
+  "checked_at": "2026-12-30T20:35:49.839Z"
  },
  "calendar": [
   "2026-12-02",
@@ -11268,42 +11277,44 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T20:31:40.817Z"
+   "checked_at": "2026-12-30T20:35:44.002Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T20:31:40.857Z"
+   "checked_at": "2026-12-30T20:35:44.017Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T20:31:40.858Z"
+   "checked_at": "2026-12-30T20:35:44.130Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-30T20:31:40.799Z"
+   "count": 1,
+   "checked_at": "2026-12-30T20:35:44.005Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T20:31:40.935Z"
+   "checked_at": "2026-12-30T20:35:49.686Z"
   }
  },
  "health": {
-  "warnings": [],
-  "ticks": 1522,
-  "last_tick": "2026-12-30T20:31:39.373Z",
+  "warnings": [
+   "Gemini call failed, so the keyword rulebook was used: HTTP 403 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
+  ],
+  "ticks": 1523,
+  "last_tick": "2026-12-30T20:35:42.658Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
   "mail": "ok",
   "model": "gemini-3.8-flash",
   "model_provider": "gemini",
-  "screening": "Gemini"
+  "screening": "rules"
  },
- "updated_at": "2026-12-30T20:31:40.972Z",
+ "updated_at": "2026-12-30T20:35:49.841Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
