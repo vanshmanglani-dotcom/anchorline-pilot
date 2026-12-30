@@ -8905,7 +8905,8 @@
   "bz:152246456": 1798653735738,
   "bz:152246455": 1798653735738,
   "bz:152246454": 1798653735738,
-  "bz:152246453": 1798653735738
+  "bz:152246453": 1798653735738,
+  "fed:https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm": 1798657255795
  },
  "recent": {
   "LZM": [
@@ -10363,7 +10364,7 @@
  },
  "cursors": {
   "mail_last_uid": 1489,
-  "news_since": "2026-12-30T18:56:36.972Z"
+  "news_since": "2026-12-30T19:00:56.001Z"
  },
  "days": {
   "2026-12-16": {
@@ -10494,7 +10495,7 @@
    "notes": []
   },
   "2026-12-30": {
-   "news_read": 196,
+   "news_read": 197,
    "screened": 142,
    "entered": 0,
    "exited": 0,
@@ -10624,7 +10625,7 @@
    "infra_usd": 0
   },
   "2026-12-30": {
-   "runs": 18,
+   "runs": 19,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -10707,14 +10708,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-30T18:56:37.173Z"
+  "updated_at": "2026-12-30T19:00:56.205Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-31T09:30:00-05:00",
   "next_close": "2026-12-30T16:00:00-05:00",
-  "checked_at": "2026-12-30T18:56:37.173Z"
+  "checked_at": "2026-12-30T19:00:56.205Z"
  },
  "calendar": [
   "2026-12-02",
@@ -10765,6 +10766,11 @@
     "t": "2026-12-17T20:30:00.000Z",
     "headline": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
+   },
+   {
+    "t": "2026-12-30T19:00:00.000Z",
+    "headline": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
    }
   ]
  },
@@ -10772,33 +10778,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T18:56:30.143Z"
+   "checked_at": "2026-12-30T19:00:42.723Z"
   },
   "federal_reserve": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-30T18:56:30.184Z"
+   "count": 1,
+   "checked_at": "2026-12-30T19:00:42.721Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T18:56:30.233Z"
+   "checked_at": "2026-12-30T19:00:42.837Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T18:56:30.289Z"
+   "checked_at": "2026-12-30T19:00:42.868Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T18:56:36.770Z"
+   "checked_at": "2026-12-30T19:00:55.794Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1496,
-  "last_tick": "2026-12-30T18:56:28.560Z",
+  "ticks": 1497,
+  "last_tick": "2026-12-30T19:00:41.453Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -10807,7 +10813,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-30T18:56:37.174Z",
+ "updated_at": "2026-12-30T19:00:56.207Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
