@@ -10362,8 +10362,8 @@
   ]
  },
  "cursors": {
-  "mail_last_uid": 1488,
-  "news_since": "2026-12-30T18:14:37.207Z"
+  "mail_last_uid": 1489,
+  "news_since": "2026-12-30T18:18:41.796Z"
  },
  "days": {
   "2026-12-16": {
@@ -10624,7 +10624,7 @@
    "infra_usd": 0
   },
   "2026-12-30": {
-   "runs": 6,
+   "runs": 7,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -10707,14 +10707,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-30T18:14:37.219Z"
+  "updated_at": "2026-12-30T18:18:41.809Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-31T09:30:00-05:00",
   "next_close": "2026-12-30T16:00:00-05:00",
-  "checked_at": "2026-12-30T18:14:37.219Z"
+  "checked_at": "2026-12-30T18:18:41.809Z"
  },
  "calendar": [
   "2026-12-02",
@@ -10772,33 +10772,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T18:14:36.952Z"
+   "checked_at": "2026-12-30T18:18:41.469Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T18:14:37.007Z"
+   "checked_at": "2026-12-30T18:18:41.482Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T18:14:37.038Z"
+   "checked_at": "2026-12-30T18:18:41.492Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T18:14:36.964Z"
+   "checked_at": "2026-12-30T18:18:41.428Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T18:14:37.191Z"
+   "checked_at": "2026-12-30T18:18:41.781Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1484,
-  "last_tick": "2026-12-30T18:14:34.662Z",
+  "ticks": 1485,
+  "last_tick": "2026-12-30T18:18:39.531Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -10807,7 +10807,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-30T18:14:37.221Z",
+ "updated_at": "2026-12-30T18:18:41.811Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
@@ -10959,7 +10959,7 @@
   }
  ],
  "email_counts": {
-  "ignored": 189
+  "ignored": 190
  },
  "final_report_sent": true
 }
