@@ -2831,6 +2831,54 @@
    "pnl": 0,
    "muted": false,
    "history": []
+  },
+  "pub:theguardian.com": {
+   "label": "theguardian.com",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
+  },
+  "pub:ca.billboard.com": {
+   "label": "ca.billboard.com",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
+  },
+  "pub:themainewire.com": {
+   "label": "themainewire.com",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
+  },
+  "pub:valuespectrum.com": {
+   "label": "valuespectrum.com",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
   }
  },
  "trades": [
@@ -4278,28 +4326,6 @@
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-18T16:04:03.494Z",
-   "symbol": "NOK",
-   "headline": "Nokia Participates in CENGN Living Lab Smart Building Project",
-   "source": "pub:einpresswire.com",
-   "url": "https://www.einpresswire.com/article/963545281/eight-new-cengn-living-lab-projects-announced-valued-at-4-9-million-for-canadian-startups",
-   "published_at": "2026-12-18T16:02:05Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Participation in a living lab smart building project is routine and financially immaterial for Nokia."
-  },
-  {
-   "t": "2026-12-18T16:04:03.494Z",
-   "symbol": "MRNA",
-   "headline": "Wall Street Analysts Update Ratings and Price Targets for Moderna",
-   "source": "pub:moomoo.com",
-   "url": "https://www.moomoo.com/hans/news/post/1008046637/a-quick-look-at-today-s-ratings-for-moderna-mrnaus",
-   "published_at": "2026-12-18T16:01:55Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Analyst action roundups are non-tradeable recap content."
-  },
   {
    "t": "2026-12-18T16:04:03.494Z",
    "symbol": "ENB",
@@ -8707,6 +8733,28 @@
    "bucket": "pilot ended",
    "score": 0.618,
    "reason": "The pilot window has closed."
+  },
+  {
+   "t": "2026-12-30T19:05:01.351Z",
+   "symbol": "THG",
+   "headline": "The Hanover Insurance Group, Inc. Downgraded by Weiss Ratings",
+   "source": "pub:insurancenewsnet.com",
+   "url": "https://insurancenewsnet.com/oarticle/the-hanover-insurance-group-nysethg-downgraded-by-weiss-ratings-to-buy-a",
+   "published_at": "2026-12-30T19:01:57Z",
+   "action": "skip",
+   "bucket": "negative news (long-only pilot)",
+   "reason": "Headline signals a analyst downgrade."
+  },
+  {
+   "t": "2026-12-30T19:05:01.351Z",
+   "symbol": "HIG",
+   "headline": "The Hartford Insurance Group (NYSE:HIG) Stock Downgraded by Weiss Ratings",
+   "source": "pub:insurancenewsnet.com",
+   "url": "https://insurancenewsnet.com/oarticle/the-hartford-insurance-group-nysehig-stock-gets-downgrade-from-weiss-ratings",
+   "published_at": "2026-12-30T19:01:50Z",
+   "action": "skip",
+   "bucket": "negative news (long-only pilot)",
+   "reason": "Headline signals a analyst downgrade."
   }
  ],
  "seen": {
@@ -8906,7 +8954,47 @@
   "bz:152246455": 1798653735738,
   "bz:152246454": 1798653735738,
   "bz:152246453": 1798653735738,
-  "fed:https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm": 1798657255795
+  "fed:https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm": 1798657255795,
+  "bz:152273300": 1798657501073,
+  "bz:152273299": 1798657501073,
+  "bz:152273298": 1798657501073,
+  "bz:152273297": 1798657501073,
+  "bz:152273296": 1798657501073,
+  "bz:152273295": 1798657501073,
+  "bz:152273294": 1798657501073,
+  "bz:152273293": 1798657501073,
+  "bz:152273292": 1798657501073,
+  "bz:152273291": 1798657501073,
+  "bz:152273290": 1798657501073,
+  "bz:152273289": 1798657501073,
+  "bz:152273288": 1798657501073,
+  "bz:152273287": 1798657501073,
+  "bz:152273286": 1798657501073,
+  "bz:152273285": 1798657501073,
+  "bz:152273284": 1798657501073,
+  "bz:152273283": 1798657501073,
+  "bz:152273282": 1798657501073,
+  "bz:152272821": 1798657501073,
+  "bz:152272820": 1798657501073,
+  "bz:152272819": 1798657501073,
+  "bz:152272818": 1798657501073,
+  "bz:152272817": 1798657501073,
+  "bz:152272816": 1798657501073,
+  "bz:152272815": 1798657501073,
+  "bz:152272814": 1798657501073,
+  "bz:152272813": 1798657501073,
+  "bz:152272812": 1798657501073,
+  "bz:152272811": 1798657501073,
+  "bz:152272810": 1798657501073,
+  "bz:152272809": 1798657501073,
+  "bz:152272808": 1798657501073,
+  "bz:152272807": 1798657501073,
+  "bz:152272806": 1798657501073,
+  "bz:152272805": 1798657501073,
+  "bz:152272804": 1798657501073,
+  "bz:152272803": 1798657501073,
+  "bz:152272802": 1798657501073,
+  "bz:152272801": 1798657501073
  },
  "recent": {
   "LZM": [
@@ -9261,6 +9349,12 @@
     "headline": "Manulife Investments Announces 2026 Annual Reinvested Distributions for ETFs and Mutual Funds",
     "url": "https://www.newswire.ca/news-releases/manulife-investments-announces-final-reinvested-capital-gains-distributions-for-manulife-exchange-traded-funds-and-etf-series-of-manulife-funds-891374378.html",
     "t": "2026-12-30T16:02:02Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "Manulife Investment Management Finalizes Financing for MBTA Fairmount Line Trains",
+    "url": "https://www.prnewswire.com/news-releases/new-battery-electric-trains-for-bostons-fairmount-line-302976549.html",
+    "t": "2026-12-30T19:02:07Z"
    }
   ],
   "META": [
@@ -9283,6 +9377,12 @@
     "headline": "Scotia Global Asset Management Announces Final Year-End Cash Distributions for Scotia ETFs",
     "url": "https://www.newswire.ca/news-releases/scotia-global-asset-management-announces-final-year-end-cash-distributions-for-the-scotia-etfs-860452226.html",
     "t": "2026-12-30T14:32:32Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "Scotia Global Asset Management Announces Final Year-End Reinvested Distributions for Scotia ETFs",
+    "url": "https://www.newswire.ca/news-releases/scotia-global-asset-management-announces-final-year-end-reinvested-distributions-for-the-scotia-etfs-820587747.html",
+    "t": "2026-12-30T19:01:51Z"
    }
   ],
   "HUM": [
@@ -9433,6 +9533,12 @@
     "headline": "Rosenblatt Securities Raises Anthropic Price Target to $165",
     "url": "https://www.marketscreener.com/news/rosenblatt-adjusts-price-target-on-anthropic-to-165-from-145-maintains-buy-rating-ce7959d8d189f02d",
     "t": "2026-12-30T14:32:19Z"
+   },
+   {
+    "source": "pub:moomoo.com",
+    "headline": "Anthropic Revokes Claude Access for SpaceX and Tesla Engineers",
+    "url": "https://www.moomoo.com/stock/ANT-US?chain_id=Name1K9-3FXPhg.1ljae4g&global_content=%7B%22promote_id%22%3A%22%22%2C%22sub_promote_id%22%3A64%2C%22subpromote_id%22%3A%22%22%2C%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2Fsh-hiew-103474971%22%7D",
+    "t": "2026-12-30T19:02:14Z"
    }
   ],
   "MKC": [
@@ -9575,6 +9681,12 @@
     "headline": "Riot Platforms, Inc. Extends Maturity of $573 Million Financing Facility",
     "url": "https://www.globenewswire.com/news-release/2026/12/30/3428492/0/en/riot-extends-573-million-rockdale-interim-financing-facility.html",
     "t": "2026-12-30T14:31:53Z"
+   },
+   {
+    "source": "pub:finviz.com",
+    "headline": "Trial Scheduled in GMO Internet Group Lawsuit Against Whinstone",
+    "url": "https://finviz.com/news/436962/big-in-japan-absent-from-trial-gmo-internet-seeks-half-a-billion-in-damages-but-ceo-refuses-court-appearance",
+    "t": "2026-12-30T19:02:05Z"
    }
   ],
   "KTOS": [
@@ -10179,6 +10291,12 @@
     "headline": "8-K filed by Snap Inc: 1.01 Entry into a Material Definitive Agreement; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
     "url": "https://www.sec.gov/Archives/edgar/data/1564408/000119312526514090/0001193125-26-514090-index.htm",
     "t": "2026-12-30T14:00:08.000Z"
+   },
+   {
+    "source": "pub:einpresswire.com",
+    "headline": "Snap Inc. Reaches $500 Million Settlement with US Attorneys General Over Teen Safety",
+    "url": "https://www.einpresswire.com/article/965684171/attorney-general-tong-announces-bipartisan-national-settlement-with-snapchat",
+    "t": "2026-12-30T19:01:55Z"
    }
   ],
   "IPDN": [
@@ -10219,6 +10337,12 @@
     "headline": "8-K filed by Cogent Biosciences, Inc.: 8.01 Other Events",
     "url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526514026/0001193125-26-514026-index.htm",
     "t": "2026-12-30T13:30:07.000Z"
+   },
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "FDA Extends Review of Cogent Biosciences' Bezuclastinib New Drug Application",
+    "url": "https://www.marketscreener.com/news/fda-extends-review-of-cogent-biosciences-cell-disorder-drug-application-ce7959d8d08df722",
+    "t": "2026-12-30T19:02:11Z"
    }
   ],
   "OXBR": [
@@ -10359,12 +10483,258 @@
     "headline": "Anglo American Commits $100 Million in Relief Funding Following Los Bronces Mine Spill",
     "url": "https://www.marketscreener.com/news/anglo-american-to-provide-100-million-in-relief-funding-after-chilean-mine-spill-ce7959d8d08bf026",
     "t": "2026-12-30T18:01:30Z"
+   },
+   {
+    "source": "pub:theguardian.com",
+    "headline": "American Airlines Suspends Flights to Cuba",
+    "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates?page=with%3Ablock-6b34e6e98f08571f4744d2fe",
+    "t": "2026-12-30T19:02:25Z"
+   }
+  ],
+  "TSN": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Ranchers Turn to Tyson Foods After Independent Beef Plant Put on Hold",
+    "url": "https://www.marketscreener.com/news/ranchers-turn-to-tyson-foods-after-independent-beef-plant-put-on-hold-bloomberg-reports-ce7959d8d08df02d",
+    "t": "2026-12-30T19:02:47Z"
+   }
+  ],
+  "DGX": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Leerink Partners Adjusts Price Target on Quest Diagnostics to $305 From $265",
+    "url": "https://www.marketscreener.com/news/leerink-partners-adjusts-price-target-on-quest-diagnostics-to-305-from-265-ce7959d8d088f722",
+    "t": "2026-12-30T19:02:26Z"
+   }
+  ],
+  "LH": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Leerink Partners Adjusts Price Target on Labcorp Holdings",
+    "url": "https://www.marketscreener.com/news/leerink-partners-adjusts-price-target-on-labcorp-holdings-to-442-from-410-ce7959d8d089f421",
+    "t": "2026-12-30T19:02:24Z"
+   }
+  ],
+  "MSTR": [
+   {
+    "source": "pub:barchart.com",
+    "headline": "Strategy Inc. CEO Acknowledges Over-Leverage in Bitcoin Treasury Strategy",
+    "url": "https://www.barchart.com/story/news/9482846/strategys-ceo-says-it-bought-too-much-bitcoin-now-a-6-billion-debt-cliff-looms",
+    "t": "2026-12-30T19:02:22Z"
+   }
+  ],
+  "BBUC": [
+   {
+    "source": "pub:esgnews.com",
+    "headline": "Brookfield Acquires National Grid's US Onshore Renewables Business",
+    "url": "https://esgnews.com/supply-chain-brief-december-29-2026/",
+    "t": "2026-12-30T19:02:22Z"
+   }
+  ],
+  "RVMD": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Revolution Medicines Receives Favorable French Reimbursement Recommendation for Rasonque",
+    "url": "https://www.marketscreener.com/news/revolution-medicines-rasonque-gets-favorable-french-reimbursement-recommendation-ce7959d8d180f327",
+    "t": "2026-12-30T19:02:20Z"
+   }
+  ],
+  "ABX": [
+   {
+    "source": "pub:irw-press.com",
+    "headline": "Revival Gold Acquires Mercur Mines LLC from Barrick Subsidiary",
+    "url": "https://irw-press.com/de/revival-gold-jahresrueckblick-2026/",
+    "t": "2026-12-30T19:02:13Z"
+   }
+  ],
+  "FULT": [
+   {
+    "source": "pub:moomoo.com",
+    "headline": "Fulton Financial Corporation Declares Dividend",
+    "url": "https://www.moomoo.com/hant/news/post/1008790820/fulton-financial-to-go-ex-dividend-on-december-31st-2026",
+    "t": "2026-12-30T19:02:07Z"
+   }
+  ],
+  "PLMR": [
+   {
+    "source": "pub:insurancenewsnet.com",
+    "headline": "Palomar Holdings Files Rule 10b5-1 Insider Stock Sales",
+    "url": "https://insurancenewsnet.com/oarticle/palomar-holdings-files-rule-10b5-1-insider-stock-sales-december-2026",
+    "t": "2026-12-30T19:02:07Z"
+   }
+  ],
+  "STAG": [
+   {
+    "source": "pub:moomoo.com",
+    "headline": "STAG Industrial, Inc. Dividend Schedule Announcement",
+    "url": "https://www.moomoo.com/ja/news/post/1008790901/stag-industrial-inc-to-go-ex-dividend-on-december-31st",
+    "t": "2026-12-30T19:02:02Z"
+   }
+  ],
+  "HUT": [
+   {
+    "source": "pub:cantechletter.com",
+    "headline": "Hut 8 Corp. Beacon Point Project Receives Key ERCOT Grid Classification",
+    "url": "https://www.cantechletter.com/2026/12/why-this-analyst-loves-hut-8-stock/",
+    "t": "2026-12-30T19:02:02Z"
+   }
+  ],
+  "MAR": [
+   {
+    "source": "pub:pymnts.com",
+    "headline": "Marriott International Expands AI-Powered Room Assignment Platform",
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/marriott-lets-ai-assign-the-rooms-next-it-wants-to-sell-the-view/",
+    "t": "2026-12-30T19:02:01Z"
+   }
+  ],
+  "EQH": [
+   {
+    "source": "pub:insurancenewsnet.com",
+    "headline": "Corebridge Financial and Equitable Holdings to Merge in $22 Billion Deal",
+    "url": "https://insurancenewsnet.com/innarticle/2026-top-5-annuity-stories-regulation-private-equity-and-big-sales",
+    "t": "2026-12-30T19:01:59Z"
+   }
+  ],
+  "DAL": [
+   {
+    "source": "pub:manilatimes.net",
+    "headline": "Delta Air Lines Offers Travel Flexibility for Caribbean Destinations",
+    "url": "https://www.manilatimes.net/2026/12/31/news/national/flights-disrupted-after-attack-on-cuba/2499191",
+    "t": "2026-12-30T19:01:59Z"
+   }
+  ],
+  "COMP": [
+   {
+    "source": "pub:einpresswire.com",
+    "headline": "Compass Broker Associate Releases Guidance for Stalled Home Listings",
+    "url": "https://www.einpresswire.com/article/965355285/patti-cohn-of-compass-details-why-marin-homes-go-unsold-drawing-on-177-sales-of-relisted-homes",
+    "t": "2026-12-30T19:01:57Z"
+   }
+  ],
+  "MCD": [
+   {
+    "source": "pub:themainewire.com",
+    "headline": "Department of Labor Finalizes Joint Employment Rule Impacting Franchises",
+    "url": "https://www.themainewire.com/2026/12/mcdonalds-franchise-owners-flooded-trump-admin-with-comments-before-new-rule-on-worker-pay-was-final/",
+    "t": "2026-12-30T19:01:57Z"
+   }
+  ],
+  "THG": [
+   {
+    "source": "pub:insurancenewsnet.com",
+    "headline": "The Hanover Insurance Group, Inc. Downgraded by Weiss Ratings",
+    "url": "https://insurancenewsnet.com/oarticle/the-hanover-insurance-group-nysethg-downgraded-by-weiss-ratings-to-buy-a",
+    "t": "2026-12-30T19:01:57Z"
+   }
+  ],
+  "GGG": [
+   {
+    "source": "pub:businesswire.com",
+    "headline": "Graco Inc. Announces Fourth Quarter 2026 Earnings Conference Call",
+    "url": "https://www.businesswire.com/newsroom/subject/earnings",
+    "t": "2026-12-30T19:01:56Z"
+   }
+  ],
+  "CBOE": [
+   {
+    "source": "pub:manilatimes.net",
+    "headline": "Cboe Global Markets Wins Legal Challenge Against CFTC Over Single-Stock Perpetual Contracts",
+    "url": "https://www.manilatimes.net/2026/12/31/business/foreign-business/us-judge-blocks-kalshi-coinbase-stock-perpetuals/2499212",
+    "t": "2026-12-30T19:01:55Z"
+   }
+  ],
+  "XOM": [
+   {
+    "source": "pub:esgnews.com",
+    "headline": "ExxonMobil Executive Comments on Papua LNG Project Strategy",
+    "url": "https://esgnews.com/papua-lng-exxonmobil-totalenergies-investment-decision/",
+    "t": "2026-12-30T19:01:54Z"
+   }
+  ],
+  "KKR": [
+   {
+    "source": "pub:valuespectrum.com",
+    "headline": "KKR Joins Institutional Investors in Lock-Up Extension for Xunce",
+    "url": "https://www.valuespectrum.com/corporate_news/1554385-shareholders-express-long-term-optimism-xunce-s-ai-data-platform-receives-strong-endorsement",
+    "t": "2026-12-30T19:01:53Z"
+   }
+  ],
+  "ICE": [
+   {
+    "source": "pub:moomoo.com",
+    "headline": "ICE U.S. Dollar Index Reaches 22-Month High",
+    "url": "https://www.moomoo.com/news/post/1008852996/dollar-gains-on-euro-and-pound-boosting-ice-index-to",
+    "t": "2026-12-30T19:01:52Z"
+   }
+  ],
+  "CMS": [
+   {
+    "source": "pub:moomoo.com",
+    "headline": "CMS Energy Corporation Declares Dividends on Preferred Stock and Junior Subordinated Notes",
+    "url": "https://www.moomoo.com/hant/news/post/1008791307/cms-energy-corp-4-200-dep-shs-rep-1-1000",
+    "t": "2026-12-30T19:01:52Z"
+   }
+  ],
+  "GWO": [
+   {
+    "source": "prnewswire",
+    "headline": "Great-West Lifeco Inc. Announces Interest Rate Reset for Limited Recourse Capital Notes",
+    "url": "https://www.newswire.ca/news-releases/great-west-announces-interest-rate-reset-on-limited-recourse-capital-notes-series-1-814162210.html",
+    "t": "2026-12-30T19:01:51Z"
+   }
+  ],
+  "IVZ": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "Invesco Ltd. Reduces Holding in Coca-Cola Europacific Partners",
+    "url": "https://www.investegate.co.uk/announcement/rns/coca-cola-europacific-partners-di---ccep/holding-s-in-company/9948835",
+    "t": "2026-12-30T19:01:51Z"
+   }
+  ],
+  "BEN": [
+   {
+    "source": "prnewswire",
+    "headline": "Franklin Templeton Canada Announces Final December 2026 ETF Cash and Reinvested Distributions",
+    "url": "https://www.newswire.ca/news-releases/franklin-templeton-canada-announces-final-december-etf-cash-distributions-and-annual-reinvested-distributions-857756611.html",
+    "t": "2026-12-30T19:01:50Z"
+   }
+  ],
+  "HIG": [
+   {
+    "source": "pub:insurancenewsnet.com",
+    "headline": "The Hartford Insurance Group (NYSE:HIG) Stock Downgraded by Weiss Ratings",
+    "url": "https://insurancenewsnet.com/oarticle/the-hartford-insurance-group-nysehig-stock-gets-downgrade-from-weiss-ratings",
+    "t": "2026-12-30T19:01:50Z"
+   }
+  ],
+  "GS": [
+   {
+    "source": "prnewswire",
+    "headline": "Goldman Sachs Acts as Exclusive Financial Advisor for Sharon AI Financing",
+    "url": "https://www.prnewswire.com/news-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park-302976348.html",
+    "t": "2026-12-30T19:01:45Z"
+   }
+  ],
+  "SHEL": [
+   {
+    "source": "pub:morningstar.com",
+    "headline": "Shell plc Announces Transaction in Own Shares",
+    "url": "https://www.morningstar.com/news/globe-newswire/1001330245/transaction-in-own-shares",
+    "t": "2026-12-30T19:01:45Z"
+   }
+  ],
+  "CME": [
+   {
+    "source": "pub:manilatimes.net",
+    "headline": "US District Court Rules Against CFTC in Case Involving CME Group",
+    "url": "https://www.manilatimes.net/2026/12/31/business/foreign-business/us-judge-blocks-kalshi-coinbase-stock-perpetuals/2499212",
+    "t": "2026-12-30T19:01:44Z"
    }
   ]
  },
  "cursors": {
   "mail_last_uid": 1489,
-  "news_since": "2026-12-30T19:00:56.001Z"
+  "news_since": "2026-12-30T19:05:01.523Z"
  },
  "days": {
   "2026-12-16": {
@@ -10495,17 +10865,17 @@
    "notes": []
   },
   "2026-12-30": {
-   "news_read": 197,
-   "screened": 142,
+   "news_read": 237,
+   "screened": 179,
    "entered": 0,
    "exited": 0,
    "skipped": {
-    "news link may not open for readers": 10,
-    "no clear catalyst": 115,
+    "news link may not open for readers": 15,
+    "no clear catalyst": 145,
     "conviction too low": 1,
     "not a company event": 6,
     "stale news": 12,
-    "negative news (long-only pilot)": 1,
+    "negative news (long-only pilot)": 3,
     "pilot ended": 3
    },
    "notes": []
@@ -10625,7 +10995,7 @@
    "infra_usd": 0
   },
   "2026-12-30": {
-   "runs": 19,
+   "runs": 20,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -10708,14 +11078,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-30T19:00:56.205Z"
+  "updated_at": "2026-12-30T19:05:01.592Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-31T09:30:00-05:00",
   "next_close": "2026-12-30T16:00:00-05:00",
-  "checked_at": "2026-12-30T19:00:56.205Z"
+  "checked_at": "2026-12-30T19:05:01.592Z"
  },
  "calendar": [
   "2026-12-02",
@@ -10778,42 +11148,44 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T19:00:42.723Z"
+   "checked_at": "2026-12-30T19:04:58.815Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-30T19:00:42.721Z"
+   "checked_at": "2026-12-30T19:04:58.813Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T19:00:42.837Z"
+   "checked_at": "2026-12-30T19:04:58.845Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-30T19:00:42.868Z"
+   "count": 40,
+   "checked_at": "2026-12-30T19:04:59.010Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T19:00:55.794Z"
+   "checked_at": "2026-12-30T19:05:01.072Z"
   }
  },
  "health": {
-  "warnings": [],
-  "ticks": 1497,
-  "last_tick": "2026-12-30T19:00:41.453Z",
+  "warnings": [
+   "Gemini call failed, so the keyword rulebook was used: HTTP 403 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
+  ],
+  "ticks": 1498,
+  "last_tick": "2026-12-30T19:04:57.707Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
   "mail": "ok",
   "model": "gemini-3.8-flash",
   "model_provider": "gemini",
-  "screening": "Gemini"
+  "screening": "rules"
  },
- "updated_at": "2026-12-30T19:00:56.207Z",
+ "updated_at": "2026-12-30T19:05:01.594Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
