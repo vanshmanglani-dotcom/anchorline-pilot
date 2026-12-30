@@ -2879,6 +2879,30 @@
    "pnl": 0,
    "muted": false,
    "history": []
+  },
+  "pub:tv.pymnts.com": {
+   "label": "tv.pymnts.com",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
+  },
+  "pub:teslanewswire.com": {
+   "label": "teslanewswire.com",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
   }
  },
  "trades": [
@@ -4326,17 +4350,6 @@
   }
  ],
  "decisions": [
-  {
-   "t": "2026-12-18T16:04:03.494Z",
-   "symbol": "ENB",
-   "headline": "Enbridge and Other Pipeline Operators Petition FERC for Long-Term Contracting Rule Changes",
-   "source": "pub:rigzone.com",
-   "url": "https://www.rigzone.com/news/wire/oil_pipeline_cos_push_to_overhaul_contracting_rules-18-dec-2026-185351-article/",
-   "published_at": "2026-12-18T16:01:41Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Petitioning FERC for future policy adjustments is an ongoing regulatory process without immediate financial impact."
-  },
   {
    "t": "2026-12-18T16:04:03.494Z",
    "symbol": "MAR",
@@ -8755,6 +8768,18 @@
    "action": "skip",
    "bucket": "negative news (long-only pilot)",
    "reason": "Headline signals a analyst downgrade."
+  },
+  {
+   "t": "2026-12-30T20:02:42.056Z",
+   "symbol": "UBER",
+   "headline": "Darden Restaurants Expands Food Delivery Partnership with Uber",
+   "source": "pub:tv.pymnts.com",
+   "url": "https://tv.pymnts.com/detail/video/6410255839112/olive-garden-parent-expands-uber-partnership-as-sales-rise-6",
+   "published_at": "2026-12-30T20:01:46Z",
+   "action": "skip",
+   "bucket": "conviction too low",
+   "score": 0.428,
+   "reason": "Score 0.428 is below the bar of 0.55 (event strength 0.45, source trust 0.45). Headline reports a partnership, which usually lifts a stock over the next session or two."
   }
  ],
  "seen": {
@@ -8998,7 +9023,13 @@
   "sec:urn:tag:sec.gov,2008:accession-number=0001477932-26-007829": 1798657745210,
   "sec:urn:tag:sec.gov,2008:accession-number=0001171520-26-000366": 1798658719920,
   "sec:urn:tag:sec.gov,2008:accession-number=0001683168-26-009817": 1798658719920,
-  "bz:152287671": 1798659230559
+  "bz:152287671": 1798659230559,
+  "bz:152301597": 1798660961963,
+  "bz:152301596": 1798660961963,
+  "bz:152301595": 1798660961963,
+  "bz:152301594": 1798660961963,
+  "bz:152301593": 1798660961963,
+  "bz:152301592": 1798660961963
  },
  "recent": {
   "LZM": [
@@ -9345,6 +9376,12 @@
     "headline": "SpaceX Reportedly Used Anthropic AI Models to Train Grok",
     "url": "https://www.marketscreener.com/news/spacex-covertly-used-anthropic-ai-models-to-train-grok-ce7959d8d180f22c",
     "t": "2026-12-30T16:02:15Z"
+   },
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "SpaceX Engineers Cut Off from Anthropic AI Tools After Unauthorized Use",
+    "url": "https://www.marketscreener.com/quote/stock/SPACEX-SPACE-EXPLORATION--209670354/news/SpaceX-Shares-Down-Following-Report-of-Engineers-Losing-Claude-Access-55029102/?utm_medium=RSS&utm_source=googlenews&utm_content=20261230",
+    "t": "2026-12-30T20:01:51Z"
    }
   ],
   "MFC": [
@@ -9367,6 +9404,12 @@
     "headline": "Meta Chief AI Officer Apologizes for Remarks at Private Event",
     "url": "https://www.barchart.com/story/news/9480319/meta-ai-chief-apologizes-for-using-a-slur-at-a-private-event",
     "t": "2026-12-30T16:02:01Z"
+   },
+   {
+    "source": "pub:moomoo.com",
+    "headline": "New Details Emerge Regarding Meta's 'Project Vellum' AI Training Initiative",
+    "url": "https://www.moomoo.com/news/post/1008790542/inside-meta-s-billion-dollar-push-to-gobble-up-the",
+    "t": "2026-12-30T20:01:43Z"
    }
   ],
   "BNS": [
@@ -10766,11 +10809,43 @@
     "url": "https://de.marketscreener.com/boerse-nachrichten/nu-holdings-insider-verkaufte-laut-aktueller-sec-mitteilung-aktien-im-wert-von-3-363-mio-usd-ce7959d8df80fe26",
     "t": "2026-12-30T19:32:16Z"
    }
+  ],
+  "UBER": [
+   {
+    "source": "pub:tv.pymnts.com",
+    "headline": "Darden Restaurants Expands Food Delivery Partnership with Uber",
+    "url": "https://tv.pymnts.com/detail/video/6410255839112/olive-garden-parent-expands-uber-partnership-as-sales-rise-6",
+    "t": "2026-12-30T20:01:46Z"
+   }
+  ],
+  "MRK": [
+   {
+    "source": "pub:finanzen.ch",
+    "headline": "Formycon and Zydus Lifesciences Announce Licensing Agreement for Keytruda Biosimilar in Europe",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-formycon-vergibt-an-zydus-exklusive-rechte-fuer-keytruda-biosimilar-kandidaten-fyb206-in-21-europaischen-markten-1036856849",
+    "t": "2026-12-30T20:01:43Z"
+   }
+  ],
+  "TSLA": [
+   {
+    "source": "pub:teslanewswire.com",
+    "headline": "Tesla Reports Near-Sellout of Megapack Energy Storage for 2027",
+    "url": "https://teslanewswire.com/section/energy",
+    "t": "2026-12-30T20:01:31Z"
+   }
+  ],
+  "AMZN": [
+   {
+    "source": "pub:morningstar.com",
+    "headline": "Quantum X Labs Validates Encryption Technology via Amazon Braket",
+    "url": "https://www.morningstar.com/news/globe-newswire/9903301/quantum-x-labs-validates-quantum-encryption-using-rigetti-technology-amid-us-government-push-to-address-emerging-quantum-cybersecurity-threats",
+    "t": "2026-12-30T20:01:23Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1489,
-  "news_since": "2026-12-30T19:58:37.943Z"
+  "news_since": "2026-12-30T20:02:42.117Z"
  },
  "days": {
   "2026-12-16": {
@@ -10901,14 +10976,14 @@
    "notes": []
   },
   "2026-12-30": {
-   "news_read": 241,
-   "screened": 180,
+   "news_read": 247,
+   "screened": 186,
    "entered": 0,
    "exited": 0,
    "skipped": {
-    "news link may not open for readers": 16,
-    "no clear catalyst": 145,
-    "conviction too low": 1,
+    "news link may not open for readers": 17,
+    "no clear catalyst": 149,
+    "conviction too low": 2,
     "not a company event": 6,
     "stale news": 12,
     "negative news (long-only pilot)": 3,
@@ -11031,7 +11106,7 @@
    "infra_usd": 0
   },
   "2026-12-30": {
-   "runs": 35,
+   "runs": 36,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -11114,14 +11189,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-30T19:58:38.004Z"
+  "updated_at": "2026-12-30T20:02:42.176Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-31T09:30:00-05:00",
   "next_close": "2026-12-30T16:00:00-05:00",
-  "checked_at": "2026-12-30T19:58:38.004Z"
+  "checked_at": "2026-12-30T20:02:42.176Z"
  },
  "calendar": [
   "2026-12-02",
@@ -11184,42 +11259,44 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T19:58:37.412Z"
+   "checked_at": "2026-12-30T20:02:41.687Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T19:58:37.436Z"
+   "checked_at": "2026-12-30T20:02:41.753Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T19:58:37.485Z"
+   "checked_at": "2026-12-30T20:02:41.697Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-30T19:58:37.536Z"
+   "count": 6,
+   "checked_at": "2026-12-30T20:02:41.758Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T19:58:37.881Z"
+   "checked_at": "2026-12-30T20:02:41.962Z"
   }
  },
  "health": {
-  "warnings": [],
-  "ticks": 1513,
-  "last_tick": "2026-12-30T19:58:36.443Z",
+  "warnings": [
+   "Gemini call failed, so the keyword rulebook was used: HTTP 403 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
+  ],
+  "ticks": 1514,
+  "last_tick": "2026-12-30T20:02:40.324Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
   "mail": "ok",
   "model": "gemini-3.8-flash",
   "model_provider": "gemini",
-  "screening": "Gemini"
+  "screening": "rules"
  },
- "updated_at": "2026-12-30T19:58:38.007Z",
+ "updated_at": "2026-12-30T20:02:42.179Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
