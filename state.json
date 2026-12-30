@@ -8997,7 +8997,8 @@
   "bz:152272801": 1798657501073,
   "sec:urn:tag:sec.gov,2008:accession-number=0001477932-26-007829": 1798657745210,
   "sec:urn:tag:sec.gov,2008:accession-number=0001171520-26-000366": 1798658719920,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001683168-26-009817": 1798658719920
+  "sec:urn:tag:sec.gov,2008:accession-number=0001683168-26-009817": 1798658719920,
+  "bz:152287671": 1798659230559
  },
  "recent": {
   "LZM": [
@@ -10757,11 +10758,19 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1081938/000168316826009817/0001683168-26-009817-index.htm",
     "t": "2026-12-30T19:21:07.000Z"
    }
+  ],
+  "NU": [
+   {
+    "source": "pub:de.marketscreener.com",
+    "headline": "Nu Holdings Insider Executes Stock Sale",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/nu-holdings-insider-verkaufte-laut-aktueller-sec-mitteilung-aktien-im-wert-von-3-363-mio-usd-ce7959d8df80fe26",
+    "t": "2026-12-30T19:32:16Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1489,
-  "news_since": "2026-12-30T19:29:46.754Z"
+  "news_since": "2026-12-30T19:33:50.712Z"
  },
  "days": {
   "2026-12-16": {
@@ -10892,12 +10901,12 @@
    "notes": []
   },
   "2026-12-30": {
-   "news_read": 240,
-   "screened": 179,
+   "news_read": 241,
+   "screened": 180,
    "entered": 0,
    "exited": 0,
    "skipped": {
-    "news link may not open for readers": 15,
+    "news link may not open for readers": 16,
     "no clear catalyst": 145,
     "conviction too low": 1,
     "not a company event": 6,
@@ -11022,7 +11031,7 @@
    "infra_usd": 0
   },
   "2026-12-30": {
-   "runs": 27,
+   "runs": 28,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -11105,14 +11114,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-30T19:29:46.798Z"
+  "updated_at": "2026-12-30T19:33:50.760Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-31T09:30:00-05:00",
   "next_close": "2026-12-30T16:00:00-05:00",
-  "checked_at": "2026-12-30T19:29:46.799Z"
+  "checked_at": "2026-12-30T19:33:50.760Z"
  },
  "calendar": [
   "2026-12-02",
@@ -11175,42 +11184,44 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T19:29:46.316Z"
+   "checked_at": "2026-12-30T19:33:50.238Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T19:29:46.345Z"
+   "checked_at": "2026-12-30T19:33:50.246Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T19:29:46.363Z"
+   "checked_at": "2026-12-30T19:33:50.243Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-30T19:29:46.400Z"
+   "count": 1,
+   "checked_at": "2026-12-30T19:33:50.245Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-30T19:29:46.706Z"
+   "count": 0,
+   "checked_at": "2026-12-30T19:33:50.559Z"
   }
  },
  "health": {
-  "warnings": [],
-  "ticks": 1505,
-  "last_tick": "2026-12-30T19:29:44.948Z",
+  "warnings": [
+   "Gemini call failed, so the keyword rulebook was used: HTTP 403 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
+  ],
+  "ticks": 1506,
+  "last_tick": "2026-12-30T19:33:48.799Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
   "mail": "ok",
   "model": "gemini-3.8-flash",
   "model_provider": "gemini",
-  "screening": "Gemini"
+  "screening": "rules"
  },
- "updated_at": "2026-12-30T19:29:46.801Z",
+ "updated_at": "2026-12-30T19:33:50.762Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
