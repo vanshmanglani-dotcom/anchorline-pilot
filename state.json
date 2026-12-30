@@ -8994,7 +8994,8 @@
   "bz:152272804": 1798657501073,
   "bz:152272803": 1798657501073,
   "bz:152272802": 1798657501073,
-  "bz:152272801": 1798657501073
+  "bz:152272801": 1798657501073,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001477932-26-007829": 1798657745210
  },
  "recent": {
   "LZM": [
@@ -10730,11 +10731,19 @@
     "url": "https://www.manilatimes.net/2026/12/31/business/foreign-business/us-judge-blocks-kalshi-coinbase-stock-perpetuals/2499212",
     "t": "2026-12-30T19:01:44Z"
    }
+  ],
+  "GRVE": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by GROOVE BOTANICALS INC.: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/918573/000147793226007829/0001477932-26-007829-index.htm",
+    "t": "2026-12-30T19:07:27.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1489,
-  "news_since": "2026-12-30T19:05:01.523Z"
+  "news_since": "2026-12-30T19:09:05.282Z"
  },
  "days": {
   "2026-12-16": {
@@ -10865,7 +10874,7 @@
    "notes": []
   },
   "2026-12-30": {
-   "news_read": 237,
+   "news_read": 238,
    "screened": 179,
    "entered": 0,
    "exited": 0,
@@ -10995,7 +11004,7 @@
    "infra_usd": 0
   },
   "2026-12-30": {
-   "runs": 20,
+   "runs": 21,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -11078,14 +11087,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-30T19:05:01.592Z"
+  "updated_at": "2026-12-30T19:09:05.354Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-31T09:30:00-05:00",
   "next_close": "2026-12-30T16:00:00-05:00",
-  "checked_at": "2026-12-30T19:05:01.592Z"
+  "checked_at": "2026-12-30T19:09:05.354Z"
  },
  "calendar": [
   "2026-12-02",
@@ -11148,44 +11157,42 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T19:04:58.815Z"
+   "checked_at": "2026-12-30T19:09:04.857Z"
   },
   "federal_reserve": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-30T19:04:58.813Z"
+   "count": 0,
+   "checked_at": "2026-12-30T19:09:04.859Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T19:04:58.845Z"
+   "checked_at": "2026-12-30T19:09:04.920Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 40,
-   "checked_at": "2026-12-30T19:04:59.010Z"
+   "count": 18,
+   "checked_at": "2026-12-30T19:09:05.043Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-30T19:05:01.072Z"
+   "count": 1,
+   "checked_at": "2026-12-30T19:09:05.210Z"
   }
  },
  "health": {
-  "warnings": [
-   "Gemini call failed, so the keyword rulebook was used: HTTP 403 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
-  ],
-  "ticks": 1498,
-  "last_tick": "2026-12-30T19:04:57.707Z",
+  "warnings": [],
+  "ticks": 1499,
+  "last_tick": "2026-12-30T19:09:03.779Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
   "mail": "ok",
   "model": "gemini-3.8-flash",
   "model_provider": "gemini",
-  "screening": "rules"
+  "screening": "Gemini"
  },
- "updated_at": "2026-12-30T19:05:01.594Z",
+ "updated_at": "2026-12-30T19:09:05.356Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
