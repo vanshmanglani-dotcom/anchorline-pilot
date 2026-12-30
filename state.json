@@ -8995,7 +8995,9 @@
   "bz:152272803": 1798657501073,
   "bz:152272802": 1798657501073,
   "bz:152272801": 1798657501073,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001477932-26-007829": 1798657745210
+  "sec:urn:tag:sec.gov,2008:accession-number=0001477932-26-007829": 1798657745210,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001171520-26-000366": 1798658719920,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001683168-26-009817": 1798658719920
  },
  "recent": {
   "LZM": [
@@ -10739,11 +10741,27 @@
     "url": "https://www.sec.gov/Archives/edgar/data/918573/000147793226007829/0001477932-26-007829-index.htm",
     "t": "2026-12-30T19:07:27.000Z"
    }
+  ],
+  "EAIQ": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Eyeonix AIQ, Inc.: 1.01 Entry into a Material Definitive Agreement; 2.01 Completion of Acquisition or Disposition of Assets; 3.02 Unregistered Sales of Equity Securities",
+    "url": "https://www.sec.gov/Archives/edgar/data/1807689/000117152026000366/0001171520-26-000366-index.htm",
+    "t": "2026-12-30T19:24:07.000Z"
+   }
+  ],
+  "CPMD": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by CANNAPHARMARX, INC.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+    "url": "https://www.sec.gov/Archives/edgar/data/1081938/000168316826009817/0001683168-26-009817-index.htm",
+    "t": "2026-12-30T19:21:07.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1489,
-  "news_since": "2026-12-30T19:21:16.978Z"
+  "news_since": "2026-12-30T19:25:19.991Z"
  },
  "days": {
   "2026-12-16": {
@@ -10874,7 +10892,7 @@
    "notes": []
   },
   "2026-12-30": {
-   "news_read": 238,
+   "news_read": 240,
    "screened": 179,
    "entered": 0,
    "exited": 0,
@@ -11004,7 +11022,7 @@
    "infra_usd": 0
   },
   "2026-12-30": {
-   "runs": 24,
+   "runs": 25,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -11087,14 +11105,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-30T19:21:17.048Z"
+  "updated_at": "2026-12-30T19:25:20.059Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-31T09:30:00-05:00",
   "next_close": "2026-12-30T16:00:00-05:00",
-  "checked_at": "2026-12-30T19:21:17.048Z"
+  "checked_at": "2026-12-30T19:25:20.059Z"
  },
  "calendar": [
   "2026-12-02",
@@ -11157,33 +11175,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T19:21:16.802Z"
+   "checked_at": "2026-12-30T19:25:19.771Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T19:21:16.733Z"
+   "checked_at": "2026-12-30T19:25:19.792Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T19:21:16.819Z"
+   "checked_at": "2026-12-30T19:25:19.838Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T19:21:16.888Z"
+   "checked_at": "2026-12-30T19:25:19.920Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-30T19:21:16.907Z"
+   "count": 2,
+   "checked_at": "2026-12-30T19:25:19.916Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1502,
-  "last_tick": "2026-12-30T19:21:15.672Z",
+  "ticks": 1503,
+  "last_tick": "2026-12-30T19:25:18.709Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -11192,7 +11210,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-30T19:21:17.050Z",
+ "updated_at": "2026-12-30T19:25:20.061Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
