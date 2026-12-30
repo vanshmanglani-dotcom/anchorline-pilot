@@ -8897,7 +8897,15 @@
   "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-058700": 1798653486384,
   "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-133826": 1798653486384,
   "sec:urn:tag:sec.gov,2008:accession-number=0001829126-26-013928": 1798653486384,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001564708-26-000291": 1798653486384
+  "sec:urn:tag:sec.gov,2008:accession-number=0001564708-26-000291": 1798653486384,
+  "bz:152246460": 1798653735738,
+  "bz:152246459": 1798653735738,
+  "bz:152246458": 1798653735738,
+  "bz:152246457": 1798653735738,
+  "bz:152246456": 1798653735738,
+  "bz:152246455": 1798653735738,
+  "bz:152246454": 1798653735738,
+  "bz:152246453": 1798653735738
  },
  "recent": {
   "LZM": [
@@ -10289,11 +10297,73 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000291/0001564708-26-000291-index.htm",
     "t": "2026-12-30T01:46:49.000Z"
    }
+  ],
+  "BNP": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "BNP Paribas SA Discloses Derivative Dealings in DCC Energy plc",
+    "url": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/form-38-5a-ept-ri-dcc-energy-plc-bnp-sa/9948327",
+    "t": "2026-12-30T18:01:54Z"
+   },
+   {
+    "source": "pub:milanofinanza.it",
+    "headline": "BNP Paribas Launches New Tranche of Enjoy Cash Collect Certificates",
+    "url": "https://www.milanofinanza.it/investimenti-trading/nuova-serie-di-enjoy-cash-collect-da-bnp-202612301714013111",
+    "t": "2026-12-30T18:01:54Z"
+   }
+  ],
+  "SGRO": [
+   {
+    "source": "pub:finanznachrichten.de",
+    "headline": "Form 8.3 Public Dealing Disclosure by Invesco Ltd. regarding SEGRO plc",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70491671-invesco-ltd-invesco-ltd-form-8-3-segro-plc-public-dealing-disclosure-008.htm",
+    "t": "2026-12-30T18:01:43Z"
+   }
+  ],
+  "RMV": [
+   {
+    "source": "pub:finanznachrichten.de",
+    "headline": "Rightmove plc Announces Notification of Major Holdings",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70489675-rightmove-plc-holding-s-in-company-008.htm",
+    "t": "2026-12-30T18:01:38Z"
+   }
+  ],
+  "IMB": [
+   {
+    "source": "pub:finanznachrichten.de",
+    "headline": "Dodge & Cox Files Form 8.3 Disclosure for Imperial Brands PLC",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70491755-dodge-cox-dodge-cox-form-8-3-imperial-brands-plc-008.htm",
+    "t": "2026-12-30T18:01:36Z"
+   }
+  ],
+  "TATE": [
+   {
+    "source": "pub:finanzen.ch",
+    "headline": "Tate & Lyle PLC: Rule 8 Disclosure of Dealings",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/form-8-3-the-vanguard-group-inc-tate-&-lyle-plc-1036856421",
+    "t": "2026-12-30T18:01:34Z"
+   }
+  ],
+  "OCDO": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "Ocado Group plc Announces Admission of New Shares to Trading",
+    "url": "https://www.investegate.co.uk/announcement/rns/ocado-group--ocdo/admission-to-trading/9948647",
+    "t": "2026-12-30T18:01:32Z"
+   }
+  ],
+  "AAL": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Anglo American Commits $100 Million in Relief Funding Following Los Bronces Mine Spill",
+    "url": "https://www.marketscreener.com/news/anglo-american-to-provide-100-million-in-relief-funding-after-chilean-mine-spill-ce7959d8d08bf026",
+    "t": "2026-12-30T18:01:30Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1488,
-  "news_since": "2026-12-30T17:58:10.149Z"
+  "news_since": "2026-12-30T18:02:16.710Z"
  },
  "days": {
   "2026-12-16": {
@@ -10424,13 +10494,13 @@
    "notes": []
   },
   "2026-12-30": {
-   "news_read": 188,
-   "screened": 134,
+   "news_read": 196,
+   "screened": 142,
    "entered": 0,
    "exited": 0,
    "skipped": {
-    "news link may not open for readers": 9,
-    "no clear catalyst": 108,
+    "news link may not open for readers": 10,
+    "no clear catalyst": 115,
     "conviction too low": 1,
     "not a company event": 6,
     "stale news": 12,
@@ -10554,7 +10624,7 @@
    "infra_usd": 0
   },
   "2026-12-30": {
-   "runs": 2,
+   "runs": 3,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -10637,14 +10707,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-30T17:58:10.183Z"
+  "updated_at": "2026-12-30T18:02:16.723Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2026-12-31T09:30:00-05:00",
   "next_close": "2026-12-30T16:00:00-05:00",
-  "checked_at": "2026-12-30T17:58:10.183Z"
+  "checked_at": "2026-12-30T18:02:16.723Z"
  },
  "calendar": [
   "2026-12-02",
@@ -10701,36 +10771,36 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-30T17:58:03.793Z"
+   "count": 0,
+   "checked_at": "2026-12-30T18:02:15.165Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T17:58:03.820Z"
+   "checked_at": "2026-12-30T18:02:15.179Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-30T17:58:03.877Z"
+   "checked_at": "2026-12-30T18:02:15.238Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 150,
-   "checked_at": "2026-12-30T17:58:03.837Z"
+   "count": 8,
+   "checked_at": "2026-12-30T18:02:15.144Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 37,
-   "checked_at": "2026-12-30T17:58:06.383Z"
+   "count": 0,
+   "checked_at": "2026-12-30T18:02:15.738Z"
   }
  },
  "health": {
   "warnings": [
    "Gemini call failed, so the keyword rulebook was used: HTTP 429 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
   ],
-  "ticks": 1480,
-  "last_tick": "2026-12-30T17:58:01.110Z",
+  "ticks": 1481,
+  "last_tick": "2026-12-30T18:02:13.803Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -10739,7 +10809,7 @@
   "model_provider": "gemini",
   "screening": "rules"
  },
- "updated_at": "2026-12-30T17:58:10.186Z",
+ "updated_at": "2026-12-30T18:02:16.725Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
