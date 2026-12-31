@@ -9389,7 +9389,8 @@
   "bz:152673474": 1798743832643,
   "bz:152673473": 1798743832643,
   "bz:152672912": 1798743832643,
-  "bz:152672911": 1798743832643
+  "bz:152672911": 1798743832643,
+  "bz:152674087": 1798743854190
  },
  "recent": {
   "LZM": [
@@ -13409,11 +13410,19 @@
     "url": "https://www.moomoo.com/hans/news/flash/1008956451/consolidated-edison-inc-argus-research-raises-target-price-to-120",
     "t": "2026-12-31T19:02:07Z"
    }
+  ],
+  "FMCC": [
+   {
+    "source": "pub:ayondo.com",
+    "headline": "Freddie Mac Releases Primary Mortgage Market Survey Results for December 31, 2026",
+    "url": "https://ayondo.com/en/market-news/newswire?isin=DE000A0LBKW6",
+    "t": "2026-12-31T19:03:00Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1497,
-  "news_since": "2026-12-31T19:03:52.724Z"
+  "news_since": "2026-12-31T19:04:14.292Z"
  },
  "days": {
   "2026-12-16": {
@@ -13560,12 +13569,12 @@
    "notes": []
   },
   "2026-12-31": {
-   "news_read": 294,
-   "screened": 220,
+   "news_read": 295,
+   "screened": 221,
    "entered": 0,
    "exited": 0,
    "skipped": {
-    "no clear catalyst": 185,
+    "no clear catalyst": 186,
     "not a company event": 7,
     "news link may not open for readers": 22,
     "negative news (long-only pilot)": 5,
@@ -13697,7 +13706,7 @@
    "infra_usd": 0
   },
   "2026-12-31": {
-   "runs": 57,
+   "runs": 58,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13780,14 +13789,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-31T19:03:52.737Z"
+  "updated_at": "2026-12-31T19:04:14.326Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2027-01-04T09:30:00-05:00",
   "next_close": "2026-12-31T16:00:00-05:00",
-  "checked_at": "2026-12-31T19:03:52.737Z"
+  "checked_at": "2026-12-31T19:04:14.326Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13850,35 +13859,35 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T19:03:52.393Z"
+   "checked_at": "2026-12-31T19:04:13.355Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T19:03:52.444Z"
+   "checked_at": "2026-12-31T19:04:13.388Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T19:03:52.421Z"
+   "checked_at": "2026-12-31T19:04:13.375Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 29,
-   "checked_at": "2026-12-31T19:03:52.401Z"
+   "count": 30,
+   "checked_at": "2026-12-31T19:04:13.337Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T19:03:52.643Z"
+   "checked_at": "2026-12-31T19:04:14.190Z"
   }
  },
  "health": {
   "warnings": [
    "Gemini call failed, so the keyword rulebook was used: HTTP 401 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
   ],
-  "ticks": 1589,
-  "last_tick": "2026-12-31T19:03:51.143Z",
+  "ticks": 1590,
+  "last_tick": "2026-12-31T19:04:07.101Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -13887,7 +13896,7 @@
   "model_provider": "gemini",
   "screening": "rules"
  },
- "updated_at": "2026-12-31T19:03:52.740Z",
+ "updated_at": "2026-12-31T19:04:14.329Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
