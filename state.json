@@ -9300,7 +9300,8 @@
   "bz:152590535": 1798734927029,
   "bz:152590534": 1798734927029,
   "bz:152590533": 1798734927029,
-  "bz:152590532": 1798734927029
+  "bz:152590532": 1798734927029,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-058982": 1798735176913
  },
  "recent": {
   "LZM": [
@@ -12862,11 +12863,19 @@
     "url": "https://www.moomoo.com/ja/news/post/1008940514",
     "t": "2026-12-31T16:31:26Z"
    }
+  ],
+  "ADBT": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Advasa Holdings, Inc.: 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/2084227/000149315226058982/0001493152-26-058982-index.htm",
+    "t": "2026-12-31T16:35:59.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1497,
-  "news_since": "2026-12-31T16:35:27.270Z"
+  "news_since": "2026-12-31T16:39:37.105Z"
  },
  "days": {
   "2026-12-16": {
@@ -13013,7 +13022,7 @@
    "notes": []
   },
   "2026-12-31": {
-   "news_read": 230,
+   "news_read": 231,
    "screened": 169,
    "entered": 0,
    "exited": 0,
@@ -13150,7 +13159,7 @@
    "infra_usd": 0
   },
   "2026-12-31": {
-   "runs": 16,
+   "runs": 17,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13233,14 +13242,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-31T16:35:27.464Z"
+  "updated_at": "2026-12-31T16:39:37.285Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2027-01-04T09:30:00-05:00",
   "next_close": "2026-12-31T16:00:00-05:00",
-  "checked_at": "2026-12-31T16:35:27.464Z"
+  "checked_at": "2026-12-31T16:39:37.285Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13303,44 +13312,42 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T16:35:18.583Z"
+   "checked_at": "2026-12-31T16:39:30.578Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T16:35:18.603Z"
+   "checked_at": "2026-12-31T16:39:30.651Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T16:35:18.567Z"
+   "checked_at": "2026-12-31T16:39:30.618Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 15,
-   "checked_at": "2026-12-31T16:35:18.638Z"
+   "count": 0,
+   "checked_at": "2026-12-31T16:39:30.702Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-31T16:35:27.029Z"
+   "count": 1,
+   "checked_at": "2026-12-31T16:39:36.913Z"
   }
  },
  "health": {
-  "warnings": [
-   "Gemini call failed, so the keyword rulebook was used: HTTP 401 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
-  ],
-  "ticks": 1548,
-  "last_tick": "2026-12-31T16:35:17.576Z",
+  "warnings": [],
+  "ticks": 1549,
+  "last_tick": "2026-12-31T16:39:29.525Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
   "mail": "ok",
   "model": "gemini-3.8-flash",
   "model_provider": "gemini",
-  "screening": "rules"
+  "screening": "Gemini"
  },
- "updated_at": "2026-12-31T16:35:27.467Z",
+ "updated_at": "2026-12-31T16:39:37.288Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
