@@ -12742,7 +12742,7 @@
  },
  "cursors": {
   "mail_last_uid": 1497,
-  "news_since": "2026-12-31T16:06:34.620Z"
+  "news_since": "2026-12-31T16:10:40.867Z"
  },
  "days": {
   "2026-12-16": {
@@ -13026,7 +13026,7 @@
    "infra_usd": 0
   },
   "2026-12-31": {
-   "runs": 8,
+   "runs": 9,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13109,14 +13109,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-31T16:06:34.690Z"
+  "updated_at": "2026-12-31T16:10:40.977Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2027-01-04T09:30:00-05:00",
   "next_close": "2026-12-31T16:00:00-05:00",
-  "checked_at": "2026-12-31T16:06:34.690Z"
+  "checked_at": "2026-12-31T16:10:40.977Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13179,33 +13179,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T16:06:34.363Z"
+   "checked_at": "2026-12-31T16:10:38.309Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T16:06:34.376Z"
+   "checked_at": "2026-12-31T16:10:38.312Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T16:06:34.438Z"
+   "checked_at": "2026-12-31T16:10:38.388Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 5,
-   "checked_at": "2026-12-31T16:06:34.483Z"
+   "count": 0,
+   "checked_at": "2026-12-31T16:10:38.565Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T16:06:34.546Z"
+   "checked_at": "2026-12-31T16:10:40.794Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1540,
-  "last_tick": "2026-12-31T16:06:33.038Z",
+  "ticks": 1541,
+  "last_tick": "2026-12-31T16:10:36.727Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -13214,7 +13214,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-31T16:06:34.693Z",
+ "updated_at": "2026-12-31T16:10:40.981Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
