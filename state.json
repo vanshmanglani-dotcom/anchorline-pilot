@@ -9391,7 +9391,8 @@
   "bz:152672912": 1798743832643,
   "bz:152672911": 1798743832643,
   "bz:152674087": 1798743854190,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001683168-26-009839": 1798744108890
+  "sec:urn:tag:sec.gov,2008:accession-number=0001683168-26-009839": 1798744108890,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001683168-26-009845": 1798745571685
  },
  "recent": {
   "LZM": [
@@ -13427,11 +13428,19 @@
     "url": "https://www.sec.gov/Archives/edgar/data/2010982/000168316826009839/0001683168-26-009839-index.htm",
     "t": "2026-12-31T19:04:26.000Z"
    }
+  ],
+  "CDIX": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Cardiff Lexington Corp: 1.01 Entry into a Material Definitive Agreement; 1.02 Termination of a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant",
+    "url": "https://www.sec.gov/Archives/edgar/data/811222/000168316826009845/0001683168-26-009845-index.htm",
+    "t": "2026-12-31T19:31:06.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1497,
-  "news_since": "2026-12-31T19:28:48.590Z"
+  "news_since": "2026-12-31T19:32:51.703Z"
  },
  "days": {
   "2026-12-16": {
@@ -13578,7 +13587,7 @@
    "notes": []
   },
   "2026-12-31": {
-   "news_read": 296,
+   "news_read": 297,
    "screened": 221,
    "entered": 0,
    "exited": 0,
@@ -13715,7 +13724,7 @@
    "infra_usd": 0
   },
   "2026-12-31": {
-   "runs": 64,
+   "runs": 65,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13798,14 +13807,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-31T19:28:48.603Z"
+  "updated_at": "2026-12-31T19:32:51.717Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2027-01-04T09:30:00-05:00",
   "next_close": "2026-12-31T16:00:00-05:00",
-  "checked_at": "2026-12-31T19:28:48.603Z"
+  "checked_at": "2026-12-31T19:32:51.717Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13868,33 +13877,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T19:28:47.475Z"
+   "checked_at": "2026-12-31T19:32:51.517Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T19:28:47.515Z"
+   "checked_at": "2026-12-31T19:32:51.545Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T19:28:47.498Z"
+   "checked_at": "2026-12-31T19:32:51.533Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T19:28:47.447Z"
+   "checked_at": "2026-12-31T19:32:51.518Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-31T19:28:48.575Z"
+   "count": 1,
+   "checked_at": "2026-12-31T19:32:51.685Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1596,
-  "last_tick": "2026-12-31T19:28:46.062Z",
+  "ticks": 1597,
+  "last_tick": "2026-12-31T19:32:50.190Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -13903,7 +13912,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-31T19:28:48.606Z",
+ "updated_at": "2026-12-31T19:32:51.719Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
