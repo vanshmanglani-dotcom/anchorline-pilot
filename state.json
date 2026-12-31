@@ -4388,17 +4388,6 @@
  "decisions": [
   {
    "t": "2026-12-18T16:33:46.269Z",
-   "symbol": "EGTX",
-   "headline": "Linc Rejects ANI Pharmaceuticals' Takeover Bid for Egetis Therapeutics",
-   "source": "pub:avanza.se",
-   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_1a7b46f7-8603-4839-8a61-781d1b001c55",
-   "published_at": "2026-12-18T16:32:14Z",
-   "action": "skip",
-   "bucket": "negative news (long-only pilot)",
-   "reason": "Rejection of ANI Pharmaceuticals' takeover offer by major shareholder Linc threatens deal completion."
-  },
-  {
-   "t": "2026-12-18T16:33:46.269Z",
    "symbol": "HAYPP",
    "headline": "Board member of Haypp Group resigns at own request",
    "source": "pub:avanza.se",
@@ -8819,6 +8808,17 @@
    "bucket": "pilot ended",
    "score": 0.57,
    "reason": "The pilot window has closed."
+  },
+  {
+   "t": "2026-12-31T16:35:27.098Z",
+   "symbol": "GPI",
+   "headline": "FM and Carlyle Announce Voluntary Takeover Bid for GPI S.p.A. to Delist from Euronext Milan",
+   "source": "pub:milanofinanza.it",
+   "url": "https://www.milanofinanza.it/news/gpi-opa-di-manzana-e-carlyle-a-15-05-euro-il-gruppo-della-sanita-trentina-verso-il-delisting-202612311225048189",
+   "published_at": "2026-12-31T16:32:15Z",
+   "action": "skip",
+   "bucket": "negative news (long-only pilot)",
+   "reason": "Headline signals a solvency risk."
   }
  ],
  "seen": {
@@ -9285,7 +9285,22 @@
   "bz:152574989": 1798732950663,
   "bz:152574988": 1798732950663,
   "bz:152574987": 1798732950663,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-134360": 1798734432316
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-134360": 1798734432316,
+  "bz:152591073": 1798734927029,
+  "bz:152591072": 1798734927029,
+  "bz:152591071": 1798734927029,
+  "bz:152591070": 1798734927029,
+  "bz:152591069": 1798734927029,
+  "bz:152591068": 1798734927029,
+  "bz:152590540": 1798734927029,
+  "bz:152590539": 1798734927029,
+  "bz:152590538": 1798734927029,
+  "bz:152590537": 1798734927029,
+  "bz:152590536": 1798734927029,
+  "bz:152590535": 1798734927029,
+  "bz:152590534": 1798734927029,
+  "bz:152590533": 1798734927029,
+  "bz:152590532": 1798734927029
  },
  "recent": {
   "LZM": [
@@ -9552,6 +9567,12 @@
     "headline": "Stabilus SE: Director's Dealing by Dr. Michael Büchsner",
     "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-dd-stabilus-se-dr-michal-buechsner-buy-1036856364",
     "t": "2026-12-30T16:32:10Z"
+   },
+   {
+    "source": "pub:finanzen.at",
+    "headline": "Stabilus SE Director Dealing: Dr. Michael Büchsner Acquires Shares",
+    "url": "https://www.finanzen.at/nachrichten/aktien/eqs-dd-stabilus-se-dr-michal-buechsner-buy-1036857263",
+    "t": "2026-12-31T16:32:05Z"
    }
   ],
   "CCEP": [
@@ -12745,11 +12766,107 @@
     "url": "https://www.globenewswire.com/news-release/2026/12/31/3428888/0/fr/jpmorgan-annonce-des-distributions-en-esp%C3%A8ces-pour-les-fnb-jpmorgan.html",
     "t": "2026-12-31T16:01:37Z"
    }
+  ],
+  "SMCP": [
+   {
+    "source": "pub:de.marketscreener.com",
+    "headline": "TP ICAP Midcap Reaffirms Buy Rating for SMCP S.A.",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/pressespiegel-zinsen-konjunktur-kapitalmaerkte-branchen-ce7959d9d888f323",
+    "t": "2026-12-31T16:32:21Z"
+   }
+  ],
+  "EGTX": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "Egetis Therapeutics Board Files for Delisting from Nasdaq Stockholm",
+    "url": "https://www.marketscreener.com/news/egetis-therapeutics-board-to-file-for-delisting-from-nasdaq-stockholm-ce7959d9d888fe20",
+    "t": "2026-12-31T16:32:20Z"
+   }
+  ],
+  "BP": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "BP and ConocoPhillips to Rejoin Western US Oil Lobbying Group",
+    "url": "https://www.marketscreener.com/news/bp-conocophillips-to-rejoin-western-us-oil-lobbying-group-ce7959d9da8df722",
+    "t": "2026-12-31T16:32:17Z"
+   }
+  ],
+  "GPI": [
+   {
+    "source": "pub:milanofinanza.it",
+    "headline": "FM and Carlyle Announce Voluntary Takeover Bid for GPI S.p.A. to Delist from Euronext Milan",
+    "url": "https://www.milanofinanza.it/news/gpi-opa-di-manzana-e-carlyle-a-15-05-euro-il-gruppo-della-sanita-trentina-verso-il-delisting-202612311225048189",
+    "t": "2026-12-31T16:32:15Z"
+   }
+  ],
+  "TPE": [
+   {
+    "source": "pub:finanzen.ch",
+    "headline": "PVA TePla AG Releases Voting Rights Announcement",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-pva-tepla-ag-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036856780",
+    "t": "2026-12-31T16:32:01Z"
+   }
+  ],
+  "SNBN": [
+   {
+    "source": "pub:finanzen.ch",
+    "headline": "Swiss National Bank Reports Foreign Currency Sales for Q3 2026",
+    "url": "https://www.finanzen.ch/nachrichten/devisen/schweizerische-nationalbank-aktie-snb-verkauft-erstmals-seit-ende-2025-wieder-devisen-1036857058",
+    "t": "2026-12-31T16:32:00Z"
+   }
+  ],
+  "IPS": [
+   {
+    "source": "pub:milanofinanza.it",
+    "headline": "Ipsos Survey Reveals Italian Consumer Intentions for Winter Sales",
+    "url": "https://www.milanofinanza.it/fashion/confesercenti-attesi-ricavi-per-6-miliardi-con-i-saldi-al-via-il-2-gennaio-202612311454585058",
+    "t": "2026-12-31T16:31:57Z"
+   }
+  ],
+  "TTE": [
+   {
+    "source": "pub:de.marketscreener.com",
+    "headline": "TotalEnergies and BP Face Potential Delays for European Offshore Wind Projects",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/bp-und-totalenergies-projekte-fuer-offshore-windparks-in-europa-drohen-verzoegerungen-und-absagen-ce7959d9d880ff2d",
+    "t": "2026-12-31T16:31:56Z"
+   }
+  ],
+  "LAES": [
+   {
+    "source": "pub:wboc.com",
+    "headline": "SEALSQ Announces Advances in Common Criteria Security Certification Programs",
+    "url": "https://www.wboc.com/online_features/press_releases/sealsq-and-icalps-achieve-key-common-criteria-certification-milestones-publish-full-post-quantum-certification-roadmap/article_c0c88263-402b-5b01-9004-6384faf79d0f.html",
+    "t": "2026-12-31T16:31:46Z"
+   }
+  ],
+  "HDB": [
+   {
+    "source": "pub:htsyndication.com",
+    "headline": "HDFC Bank Infinia Credit Card Holders Granted Visa Documentation Waiver for South Korea",
+    "url": "https://htsyndication.com/mint/article/travelling-to-south-korea--these-3-credit-cards-can-save-you-from-submitting-itr-for-visa-from-january-4/107556954",
+    "t": "2026-12-31T16:31:43Z"
+   }
+  ],
+  "IBN": [
+   {
+    "source": "pub:varindia.com",
+    "headline": "ICICI Bank Reports Technical Outage Affecting Digital Services",
+    "url": "https://www.varindia.com/news/icici-bank-outage-sparks-cyberattack-fears-bank-blames-technical-glitch",
+    "t": "2026-12-31T16:31:42Z"
+   }
+  ],
+  "MC": [
+   {
+    "source": "pub:moomoo.com",
+    "headline": "LVMH and Nicolas Puech Reach Settlement in Hermes Share Dispute",
+    "url": "https://www.moomoo.com/ja/news/post/1008940514",
+    "t": "2026-12-31T16:31:26Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1497,
-  "news_since": "2026-12-31T16:31:15.502Z"
+  "news_since": "2026-12-31T16:35:27.270Z"
  },
  "days": {
   "2026-12-16": {
@@ -12896,15 +13013,15 @@
    "notes": []
   },
   "2026-12-31": {
-   "news_read": 215,
-   "screened": 156,
+   "news_read": 230,
+   "screened": 169,
    "entered": 0,
    "exited": 0,
    "skipped": {
-    "no clear catalyst": 134,
+    "no clear catalyst": 142,
     "not a company event": 5,
-    "news link may not open for readers": 11,
-    "negative news (long-only pilot)": 4,
+    "news link may not open for readers": 15,
+    "negative news (long-only pilot)": 5,
     "conviction too low": 3,
     "pilot ended": 4
    },
@@ -13033,7 +13150,7 @@
    "infra_usd": 0
   },
   "2026-12-31": {
-   "runs": 15,
+   "runs": 16,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13116,14 +13233,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-31T16:31:15.561Z"
+  "updated_at": "2026-12-31T16:35:27.464Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2027-01-04T09:30:00-05:00",
   "next_close": "2026-12-31T16:00:00-05:00",
-  "checked_at": "2026-12-31T16:31:15.561Z"
+  "checked_at": "2026-12-31T16:35:27.464Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13186,42 +13303,44 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T16:31:15.189Z"
+   "checked_at": "2026-12-31T16:35:18.583Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T16:31:15.258Z"
+   "checked_at": "2026-12-31T16:35:18.603Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T16:31:15.264Z"
+   "checked_at": "2026-12-31T16:35:18.567Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-31T16:31:15.324Z"
+   "count": 15,
+   "checked_at": "2026-12-31T16:35:18.638Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T16:31:15.440Z"
+   "checked_at": "2026-12-31T16:35:27.029Z"
   }
  },
  "health": {
-  "warnings": [],
-  "ticks": 1547,
-  "last_tick": "2026-12-31T16:31:14.357Z",
+  "warnings": [
+   "Gemini call failed, so the keyword rulebook was used: HTTP 401 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
+  ],
+  "ticks": 1548,
+  "last_tick": "2026-12-31T16:35:17.576Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
   "mail": "ok",
   "model": "gemini-3.8-flash",
   "model_provider": "gemini",
-  "screening": "Gemini"
+  "screening": "rules"
  },
- "updated_at": "2026-12-31T16:31:15.564Z",
+ "updated_at": "2026-12-31T16:35:27.467Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
