@@ -2939,6 +2939,30 @@
    "pnl": 0,
    "muted": false,
    "history": []
+  },
+  "pub:jornalcomunicacaoativa.com.br": {
+   "label": "jornalcomunicacaoativa.com.br",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
+  },
+  "pub:minutorural.com.br": {
+   "label": "minutorural.com.br",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
   }
  },
  "trades": [
@@ -9304,7 +9328,18 @@
   "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-058982": 1798735176913,
   "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-515956": 1798735439735,
   "sec:urn:tag:sec.gov,2008:accession-number=0001342916-26-000077": 1798735439735,
-  "globenewswire:https://www.globenewswire.com/news-release/2026/12/31/3428916/0/en/hub-announces-reverse-share-split.html": 1798736171403
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/31/3428916/0/en/hub-announces-reverse-share-split.html": 1798736171403,
+  "bz:152607077": 1798736659772,
+  "bz:152607076": 1798736659772,
+  "bz:152607075": 1798736659772,
+  "bz:152607074": 1798736659772,
+  "bz:152606535": 1798736659772,
+  "bz:152606534": 1798736659772,
+  "bz:152606533": 1798736659772,
+  "bz:152606532": 1798736659772,
+  "bz:152606531": 1798736659772,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-081545": 1798736659772,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-134379": 1798736659772
  },
  "recent": {
   "LZM": [
@@ -9415,6 +9450,12 @@
     "headline": "Kering and Gucci Face Backlash Following Leaked Executive Comments",
     "url": "https://www.newsmax.com/world/globaltalk/gucci-fashion-backlash-kering/2026/12/30/id/1281113/",
     "t": "2026-12-30T17:02:16Z"
+   },
+   {
+    "source": "pub:milanofinanza.it",
+    "headline": "Kering Acquires 20% Stake in Raselli Franco Group",
+    "url": "https://www.milanofinanza.it/news/m-a-da-recordati-a-iveco-operazioni-per-74-miliardi-in-italia-nel-2026-i-big-deal-pesano-il-70-202612301605461658",
+    "t": "2026-12-31T17:02:10Z"
    }
   ],
   "EBK": [
@@ -9453,6 +9494,12 @@
     "headline": "São Paulo Government Establishes Task Force to Monitor Water Supply During New Year's Eve",
     "url": "https://noticiasdaspraias.com/2026/12/30/sabesp-realiza-forca-tarefa-24-horas-por-dia-para-evitar-falta-de-agua-no-litoral-norte/",
     "t": "2026-12-30T17:01:48Z"
+   },
+   {
+    "source": "pub:jornalcomunicacaoativa.com.br",
+    "headline": "SABESP Reports Record Sanitation Investments and Social Tariff Expansion",
+    "url": "https://jornalcomunicacaoativa.com.br/2026/12/investimento-historico-no-saneamento-de-sp-e-acompanhado-por-avancos-sociais-e-tarifa-abaixo-do-que-seria-cobrado-com-a-sabesp-estatal/",
+    "t": "2026-12-31T17:01:56Z"
    }
   ],
   "HAG": [
@@ -11751,6 +11798,12 @@
     "headline": "Quanome Technologies Announces Data Center Expansion to Support AI Compute Pipeline",
     "url": "https://www.globenewswire.com/news-release/2026/12/29/3428173/0/en/quanome-advances-plans-for-scalable-multi-site-data-center-access-in-florida-and-massachusetts-to-support-over-300-million-in-contracted-and-proposed-ai-computing-demand.html",
     "t": "2026-12-31T14:07:02Z"
+   },
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Quanome Technologies, Inc.: 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026134379/0001213900-26-134379-index.htm",
+    "t": "2026-12-31T17:00:23.000Z"
    }
   ],
   "OAM": [
@@ -12896,11 +12949,59 @@
     "url": "https://www.globenewswire.com/news-release/2026/12/31/3428916/0/en/hub-announces-reverse-share-split.html",
     "t": "2026-12-31T16:55:00.000Z"
    }
+  ],
+  "SPM": [
+   {
+    "source": "pub:marketscreener.com",
+    "headline": "AlphaValue/Baader Europe Downgrades Saipem to Sell",
+    "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-downgrades-saipem-to-sell-ce7959d9db8df525",
+    "t": "2026-12-31T17:02:09Z"
+   }
+  ],
+  "BG": [
+   {
+    "source": "pub:finanznachrichten.de",
+    "headline": "BAWAG Group AG: Director's Dealings Notification",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70497985-pta-dd-bawag-group-ag-mitteilung-ueber-eigengeschaefte-von-fuehrungskraeften-gemaess-artikel-19-mar-015.htm",
+    "t": "2026-12-31T17:02:01Z"
+   }
+  ],
+  "EQT": [
+   {
+    "source": "pub:finanznachrichten.de",
+    "headline": "EQT Portfolio Company Cerba HealthCare to Change Ownership",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70498345-eqt-portfolio-company-cerba-healthcare-to-change-ownership-008.htm",
+    "t": "2026-12-31T17:01:50Z"
+   }
+  ],
+  "ELPC": [
+   {
+    "source": "pub:minutorural.com.br",
+    "headline": "Copel Implements Satellite Communication for Service Vehicles",
+    "url": "https://www.minutorural.com.br/noticia/22750/copel-instala-comunicacao-via-satelite-em-1-280-veiculos-para-agilizar-atendimento-no-parana",
+    "t": "2026-12-31T17:01:45Z"
+   }
+  ],
+  "IWG": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "IWG CFO Charlie Steel Sells 19,145 Shares",
+    "url": "https://www.investegate.co.uk/announcement/rns/iwg--iwg/director-pdmr-shareholding/9951432",
+    "t": "2026-12-31T17:01:43Z"
+   }
+  ],
+  "RMBI": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Richmond Mutual Bancorporation, Inc.: 2.06 Material Impairments; 7.01 Regulation FD Disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/1767837/000162828026081545/0001628280-26-081545-index.htm",
+    "t": "2026-12-31T17:00:28.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1497,
-  "news_since": "2026-12-31T17:00:14.710Z"
+  "news_since": "2026-12-31T17:04:19.831Z"
  },
  "days": {
   "2026-12-16": {
@@ -13047,14 +13148,14 @@
    "notes": []
   },
   "2026-12-31": {
-   "news_read": 234,
-   "screened": 170,
+   "news_read": 245,
+   "screened": 177,
    "entered": 0,
    "exited": 0,
    "skipped": {
-    "no clear catalyst": 143,
+    "no clear catalyst": 149,
     "not a company event": 5,
-    "news link may not open for readers": 15,
+    "news link may not open for readers": 16,
     "negative news (long-only pilot)": 5,
     "conviction too low": 3,
     "pilot ended": 4
@@ -13184,7 +13285,7 @@
    "infra_usd": 0
   },
   "2026-12-31": {
-   "runs": 23,
+   "runs": 24,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13267,14 +13368,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-31T17:00:14.720Z"
+  "updated_at": "2026-12-31T17:04:19.841Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2027-01-04T09:30:00-05:00",
   "next_close": "2026-12-31T16:00:00-05:00",
-  "checked_at": "2026-12-31T17:00:14.720Z"
+  "checked_at": "2026-12-31T17:04:19.841Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13337,42 +13438,44 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T17:00:14.421Z"
+   "checked_at": "2026-12-31T17:04:17.553Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T17:00:14.447Z"
+   "checked_at": "2026-12-31T17:04:17.591Z"
   },
   "globenewswire": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-31T17:00:14.483Z"
+   "count": 0,
+   "checked_at": "2026-12-31T17:04:17.564Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-31T17:00:14.435Z"
+   "count": 9,
+   "checked_at": "2026-12-31T17:04:17.529Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-31T17:00:14.697Z"
+   "count": 2,
+   "checked_at": "2026-12-31T17:04:19.772Z"
   }
  },
  "health": {
-  "warnings": [],
-  "ticks": 1555,
-  "last_tick": "2026-12-31T17:00:13.120Z",
+  "warnings": [
+   "Gemini call failed, so the keyword rulebook was used: HTTP 401 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
+  ],
+  "ticks": 1556,
+  "last_tick": "2026-12-31T17:04:16.352Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
   "mail": "ok",
   "model": "gemini-3.8-flash",
   "model_provider": "gemini",
-  "screening": "Gemini"
+  "screening": "rules"
  },
- "updated_at": "2026-12-31T17:00:14.724Z",
+ "updated_at": "2026-12-31T17:04:19.844Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
