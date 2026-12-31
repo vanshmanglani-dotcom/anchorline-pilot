@@ -9301,7 +9301,9 @@
   "bz:152590534": 1798734927029,
   "bz:152590533": 1798734927029,
   "bz:152590532": 1798734927029,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-058982": 1798735176913
+  "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-058982": 1798735176913,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-515956": 1798735439735,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001342916-26-000077": 1798735439735
  },
  "recent": {
   "LZM": [
@@ -12734,6 +12736,12 @@
     "headline": "BCB Bancorp, Inc. Announces Completion of Reincorporation from New Jersey to Delaware",
     "url": "https://www.globenewswire.com/news-release/2026/12/31/3428889/34673/en/bcb-bancorp-inc-announces-completion-of-reincorporation-from-new-jersey-to-delaware.html",
     "t": "2026-12-31T15:53:00.000Z"
+   },
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by BCB BANCORP INC: 3.03 Material Modifications to Rights of Security Holders; 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1228454/000119312526515956/0001193125-26-515956-index.htm",
+    "t": "2026-12-31T16:42:32.000Z"
    }
   ],
   "SPGI": [
@@ -12871,11 +12879,19 @@
     "url": "https://www.sec.gov/Archives/edgar/data/2084227/000149315226058982/0001493152-26-058982-index.htm",
     "t": "2026-12-31T16:35:59.000Z"
    }
+  ],
+  "HNOI": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by HNO International, Inc.: 1.01 Entry into a Material Definitive Agreement; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1342916/000134291626000077/0001342916-26-000077-index.htm",
+    "t": "2026-12-31T16:41:53.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1497,
-  "news_since": "2026-12-31T16:39:55.036Z"
+  "news_since": "2026-12-31T16:43:59.748Z"
  },
  "days": {
   "2026-12-16": {
@@ -13022,7 +13038,7 @@
    "notes": []
   },
   "2026-12-31": {
-   "news_read": 231,
+   "news_read": 233,
    "screened": 169,
    "entered": 0,
    "exited": 0,
@@ -13159,7 +13175,7 @@
    "infra_usd": 0
   },
   "2026-12-31": {
-   "runs": 18,
+   "runs": 19,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13242,14 +13258,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-31T16:39:55.046Z"
+  "updated_at": "2026-12-31T16:43:59.756Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2027-01-04T09:30:00-05:00",
   "next_close": "2026-12-31T16:00:00-05:00",
-  "checked_at": "2026-12-31T16:39:55.046Z"
+  "checked_at": "2026-12-31T16:43:59.756Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13312,33 +13328,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T16:39:54.819Z"
+   "checked_at": "2026-12-31T16:43:59.646Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T16:39:54.838Z"
+   "checked_at": "2026-12-31T16:43:59.667Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T16:39:54.812Z"
+   "checked_at": "2026-12-31T16:43:59.735Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T16:39:54.800Z"
+   "checked_at": "2026-12-31T16:43:59.647Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-31T16:39:55.025Z"
+   "count": 2,
+   "checked_at": "2026-12-31T16:43:59.732Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1550,
-  "last_tick": "2026-12-31T16:39:53.170Z",
+  "ticks": 1551,
+  "last_tick": "2026-12-31T16:43:58.147Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -13347,7 +13363,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-31T16:39:55.054Z",
+ "updated_at": "2026-12-31T16:43:59.760Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
