@@ -9359,7 +9359,8 @@
   "bz:152639429": 1798740128650,
   "bz:152639428": 1798740128650,
   "bz:152639427": 1798740128650,
-  "prnewswire:https://www.prnewswire.com/news-releases/investor-alert-stryker-corporation-syk-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit---february-22-2027-deadline-302976075.html": 1798740128650
+  "prnewswire:https://www.prnewswire.com/news-releases/investor-alert-stryker-corporation-syk-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit---february-22-2027-deadline-302976075.html": 1798740128650,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001062993-26-006718": 1798743589531
  },
  "recent": {
   "LZM": [
@@ -13157,11 +13158,19 @@
     "url": "https://www.prnewswire.com/news-releases/investor-alert-stryker-corporation-syk-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit---february-22-2027-deadline-302976075.html",
     "t": "2026-12-31T18:00:00.000Z"
    }
+  ],
+  "ZSTK": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by ZeroStack Corp.: 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1790169/000106299326006718/0001062993-26-006718-index.htm",
+    "t": "2026-12-31T18:56:02.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1497,
-  "news_since": "2026-12-31T18:55:45.989Z"
+  "news_since": "2026-12-31T18:59:49.546Z"
  },
  "days": {
   "2026-12-16": {
@@ -13308,7 +13317,7 @@
    "notes": []
   },
   "2026-12-31": {
-   "news_read": 264,
+   "news_read": 265,
    "screened": 193,
    "entered": 0,
    "exited": 0,
@@ -13445,7 +13454,7 @@
    "infra_usd": 0
   },
   "2026-12-31": {
-   "runs": 55,
+   "runs": 56,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13528,14 +13537,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-31T18:55:46.002Z"
+  "updated_at": "2026-12-31T18:59:49.561Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2027-01-04T09:30:00-05:00",
   "next_close": "2026-12-31T16:00:00-05:00",
-  "checked_at": "2026-12-31T18:55:46.002Z"
+  "checked_at": "2026-12-31T18:59:49.561Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13598,33 +13607,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T18:55:45.809Z"
+   "checked_at": "2026-12-31T18:59:49.151Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T18:55:45.858Z"
+   "checked_at": "2026-12-31T18:59:49.222Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T18:55:45.884Z"
+   "checked_at": "2026-12-31T18:59:49.196Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T18:55:45.801Z"
+   "checked_at": "2026-12-31T18:59:49.104Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-31T18:55:45.973Z"
+   "count": 1,
+   "checked_at": "2026-12-31T18:59:49.531Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1587,
-  "last_tick": "2026-12-31T18:55:44.477Z",
+  "ticks": 1588,
+  "last_tick": "2026-12-31T18:59:47.556Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -13633,7 +13642,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-31T18:55:46.005Z",
+ "updated_at": "2026-12-31T18:59:49.565Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
