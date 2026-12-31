@@ -9275,7 +9275,9 @@
   "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-134109": 1798731714592,
   "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-058886": 1798731714592,
   "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-058883": 1798731714592,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-515386": 1798731714592
+  "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-515386": 1798731714592,
+  "prnewswire:https://www.prnewswire.com/news-releases/faruqi--faruqi-llp-urges-srx-global-inc-nyse-american-srxh-investors-to-seek-counsel-before-the-february-8-2027-lead-plaintiff-deadline-in-the-securities-class-action-302976721.html": 1798731965949,
+  "prnewswire:https://www.prnewswire.com/news-releases/faruqi--faruqi-llp-urges-fervo-energy-company-nasdaq-frvo-investors-to-seek-counsel-before-the-january-19-2027-lead-plaintiff-deadline-in-the-securities-class-action-302976731.html": 1798731965949
  },
  "recent": {
   "LZM": [
@@ -11822,6 +11824,12 @@
     "headline": "8-K filed by SRX Global Inc.: 8.01 Other Events",
     "url": "https://www.sec.gov/Archives/edgar/data/1471727/000149315226058883/0001493152-26-058883-index.htm",
     "t": "2026-12-30T21:47:39.000Z"
+   },
+   {
+    "source": "prnewswire",
+    "headline": "Faruqi & Faruqi, LLP Urges SRX Global Inc. (NYSE American: SRXH) Investors to Seek Counsel Before the February 8, 2027 Lead Plaintiff Deadline in the Securities Class Action",
+    "url": "https://www.prnewswire.com/news-releases/faruqi--faruqi-llp-urges-srx-global-inc-nyse-american-srxh-investors-to-seek-counsel-before-the-february-8-2027-lead-plaintiff-deadline-in-the-securities-class-action-302976721.html",
+    "t": "2026-12-31T15:43:00.000Z"
    }
   ],
   "PE": [
@@ -12661,11 +12669,19 @@
     "url": "https://www.sec.gov/Archives/edgar/data/2104882/000119312526515386/0001193125-26-515386-index.htm",
     "t": "2026-12-30T21:46:15.000Z"
    }
+  ],
+  "FRVO": [
+   {
+    "source": "prnewswire",
+    "headline": "Faruqi & Faruqi, LLP Urges Fervo Energy Company (NASDAQ: FRVO) Investors to Seek Counsel Before the January 19, 2027 Lead Plaintiff Deadline in the Securities Class Action",
+    "url": "https://www.prnewswire.com/news-releases/faruqi--faruqi-llp-urges-fervo-energy-company-nasdaq-frvo-investors-to-seek-counsel-before-the-january-19-2027-lead-plaintiff-deadline-in-the-securities-class-action-302976731.html",
+    "t": "2026-12-31T15:43:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1497,
-  "news_since": "2026-12-31T15:41:54.827Z"
+  "news_since": "2026-12-31T15:46:06.160Z"
  },
  "days": {
   "2026-12-16": {
@@ -12812,13 +12828,13 @@
    "notes": []
   },
   "2026-12-31": {
-   "news_read": 205,
+   "news_read": 207,
    "screened": 150,
    "entered": 0,
    "exited": 0,
    "skipped": {
     "no clear catalyst": 128,
-    "not a company event": 2,
+    "not a company event": 4,
     "news link may not open for readers": 11,
     "negative news (long-only pilot)": 4,
     "conviction too low": 3,
@@ -12949,7 +12965,7 @@
    "infra_usd": 0
   },
   "2026-12-31": {
-   "runs": 2,
+   "runs": 3,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13032,14 +13048,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-31T15:41:54.899Z"
+  "updated_at": "2026-12-31T15:46:06.366Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2027-01-04T09:30:00-05:00",
   "next_close": "2026-12-31T16:00:00-05:00",
-  "checked_at": "2026-12-31T15:41:54.899Z"
+  "checked_at": "2026-12-31T15:46:06.366Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13101,45 +13117,43 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 3,
-   "checked_at": "2026-12-31T15:41:54.266Z"
+   "count": 2,
+   "checked_at": "2026-12-31T15:46:03.141Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T15:41:54.296Z"
+   "checked_at": "2026-12-31T15:46:03.157Z"
   },
   "globenewswire": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-31T15:41:54.299Z"
+   "count": 0,
+   "checked_at": "2026-12-31T15:46:03.200Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 150,
-   "checked_at": "2026-12-31T15:41:54.591Z"
+   "count": 0,
+   "checked_at": "2026-12-31T15:46:03.301Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 51,
-   "checked_at": "2026-12-31T15:41:54.510Z"
+   "count": 0,
+   "checked_at": "2026-12-31T15:46:05.949Z"
   }
  },
  "health": {
-  "warnings": [
-   "Gemini call failed, so the keyword rulebook was used: HTTP 401 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
-  ],
-  "ticks": 1534,
-  "last_tick": "2026-12-31T15:41:52.178Z",
+  "warnings": [],
+  "ticks": 1535,
+  "last_tick": "2026-12-31T15:45:58.250Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
   "mail": "ok",
   "model": "gemini-3.8-flash",
   "model_provider": "gemini",
-  "screening": "rules"
+  "screening": "Gemini"
  },
- "updated_at": "2026-12-31T15:41:54.902Z",
+ "updated_at": "2026-12-31T15:46:06.370Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
