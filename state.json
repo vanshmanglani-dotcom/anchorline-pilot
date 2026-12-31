@@ -13161,7 +13161,7 @@
  },
  "cursors": {
   "mail_last_uid": 1497,
-  "news_since": "2026-12-31T18:02:08.720Z"
+  "news_since": "2026-12-31T18:06:14.714Z"
  },
  "days": {
   "2026-12-16": {
@@ -13445,7 +13445,7 @@
    "infra_usd": 0
   },
   "2026-12-31": {
-   "runs": 40,
+   "runs": 41,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13528,14 +13528,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-31T18:02:08.730Z"
+  "updated_at": "2026-12-31T18:06:14.749Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2027-01-04T09:30:00-05:00",
   "next_close": "2026-12-31T16:00:00-05:00",
-  "checked_at": "2026-12-31T18:02:08.730Z"
+  "checked_at": "2026-12-31T18:06:14.749Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13598,44 +13598,42 @@
   "prnewswire": {
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-31T18:02:08.349Z"
+   "checked_at": "2026-12-31T18:06:11.897Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T18:02:08.374Z"
+   "checked_at": "2026-12-31T18:06:11.934Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T18:02:08.356Z"
+   "checked_at": "2026-12-31T18:06:11.936Z"
   },
   "benzinga": {
    "ok": true,
    "count": 4,
-   "checked_at": "2026-12-31T18:02:08.325Z"
+   "checked_at": "2026-12-31T18:06:11.894Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T18:02:08.650Z"
+   "checked_at": "2026-12-31T18:06:14.680Z"
   }
  },
  "health": {
-  "warnings": [
-   "Gemini call failed, so the keyword rulebook was used: HTTP 401 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
-  ],
-  "ticks": 1572,
-  "last_tick": "2026-12-31T18:02:04.803Z",
+  "warnings": [],
+  "ticks": 1573,
+  "last_tick": "2026-12-31T18:06:10.401Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
   "mail": "ok",
   "model": "gemini-3.8-flash",
   "model_provider": "gemini",
-  "screening": "rules"
+  "screening": "Gemini"
  },
- "updated_at": "2026-12-31T18:02:08.733Z",
+ "updated_at": "2026-12-31T18:06:14.752Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
