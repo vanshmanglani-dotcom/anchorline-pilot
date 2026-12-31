@@ -9390,7 +9390,8 @@
   "bz:152673473": 1798743832643,
   "bz:152672912": 1798743832643,
   "bz:152672911": 1798743832643,
-  "bz:152674087": 1798743854190
+  "bz:152674087": 1798743854190,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001683168-26-009839": 1798744108890
  },
  "recent": {
   "LZM": [
@@ -13418,11 +13419,19 @@
     "url": "https://ayondo.com/en/market-news/newswire?isin=DE000A0LBKW6",
     "t": "2026-12-31T19:03:00Z"
    }
+  ],
+  "PVIT": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Palisades Venture Inc.: 4.01 Changes in Registrant's Certifying Accountant; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/2010982/000168316826009839/0001683168-26-009839-index.htm",
+    "t": "2026-12-31T19:04:26.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1497,
-  "news_since": "2026-12-31T19:04:14.292Z"
+  "news_since": "2026-12-31T19:08:28.930Z"
  },
  "days": {
   "2026-12-16": {
@@ -13569,7 +13578,7 @@
    "notes": []
   },
   "2026-12-31": {
-   "news_read": 295,
+   "news_read": 296,
    "screened": 221,
    "entered": 0,
    "exited": 0,
@@ -13706,7 +13715,7 @@
    "infra_usd": 0
   },
   "2026-12-31": {
-   "runs": 58,
+   "runs": 59,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13789,14 +13798,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-31T19:04:14.326Z"
+  "updated_at": "2026-12-31T19:08:28.965Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2027-01-04T09:30:00-05:00",
   "next_close": "2026-12-31T16:00:00-05:00",
-  "checked_at": "2026-12-31T19:04:14.326Z"
+  "checked_at": "2026-12-31T19:08:28.965Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13859,44 +13868,42 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T19:04:13.355Z"
+   "checked_at": "2026-12-31T19:08:18.473Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T19:04:13.388Z"
+   "checked_at": "2026-12-31T19:08:18.480Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T19:04:13.375Z"
+   "checked_at": "2026-12-31T19:08:18.572Z"
   },
   "benzinga": {
    "ok": true,
    "count": 30,
-   "checked_at": "2026-12-31T19:04:13.337Z"
+   "checked_at": "2026-12-31T19:08:18.469Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-31T19:04:14.190Z"
+   "count": 1,
+   "checked_at": "2026-12-31T19:08:28.890Z"
   }
  },
  "health": {
-  "warnings": [
-   "Gemini call failed, so the keyword rulebook was used: HTTP 401 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
-  ],
-  "ticks": 1590,
-  "last_tick": "2026-12-31T19:04:07.101Z",
+  "warnings": [],
+  "ticks": 1591,
+  "last_tick": "2026-12-31T19:08:17.200Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
   "mail": "ok",
   "model": "gemini-3.8-flash",
   "model_provider": "gemini",
-  "screening": "rules"
+  "screening": "Gemini"
  },
- "updated_at": "2026-12-31T19:04:14.329Z",
+ "updated_at": "2026-12-31T19:08:28.968Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
