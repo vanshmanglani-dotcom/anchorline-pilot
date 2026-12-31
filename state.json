@@ -9392,7 +9392,9 @@
   "bz:152672911": 1798743832643,
   "bz:152674087": 1798743854190,
   "sec:urn:tag:sec.gov,2008:accession-number=0001683168-26-009839": 1798744108890,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001683168-26-009845": 1798745571685
+  "sec:urn:tag:sec.gov,2008:accession-number=0001683168-26-009845": 1798745571685,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001437749-26-040970": 1798746105809,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001477932-26-007851": 1798746105809
  },
  "recent": {
   "LZM": [
@@ -13436,11 +13438,27 @@
     "url": "https://www.sec.gov/Archives/edgar/data/811222/000168316826009845/0001683168-26-009845-index.htm",
     "t": "2026-12-31T19:31:06.000Z"
    }
+  ],
+  "INBP": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by INTEGRATED BIOPHARMA INC: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1016504/000143774926040970/0001437749-26-040970-index.htm",
+    "t": "2026-12-31T19:39:42.000Z"
+   }
+  ],
+  "CTTH": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by CTT PHARMACEUTICAL HOLDINGS, INC.: 1.01 Entry into a Material Definitive Agreement; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1035422/000147793226007851/0001477932-26-007851-index.htm",
+    "t": "2026-12-31T19:38:03.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1497,
-  "news_since": "2026-12-31T19:37:40.303Z"
+  "news_since": "2026-12-31T19:41:45.820Z"
  },
  "days": {
   "2026-12-16": {
@@ -13587,7 +13605,7 @@
    "notes": []
   },
   "2026-12-31": {
-   "news_read": 297,
+   "news_read": 299,
    "screened": 221,
    "entered": 0,
    "exited": 0,
@@ -13724,7 +13742,7 @@
    "infra_usd": 0
   },
   "2026-12-31": {
-   "runs": 67,
+   "runs": 68,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13807,14 +13825,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-31T19:37:40.314Z"
+  "updated_at": "2026-12-31T19:41:45.827Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2027-01-04T09:30:00-05:00",
   "next_close": "2026-12-31T16:00:00-05:00",
-  "checked_at": "2026-12-31T19:37:40.314Z"
+  "checked_at": "2026-12-31T19:41:45.827Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13877,33 +13895,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T19:37:39.185Z"
+   "checked_at": "2026-12-31T19:41:42.951Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T19:37:39.193Z"
+   "checked_at": "2026-12-31T19:41:42.958Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T19:37:39.209Z"
+   "checked_at": "2026-12-31T19:41:42.970Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T19:37:39.178Z"
+   "checked_at": "2026-12-31T19:41:42.948Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 1,
-   "checked_at": "2026-12-31T19:37:40.293Z"
+   "count": 2,
+   "checked_at": "2026-12-31T19:41:45.809Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1599,
-  "last_tick": "2026-12-31T19:37:37.957Z",
+  "ticks": 1600,
+  "last_tick": "2026-12-31T19:41:41.743Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -13912,7 +13930,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-31T19:37:40.316Z",
+ "updated_at": "2026-12-31T19:41:45.829Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
