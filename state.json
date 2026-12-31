@@ -9284,7 +9284,8 @@
   "bz:152574990": 1798732950663,
   "bz:152574989": 1798732950663,
   "bz:152574988": 1798732950663,
-  "bz:152574987": 1798732950663
+  "bz:152574987": 1798732950663,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-134360": 1798734432316
  },
  "recent": {
   "LZM": [
@@ -11215,6 +11216,12 @@
     "headline": "Cyngn Announces Name Change to Material Robotics and New Ticker Symbol \"MTRB\"",
     "url": "https://www.prnewswire.com/news-releases/cyngn-announces-name-change-to-material-robotics-and-new-ticker-symbol-mtrb-302977075.html",
     "t": "2026-12-31T15:38:00.000Z"
+   },
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Cyngn Inc.: 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
+    "url": "https://www.sec.gov/Archives/edgar/data/1874097/000121390026134360/0001213900-26-134360-index.htm",
+    "t": "2026-12-31T16:22:37.000Z"
    }
   ],
   "UBS": [
@@ -12742,7 +12749,7 @@
  },
  "cursors": {
   "mail_last_uid": 1497,
-  "news_since": "2026-12-31T16:23:07.810Z"
+  "news_since": "2026-12-31T16:27:12.379Z"
  },
  "days": {
   "2026-12-16": {
@@ -12889,7 +12896,7 @@
    "notes": []
   },
   "2026-12-31": {
-   "news_read": 214,
+   "news_read": 215,
    "screened": 156,
    "entered": 0,
    "exited": 0,
@@ -13026,7 +13033,7 @@
    "infra_usd": 0
   },
   "2026-12-31": {
-   "runs": 13,
+   "runs": 14,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13109,14 +13116,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-31T16:23:07.870Z"
+  "updated_at": "2026-12-31T16:27:12.439Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2027-01-04T09:30:00-05:00",
   "next_close": "2026-12-31T16:00:00-05:00",
-  "checked_at": "2026-12-31T16:23:07.870Z"
+  "checked_at": "2026-12-31T16:27:12.439Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13179,33 +13186,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T16:23:07.606Z"
+   "checked_at": "2026-12-31T16:27:10.598Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T16:23:07.653Z"
+   "checked_at": "2026-12-31T16:27:10.609Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T16:23:07.661Z"
+   "checked_at": "2026-12-31T16:27:10.623Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T16:23:07.747Z"
+   "checked_at": "2026-12-31T16:27:10.669Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-31T16:23:07.746Z"
+   "count": 1,
+   "checked_at": "2026-12-31T16:27:12.316Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1545,
-  "last_tick": "2026-12-31T16:23:06.721Z",
+  "ticks": 1546,
+  "last_tick": "2026-12-31T16:27:09.648Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -13214,7 +13221,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-31T16:23:07.873Z",
+ "updated_at": "2026-12-31T16:27:12.442Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
