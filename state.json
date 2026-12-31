@@ -9339,7 +9339,8 @@
   "bz:152606532": 1798736659772,
   "bz:152606531": 1798736659772,
   "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-081545": 1798736659772,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-134379": 1798736659772
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-134379": 1798736659772,
+  "prnewswire:https://www.prnewswire.com/news-releases/travelzoo-ranks-number-1-in-germany-several-times-in-2026-302977097.html": 1798737163607
  },
  "recent": {
   "LZM": [
@@ -12997,11 +12998,19 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1767837/000162828026081545/0001628280-26-081545-index.htm",
     "t": "2026-12-31T17:00:28.000Z"
    }
+  ],
+  "TZOO": [
+   {
+    "source": "prnewswire",
+    "headline": "Travelzoo Ranks Number 1 in Germany Several Times in 2026",
+    "url": "https://www.prnewswire.com/news-releases/travelzoo-ranks-number-1-in-germany-several-times-in-2026-302977097.html",
+    "t": "2026-12-31T17:09:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1497,
-  "news_since": "2026-12-31T17:08:38.881Z"
+  "news_since": "2026-12-31T17:12:43.695Z"
  },
  "days": {
   "2026-12-16": {
@@ -13148,12 +13157,12 @@
    "notes": []
   },
   "2026-12-31": {
-   "news_read": 245,
-   "screened": 177,
+   "news_read": 246,
+   "screened": 178,
    "entered": 0,
    "exited": 0,
    "skipped": {
-    "no clear catalyst": 149,
+    "no clear catalyst": 150,
     "not a company event": 5,
     "news link may not open for readers": 16,
     "negative news (long-only pilot)": 5,
@@ -13285,7 +13294,7 @@
    "infra_usd": 0
   },
   "2026-12-31": {
-   "runs": 26,
+   "runs": 27,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13368,14 +13377,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-31T17:08:38.895Z"
+  "updated_at": "2026-12-31T17:12:43.709Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2027-01-04T09:30:00-05:00",
   "next_close": "2026-12-31T16:00:00-05:00",
-  "checked_at": "2026-12-31T17:08:38.895Z"
+  "checked_at": "2026-12-31T17:12:43.709Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13437,43 +13446,45 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-31T17:08:38.298Z"
+   "count": 1,
+   "checked_at": "2026-12-31T17:12:43.422Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T17:08:38.313Z"
+   "checked_at": "2026-12-31T17:12:43.448Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T17:08:38.293Z"
+   "checked_at": "2026-12-31T17:12:43.465Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T17:08:38.235Z"
+   "checked_at": "2026-12-31T17:12:43.413Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T17:08:38.864Z"
+   "checked_at": "2026-12-31T17:12:43.607Z"
   }
  },
  "health": {
-  "warnings": [],
-  "ticks": 1558,
-  "last_tick": "2026-12-31T17:08:36.627Z",
+  "warnings": [
+   "Gemini call failed, so the keyword rulebook was used: HTTP 401 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
+  ],
+  "ticks": 1559,
+  "last_tick": "2026-12-31T17:12:42.144Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
   "mail": "ok",
   "model": "gemini-3.8-flash",
   "model_provider": "gemini",
-  "screening": "Gemini"
+  "screening": "rules"
  },
- "updated_at": "2026-12-31T17:08:38.897Z",
+ "updated_at": "2026-12-31T17:12:43.712Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
