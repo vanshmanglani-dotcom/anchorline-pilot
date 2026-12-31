@@ -9423,7 +9423,8 @@
   "bz:152708193": 1798747332723,
   "bz:152708192": 1798747332723,
   "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-134505": 1798747332723,
-  "bz:152708786": 1798747604710
+  "bz:152708786": 1798747604710,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001482430-26-000058": 1798749077182
  },
  "recent": {
   "LZM": [
@@ -13515,11 +13516,19 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1901203/000121390026134505/0001213900-26-134505-index.htm",
     "t": "2026-12-31T20:00:23.000Z"
    }
+  ],
+  "KBSR": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by KBS Real Estate Investment Trust III, Inc.: 8.01 Other Events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1482430/000148243026000058/0001482430-26-000058-index.htm",
+    "t": "2026-12-31T20:30:06.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1497,
-  "news_since": "2026-12-31T20:27:13.548Z"
+  "news_since": "2026-12-31T20:31:17.215Z"
  },
  "days": {
   "2026-12-16": {
@@ -13666,7 +13675,7 @@
    "notes": []
   },
   "2026-12-31": {
-   "news_read": 304,
+   "news_read": 305,
    "screened": 225,
    "entered": 0,
    "exited": 0,
@@ -13803,7 +13812,7 @@
    "infra_usd": 0
   },
   "2026-12-31": {
-   "runs": 80,
+   "runs": 81,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13886,14 +13895,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-31T20:27:13.592Z"
+  "updated_at": "2026-12-31T20:31:17.258Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2027-01-04T09:30:00-05:00",
   "next_close": "2026-12-31T16:00:00-05:00",
-  "checked_at": "2026-12-31T20:27:13.592Z"
+  "checked_at": "2026-12-31T20:31:17.258Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13956,33 +13965,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T20:27:11.566Z"
+   "checked_at": "2026-12-31T20:31:16.878Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T20:27:11.638Z"
+   "checked_at": "2026-12-31T20:31:16.949Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T20:27:11.628Z"
+   "checked_at": "2026-12-31T20:31:16.971Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T20:27:11.546Z"
+   "checked_at": "2026-12-31T20:31:16.925Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-31T20:27:13.515Z"
+   "count": 1,
+   "checked_at": "2026-12-31T20:31:17.182Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1612,
-  "last_tick": "2026-12-31T20:27:09.916Z",
+  "ticks": 1613,
+  "last_tick": "2026-12-31T20:31:15.309Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -13991,7 +14000,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-31T20:27:13.595Z",
+ "updated_at": "2026-12-31T20:31:17.262Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
