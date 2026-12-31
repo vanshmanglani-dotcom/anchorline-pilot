@@ -2975,6 +2975,18 @@
    "pnl": 0,
    "muted": false,
    "history": []
+  },
+  "pub:citiadr.factsetdigitalsolutions.com": {
+   "label": "citiadr.factsetdigitalsolutions.com",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
   }
  },
  "trades": [
@@ -9410,7 +9422,8 @@
   "bz:152708194": 1798747332722,
   "bz:152708193": 1798747332723,
   "bz:152708192": 1798747332723,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-134505": 1798747332723
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-134505": 1798747332723,
+  "bz:152708786": 1798747604710
  },
  "recent": {
   "LZM": [
@@ -12977,6 +12990,12 @@
     "headline": "BP and ConocoPhillips to Rejoin Western US Oil Lobbying Group",
     "url": "https://www.marketscreener.com/news/bp-conocophillips-to-rejoin-western-us-oil-lobbying-group-ce7959d9da8df722",
     "t": "2026-12-31T16:32:17Z"
+   },
+   {
+    "source": "pub:citiadr.factsetdigitalsolutions.com",
+    "headline": "BP Joint Venture Reviews German Offshore Wind Project Rights",
+    "url": "https://citiadr.factsetdigitalsolutions.com/news/global_story.idms?type=scrolling&ID_NEWS=1171368961",
+    "t": "2026-12-31T20:02:00Z"
    }
   ],
   "GPI": [
@@ -13500,7 +13519,7 @@
  },
  "cursors": {
   "mail_last_uid": 1497,
-  "news_since": "2026-12-31T20:02:35.177Z"
+  "news_since": "2026-12-31T20:06:44.893Z"
  },
  "days": {
   "2026-12-16": {
@@ -13647,12 +13666,12 @@
    "notes": []
   },
   "2026-12-31": {
-   "news_read": 303,
-   "screened": 224,
+   "news_read": 304,
+   "screened": 225,
    "entered": 0,
    "exited": 0,
    "skipped": {
-    "no clear catalyst": 189,
+    "no clear catalyst": 190,
     "not a company event": 7,
     "news link may not open for readers": 22,
     "negative news (long-only pilot)": 5,
@@ -13784,7 +13803,7 @@
    "infra_usd": 0
   },
   "2026-12-31": {
-   "runs": 74,
+   "runs": 75,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13867,14 +13886,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-31T20:02:35.282Z"
+  "updated_at": "2026-12-31T20:06:45.022Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2027-01-04T09:30:00-05:00",
   "next_close": "2026-12-31T16:00:00-05:00",
-  "checked_at": "2026-12-31T20:02:35.282Z"
+  "checked_at": "2026-12-31T20:06:45.022Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13937,42 +13956,44 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T20:02:26.142Z"
+   "checked_at": "2026-12-31T20:06:40.488Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T20:02:26.191Z"
+   "checked_at": "2026-12-31T20:06:40.560Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T20:02:26.166Z"
+   "checked_at": "2026-12-31T20:06:40.539Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 3,
-   "checked_at": "2026-12-31T20:02:26.124Z"
+   "count": 4,
+   "checked_at": "2026-12-31T20:06:40.542Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-31T20:02:35.082Z"
+   "checked_at": "2026-12-31T20:06:44.710Z"
   }
  },
  "health": {
-  "warnings": [],
-  "ticks": 1606,
-  "last_tick": "2026-12-31T20:02:24.510Z",
+  "warnings": [
+   "Gemini call failed, so the keyword rulebook was used: HTTP 401 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
+  ],
+  "ticks": 1607,
+  "last_tick": "2026-12-31T20:06:38.608Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
   "mail": "ok",
   "model": "gemini-3.8-flash",
   "model_provider": "gemini",
-  "screening": "Gemini"
+  "screening": "rules"
  },
- "updated_at": "2026-12-31T20:02:35.285Z",
+ "updated_at": "2026-12-31T20:06:45.025Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
