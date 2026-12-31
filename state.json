@@ -9277,7 +9277,9 @@
   "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-058883": 1798731714592,
   "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-515386": 1798731714592,
   "prnewswire:https://www.prnewswire.com/news-releases/faruqi--faruqi-llp-urges-srx-global-inc-nyse-american-srxh-investors-to-seek-counsel-before-the-february-8-2027-lead-plaintiff-deadline-in-the-securities-class-action-302976721.html": 1798731965949,
-  "prnewswire:https://www.prnewswire.com/news-releases/faruqi--faruqi-llp-urges-fervo-energy-company-nasdaq-frvo-investors-to-seek-counsel-before-the-january-19-2027-lead-plaintiff-deadline-in-the-securities-class-action-302976731.html": 1798731965949
+  "prnewswire:https://www.prnewswire.com/news-releases/faruqi--faruqi-llp-urges-fervo-energy-company-nasdaq-frvo-investors-to-seek-counsel-before-the-january-19-2027-lead-plaintiff-deadline-in-the-securities-class-action-302976731.html": 1798731965949,
+  "prnewswire:https://www.prnewswire.com/news-releases/faruqi--faruqi-llp-urges-kinross-gold-corporation-nyse-kgc-investors-to-seek-counsel-before-the-january-5-2027-lead-plaintiff-deadline-in-the-securities-class-action-302976723.html": 1798732701842,
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/31/3428889/34673/en/bcb-bancorp-inc-announces-completion-of-reincorporation-from-new-jersey-to-delaware.html": 1798732701842
  },
  "recent": {
   "LZM": [
@@ -12677,11 +12679,27 @@
     "url": "https://www.prnewswire.com/news-releases/faruqi--faruqi-llp-urges-fervo-energy-company-nasdaq-frvo-investors-to-seek-counsel-before-the-january-19-2027-lead-plaintiff-deadline-in-the-securities-class-action-302976731.html",
     "t": "2026-12-31T15:43:00.000Z"
    }
+  ],
+  "KGC": [
+   {
+    "source": "prnewswire",
+    "headline": "Faruqi & Faruqi, LLP Urges Kinross Gold Corporation (NYSE: KGC) Investors to Seek Counsel Before the January 5, 2027 Lead Plaintiff Deadline in the Securities Class Action",
+    "url": "https://www.prnewswire.com/news-releases/faruqi--faruqi-llp-urges-kinross-gold-corporation-nyse-kgc-investors-to-seek-counsel-before-the-january-5-2027-lead-plaintiff-deadline-in-the-securities-class-action-302976723.html",
+    "t": "2026-12-31T15:53:00.000Z"
+   }
+  ],
+  "BCBP": [
+   {
+    "source": "globenewswire",
+    "headline": "BCB Bancorp, Inc. Announces Completion of Reincorporation from New Jersey to Delaware",
+    "url": "https://www.globenewswire.com/news-release/2026/12/31/3428889/34673/en/bcb-bancorp-inc-announces-completion-of-reincorporation-from-new-jersey-to-delaware.html",
+    "t": "2026-12-31T15:53:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1497,
-  "news_since": "2026-12-31T15:54:18.581Z"
+  "news_since": "2026-12-31T15:58:21.979Z"
  },
  "days": {
   "2026-12-16": {
@@ -12828,13 +12846,13 @@
    "notes": []
   },
   "2026-12-31": {
-   "news_read": 207,
-   "screened": 150,
+   "news_read": 209,
+   "screened": 151,
    "entered": 0,
    "exited": 0,
    "skipped": {
-    "no clear catalyst": 128,
-    "not a company event": 4,
+    "no clear catalyst": 129,
+    "not a company event": 5,
     "news link may not open for readers": 11,
     "negative news (long-only pilot)": 4,
     "conviction too low": 3,
@@ -12965,7 +12983,7 @@
    "infra_usd": 0
   },
   "2026-12-31": {
-   "runs": 5,
+   "runs": 6,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13048,14 +13066,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-31T15:54:18.786Z"
+  "updated_at": "2026-12-31T15:58:22.049Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2027-01-04T09:30:00-05:00",
   "next_close": "2026-12-31T16:00:00-05:00",
-  "checked_at": "2026-12-31T15:54:18.786Z"
+  "checked_at": "2026-12-31T15:58:22.049Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13117,43 +13135,45 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-31T15:54:13.461Z"
+   "count": 1,
+   "checked_at": "2026-12-31T15:58:21.622Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T15:54:13.467Z"
+   "checked_at": "2026-12-31T15:58:21.652Z"
   },
   "globenewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-31T15:54:13.537Z"
+   "count": 1,
+   "checked_at": "2026-12-31T15:58:21.711Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T15:54:13.691Z"
+   "checked_at": "2026-12-31T15:58:21.782Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T15:54:18.374Z"
+   "checked_at": "2026-12-31T15:58:21.842Z"
   }
  },
  "health": {
-  "warnings": [],
-  "ticks": 1537,
-  "last_tick": "2026-12-31T15:54:12.214Z",
+  "warnings": [
+   "Gemini call failed, so the keyword rulebook was used: HTTP 401 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
+  ],
+  "ticks": 1538,
+  "last_tick": "2026-12-31T15:58:20.463Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
   "mail": "ok",
   "model": "gemini-3.8-flash",
   "model_provider": "gemini",
-  "screening": "Gemini"
+  "screening": "rules"
  },
- "updated_at": "2026-12-31T15:54:18.790Z",
+ "updated_at": "2026-12-31T15:58:22.052Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
