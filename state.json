@@ -9303,7 +9303,8 @@
   "bz:152590532": 1798734927029,
   "sec:urn:tag:sec.gov,2008:accession-number=0001493152-26-058982": 1798735176913,
   "sec:urn:tag:sec.gov,2008:accession-number=0001193125-26-515956": 1798735439735,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001342916-26-000077": 1798735439735
+  "sec:urn:tag:sec.gov,2008:accession-number=0001342916-26-000077": 1798735439735,
+  "globenewswire:https://www.globenewswire.com/news-release/2026/12/31/3428916/0/en/hub-announces-reverse-share-split.html": 1798736171403
  },
  "recent": {
   "LZM": [
@@ -12887,11 +12888,19 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1342916/000134291626000077/0001342916-26-000077-index.htm",
     "t": "2026-12-31T16:41:53.000Z"
    }
+  ],
+  "HUBC": [
+   {
+    "source": "globenewswire",
+    "headline": "HUB Announces Reverse Share Split",
+    "url": "https://www.globenewswire.com/news-release/2026/12/31/3428916/0/en/hub-announces-reverse-share-split.html",
+    "t": "2026-12-31T16:55:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1497,
-  "news_since": "2026-12-31T16:52:07.041Z"
+  "news_since": "2026-12-31T16:56:11.465Z"
  },
  "days": {
   "2026-12-16": {
@@ -13038,12 +13047,12 @@
    "notes": []
   },
   "2026-12-31": {
-   "news_read": 233,
-   "screened": 169,
+   "news_read": 234,
+   "screened": 170,
    "entered": 0,
    "exited": 0,
    "skipped": {
-    "no clear catalyst": 142,
+    "no clear catalyst": 143,
     "not a company event": 5,
     "news link may not open for readers": 15,
     "negative news (long-only pilot)": 5,
@@ -13175,7 +13184,7 @@
    "infra_usd": 0
   },
   "2026-12-31": {
-   "runs": 21,
+   "runs": 22,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13258,14 +13267,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-31T16:52:07.051Z"
+  "updated_at": "2026-12-31T16:56:11.475Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2027-01-04T09:30:00-05:00",
   "next_close": "2026-12-31T16:00:00-05:00",
-  "checked_at": "2026-12-31T16:52:07.051Z"
+  "checked_at": "2026-12-31T16:56:11.475Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13328,42 +13337,44 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T16:52:06.772Z"
+   "checked_at": "2026-12-31T16:56:10.255Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T16:52:06.796Z"
+   "checked_at": "2026-12-31T16:56:10.277Z"
   },
   "globenewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-31T16:52:06.980Z"
+   "count": 1,
+   "checked_at": "2026-12-31T16:56:10.269Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T16:52:06.765Z"
+   "checked_at": "2026-12-31T16:56:10.227Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T16:52:07.028Z"
+   "checked_at": "2026-12-31T16:56:11.403Z"
   }
  },
  "health": {
-  "warnings": [],
-  "ticks": 1553,
-  "last_tick": "2026-12-31T16:52:05.292Z",
+  "warnings": [
+   "Gemini call failed, so the keyword rulebook was used: HTTP 401 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
+  ],
+  "ticks": 1554,
+  "last_tick": "2026-12-31T16:56:08.915Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
   "mail": "ok",
   "model": "gemini-3.8-flash",
   "model_provider": "gemini",
-  "screening": "Gemini"
+  "screening": "rules"
  },
- "updated_at": "2026-12-31T16:52:07.055Z",
+ "updated_at": "2026-12-31T16:56:11.478Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
