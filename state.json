@@ -9340,7 +9340,19 @@
   "bz:152606531": 1798736659772,
   "sec:urn:tag:sec.gov,2008:accession-number=0001628280-26-081545": 1798736659772,
   "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-134379": 1798736659772,
-  "prnewswire:https://www.prnewswire.com/news-releases/travelzoo-ranks-number-1-in-germany-several-times-in-2026-302977097.html": 1798737163607
+  "prnewswire:https://www.prnewswire.com/news-releases/travelzoo-ranks-number-1-in-germany-several-times-in-2026-302977097.html": 1798737163607,
+  "bz:152623360": 1798738389240,
+  "bz:152622806": 1798738389240,
+  "bz:152622805": 1798738389240,
+  "bz:152622804": 1798738389240,
+  "bz:152622803": 1798738389240,
+  "bz:152622802": 1798738389240,
+  "bz:152622801": 1798738389240,
+  "bz:152622800": 1798738389240,
+  "bz:152622799": 1798738389240,
+  "bz:152622798": 1798738389240,
+  "bz:152622797": 1798738389240,
+  "bz:152622796": 1798738389240
  },
  "recent": {
   "LZM": [
@@ -13006,11 +13018,105 @@
     "url": "https://www.prnewswire.com/news-releases/travelzoo-ranks-number-1-in-germany-several-times-in-2026-302977097.html",
     "t": "2026-12-31T17:09:00.000Z"
    }
+  ],
+  "RFX": [
+   {
+    "source": "pub:finanznachrichten.de",
+    "headline": "Ramsdens Holdings PLC Announces Dividend",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70494734-dividendenbekanntmachungen-31-12-2026-035.htm",
+    "t": "2026-12-31T17:32:42Z"
+   }
+  ],
+  "CVSG": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "CVS Group plc: Admission of New Ordinary Shares",
+    "url": "https://www.investegate.co.uk/announcement/rns/cvs-group--cvsg/admission-of-further-securities-to-trading/9949686",
+    "t": "2026-12-31T17:31:46Z"
+   }
+  ],
+  "PAY": [
+   {
+    "source": "globenewswire",
+    "headline": "PayPoint plc Receives Notification of Major Holding",
+    "url": "https://www.globenewswire.com/news-release/2026/12/30/3428453/0/en/holding-s-in-shares.html",
+    "t": "2026-12-31T17:31:44Z"
+   }
+  ],
+  "JDW": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "J D Wetherspoon Issues Corrected PDMR Dealing Notice",
+    "url": "https://www.investegate.co.uk/announcement/rns/wetherspoon-j-d---jdw/director-pdmr-shareholding-replacement/9949302",
+    "t": "2026-12-31T17:31:39Z"
+   }
+  ],
+  "IRES": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "BlackRock Discloses 4.87% Interest in Irish Residential Properties REIT plc",
+    "url": "https://www.investegate.co.uk/announcement/rns/irish-residential-properties-reit-p-irish-residential-properties-ord-shs--0qt8/form-8-3-irish-residential-properties-reit-plc/9951413",
+    "t": "2026-12-31T17:31:36Z"
+   },
+   {
+    "source": "pub:finanznachrichten.de",
+    "headline": "Millennium Group Management Discloses 9.01% Holding in Irish Residential Properties REIT plc",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70498559-holding-s-in-company-015.htm",
+    "t": "2026-12-31T17:31:36Z"
+   }
+  ],
+  "HFD": [
+   {
+    "source": "pub:finanznachrichten.de",
+    "headline": "Halfords Group plc: Total Voting Rights",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70497587-halfords-group-plc-total-voting-rights-015.htm",
+    "t": "2026-12-31T17:31:36Z"
+   }
+  ],
+  "MTRO": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "Metro Bank Provides £75 Million Revolving Credit Facility to Syncona",
+    "url": "https://www.investegate.co.uk/announcement/rns/syncona-limited-npv--sync/debt-facility/9949538",
+    "t": "2026-12-31T17:31:33Z"
+   }
+  ],
+  "PAG": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "Paragon Banking Group PLC Announces Total Voting Rights",
+    "url": "https://www.investegate.co.uk/announcement/rns/paragon-banking-group--pag/total-voting-rights/9951328",
+    "t": "2026-12-31T17:31:32Z"
+   }
+  ],
+  "RZLV": [
+   {
+    "source": "globenewswire",
+    "headline": "Rezolve AI Announces Preliminary 2026 Financial Results and Strategic Growth Outlook",
+    "url": "https://www.globenewswire.com/news-release/2026/12/31/3428861/0/en/rezolve-ai-expects-exit-arr-of-approximately-500-million-as-2026-revenue-grows-more-than-sixfold-positioning-company-for-profitable-growth-in-2027.html",
+    "t": "2026-12-31T17:31:27Z"
+   }
+  ],
+  "CLIG": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "Director Transaction Notification for City of London Investment Group PLC",
+    "url": "https://www.investegate.co.uk/announcement/rns/city-of-london-investment-group--clig/director-pdmr-shareholding/9949404",
+    "t": "2026-12-31T17:31:25Z"
+   }
+  ],
+  "PRV": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "Porvair plc Announces Total Voting Rights",
+    "url": "https://www.investegate.co.uk/announcement/rns/porvair--prv/total-voting-rights/9951329",
+    "t": "2026-12-31T17:31:19Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1497,
-  "news_since": "2026-12-31T17:29:06.011Z"
+  "news_since": "2026-12-31T17:33:09.335Z"
  },
  "days": {
   "2026-12-16": {
@@ -13157,12 +13263,12 @@
    "notes": []
   },
   "2026-12-31": {
-   "news_read": 246,
-   "screened": 178,
+   "news_read": 258,
+   "screened": 190,
    "entered": 0,
    "exited": 0,
    "skipped": {
-    "no clear catalyst": 150,
+    "no clear catalyst": 162,
     "not a company event": 5,
     "news link may not open for readers": 16,
     "negative news (long-only pilot)": 5,
@@ -13294,7 +13400,7 @@
    "infra_usd": 0
   },
   "2026-12-31": {
-   "runs": 31,
+   "runs": 32,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13377,14 +13483,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-31T17:29:06.024Z"
+  "updated_at": "2026-12-31T17:33:09.348Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2027-01-04T09:30:00-05:00",
   "next_close": "2026-12-31T16:00:00-05:00",
-  "checked_at": "2026-12-31T17:29:06.024Z"
+  "checked_at": "2026-12-31T17:33:09.348Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13447,42 +13553,44 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T17:29:05.631Z"
+   "checked_at": "2026-12-31T17:33:09.001Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T17:29:05.672Z"
+   "checked_at": "2026-12-31T17:33:09.033Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T17:29:05.773Z"
+   "checked_at": "2026-12-31T17:33:08.982Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-31T17:29:05.627Z"
+   "count": 12,
+   "checked_at": "2026-12-31T17:33:08.944Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T17:29:05.997Z"
+   "checked_at": "2026-12-31T17:33:09.240Z"
   }
  },
  "health": {
-  "warnings": [],
-  "ticks": 1563,
-  "last_tick": "2026-12-31T17:29:04.312Z",
+  "warnings": [
+   "Gemini call failed, so the keyword rulebook was used: HTTP 401 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
+  ],
+  "ticks": 1564,
+  "last_tick": "2026-12-31T17:33:07.635Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
   "mail": "ok",
   "model": "gemini-3.8-flash",
   "model_provider": "gemini",
-  "screening": "Gemini"
+  "screening": "rules"
  },
- "updated_at": "2026-12-31T17:29:06.027Z",
+ "updated_at": "2026-12-31T17:33:09.350Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
