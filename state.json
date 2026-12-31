@@ -9424,7 +9424,8 @@
   "bz:152708192": 1798747332723,
   "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-134505": 1798747332723,
   "bz:152708786": 1798747604710,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001482430-26-000058": 1798749077182
+  "sec:urn:tag:sec.gov,2008:accession-number=0001482430-26-000058": 1798749077182,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001662972-26-000188": 1798749583401
  },
  "recent": {
   "LZM": [
@@ -13524,11 +13525,19 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1482430/000148243026000058/0001482430-26-000058-index.htm",
     "t": "2026-12-31T20:30:06.000Z"
    }
+  ],
+  "BSTT": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by Blackstone Real Estate Income Trust, Inc.: 7.01 Regulation FD Disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/1662972/000166297226000188/0001662972-26-000188-index.htm",
+    "t": "2026-12-31T20:37:22.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1497,
-  "news_since": "2026-12-31T20:35:39.699Z"
+  "news_since": "2026-12-31T20:39:43.447Z"
  },
  "days": {
   "2026-12-16": {
@@ -13675,7 +13684,7 @@
    "notes": []
   },
   "2026-12-31": {
-   "news_read": 305,
+   "news_read": 306,
    "screened": 225,
    "entered": 0,
    "exited": 0,
@@ -13812,7 +13821,7 @@
    "infra_usd": 0
   },
   "2026-12-31": {
-   "runs": 83,
+   "runs": 84,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13895,14 +13904,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-31T20:35:39.744Z"
+  "updated_at": "2026-12-31T20:39:43.486Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2027-01-04T09:30:00-05:00",
   "next_close": "2026-12-31T16:00:00-05:00",
-  "checked_at": "2026-12-31T20:35:39.744Z"
+  "checked_at": "2026-12-31T20:39:43.486Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13965,33 +13974,33 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T20:35:39.124Z"
+   "checked_at": "2026-12-31T20:39:43.018Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T20:35:39.220Z"
+   "checked_at": "2026-12-31T20:39:43.109Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T20:35:39.192Z"
+   "checked_at": "2026-12-31T20:39:43.216Z"
   },
   "benzinga": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T20:35:39.164Z"
+   "checked_at": "2026-12-31T20:39:43.048Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-31T20:35:39.668Z"
+   "checked_at": "2026-12-31T20:39:43.401Z"
   }
  },
  "health": {
   "warnings": [],
-  "ticks": 1615,
-  "last_tick": "2026-12-31T20:35:37.670Z",
+  "ticks": 1616,
+  "last_tick": "2026-12-31T20:39:41.399Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14000,7 +14009,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-31T20:35:39.746Z",
+ "updated_at": "2026-12-31T20:39:43.488Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
