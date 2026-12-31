@@ -2963,6 +2963,18 @@
    "pnl": 0,
    "muted": false,
    "history": []
+  },
+  "pub:nottesla.com": {
+   "label": "nottesla.com",
+   "kind": "publisher",
+   "initial_trust": 0.45,
+   "trust": 0.45,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "muted": false,
+   "history": []
   }
  },
  "trades": [
@@ -9394,7 +9406,11 @@
   "sec:urn:tag:sec.gov,2008:accession-number=0001683168-26-009839": 1798744108890,
   "sec:urn:tag:sec.gov,2008:accession-number=0001683168-26-009845": 1798745571685,
   "sec:urn:tag:sec.gov,2008:accession-number=0001437749-26-040970": 1798746105809,
-  "sec:urn:tag:sec.gov,2008:accession-number=0001477932-26-007851": 1798746105809
+  "sec:urn:tag:sec.gov,2008:accession-number=0001477932-26-007851": 1798746105809,
+  "bz:152708194": 1798747332722,
+  "bz:152708193": 1798747332723,
+  "bz:152708192": 1798747332723,
+  "sec:urn:tag:sec.gov,2008:accession-number=0001213900-26-134505": 1798747332723
  },
  "recent": {
   "LZM": [
@@ -9987,6 +10003,12 @@
     "headline": "Anteros Metals Inc. Completes Private Placement",
     "url": "https://www.newsfilecorp.com/release/330524/Anteros-Completes-Private-Placement",
     "t": "2026-12-31T14:07:05Z"
+   },
+   {
+    "source": "pub:moomoo.com",
+    "headline": "Temporary Purchase Processing Issues Reported for Claude iOS App",
+    "url": "https://www.moomoo.com/ja/stock/ANT-US/news",
+    "t": "2026-12-31T20:01:35Z"
    }
   ],
   "MKC": [
@@ -11265,6 +11287,12 @@
     "headline": "Shell plc Announces Transaction in Own Shares",
     "url": "https://www.morningstar.com/news/globe-newswire/1001330245/transaction-in-own-shares",
     "t": "2026-12-30T19:01:45Z"
+   },
+   {
+    "source": "globenewswire",
+    "headline": "Shell plc Announces Continued Share Buy-Back Program Activity",
+    "url": "https://www.globenewswire.com/news-release/2026/12/31/3428767/0/en/transaction-in-own-shares.html",
+    "t": "2026-12-31T20:01:36Z"
    }
   ],
   "CME": [
@@ -11329,6 +11357,12 @@
     "headline": "Tesla Reports Near-Sellout of Megapack Energy Storage for 2027",
     "url": "https://teslanewswire.com/section/energy",
     "t": "2026-12-30T20:01:31Z"
+   },
+   {
+    "source": "pub:nottesla.com",
+    "headline": "Tesla Cybercab Order Agreement Includes Resale and Buyback Restrictions",
+    "url": "https://www.nottesla.com/reported-cybercab-order-deal-bars-resale-without-written-approval/",
+    "t": "2026-12-31T20:01:35Z"
    }
   ],
   "AMZN": [
@@ -13454,11 +13488,19 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1035422/000147793226007851/0001477932-26-007851-index.htm",
     "t": "2026-12-31T19:38:03.000Z"
    }
+  ],
+  "UCFI": [
+   {
+    "source": "sec_edgar_8k",
+    "headline": "8-K filed by CN Healthy Food Tech Group Corp.: 5.08 Shareholder Nominations Pursuant to Exchange Act Rule 14a-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1901203/000121390026134505/0001213900-26-134505-index.htm",
+    "t": "2026-12-31T20:00:23.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1497,
-  "news_since": "2026-12-31T19:57:58.995Z"
+  "news_since": "2026-12-31T20:02:12.772Z"
  },
  "days": {
   "2026-12-16": {
@@ -13605,12 +13647,12 @@
    "notes": []
   },
   "2026-12-31": {
-   "news_read": 299,
-   "screened": 221,
+   "news_read": 303,
+   "screened": 224,
    "entered": 0,
    "exited": 0,
    "skipped": {
-    "no clear catalyst": 186,
+    "no clear catalyst": 189,
     "not a company event": 7,
     "news link may not open for readers": 22,
     "negative news (long-only pilot)": 5,
@@ -13742,7 +13784,7 @@
    "infra_usd": 0
   },
   "2026-12-31": {
-   "runs": 72,
+   "runs": 73,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13825,14 +13867,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-31T19:57:59.005Z"
+  "updated_at": "2026-12-31T20:02:12.791Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2027-01-04T09:30:00-05:00",
   "next_close": "2026-12-31T16:00:00-05:00",
-  "checked_at": "2026-12-31T19:57:59.005Z"
+  "checked_at": "2026-12-31T20:02:12.791Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13895,42 +13937,44 @@
   "prnewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T19:57:58.883Z"
+   "checked_at": "2026-12-31T20:02:06.331Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T19:57:58.885Z"
+   "checked_at": "2026-12-31T20:02:06.346Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T19:57:58.910Z"
+   "checked_at": "2026-12-31T20:02:06.340Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-31T19:57:58.872Z"
+   "count": 3,
+   "checked_at": "2026-12-31T20:02:06.326Z"
   },
   "sec_edgar_8k": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-31T19:57:58.983Z"
+   "count": 1,
+   "checked_at": "2026-12-31T20:02:12.722Z"
   }
  },
  "health": {
-  "warnings": [],
-  "ticks": 1604,
-  "last_tick": "2026-12-31T19:57:57.694Z",
+  "warnings": [
+   "Gemini call failed, so the keyword rulebook was used: HTTP 401 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
+  ],
+  "ticks": 1605,
+  "last_tick": "2026-12-31T20:02:00.499Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
   "mail": "ok",
   "model": "gemini-3.8-flash",
   "model_provider": "gemini",
-  "screening": "Gemini"
+  "screening": "rules"
  },
- "updated_at": "2026-12-31T19:57:59.006Z",
+ "updated_at": "2026-12-31T20:02:12.793Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
