@@ -4412,17 +4412,6 @@
  "decisions": [
   {
    "t": "2026-12-18T16:33:46.269Z",
-   "symbol": "HAYPP",
-   "headline": "Board member of Haypp Group resigns at own request",
-   "source": "pub:avanza.se",
-   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F16_f1ce8023-17e8-4ccd-97ff-5959961275e8",
-   "published_at": "2026-12-18T16:32:09Z",
-   "action": "skip",
-   "bucket": "no clear catalyst",
-   "reason": "Routine resignation of an individual board member is non-material."
-  },
-  {
-   "t": "2026-12-18T16:33:46.269Z",
    "symbol": "SOAG",
    "headline": "SpareBank 1 Østfold Akershus Announces Mandatory Notification of Trade",
    "source": "pub:live.euronext.com",
@@ -8843,6 +8832,18 @@
    "action": "skip",
    "bucket": "negative news (long-only pilot)",
    "reason": "Headline signals a solvency risk."
+  },
+  {
+   "t": "2026-12-31T18:02:08.709Z",
+   "symbol": "SBRY",
+   "headline": "J Sainsbury plc Enters Partnership with Rezolve AI",
+   "source": "pub:quantisnow.com",
+   "url": "https://www.quantisnow.com/insight/rezolve-ai-expects-exit-arr-of-approximately-500-million-as-6844192",
+   "published_at": "2026-12-31T18:01:38Z",
+   "action": "skip",
+   "bucket": "conviction too low",
+   "score": 0.416,
+   "reason": "Score 0.416 is below the bar of 0.55 (event strength 0.45, source trust 0.425). Headline reports a partnership, which usually lifts a stock over the next session or two."
   }
  ],
  "seen": {
@@ -9353,7 +9354,12 @@
   "bz:152622798": 1798738389240,
   "bz:152622797": 1798738389240,
   "bz:152622796": 1798738389240,
-  "sec:urn:tag:sec.gov,2008:accession-number=0000887343-26-000197": 1798739631493
+  "sec:urn:tag:sec.gov,2008:accession-number=0000887343-26-000197": 1798739631493,
+  "bz:152639430": 1798740128650,
+  "bz:152639429": 1798740128650,
+  "bz:152639428": 1798740128650,
+  "bz:152639427": 1798740128650,
+  "prnewswire:https://www.prnewswire.com/news-releases/investor-alert-stryker-corporation-syk-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit---february-22-2027-deadline-302976075.html": 1798740128650
  },
  "recent": {
   "LZM": [
@@ -13119,11 +13125,43 @@
     "url": "https://www.investegate.co.uk/announcement/rns/porvair--prv/total-voting-rights/9951329",
     "t": "2026-12-31T17:31:19Z"
    }
+  ],
+  "SBRY": [
+   {
+    "source": "pub:quantisnow.com",
+    "headline": "J Sainsbury plc Enters Partnership with Rezolve AI",
+    "url": "https://www.quantisnow.com/insight/rezolve-ai-expects-exit-arr-of-approximately-500-million-as-6844192",
+    "t": "2026-12-31T18:01:38Z"
+   }
+  ],
+  "SAN": [
+   {
+    "source": "pub:investegate.co.uk",
+    "headline": "Banco Santander, S.A. Confirms Hybrid Instrument Redemption Following Mobico Acquisition",
+    "url": "https://www.investegate.co.uk/announcement/rns/mobico-group--mcg/hybrid-election/9951493",
+    "t": "2026-12-31T18:01:30Z"
+   }
+  ],
+  "OSB": [
+   {
+    "source": "globenewswire",
+    "headline": "OSB Group PLC Announces Total Voting Rights",
+    "url": "https://www.globenewswire.com/news-release/2026/12/31/3428898/0/en/osb-group-plc-total-voting-rights.html",
+    "t": "2026-12-31T18:01:28Z"
+   }
+  ],
+  "SYK": [
+   {
+    "source": "prnewswire",
+    "headline": "INVESTOR ALERT: Stryker Corporation (SYK) Investors with Substantial Losses May Seek to Lead Class Action Lawsuit - February 22, 2027 Deadline",
+    "url": "https://www.prnewswire.com/news-releases/investor-alert-stryker-corporation-syk-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit---february-22-2027-deadline-302976075.html",
+    "t": "2026-12-31T18:00:00.000Z"
+   }
   ]
  },
  "cursors": {
   "mail_last_uid": 1497,
-  "news_since": "2026-12-31T17:58:03.246Z"
+  "news_since": "2026-12-31T18:02:08.720Z"
  },
  "days": {
   "2026-12-16": {
@@ -13270,16 +13308,16 @@
    "notes": []
   },
   "2026-12-31": {
-   "news_read": 259,
-   "screened": 190,
+   "news_read": 264,
+   "screened": 193,
    "entered": 0,
    "exited": 0,
    "skipped": {
-    "no clear catalyst": 162,
-    "not a company event": 5,
+    "no clear catalyst": 164,
+    "not a company event": 6,
     "news link may not open for readers": 16,
     "negative news (long-only pilot)": 5,
-    "conviction too low": 3,
+    "conviction too low": 4,
     "pilot ended": 4
    },
    "notes": []
@@ -13407,7 +13445,7 @@
    "infra_usd": 0
   },
   "2026-12-31": {
-   "runs": 39,
+   "runs": 40,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13490,14 +13528,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-31T17:58:03.274Z"
+  "updated_at": "2026-12-31T18:02:08.730Z"
  },
  "positions": [],
  "clock": {
   "is_open": true,
   "next_open": "2027-01-04T09:30:00-05:00",
   "next_close": "2026-12-31T16:00:00-05:00",
-  "checked_at": "2026-12-31T17:58:03.274Z"
+  "checked_at": "2026-12-31T18:02:08.730Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13559,43 +13597,45 @@
  "feeds": {
   "prnewswire": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-31T17:57:54.679Z"
+   "count": 1,
+   "checked_at": "2026-12-31T18:02:08.349Z"
   },
   "federal_reserve": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T17:57:54.701Z"
+   "checked_at": "2026-12-31T18:02:08.374Z"
   },
   "globenewswire": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T17:57:54.699Z"
+   "checked_at": "2026-12-31T18:02:08.356Z"
   },
   "benzinga": {
    "ok": true,
-   "count": 0,
-   "checked_at": "2026-12-31T17:57:54.675Z"
+   "count": 4,
+   "checked_at": "2026-12-31T18:02:08.325Z"
   },
   "sec_edgar_8k": {
    "ok": true,
    "count": 0,
-   "checked_at": "2026-12-31T17:58:03.215Z"
+   "checked_at": "2026-12-31T18:02:08.650Z"
   }
  },
  "health": {
-  "warnings": [],
-  "ticks": 1571,
-  "last_tick": "2026-12-31T17:57:53.222Z",
+  "warnings": [
+   "Gemini call failed, so the keyword rulebook was used: HTTP 401 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent: {\n  \"e"
+  ],
+  "ticks": 1572,
+  "last_tick": "2026-12-31T18:02:04.803Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
   "mail": "ok",
   "model": "gemini-3.8-flash",
   "model_provider": "gemini",
-  "screening": "Gemini"
+  "screening": "rules"
  },
- "updated_at": "2026-12-31T17:58:03.277Z",
+ "updated_at": "2026-12-31T18:02:08.733Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
