@@ -10958,14 +10958,6 @@
     "t": "2026-12-30T12:00:32.000Z"
    }
   ],
-  "NTHI": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by NEONC TECHNOLOGIES HOLDINGS, INC.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1979414/000182912626013928/0001829126-26-013928-index.htm",
-    "t": "2026-12-30T11:02:00.000Z"
-   }
-  ],
   "NWSA": [
    {
     "source": "sec_edgar_8k",
@@ -13530,7 +13522,7 @@
   ]
  },
  "cursors": {
-  "mail_last_uid": 1498,
+  "mail_last_uid": 1500,
   "news_since": "2026-12-31T20:55:58.149Z"
  },
  "days": {
@@ -13821,6 +13813,14 @@
    "output_tokens": 0,
    "llm_usd": 0,
    "infra_usd": 0
+  },
+  "2027-01-01": {
+   "runs": 1,
+   "llm_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_usd": 0,
+   "infra_usd": 0
   }
  },
  "emails": [
@@ -13898,14 +13898,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2027-01-01T03:10:39.230Z"
+  "updated_at": "2027-01-01T11:46:32.203Z"
  },
  "positions": [],
  "clock": {
   "is_open": false,
   "next_open": "2027-01-04T09:30:00-05:00",
   "next_close": "2027-01-04T16:00:00-05:00",
-  "checked_at": "2027-01-01T03:10:39.230Z"
+  "checked_at": "2027-01-01T11:46:32.203Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13938,7 +13938,10 @@
   "2027-01-12",
   "2027-01-13",
   "2027-01-14",
-  "2027-01-15"
+  "2027-01-15",
+  "2027-01-19",
+  "2027-01-20",
+  "2027-01-21"
  ],
  "macro": {
   "items": [
@@ -13993,8 +13996,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1624,
-  "last_tick": "2027-01-01T03:10:37.769Z",
+  "ticks": 1625,
+  "last_tick": "2027-01-01T11:46:30.508Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14003,7 +14006,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2027-01-01T03:10:39.232Z",
+ "updated_at": "2027-01-01T11:46:32.205Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
@@ -14128,9 +14131,21 @@
   "2027-01-15": {
    "open": "09:30",
    "close": "16:00"
+  },
+  "2027-01-19": {
+   "open": "09:30",
+   "close": "16:00"
+  },
+  "2027-01-20": {
+   "open": "09:30",
+   "close": "16:00"
+  },
+  "2027-01-21": {
+   "open": "09:30",
+   "close": "16:00"
   }
  },
- "calendar_checked": "2026-12-27",
+ "calendar_checked": "2027-01-01",
  "unsent_report": null,
  "infra_costs": [
   {
@@ -14155,7 +14170,7 @@
   }
  ],
  "email_counts": {
-  "ignored": 197
+  "ignored": 199
  },
  "final_report_sent": true
 }
