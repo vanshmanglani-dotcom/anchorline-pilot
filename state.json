@@ -10970,12 +10970,6 @@
    {
     "source": "sec_edgar_8k",
     "headline": "8-K filed by NEWS CORP: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000291/0001564708-26-000291-index.htm",
-    "t": "2026-12-30T01:46:49.000Z"
-   },
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by NEWS CORP: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
     "url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000292/0001564708-26-000292-index.htm",
     "t": "2026-12-31T01:34:22.000Z"
    }
@@ -13536,7 +13530,7 @@
   ]
  },
  "cursors": {
-  "mail_last_uid": 1497,
+  "mail_last_uid": 1498,
   "news_since": "2026-12-31T20:55:58.149Z"
  },
  "days": {
@@ -13821,7 +13815,7 @@
    "infra_usd": 0
   },
   "2026-12-31": {
-   "runs": 91,
+   "runs": 92,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -13904,14 +13898,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2026-12-31T22:08:39.785Z"
+  "updated_at": "2027-01-01T03:10:39.230Z"
  },
  "positions": [],
  "clock": {
   "is_open": false,
   "next_open": "2027-01-04T09:30:00-05:00",
   "next_close": "2027-01-04T16:00:00-05:00",
-  "checked_at": "2026-12-31T22:08:39.785Z"
+  "checked_at": "2027-01-01T03:10:39.230Z"
  },
  "calendar": [
   "2026-12-02",
@@ -13999,8 +13993,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1623,
-  "last_tick": "2026-12-31T22:08:38.344Z",
+  "ticks": 1624,
+  "last_tick": "2027-01-01T03:10:37.769Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -14009,7 +14003,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2026-12-31T22:08:39.788Z",
+ "updated_at": "2027-01-01T03:10:39.232Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
