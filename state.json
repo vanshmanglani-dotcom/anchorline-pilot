@@ -9550,30 +9550,6 @@
     "t": "2026-12-31T14:06:41Z"
    }
   ],
-  "SKFG": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Stark Focus Group, Inc.: 1.01 Entry into a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; 3.02 Unregistered Sales of Equity Securities",
-    "url": "https://www.sec.gov/Archives/edgar/data/1794942/000149315226058904/0001493152-26-058904-index.htm",
-    "t": "2026-12-30T22:07:26.000Z"
-   }
-  ],
-  "BNAI": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Brand Engagement Network Inc.: 5.07 Submission of Matters to a Vote of Security Holders",
-    "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226058915/0001493152-26-058915-index.htm",
-    "t": "2026-12-30T22:29:53.000Z"
-   }
-  ],
-  "NWSA": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by NEWS CORP: 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000292/0001564708-26-000292-index.htm",
-    "t": "2026-12-31T01:34:22.000Z"
-   }
-  ],
   "TSN": [
    {
     "source": "pub:barchart.com",
@@ -9628,14 +9604,6 @@
     "headline": "Amazon Schedules Next Project Kuiper Mission for January 7",
     "url": "https://www.marketscreener.com/news/amazon-says-next-leo-mission-to-launch-jan-7-ce7959d9da8cff23",
     "t": "2026-12-31T19:01:59Z"
-   }
-  ],
-  "NEXA": [
-   {
-    "source": "pub:allpennystocks.com",
-    "headline": "Nexa Resources S.A. Projects 6% Increase in 2026 Consolidated Zinc Production",
-    "url": "https://www.allpennystocks.com/newswires/9623527/can-nexa-maintain-its-zinc-production-momentum-in-upcoming-quarters",
-    "t": "2026-12-30T20:31:46Z"
    }
   ],
   "CYN": [
@@ -9960,12 +9928,6 @@
     "headline": "Interactive Strength Inc. Completes Acquisition of STEPR, Inc.",
     "url": "https://markets.businessinsider.com/newsroom/en/healthcare-and-pharmaceutical/trnr-completes-acquisition-of-stepr-increasing-2026-pro-forma-revenue-1567094-n7sn2a",
     "t": "2026-12-31T14:07:18Z"
-   },
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Interactive Strength, Inc.: 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1785056/000119312526515418/0001193125-26-515418-index.htm",
-    "t": "2026-12-30T22:02:54.000Z"
    }
   ],
   "MAH": [
@@ -10280,18 +10242,6 @@
     "t": "2026-12-31T14:06:55Z"
    },
    {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by SRX Global Inc.: 1.01 Entry into a Material Definitive Agreement; 3.03 Material Modifications to Rights of Security Holders; 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year",
-    "url": "https://www.sec.gov/Archives/edgar/data/1471727/000149315226058886/0001493152-26-058886-index.htm",
-    "t": "2026-12-30T21:49:42.000Z"
-   },
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by SRX Global Inc.: 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/1471727/000149315226058883/0001493152-26-058883-index.htm",
-    "t": "2026-12-30T21:47:39.000Z"
-   },
-   {
     "source": "prnewswire",
     "headline": "Faruqi & Faruqi, LLP Urges SRX Global Inc. (NYSE American: SRXH) Investors to Seek Counsel Before the February 8, 2027 Lead Plaintiff Deadline in the Securities Class Action",
     "url": "https://www.prnewswire.com/news-releases/faruqi--faruqi-llp-urges-srx-global-inc-nyse-american-srxh-investors-to-seek-counsel-before-the-february-8-2027-lead-plaintiff-deadline-in-the-securities-class-action-302976721.html",
@@ -10518,12 +10468,6 @@
     "headline": "Liminatus Pharma, Inc. Announces Debt-to-Equity Conversion",
     "url": "https://massive.com/quote/limn",
     "t": "2026-12-31T14:06:43Z"
-   },
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Liminatus Pharma, Inc.: 1.01 Entry into a Material Definitive Agreement; 3.02 Unregistered Sales of Equity Securities; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1971387/000110465926141741/0001104659-26-141741-index.htm",
-    "t": "2026-12-30T22:26:58.000Z"
    }
   ],
   "INBS": [
@@ -10696,12 +10640,6 @@
     "headline": "Cycurion Secures Three-Year Medicaid Technology Subcontract",
     "url": "https://www.globenewswire.com/news-release/2026/12/30/3428503/0/en/cycurion-secures-three-year-medicaid-technology-agreement-valued-at-an-estimated-7-8-million.html",
     "t": "2026-12-31T14:06:33Z"
-   },
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Cycurion, Inc.: 1.01 Entry into a Material Definitive Agreement; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1868419/000149315226058909/0001493152-26-058909-index.htm",
-    "t": "2026-12-30T22:15:15.000Z"
    }
   ],
   "NEXX": [
@@ -10806,12 +10744,6 @@
     "headline": "Veea Inc. Completes Share Exchange with NovaGen Longevity Inc.",
     "url": "https://www.globenewswire.com/news-release/2026/12/30/3428688/0/en/veea-and-novagen-longevity-complete-combination-to-build-an-ai-powered-longevity-and-regenerative-medicine-platform.html",
     "t": "2026-12-31T14:06:23Z"
-   },
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by VEEA INC.: 1.01 Entry into a Material Definitive Agreement; 2.01 Completion of Acquisition or Disposition of Assets; 3.02 Unregistered Sales of Equity Securities",
-    "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026134145/0001213900-26-134145-index.htm",
-    "t": "2026-12-30T22:22:39.000Z"
    }
   ],
   "HEAT": [
@@ -10998,142 +10930,6 @@
     "headline": "8-K filed by XCEL ENERGY INC: 7.01 Regulation FD Disclosure",
     "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/0000072903-26-000195-index.htm",
     "t": "2026-12-31T01:49:18.000Z"
-   }
-  ],
-  "SIMA": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by SIM Acquisition Corp. I: 1.01 Entry into a Material Definitive Agreement; 7.01 Regulation FD Disclosure; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/2014982/000121390026134192/0001213900-26-134192-index.htm",
-    "t": "2026-12-31T01:33:13.000Z"
-   }
-  ],
-  "SCII": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by SC II Acquisition Corp.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 5.07 Submission of Matters to a Vote of Security Holders",
-    "url": "https://www.sec.gov/Archives/edgar/data/2076739/000121390026134175/0001213900-26-134175-index.htm",
-    "t": "2026-12-30T23:46:05.000Z"
-   }
-  ],
-  "PROF": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Profound Medical Corp.: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
-    "url": "https://www.sec.gov/Archives/edgar/data/1628808/000110465926141746/0001104659-26-141746-index.htm",
-    "t": "2026-12-30T22:55:13.000Z"
-   }
-  ],
-  "ALLO": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Allogene Therapeutics, Inc.: 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
-    "url": "https://www.sec.gov/Archives/edgar/data/1737287/000119312526515492/0001193125-26-515492-index.htm",
-    "t": "2026-12-30T22:32:33.000Z"
-   }
-  ],
-  "AMWL": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by American Well Corp: 5.07 Submission of Matters to a Vote of Security Holders",
-    "url": "https://www.sec.gov/Archives/edgar/data/1393584/000119312526515462/0001193125-26-515462-index.htm",
-    "t": "2026-12-30T22:17:25.000Z"
-   }
-  ],
-  "SRFM": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by SURF AIR MOBILITY INC.: 1.01 Entry into a Material Definitive Agreement; 1.02 Termination of a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant",
-    "url": "https://www.sec.gov/Archives/edgar/data/1936224/000119312526515459/0001193125-26-515459-index.htm",
-    "t": "2026-12-30T22:16:18.000Z"
-   }
-  ],
-  "BZAI": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Blaize Holdings, Inc.: 1.01 Entry into a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; 3.02 Unregistered Sales of Equity Securities",
-    "url": "https://www.sec.gov/Archives/edgar/data/1871638/000187163826000098/0001871638-26-000098-index.htm",
-    "t": "2026-12-30T22:13:43.000Z"
-   }
-  ],
-  "HUBG": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Hub Group, Inc.: 4.01 Changes in Registrant's Certifying Accountant; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/940942/000119312526515442/0001193125-26-515442-index.htm",
-    "t": "2026-12-30T22:12:08.000Z"
-   }
-  ],
-  "BURU": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Nuburu, Inc.: 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1814215/000119312526515434/0001193125-26-515434-index.htm",
-    "t": "2026-12-30T22:10:19.000Z"
-   }
-  ],
-  "ATER": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Aterian, Inc.: 5.07 Submission of Matters to a Vote of Security Holders; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1757715/000143774926040916/0001437749-26-040916-index.htm",
-    "t": "2026-12-30T22:09:05.000Z"
-   }
-  ],
-  "FCEL": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by FUELCELL ENERGY INC: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926141724/0001104659-26-141724-index.htm",
-    "t": "2026-12-30T22:00:34.000Z"
-   }
-  ],
-  "AIRE": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by reAlpha Tech Corp.: 1.01 Entry into a Material Definitive Agreement; 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/1859199/000121390026134122/0001213900-26-134122-index.htm",
-    "t": "2026-12-30T22:00:32.000Z"
-   }
-  ],
-  "VNOV": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by VitaNova Life Sciences Corp: 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
-    "url": "https://www.sec.gov/Archives/edgar/data/1699709/000168316826009827/0001683168-26-009827-index.htm",
-    "t": "2026-12-30T22:00:15.000Z"
-   }
-  ],
-  "CITR": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by CitroTech Inc.: 4.01 Changes in Registrant's Certifying Accountant; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/894556/000168316826009826/0001683168-26-009826-index.htm",
-    "t": "2026-12-30T21:58:56.000Z"
-   }
-  ],
-  "LOGC": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by ContextLogic Holdings Inc.: 7.01 Regulation FD Disclosure; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/2064307/000119312526515406/0001193125-26-515406-index.htm",
-    "t": "2026-12-30T21:55:55.000Z"
-   }
-  ],
-  "IRHO": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Iron Horse Acquisition II Corp.: 1.01 Entry into a Material Definitive Agreement; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/2051985/000121390026134109/0001213900-26-134109-index.htm",
-    "t": "2026-12-30T21:52:15.000Z"
-   }
-  ],
-  "EROK": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by EagleRock Land, LLC: 7.01 Regulation FD Disclosure; 8.01 Other Events; 9.01 Financial Statements and Exhibits",
-    "url": "https://www.sec.gov/Archives/edgar/data/2104882/000119312526515386/0001193125-26-515386-index.htm",
-    "t": "2026-12-30T21:46:15.000Z"
    }
   ],
   "FRVO": [
@@ -11764,7 +11560,7 @@
   ]
  },
  "cursors": {
-  "mail_last_uid": 1500,
+  "mail_last_uid": 1501,
   "news_since": "2026-12-31T20:55:58.149Z"
  },
  "days": {
@@ -12057,7 +11853,7 @@
    "infra_usd": 0
   },
   "2027-01-01": {
-   "runs": 2,
+   "runs": 3,
    "llm_calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
@@ -12140,14 +11936,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2027-01-01T20:25:34.011Z"
+  "updated_at": "2027-01-02T01:35:19.645Z"
  },
  "positions": [],
  "clock": {
   "is_open": false,
   "next_open": "2027-01-04T09:30:00-05:00",
   "next_close": "2027-01-04T16:00:00-05:00",
-  "checked_at": "2027-01-01T20:25:34.011Z"
+  "checked_at": "2027-01-02T01:35:19.645Z"
  },
  "calendar": [
   "2026-12-02",
@@ -12238,8 +12034,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1626,
-  "last_tick": "2027-01-01T20:25:32.529Z",
+  "ticks": 1627,
+  "last_tick": "2027-01-02T01:35:17.342Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -12248,7 +12044,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2027-01-01T20:25:34.013Z",
+ "updated_at": "2027-01-02T01:35:19.647Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
