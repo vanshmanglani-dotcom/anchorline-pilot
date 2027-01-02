@@ -10430,12 +10430,6 @@
     "headline": "Flux Power Holdings, Inc. Announces 1-for-30 Reverse Stock Split",
     "url": "https://www.globenewswire.com/news-release/2026/12/31/3428839/24114/en/flux-power-announces-1-for-30-reverse-stock-split.html",
     "t": "2026-12-31T14:06:44Z"
-   },
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by Flux Power Holdings, Inc.: 8.01 Other Events",
-    "url": "https://www.sec.gov/Archives/edgar/data/1083743/000149315226058937/0001493152-26-058937-index.htm",
-    "t": "2026-12-31T02:12:14.000Z"
    }
   ],
   "MGMA": [
@@ -10922,14 +10916,6 @@
     "headline": "8-K filed by HERON THERAPEUTICS, INC. /DE/: 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
     "url": "https://www.sec.gov/Archives/edgar/data/818033/000119312526515755/0001193125-26-515755-index.htm",
     "t": "2026-12-31T11:00:25.000Z"
-   }
-  ],
-  "XEL": [
-   {
-    "source": "sec_edgar_8k",
-    "headline": "8-K filed by XCEL ENERGY INC: 7.01 Regulation FD Disclosure",
-    "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/0000072903-26-000195-index.htm",
-    "t": "2026-12-31T01:49:18.000Z"
    }
   ],
   "FRVO": [
@@ -11560,7 +11546,7 @@
   ]
  },
  "cursors": {
-  "mail_last_uid": 1501,
+  "mail_last_uid": 1506,
   "news_since": "2026-12-31T20:55:58.149Z"
  },
  "days": {
@@ -11859,6 +11845,14 @@
    "output_tokens": 0,
    "llm_usd": 0,
    "infra_usd": 0
+  },
+  "2027-01-02": {
+   "runs": 1,
+   "llm_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_usd": 0,
+   "infra_usd": 0
   }
  },
  "emails": [
@@ -11936,14 +11930,14 @@
   "cash": 102037.79,
   "positions_value": 0,
   "last_equity": 102037.79,
-  "updated_at": "2027-01-02T01:35:19.645Z"
+  "updated_at": "2027-01-02T08:26:49.785Z"
  },
  "positions": [],
  "clock": {
   "is_open": false,
   "next_open": "2027-01-04T09:30:00-05:00",
   "next_close": "2027-01-04T16:00:00-05:00",
-  "checked_at": "2027-01-02T01:35:19.645Z"
+  "checked_at": "2027-01-02T08:26:49.785Z"
  },
  "calendar": [
   "2026-12-02",
@@ -11979,7 +11973,8 @@
   "2027-01-15",
   "2027-01-19",
   "2027-01-20",
-  "2027-01-21"
+  "2027-01-21",
+  "2027-01-22"
  ],
  "macro": {
   "items": [
@@ -12034,8 +12029,8 @@
  },
  "health": {
   "warnings": [],
-  "ticks": 1627,
-  "last_tick": "2027-01-02T01:35:17.342Z",
+  "ticks": 1628,
+  "last_tick": "2027-01-02T08:26:48.185Z",
   "broker": "ok (paper account)",
   "broker_ok": true,
   "llm": "Gemini",
@@ -12044,7 +12039,7 @@
   "model_provider": "gemini",
   "screening": "Gemini"
  },
- "updated_at": "2027-01-02T01:35:19.647Z",
+ "updated_at": "2027-01-02T08:26:49.787Z",
  "calendar_detail": {
   "2026-12-02": {
    "open": "09:30",
@@ -12181,9 +12176,13 @@
   "2027-01-21": {
    "open": "09:30",
    "close": "16:00"
+  },
+  "2027-01-22": {
+   "open": "09:30",
+   "close": "16:00"
   }
  },
- "calendar_checked": "2027-01-01",
+ "calendar_checked": "2027-01-02",
  "unsent_report": null,
  "infra_costs": [
   {
@@ -12208,7 +12207,7 @@
   }
  ],
  "email_counts": {
-  "ignored": 199
+  "ignored": 204
  },
  "final_report_sent": true
 }
